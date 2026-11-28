@@ -178,7 +178,7 @@ def stable_zone_strings(n: int, r: int) -> collections.Counter:
 
     For r <= n-2, each partition lambda of r contributes one string with
     m=lambda_1 and L=n^2+1-2r-2lambda_1. This is a finite structural pattern,
-    not a general-n theorem and not a path-level construction.
+    not by itself a general-n theorem or a general-n path-level construction.
     """
     assert 0 <= r <= n - 2
     out = collections.Counter()

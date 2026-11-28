@@ -3,7 +3,7 @@
 研究 Type B \(q,t\)-Catalan 多项式的 area partner 统计量，并公开覆盖结构、精确计数、可复现链见证、反例与逐轮研究记录。
 
 > **项目状态：研究进行中，原问题尚未解决。**  
-> 本仓库不包含自然的 partner statistic，也不宣称完成 Type B \(q,t\)-Catalan 猜想。当前成果由一般性覆盖定理、精确边数公式、NE／NN 前缀区间与稳定单链延拓、逆序数—缺陷与稳定区起点计数恒等式、有限计算见证和系统的失败路线记录组成。
+> 本仓库不包含自然的 partner statistic，也不宣称完成 Type B \(q,t\)-Catalan 猜想。当前成果由一般性覆盖定理、精确边数公式、NE／NN 前缀区间与稳定单链延拓、NDN 两族显式单链、逆序数—缺陷与稳定区起点计数恒等式、有限稳定区路径级链见证和系统的失败路线记录组成。
 
 ## 1. 研究问题
 
@@ -113,20 +113,58 @@ q^{n^2}\sum_Dq^{\operatorname{area}(D)}(q^{-1})^{s(D)}
 
 因此其起点数在 \(k\le n-1\) 与高斯差分一致；在 \(k=n\) 时，全分拆计数仍等于高斯差分，而限制 \(r\le n-2\) 后恰好少了唯一的 \(\lambda=(1^{n-1})\)。这是计数定理，不是稳定区路径链分解的证明。完整推导见 [`成果.md`](成果.md) 第 8 节。
 
-### 2.5 可复现计算见证
+### 2.5 已证明：NDN 嵌入与两族显式单链
+
+对旧阶 \(N=n-1\) 的路径 \(D\)，面积 cell 理想满足
+
+\[
+\operatorname{cells}(NE\,D)\subseteq\operatorname{cells}(N\,D\,N).
+\]
+
+若 \(e=\#E(D)\)，则面积差为 \(2n-1-e\)；当 D 恰有两个 E 时，差值为 \(2n-3\)。拼接显式饱和区间可反复延拓两 E 链顶，并得到两族任意阶单链：
+
+\[
+(m,L,r)=(2,(n-1)^2,n-2),\qquad n\ge4,
+\]
+
+\[
+(m,L,r)=(1,(n-1)^2,n-1),\qquad n\ge3.
+\]
+
+第一族补足当前稳定区旧链构造唯一缺少的有限参数，第二族是首条边界链。链顶分别为 \(N^nENEN^{n-3}\) 与 \(N^{n-1}EN^2EN^{n-3}\)。一般证明和显式基例见 [`成果.md`](成果.md) 第 11 节。
+
+### 2.6 有限见证：联合相容流与稳定区路径级链集合
+
+不读取新阶目标系数的紧凑二进制流在三至七阶求得锚定旧链的相容 NE／NN 延拓；七阶 18 条链、692 个路径顶点通过独立复核。加入一条自由端点缺链后，稳定区猜想的全部分拆 string 参数获得路径级实现：
+
+| \(n\) | 稳定链数 | 不同路径顶点 |
+|---:|---:|---:|
+| 3 | 2 | 16 |
+| 4 | 4 | 50 |
+| 5 | 7 | 134 |
+| 6 | 12 | 332 |
+| 7 | 19 | 728 |
+
+再加入首条边界链后，总链数依次为 3、5、8、13、20，覆盖 20、59、150、357、764 个路径顶点；三阶恰好是完整 20 路径分解。构造不读取新阶目标，但仍使用目标引导的旧链和有限整数流，不是自然统计量或任意 \(n\) 证明。四至七阶均未覆盖全部路径，七阶目标核对仍有条件性来源限制。
+
+### 2.7 可复现计算见证
 
 | 内容 | 当前范围 | 性质 |
 |---|---:|---|
 | 局部移动与添加一个根理想 cell 的一致性 | \(n\le7\) 回归测试 | 一般定理的有限验证 |
 | 完整路径级链分解 | \(n=2,3,4,5,6\) | 目标引导，逐系数匹配 |
 | NE 前缀、NN 链顶的递归相容见证 | \(n=3,4,5,6\) | 锚点一般；完整覆盖仍是有限目标引导见证 |
+| 锚定旧链的目标无关前缀相容流 | \(n=3\) 至 \(7\) | 七阶 18 链、692 路径；不是完整分解 |
+| 稳定区完整参数的路径级链集合 | \(n=3\) 至 \(7\) | 2、4、7、12、19 链；互不相交，非任意阶证明 |
+| 稳定区加首条边界链 | \(n=3\) 至 \(7\) | 三阶完整；四至七阶仍为部分链集合 |
+| 两族 NDN 显式单链 | 一般构造；回归至 \(n=8\) | 任意阶单链，不自动给出链间相容性 |
 | 对角特殊化决定的长度重数 | 题库全部 \(n\le9\) | 结构检查；高阶数据有来源限制 |
 | 链起点 \(k=m+r\) 与高斯差分 | 当前 \(n=2\) 至 \(6\) 全部链 | 一般恒等式的有限见证回归 |
 | 稳定区 Euler 起点计数与边界缺口 | 一般证明；\(n\le9\) 回归 | 不依赖条件性高阶目标 |
 | 稳定区分拆公式 | 稳定区内与现有目标一致 | 猜想，不是一般证明 |
 | 特殊化非唯一性 | \(n=6\) 两组不同替代见证 | 否定“几个特殊化足以唯一恢复” |
 
-### 2.6 已排除的错误方向
+### 2.8 已排除的错误方向
 
 - area 意义下统一以 \(n^2/2\) 为中心的普通对称链分解；
 - 只按固定优先级选择一条出边的贪心链规则；
@@ -134,6 +172,7 @@ q^{n^2}\sum_Dq^{\operatorname{area}(D)}(q^{-1})^{s(D)}
 - 简单的 Type A／Type B 块乘积递推；
 - 只用 area 边际与对角特殊化贪心恢复字符串；
 - 原样继承 Stump 各前缀块中的旧链，或对全部稳定链固定同一种字典序延拓；
+- 只检查延拓之间碰撞而漏掉延拓与其他固定 NE 前缀的碰撞，或把换顶连通性当成合法 string 参数配对；
 - 只保留相邻面积层的普通匹配而忽略链首尾配对；
 - N 优先字典序配对、标准负本原拱双射和行支撑块缺陷；
 - 把目标引导的整数规划或整数流链覆盖当作自然统计量。
@@ -150,10 +189,16 @@ type-b-qt-catalan-area-partner/
 ├── research.py
 ├── recursive.py
 ├── defect.py
+├── prefix_flow.py
+├── stable_zone.py
 ├── requirements.txt
 ├── decompositions.json
 ├── decomposition-n5.json
 ├── recursive-decompositions.json
+├── prefix-compatible-decompositions.json
+├── stable-zone-decompositions.json
+├── stable-boundary-decompositions.json
+├── extension-boundary-analysis.json
 ├── n6-specialization-nonuniqueness.json
 ├── specialization-nonuniqueness.json
 ├── data/
@@ -168,16 +213,23 @@ type-b-qt-catalan-area-partner/
     ├── 第06轮-2026-11-28.md
     ├── 第07轮-2026-11-28.md
     ├── 第08轮-2026-11-28.md
-    └── 第09轮-2026-11-28.md
+    ├── 第09轮-2026-11-28.md
+    └── 第10轮-2026-11-28.md
 ```
 
 - `成果.md`：独立、正式的当前成果说明与证明。
 - `research.py`：路径、area、根理想、覆盖、字符串和链见证的基础复现代码。
 - `recursive.py`：NE／NN 前缀区间、一般 E／N 引理、递归锚点和分组整数流求解器。
 - `defect.py`：逆序数—缺陷、链起点、稳定区 Euler 计数、第二组非唯一性反例及已否决候选的无求解器复核。
+- `prefix_flow.py`：固定 NE／NN 锚点、屏蔽其他固定前缀并施加共享顶点容量的目标无关紧凑流。
+- `stable_zone.py`：两族 NDN 显式单链、稳定区与首条边界链的联合流、独立验证及旧非稳定链参数分析。
 - `decompositions.json`：早期 \(n=2,3,4\) 的完整路径级链见证。
 - `decomposition-n5.json`：早期 \(n=5\) 的完整路径级链见证。
 - `recursive-decompositions.json`：使用统一递归基例的 \(n=2\) 至 \(n=6\) 完整见证；含六阶 924 路径、58 链。
+- `prefix-compatible-decompositions.json`：三至七阶锚定旧链的相容延拓，七阶 18 链、692 路径；不是完整分解。
+- `stable-zone-decompositions.json`：三至七阶完整稳定区参数的路径级链集合，分别为 2、4、7、12、19 链。
+- `stable-boundary-decompositions.json`：稳定区加首条边界链；三阶完整，四至七阶仍为部分链集合。
+- `extension-boundary-analysis.json`：旧非稳定链原样延拓的参数包含关系与剩余链计数；七阶只作条件性核对。
 - `n6-specialization-nonuniqueness.json`：直接分解与第一组替代 string 见证。
 - `specialization-nonuniqueness.json`：以 11 删 11 加记录的第二组替代见证；与原分解共享 47 条，保留两个边际和高斯专门化，但完整多项式不同。
 - `思维过程/`：按研究任务整理的逐轮实验、错误、修正与反例。
@@ -233,7 +285,41 @@ python3 recursive.py lemma --max-n 8
 python3 recursive.py solve --n 6 --time-limit 60 --save repro-n6.json
 ```
 
-只有重新求解使用 OR-Tools；读取和验证已有见证不需要调用求解器。七阶条件性模型曾因资源限制被系统终止，没有保存或宣称七阶结果。
+只有重新求解使用 OR-Tools；读取和验证已有见证不需要调用求解器。七阶**完整目标引导模型**曾因资源限制被系统终止，没有保存完整七阶结果；第十轮的前缀与稳定区部分链模型是另一类结果，不能据此宣称完整七阶分解。
+
+### 前缀相容流、NDN 递归与稳定区链集合
+
+```bash
+python3 prefix_flow.py verify \
+  --witness prefix-compatible-decompositions.json
+
+python3 stable_zone.py recursion --max-n 8
+python3 stable_zone.py verify --witness stable-zone-decompositions.json
+python3 stable_zone.py verify --witness stable-boundary-decompositions.json
+python3 stable_zone.py verify --witness stable-boundary-decompositions.json \
+  --polynomials data/polynomials.json
+```
+
+上述验证不调用求解器；带目标文件的命令只做构造后参数子集核对。重新求解可运行：
+
+```bash
+python3 prefix_flow.py solve --max-n 7 --time-limit 120 \
+  --save prefix-compatible-decompositions.json
+
+python3 stable_zone.py solve --max-n 7 --time-limit 120 \
+  --endpoint-time-limit 10 --save stable-zone-decompositions.json
+
+python3 stable_zone.py solve --max-n 7 --time-limit 120 \
+  --endpoint-time-limit 10 --include-boundary \
+  --save stable-boundary-decompositions.json
+```
+
+这些 `solve` 命令不接收目标文件。它们使用 SciPy／HiGHS 和旧链见证，仍只产生有限链集合，不是自然统计量。旧非稳定链延拓与剩余参数的目标读取分析单独运行：
+
+```bash
+python3 stable_zone.py analysis --max-n 7 \
+  --polynomials data/polynomials.json --save extension-boundary-analysis.json
+```
 
 ### 字符串结构与稳定区检查
 
@@ -279,9 +365,9 @@ python3 defect.py nonunique
 1. 找到不读取目标系数的可逆饱和链匹配或等价自然统计量。
 2. 证明该匹配在任意 \(n\) 上划分全部 Type B 路径。
 3. 证明链自动具有目标要求的 \((m,L)\) 与中心缺陷 \(r\)。
-4. 证明稳定区分拆公式，并解释边界修正项。
+4. 把三至七阶稳定区路径级链见证提升为任意 \(n\) 的构造，并生成其余边界新链。
 
-下一阶段优先研究不同 NE／NN 前缀区间的相容线性扩展、使 \(r=I-\operatorname{area}\) 在链上恒定的目标无关双射，以及剩余新链在首返回拱／正尾部坐标上的生成。任何候选必须先满足“每个顶点至多一个选中前驱”，再检查字符串参数；不会以更多目标引导覆盖代替这一核心突破。
+下一阶段优先把联合流中依赖搜索的自由端点与内部线性扩展替换为可证明的括号配对或可逆规则，同时研究使 \(r=I-\operatorname{area}\) 在链上恒定的目标无关双射，以及剩余新链在首返回拱／正尾部坐标上的生成。任何候选必须先满足“每个顶点至多一个选中前驱”，再检查字符串参数；不会以更多目标引导覆盖代替这一核心突破。
 
 ## 7. 参考文献
 
