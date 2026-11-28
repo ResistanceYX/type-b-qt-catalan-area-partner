@@ -3,7 +3,7 @@
 研究 Type B \(q,t\)-Catalan 多项式的 area partner 统计量，并公开覆盖结构、精确计数、可复现链见证、反例与逐轮研究记录。
 
 > **项目状态：研究进行中，原问题尚未解决。**  
-> 本仓库不包含自然的 partner statistic，也不宣称完成 Type B \(q,t\)-Catalan 猜想。当前成果由一般性覆盖定理、精确边数公式、NE／NN 前缀区间与稳定单链延拓、NDN 两族显式单链、逆序数—缺陷与稳定区起点计数恒等式、有限稳定区路径级链见证、已发表 Type B／Type C zeta 与 sweep 的复现，以及系统的失败路线记录组成。文献结构的复现不宣称首创，小阶校验不冒充任意阶证明。
+> 本仓库不包含自然的 partner statistic，也不宣称完成 Type B \(q,t\)-Catalan 猜想。当前成果由一般性覆盖定理、精确边数公式、NE／NN 前缀区间与稳定单链延拓、NDN 两族显式单链、逆序数—缺陷与稳定区起点计数恒等式、山谷组件及 q-ballot 分解、有限稳定区路径级链见证、已发表 Type B／Type C zeta 与 sweep 的复现，以及系统的失败路线记录组成。文献结构的复现不宣称首创，小阶校验不冒充任意阶证明。
 
 ## 1. 研究问题
 
@@ -155,7 +155,32 @@ q^{n^2}\sum_Dq^{\operatorname{area}(D)}(q^{-1})^{s(D)}
 
 一般 \(L(n,n)\) 饱和对称链分解仍是公开难题，不能把布尔格括号规则当成现成答案。旧目标引导链经 zeta 拉回后很少成为普通 \(NE\to EN\) 字覆盖；由于旧链由求解器任意选取，这一诊断也不构成其他链族不存在的证明。实现、二阶完整表和反例见 `zeta_maps.py`、`zeta-counterexamples.json` 与 [`思维过程/第11轮-2026-11-28.md`](思维过程/第11轮-2026-11-28.md)。
 
-### 2.8 可复现计算见证
+### 2.8 已证明：山谷组件、q-ballot 分解与末步拼接
+
+直接对路径字取普通逆序数 I。山谷 \(EN\to NE\) 保持 E 数 e，并使 I 与 area 同时增加 1，所以固定 e 的山谷组件具有恒定缺陷
+
+\[
+r_e=I-\operatorname{area}=2ne-\binom e2-n^2.
+\]
+
+组件唯一最小、最大面积字分别为 \(U_e=(NE)^eN^{2n-2e}\) 与 \(V_e=N^{2n-e}E^e\)，面积端点为
+
+\[
+(n-e)^2,\qquad n^2-\binom{e+1}{2}.
+\]
+
+令 \(B_{a,b}\) 为固定字母数 ballot words 的 q-逆序数多项式，则
+
+\[
+B_{a,b}=B_{a-1,b}+q^aB_{a,b-1},\qquad
+A_{n,e}=q^{-r_e}B_{2n-e,e}.
+\]
+
+末步 \(E\to N\) 从组件 e 进入 e-1，满足 \(\Delta I=-(2n-e)\)。若取 \(F=I+c_e\)，末步边保持 \(\Delta F=1\) 的充要条件是 \(c_{e-1}-c_e=2n-e+1\)。要求所有覆盖边都好会强制 \(F=\operatorname{area}+C\)，因此可行链规则必须只选部分末步边。完整证明见 [`成果.md`](成果.md) 第 16 节。
+
+若组件整体位移还满足高斯边际，则必须有 \({2n\brack n}_q=\sum_e q^{c_e}B_{2n-e,e}\)。一至三阶共有 8 组解，只有一阶的面积平移给出正确联合分布；四至二十阶精确覆盖均返回不可行，四阶另经独立回溯确认。**该位移排除只是有限计算，不是任意阶不可能定理。** 见 `valley_components.py`、`valley-component-analysis.json` 和 [`思维过程/第12轮-2026-11-28.md`](思维过程/第12轮-2026-11-28.md)。
+
+### 2.9 可复现计算见证
 
 | 内容 | 当前范围 | 性质 |
 |---|---:|---|
@@ -174,8 +199,11 @@ q^{n^2}\sum_Dq^{\operatorname{area}(D)}(q^{-1})^{s(D)}
 | Type B／Type C zeta、双射与 dinv／area | \(n=1\) 至 \(4\) | 已发表结构的有限复现；Type B dinv 公式仍只是候选 |
 | Type C sweep＝zeta | \(n=1\) 至 \(4\) | 已发表定理的独立实现回归 |
 | zeta 原像候选反例 | 一至五阶边际；主要联合反例在一至三阶 | 不含无效 DEN 输出；不声称穷尽所有统计量 |
+| 山谷组件、缺陷、端点与 q-ballot 递推 | 一般证明；回归至 \(n=8\) | 44 个组件行、8788 条末步边数值复核 |
+| 高斯组件整体位移 | \(n=4\) 至 \(20\) 不可行 | 有限精确覆盖证据；四阶独立回溯，非一般定理 |
+| 经典统计量的 \(\Delta F=1\) 好边计数 | 24 组 zeta／统计量，\(n\le4\) | 全部在三阶以内低于必要链内边数 |
 
-### 2.9 已排除的错误方向
+### 2.10 已排除的错误方向
 
 - area 意义下统一以 \(n^2/2\) 为中心的普通对称链分解；
 - 只按固定优先级选择一条出边的贪心链规则；
@@ -189,6 +217,8 @@ q^{n^2}\sum_Dq^{\operatorname{area}(D)}(q^{-1})^{s(D)}
 - 把 zeta 原像上的普通逆序数、负项数、major、bounce、双原像比较量或带号 Coxeter 长度直接当作 partner；
 - 只因 MAK／MAD 等统计量具有高斯边际，就断言其与 area 的联合分布正确；
 - 把通用 \(L(n,n)\) 对称链分解、Type B 显式 dinv 公式或仿射 BFS 截断当成已证明定理；
+- 要求 \(F=I+c_e\) 在所有山谷边和末步边都增加 1；这会退化为 area 平移；
+- 把四至二十阶高斯组件位移无解扩大为任意阶不可能，或把高斯边际与好边总数足够当成无合并链；
 - 把目标引导的整数规划或整数流链覆盖当作自然统计量。
 
 具体反例见 [`成果.md`](成果.md) 和 [`思维过程`](思维过程/)。
@@ -206,6 +236,7 @@ type-b-qt-catalan-area-partner/
 ├── prefix_flow.py
 ├── stable_zone.py
 ├── zeta_maps.py
+├── valley_components.py
 ├── requirements.txt
 ├── decompositions.json
 ├── decomposition-n5.json
@@ -215,6 +246,7 @@ type-b-qt-catalan-area-partner/
 ├── stable-boundary-decompositions.json
 ├── extension-boundary-analysis.json
 ├── zeta-counterexamples.json
+├── valley-component-analysis.json
 ├── n6-specialization-nonuniqueness.json
 ├── specialization-nonuniqueness.json
 ├── data/
@@ -231,7 +263,8 @@ type-b-qt-catalan-area-partner/
     ├── 第08轮-2026-11-28.md
     ├── 第09轮-2026-11-28.md
     ├── 第10轮-2026-11-28.md
-    └── 第11轮-2026-11-28.md
+    ├── 第11轮-2026-11-28.md
+    └── 第12轮-2026-11-28.md
 ```
 
 - `成果.md`：独立、正式的当前成果说明与证明。
@@ -241,6 +274,7 @@ type-b-qt-catalan-area-partner/
 - `prefix_flow.py`：固定 NE／NN 锚点、屏蔽其他固定前缀并施加共享顶点容量的目标无关紧凑流。
 - `stable_zone.py`：两族 NDN 显式单链、稳定区与首条边界链的联合流、独立验证及旧非稳定链参数分析。
 - `zeta_maps.py`：已发表 Type B／Type C zeta、Type C sweep、面积向量与 dinv 的统一实现，以及高斯边际、联合分布、带号长度和旧链拉回反例的断言回归；不含无效 DEN 实现。
+- `valley_components.py`：固定 E 数组件、缺陷与端点公式、q-ballot 递推、末步拼接、经典统计量好边计数和高斯组件位移精确覆盖。
 - `decompositions.json`：早期 \(n=2,3,4\) 的完整路径级链见证。
 - `decomposition-n5.json`：早期 \(n=5\) 的完整路径级链见证。
 - `recursive-decompositions.json`：使用统一递归基例的 \(n=2\) 至 \(n=6\) 完整见证；含六阶 924 路径、58 链。
@@ -249,6 +283,7 @@ type-b-qt-catalan-area-partner/
 - `stable-boundary-decompositions.json`：稳定区加首条边界链；三阶完整，四至七阶仍为部分链集合。
 - `extension-boundary-analysis.json`：旧非稳定链原样延拓的参数包含关系与剩余链计数；七阶只作条件性核对。
 - `zeta-counterexamples.json`：两套 zeta 的一至四阶验证、二阶完整表，以及负项缺陷、major／bounce、MAK／MAD、双原像、带号长度和旧链拉回的机器可读反例。
+- `valley-component-analysis.json`：组件定理回归、8 组小阶高斯位移解、四至二十阶不可行记录及 24 组经典统计量好边计数。
 - `n6-specialization-nonuniqueness.json`：直接分解与第一组替代 string 见证。
 - `specialization-nonuniqueness.json`：以 11 删 11 加记录的第二组替代见证；与原分解共享 47 条，保留两个边际和高斯专门化，但完整多项式不同。
 - `思维过程/`：按研究任务整理的逐轮实验、错误、修正与反例。
@@ -380,6 +415,18 @@ python3 zeta_maps.py counterexamples \
 
 第一条命令复核一至四阶双射、dinv／area 和 Type C sweep＝zeta；第二条命令重建精确反例库。程序不调用求解器，也不使用七至九阶条件性目标。旧链拉回只诊断既有目标引导链，不能用于证明其他链族不存在。早期有缺陷的 DEN 临时代码及其输出均已排除，不在正式复现结论中。
 
+### 山谷组件、q-ballot 与拼接位移
+
+```bash
+python3 valley_components.py verify --max-n 8
+python3 valley_components.py analyze \
+  --polynomials data/polynomials.json \
+  --max-shift-n 20 --max-good-edge-n 4 \
+  --save valley-component-analysis.json
+```
+
+第一条命令回归组件定理和末步拼接公式；第二条命令重建小阶位移解、四至二十阶精确覆盖结果和经典统计量好边计数。组件定理有文档证明；位移排除是有限计算。经典好边计数读取低阶目标以计算必要链内边数，但不构造目标引导链。
+
 ## 5. 数据可信度边界
 
 | 阶数 | 当前使用方式 | 边界 |
@@ -398,7 +445,7 @@ python3 zeta_maps.py counterexamples \
 3. 证明链自动具有目标要求的 \((m,L)\) 与中心缺陷 \(r\)。
 4. 把三至七阶稳定区路径级链见证提升为任意 \(n\) 的构造，并生成其余边界新链。
 
-下一阶段优先推导 Type B 两类覆盖在 zeta 原像、sweep 标签与面积向量上的局部作用，把联合流中依赖搜索的自由端点与内部线性扩展替换为可证明的括号配对或可逆规则，并研究剩余新链的生成。任何候选必须先满足“每个顶点至多一个选中前驱”，再检查字符串参数；不会以更多目标引导覆盖或近义字统计量枚举代替这一核心突破，也不会把通用 \(L(n,n)\) SCD 猜想当作已知引理。
+下一阶段优先研究 q-ballot 组件内部的饱和链段，以及只在选定末步边按 \(2n-e+1\) 改变的链段相关位移，同时证明或推翻任意 \(n\ge4\) 的高斯组件位移无解猜想。任何候选必须先满足“每个顶点至多一个选中前驱”，再检查字符串参数；不会以更多目标引导覆盖或近义字统计量枚举代替这一核心突破，也不会把通用 \(L(n,n)\) SCD 猜想当作已知引理。
 
 ## 7. 参考文献
 
