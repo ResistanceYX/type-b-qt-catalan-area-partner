@@ -3,7 +3,7 @@
 研究 Type B \(q,t\)-Catalan 多项式的 area partner 统计量，并公开覆盖结构、精确计数、可复现链见证、反例与逐轮研究记录。
 
 > **项目状态：研究进行中，原问题尚未解决。**  
-> 本仓库不包含自然的 partner statistic，也不宣称完成 Type B \(q,t\)-Catalan 猜想。当前成果由一般性覆盖定理、精确边数公式、NE／NN 前缀区间与稳定单链延拓、NDN 两族显式单链、逆序数—缺陷与稳定区起点计数恒等式、有限稳定区路径级链见证和系统的失败路线记录组成。
+> 本仓库不包含自然的 partner statistic，也不宣称完成 Type B \(q,t\)-Catalan 猜想。当前成果由一般性覆盖定理、精确边数公式、NE／NN 前缀区间与稳定单链延拓、NDN 两族显式单链、逆序数—缺陷与稳定区起点计数恒等式、有限稳定区路径级链见证、已发表 Type B／Type C zeta 与 sweep 的复现，以及系统的失败路线记录组成。文献结构的复现不宣称首创，小阶校验不冒充任意阶证明。
 
 ## 1. 研究问题
 
@@ -147,7 +147,15 @@ q^{n^2}\sum_Dq^{\operatorname{area}(D)}(q^{-1})^{s(D)}
 
 再加入首条边界链后，总链数依次为 3、5、8、13、20，覆盖 20、59、150、357、764 个路径顶点；三阶恰好是完整 20 路径分解。构造不读取新阶目标，但仍使用目标引导的旧链和有限整数流，不是自然统计量或任意 \(n\) 证明。四至七阶均未覆盖全部路径，七阶目标核对仍有条件性来源限制。
 
-### 2.7 可复现计算见证
+### 2.7 已发表结构的复现：Type B／Type C zeta 与 sweep
+
+第十一轮将普通平衡字 \(\mathcal L_{n,n}\) 到本项目 ballot paths \(\mathcal E_n\) 的两套已发表 zeta 双射整理为统一实现，并独立实现 Type C sweep。两套映射在一至四阶分别产生 \(2,6,20,70\) 个不同合法路径；Type C 的 sweep 与 zeta 在同阶逐字一致，两个 dinv 公式也在同阶逐路径等于像的 area。
+
+其中 Type C dinv／area 和 sweep＝zeta 是已发表定理的回归；Type B 的显式 dinv 公式在文献中是建议候选，本项目只验证到四阶，未给出任意阶证明。两套双射本身没有自动给出 partner：普通逆序数、负项缺陷、major、bounce、双原像比较量及 Coxeter 长度等均有精确反例。MAK／MAD 虽在一至五阶通过高斯边际，却在二阶联合分布全部失败，说明 Mahonian 边际必要但远不充分。
+
+一般 \(L(n,n)\) 饱和对称链分解仍是公开难题，不能把布尔格括号规则当成现成答案。旧目标引导链经 zeta 拉回后很少成为普通 \(NE\to EN\) 字覆盖；由于旧链由求解器任意选取，这一诊断也不构成其他链族不存在的证明。实现、二阶完整表和反例见 `zeta_maps.py`、`zeta-counterexamples.json` 与 [`思维过程/第11轮-2026-11-28.md`](思维过程/第11轮-2026-11-28.md)。
+
+### 2.8 可复现计算见证
 
 | 内容 | 当前范围 | 性质 |
 |---|---:|---|
@@ -163,8 +171,11 @@ q^{n^2}\sum_Dq^{\operatorname{area}(D)}(q^{-1})^{s(D)}
 | 稳定区 Euler 起点计数与边界缺口 | 一般证明；\(n\le9\) 回归 | 不依赖条件性高阶目标 |
 | 稳定区分拆公式 | 稳定区内与现有目标一致 | 猜想，不是一般证明 |
 | 特殊化非唯一性 | \(n=6\) 两组不同替代见证 | 否定“几个特殊化足以唯一恢复” |
+| Type B／Type C zeta、双射与 dinv／area | \(n=1\) 至 \(4\) | 已发表结构的有限复现；Type B dinv 公式仍只是候选 |
+| Type C sweep＝zeta | \(n=1\) 至 \(4\) | 已发表定理的独立实现回归 |
+| zeta 原像候选反例 | 一至五阶边际；主要联合反例在一至三阶 | 不含无效 DEN 输出；不声称穷尽所有统计量 |
 
-### 2.8 已排除的错误方向
+### 2.9 已排除的错误方向
 
 - area 意义下统一以 \(n^2/2\) 为中心的普通对称链分解；
 - 只按固定优先级选择一条出边的贪心链规则；
@@ -175,6 +186,9 @@ q^{n^2}\sum_Dq^{\operatorname{area}(D)}(q^{-1})^{s(D)}
 - 只检查延拓之间碰撞而漏掉延拓与其他固定 NE 前缀的碰撞，或把换顶连通性当成合法 string 参数配对；
 - 只保留相邻面积层的普通匹配而忽略链首尾配对；
 - N 优先字典序配对、标准负本原拱双射和行支撑块缺陷；
+- 把 zeta 原像上的普通逆序数、负项数、major、bounce、双原像比较量或带号 Coxeter 长度直接当作 partner；
+- 只因 MAK／MAD 等统计量具有高斯边际，就断言其与 area 的联合分布正确；
+- 把通用 \(L(n,n)\) 对称链分解、Type B 显式 dinv 公式或仿射 BFS 截断当成已证明定理；
 - 把目标引导的整数规划或整数流链覆盖当作自然统计量。
 
 具体反例见 [`成果.md`](成果.md) 和 [`思维过程`](思维过程/)。
@@ -191,6 +205,7 @@ type-b-qt-catalan-area-partner/
 ├── defect.py
 ├── prefix_flow.py
 ├── stable_zone.py
+├── zeta_maps.py
 ├── requirements.txt
 ├── decompositions.json
 ├── decomposition-n5.json
@@ -199,6 +214,7 @@ type-b-qt-catalan-area-partner/
 ├── stable-zone-decompositions.json
 ├── stable-boundary-decompositions.json
 ├── extension-boundary-analysis.json
+├── zeta-counterexamples.json
 ├── n6-specialization-nonuniqueness.json
 ├── specialization-nonuniqueness.json
 ├── data/
@@ -214,7 +230,8 @@ type-b-qt-catalan-area-partner/
     ├── 第07轮-2026-11-28.md
     ├── 第08轮-2026-11-28.md
     ├── 第09轮-2026-11-28.md
-    └── 第10轮-2026-11-28.md
+    ├── 第10轮-2026-11-28.md
+    └── 第11轮-2026-11-28.md
 ```
 
 - `成果.md`：独立、正式的当前成果说明与证明。
@@ -223,6 +240,7 @@ type-b-qt-catalan-area-partner/
 - `defect.py`：逆序数—缺陷、链起点、稳定区 Euler 计数、第二组非唯一性反例及已否决候选的无求解器复核。
 - `prefix_flow.py`：固定 NE／NN 锚点、屏蔽其他固定前缀并施加共享顶点容量的目标无关紧凑流。
 - `stable_zone.py`：两族 NDN 显式单链、稳定区与首条边界链的联合流、独立验证及旧非稳定链参数分析。
+- `zeta_maps.py`：已发表 Type B／Type C zeta、Type C sweep、面积向量与 dinv 的统一实现，以及高斯边际、联合分布、带号长度和旧链拉回反例的断言回归；不含无效 DEN 实现。
 - `decompositions.json`：早期 \(n=2,3,4\) 的完整路径级链见证。
 - `decomposition-n5.json`：早期 \(n=5\) 的完整路径级链见证。
 - `recursive-decompositions.json`：使用统一递归基例的 \(n=2\) 至 \(n=6\) 完整见证；含六阶 924 路径、58 链。
@@ -230,6 +248,7 @@ type-b-qt-catalan-area-partner/
 - `stable-zone-decompositions.json`：三至七阶完整稳定区参数的路径级链集合，分别为 2、4、7、12、19 链。
 - `stable-boundary-decompositions.json`：稳定区加首条边界链；三阶完整，四至七阶仍为部分链集合。
 - `extension-boundary-analysis.json`：旧非稳定链原样延拓的参数包含关系与剩余链计数；七阶只作条件性核对。
+- `zeta-counterexamples.json`：两套 zeta 的一至四阶验证、二阶完整表，以及负项缺陷、major／bounce、MAK／MAD、双原像、带号长度和旧链拉回的机器可读反例。
 - `n6-specialization-nonuniqueness.json`：直接分解与第一组替代 string 见证。
 - `specialization-nonuniqueness.json`：以 11 删 11 加记录的第二组替代见证；与原分解共享 47 条，保留两个边际和高斯专门化，但完整多项式不同。
 - `思维过程/`：按研究任务整理的逐轮实验、错误、修正与反例。
@@ -349,6 +368,18 @@ python3 defect.py nonunique
 
 第一条命令复核第一组替代见证；第二条无需求解器，按显式 11 删 11 加关系复核第二组。两个替代组均有 58 条 string，保留各自声明的边际、对角／高斯特殊化和 \(q,t\) 对称性，但都与完整目标不同；它们彼此也不同。
 
+### Type B／Type C zeta、sweep 与候选反例
+
+```bash
+python3 zeta_maps.py verify --max-n 4
+python3 zeta_maps.py counterexamples \
+  --polynomials data/polynomials.json \
+  --decompositions recursive-decompositions.json \
+  --save zeta-counterexamples.json
+```
+
+第一条命令复核一至四阶双射、dinv／area 和 Type C sweep＝zeta；第二条命令重建精确反例库。程序不调用求解器，也不使用七至九阶条件性目标。旧链拉回只诊断既有目标引导链，不能用于证明其他链族不存在。早期有缺陷的 DEN 临时代码及其输出均已排除，不在正式复现结论中。
+
 ## 5. 数据可信度边界
 
 | 阶数 | 当前使用方式 | 边界 |
@@ -367,13 +398,17 @@ python3 defect.py nonunique
 3. 证明链自动具有目标要求的 \((m,L)\) 与中心缺陷 \(r\)。
 4. 把三至七阶稳定区路径级链见证提升为任意 \(n\) 的构造，并生成其余边界新链。
 
-下一阶段优先把联合流中依赖搜索的自由端点与内部线性扩展替换为可证明的括号配对或可逆规则，同时研究使 \(r=I-\operatorname{area}\) 在链上恒定的目标无关双射，以及剩余新链在首返回拱／正尾部坐标上的生成。任何候选必须先满足“每个顶点至多一个选中前驱”，再检查字符串参数；不会以更多目标引导覆盖代替这一核心突破。
+下一阶段优先推导 Type B 两类覆盖在 zeta 原像、sweep 标签与面积向量上的局部作用，把联合流中依赖搜索的自由端点与内部线性扩展替换为可证明的括号配对或可逆规则，并研究剩余新链的生成。任何候选必须先满足“每个顶点至多一个选中前驱”，再检查字符串参数；不会以更多目标引导覆盖或近义字统计量枚举代替这一核心突破，也不会把通用 \(L(n,n)\) SCD 猜想当作已知引理。
 
 ## 7. 参考文献
 
 - Christian Stump, *\(q,t\)-Fuß-Catalan numbers for finite reflection groups*, Journal of Algebraic Combinatorics 32 (2010). DOI: <https://doi.org/10.1007/s10801-009-0205-0>。
 - Lingxi Lu, *Type-B \(q,t\)-Catalan Numbers and Binomial Coefficients*, 2019。
 - James Haglund, *The \(q,t\)-Catalan Numbers and the Space of Diagonal Harmonics*, AMS University Lecture Series 41, 2008。
+- Robin Sulzgruber、Marko Thiel, *Type C parking functions and a zeta map*, <https://arxiv.org/abs/1411.3885>。
+- Robin Sulzgruber、Marko Thiel, *On parking functions and the zeta map in types B, C and D*, <https://arxiv.org/abs/1609.03128>。
+- Victor Reiner、Dennis Stanton, *\((q,t)\)-analogues and \(GL_n(\mathbb F_q)\)*，矩形内分拆的 cell 权重仅作文献结构检查。
+- Greene–Kleitman 布尔格对称链括号规则说明，<https://combos.org/chains>；不将其视为一般 \(L(n,n)\) SCD。
 - qtBench，Type B \(q,t\)-Catalan Area Partner 题目及随附数据来源说明。
 
 ## 8. 许可证与公开说明
