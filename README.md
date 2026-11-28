@@ -94,6 +94,7 @@ area-cell 根理想 poset 的每条覆盖边恰好是：
 ```text
 type-b-qt-catalan-area-partner/
 ├── README.md
+├── LICENSE.md
 ├── 成果.md
 ├── research.py
 ├── requirements.txt
@@ -193,8 +194,10 @@ python3 research.py nonuniqueness --polynomials data/polynomials.json
 - James Haglund, *The \(q,t\)-Catalan Numbers and the Space of Diagonal Harmonics*, AMS University Lecture Series 41, 2008。
 - qtBench，Type B \(q,t\)-Catalan Area Partner 题目及随附数据来源说明。
 
-## 8. 公开说明
+## 8. 许可证与公开说明
 
 本仓库是研究日志与计算 companion，不是完成证明的公告。覆盖与计数结果在未经系统文献查新前不宣称“首次发现”。
 
-许可证尚未由仓库所有者指定；在添加许可证前，默认不适用开源再授权承诺。
+除 `data/polynomials.json` 等已注明来源的第三方材料外，本仓库原创文档、代码与见证数据采用 **Creative Commons Attribution–ShareAlike 4.0 International（CC BY-SA 4.0）**，全文见 [`LICENSE.md`](LICENSE.md)。许可证文本与 [`ResistanceYX/idea-tree`](https://github.com/ResistanceYX/idea-tree) 当前使用的 `LICENSE.md` 一致。
+
+第三方材料的权利与许可仍以其原始来源为准，本仓库不对其另行主张版权。
