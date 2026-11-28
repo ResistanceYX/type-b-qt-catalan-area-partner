@@ -1,0 +1,377 @@
+{
+  "n": 5,
+  "chains": [
+    {
+      "m": 0,
+      "L": 26,
+      "paths": [
+        "NENENENENE",
+        "NENNEENENE",
+        "NENNENEENE",
+        "NNENENEENE",
+        "NNENENEENN",
+        "NNENENENEN",
+        "NNNEENENEN",
+        "NNNEENENNE",
+        "NNNEENNENE",
+        "NNNEENNNEE",
+        "NNNENENNEE",
+        "NNNENENNEN",
+        "NNNNEENNEN",
+        "NNNNEENNNE",
+        "NNNNEENNNN",
+        "NNNNENENNN",
+        "NNNNNEENNN",
+        "NNNNNENENN",
+        "NNNNNNEENN",
+        "NNNNNNENEN",
+        "NNNNNNENNE",
+        "NNNNNNNENE",
+        "NNNNNNNNEE",
+        "NNNNNNNNEN",
+        "NNNNNNNNNE",
+        "NNNNNNNNNN"
+      ]
+    },
+    {
+      "m": 1,
+      "L": 22,
+      "paths": [
+        "NENENENENN",
+        "NENNEENENN",
+        "NENNENEENN",
+        "NENNENENEN",
+        "NENNENNEEN",
+        "NENNNENEEN",
+        "NENNNENENE",
+        "NENNNENNEE",
+        "NENNNNENEE",
+        "NENNNNNEEE",
+        "NNENNNNEEE",
+        "NNENNNNEEN",
+        "NNNENNNEEN",
+        "NNNENNNENE",
+        "NNNENNNNEE",
+        "NNNENNNNEN",
+        "NNNENNNNNE",
+        "NNNNENNNNE",
+        "NNNNNENNNE",
+        "NNNNNENNNN",
+        "NNNNNNENNN",
+        "NNNNNNNENN"
+      ]
+    },
+    {
+      "m": 1,
+      "L": 20,
+      "paths": [
+        "NNEENENENE",
+        "NNEENNEENE",
+        "NNEENNENEE",
+        "NNEENNNEEE",
+        "NNEENNNEEN",
+        "NNENENNEEN",
+        "NNNEENNEEN",
+        "NNNENENEEN",
+        "NNNNEENEEN",
+        "NNNNENEEEN",
+        "NNNNENEENE",
+        "NNNNNEEENE",
+        "NNNNNEEENN",
+        "NNNNNEENEN",
+        "NNNNNENEEN",
+        "NNNNNNEEEN",
+        "NNNNNNEENE",
+        "NNNNNNENEE",
+        "NNNNNNNEEE",
+        "NNNNNNNEEN"
+      ]
+    },
+    {
+      "m": 2,
+      "L": 18,
+      "paths": [
+        "NNEENENNEE",
+        "NNEENENNEN",
+        "NNEENENNNE",
+        "NNENEENNNE",
+        "NNENENENNE",
+        "NNENNEENNE",
+        "NNENNEENNN",
+        "NNENNENENN",
+        "NNENNNEENN",
+        "NNENNNENEN",
+        "NNENNNENNE",
+        "NNENNNNENE",
+        "NNENNNNNEE",
+        "NNENNNNNEN",
+        "NNENNNNNNE",
+        "NNENNNNNNN",
+        "NNNENNNNNN",
+        "NNNNENNNNN"
+      ]
+    },
+    {
+      "m": 1,
+      "L": 18,
+      "paths": [
+        "NENENNEENE",
+        "NENENNENEE",
+        "NENENNNEEE",
+        "NENENNNEEN",
+        "NENENNNENE",
+        "NNEENNNENE",
+        "NNENENNENE",
+        "NNENENNNEE",
+        "NNENNENNEE",
+        "NNENNENNEN",
+        "NNENNENNNE",
+        "NNENNENNNN",
+        "NNENNNENNN",
+        "NNENNNNENN",
+        "NNNENNNENN",
+        "NNNNENNENN",
+        "NNNNENNNEN",
+        "NNNNNENNEN"
+      ]
+    },
+    {
+      "m": 2,
+      "L": 16,
+      "paths": [
+        "NENNEENNEE",
+        "NENNENENEE",
+        "NENNNEENEE",
+        "NNENNEENEE",
+        "NNNENEENEE",
+        "NNNENEENEN",
+        "NNNENEENNE",
+        "NNNENEENNN",
+        "NNNNEEENNN",
+        "NNNNEENENN",
+        "NNNNENEENN",
+        "NNNNENENEN",
+        "NNNNENENNE",
+        "NNNNNEENNE",
+        "NNNNNENENE",
+        "NNNNNENNEE"
+      ]
+    },
+    {
+      "m": 1,
+      "L": 16,
+      "paths": [
+        "NENENENNEE",
+        "NENENENNEN",
+        "NENENNENEN",
+        "NENENNENNE",
+        "NENENNENNN",
+        "NENENNNENN",
+        "NENENNNNEN",
+        "NENENNNNNE",
+        "NENENNNNNN",
+        "NENNENNNNN",
+        "NENNNENNNN",
+        "NENNNNENNN",
+        "NENNNNNENN",
+        "NENNNNNNEN",
+        "NENNNNNNNE",
+        "NENNNNNNNN"
+      ]
+    },
+    {
+      "m": 3,
+      "L": 14,
+      "paths": [
+        "NNENEENNEE",
+        "NNENENENEE",
+        "NNENENNEEE",
+        "NNENNENEEE",
+        "NNENNNEEEE",
+        "NNENNNEEEN",
+        "NNENNNEENE",
+        "NNENNNENEE",
+        "NNNENNENEE",
+        "NNNENNNEEE",
+        "NNNNENNEEE",
+        "NNNNENNEEN",
+        "NNNNENNENE",
+        "NNNNENNNEE"
+      ]
+    },
+    {
+      "m": 2,
+      "L": 14,
+      "paths": [
+        "NNEENENENN",
+        "NNENEENENN",
+        "NNNEEENENN",
+        "NNNEENEENN",
+        "NNNENEEENN",
+        "NNNNEEEENN",
+        "NNNNEEENEN",
+        "NNNNEEENNE",
+        "NNNNEENENE",
+        "NNNNEENNEE",
+        "NNNNENENEE",
+        "NNNNNEENEE",
+        "NNNNNENEEE",
+        "NNNNNNEEEE"
+      ]
+    },
+    {
+      "m": 3,
+      "L": 12,
+      "paths": [
+        "NENNEENNEN",
+        "NNENEENNEN",
+        "NNNEEENNEN",
+        "NNNEEENNNE",
+        "NNNEEENNNN",
+        "NNNEENENNN",
+        "NNNEENNENN",
+        "NNNENENENN",
+        "NNNENNEENN",
+        "NNNENNENEN",
+        "NNNENNENNE",
+        "NNNENNENNN"
+      ]
+    },
+    {
+      "m": 2,
+      "L": 12,
+      "paths": [
+        "NENENNEENN",
+        "NNEENNEENN",
+        "NNEENNENEN",
+        "NNEENNENNE",
+        "NNEENNENNN",
+        "NNEENNNENN",
+        "NNEENNNNEN",
+        "NNEENNNNNE",
+        "NNEENNNNNN",
+        "NNENENNNNN",
+        "NNNEENNNNN",
+        "NNNENENNNN"
+      ]
+    },
+    {
+      "m": 4,
+      "L": 10,
+      "paths": [
+        "NENNENNEEE",
+        "NENNNENEEE",
+        "NENNNNEEEE",
+        "NENNNNEEEN",
+        "NENNNNEENE",
+        "NENNNNEENN",
+        "NENNNNENEN",
+        "NENNNNNEEN",
+        "NENNNNNENE",
+        "NENNNNNNEE"
+      ]
+    },
+    {
+      "m": 3,
+      "L": 10,
+      "paths": [
+        "NENENENNNE",
+        "NENENENNNN",
+        "NENNEENNNN",
+        "NENNENENNN",
+        "NENNENNENN",
+        "NENNENNNEN",
+        "NENNENNNNE",
+        "NNENENNNNE",
+        "NNNEENNNNE",
+        "NNNENENNNE"
+      ]
+    },
+    {
+      "m": 2,
+      "L": 10,
+      "paths": [
+        "NNENEENENE",
+        "NNNEEENENE",
+        "NNNEENEENE",
+        "NNNENEEENE",
+        "NNNNEEEENE",
+        "NNNNEEENEE",
+        "NNNNEENEEE",
+        "NNNNENEEEE",
+        "NNNNNEEEEE",
+        "NNNNNEEEEN"
+      ]
+    },
+    {
+      "m": 4,
+      "L": 8,
+      "paths": [
+        "NENNNEEENN",
+        "NENNNEENEN",
+        "NENNNEENNE",
+        "NENNNEENNN",
+        "NENNNENENN",
+        "NENNNENNEN",
+        "NENNNENNNE",
+        "NENNNNENNE"
+      ]
+    },
+    {
+      "m": 3,
+      "L": 8,
+      "paths": [
+        "NENNNEEENE",
+        "NNENNEEENE",
+        "NNENNEEENN",
+        "NNENNEENEN",
+        "NNENNENEEN",
+        "NNENNENENE",
+        "NNNENENENE",
+        "NNNENNEENE"
+      ]
+    },
+    {
+      "m": 5,
+      "L": 6,
+      "paths": [
+        "NNEENENNNN",
+        "NNENEENNNN",
+        "NNENENENNN",
+        "NNENENNENN",
+        "NNENENNNEN",
+        "NNNEENNNEN"
+      ]
+    },
+    {
+      "m": 4,
+      "L": 6,
+      "paths": [
+        "NNNEEENNEE",
+        "NNNEENENEE",
+        "NNNEENNEEE",
+        "NNNENENEEE",
+        "NNNENNEEEE",
+        "NNNENNEEEN"
+      ]
+    },
+    {
+      "m": 4,
+      "L": 4,
+      "paths": [
+        "NENNEENNNE",
+        "NENNENENNE",
+        "NENNENNENE",
+        "NENNENNNEE"
+      ]
+    },
+    {
+      "m": 6,
+      "L": 2,
+      "paths": [
+        "NENENNNNEE",
+        "NNEENNNNEE"
+      ]
+    }
+  ]
+}
