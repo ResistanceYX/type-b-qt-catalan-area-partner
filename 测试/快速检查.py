@@ -19,9 +19,11 @@ def run(*arguments: str) -> None:
 
 def main() -> None:
     run("测试/只读验证.py", "extra-multiplicity.json")
+    run("测试/只读验证.py", "m4-chain.json")
     run("-m", "unittest", "discover", "-s", "测试", "-p", "test_*.py", "-v")
     run("测试/检查登记.py")
     run("extra_multiplicity.py", "--verify", "extra-multiplicity.json")
+    run("m4_chain.py", "--verify", "m4-chain.json")
     run("research.py", "covers", "--polynomials", "data/polynomials.json", "--n", "4")
     print("快速检查全部通过；完整历史回归仍见 文档/复现.md。")
 
