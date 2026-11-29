@@ -1,6 +1,6 @@
 schema_version: 1
 snapshot:
-  through_round: 25
+  through_round: 26
   updated_on: "2026-11-29"
   original_problem_solved: false
   natural_target_independent_partner_found: false
@@ -172,7 +172,39 @@ claims:
       - path: "extra-multiplicity.json"
         sha256: "da094ffe7e6fbc19d925feafeb33793f8e9a5b8b710c4141d4fae9ad218fa42f"
     depends_on: [T003, T004, T009, T010]
-    boundary: "仅为部分覆盖；U2 只新增指定 (2,2,1^(r-4)) 重数，六阶稳定 string 实现9／12。"
+    boundary: "第25轮历史主张；仅为部分覆盖，U2 只新增指定 (2,2,1^(r-4)) 重数，当时六阶稳定 string 实现9／12。当前更强版本见 T013。"
+
+  - id: T012
+    title: "指定 hook 分拆的统一两 E 端点恒等式"
+    type: theorem
+    status: proved
+    orders: "任意 m≥1、q≥1、n≥m+q+1"
+    assumptions: ["lambda=(m,1^(r-m)) 且 r=n-q-1；使用记录的两 E 面积与稳定参数公式"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第30.1节，定理30.1"
+    code: ["m4_chain.py::verify_unified_endpoints"]
+    witnesses:
+      - path: "m4-chain.json"
+        sha256: "ada117a15121f920e8d36c876cd9147130d01777eeac77fa7a05d8598e23aede"
+    depends_on: [T010]
+    boundary: "只给出端点、面积与参数恒等式，不自动给出最低阶基例、饱和区间、递推或不相交链；稳定区分拆公式本身仍是猜想。"
+
+  - id: T013
+    title: "M4 联合链与九阶起 n+10 条两两不相交饱和链"
+    type: theorem
+    status: proved
+    orders: "六、七阶16条；八阶17条；任意 n≥9 为 n+10 条"
+    assumptions: ["采用第30节显式 M4 基例、根序、N 块闭式和第28节 canonical 规则"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第18—30节，最终陈述为定理30.4和推论30.5；M4 构造见引理30.2—30.3"
+    code: ["m4_chain.py"]
+    witnesses:
+      - path: "m4-chain.json"
+        sha256: "ada117a15121f920e8d36c876cd9147130d01777eeac77fa7a05d8598e23aede"
+    depends_on: [T011, T012]
+    boundary: "一般结论来自根数坐标、N 块比较和 canonical 引理，不来自有限零交集。M4 只新增指定 (4,1^(n-6)) 成员；六阶稳定 string 实现10／12，仅剩 M3_q1、M3_q2；仍非完整稳定区或完整路径分解。"
 
   - id: R001
     title: "Type B／Type C zeta 与 Type C sweep 的已发表结构复现"
