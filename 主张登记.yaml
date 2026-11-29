@@ -1,6 +1,6 @@
 schema_version: 1
 snapshot:
-  through_round: 28
+  through_round: 29
   updated_on: "2026-11-29"
   original_problem_solved: false
   natural_target_independent_partner_found: false
@@ -269,6 +269,54 @@ claims:
         sha256: "a4b5c766565c5b307504504ae3f45a758327a903d8a110bdddeeb900ec466df8"
     depends_on: [T003, T009, T016]
     boundary: "任意阶结论来自根偏序和代数证明；124994个线性扩展只是有限穷举。奇偶障碍仅针对连续固定 E 数且保持 m 的 NDN 提升，不排除奇 E 孤立链或其他递推。本轮不增加链数或覆盖数。"
+
+  - id: T018
+    title: "E 盈余双射、面积公式、NDN 端点面积与稳定筛选"
+    type: theorem
+    status: proved
+    orders: "任意合法路径；NDN 端点为任意合法旧顶及固定 E 数提升"
+    assumptions: ["稳定端点筛选使用记录的 SL2-string 参数关系；不代表稳定分拆猜想已证明"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第33.1—33.2节，定理33.1—33.2和推论33.3"
+    code: ["ndn_slack.py::slack_from_signature", "ndn_slack.py::signature_from_slack", "ndn_slack.py::area_from_slack", "ndn_slack.py::stable_slack_equation"]
+    witnesses:
+      - path: "ndn-slack.json"
+        sha256: "5a87869950a3903115622c2d021d1f92b7f4e80a6ac3d9f7ce998fe17f5c6d81"
+    depends_on: [T016]
+    boundary: "盈余双射与面积恒等式不自动给出 area partner；稳定筛选不证明基例、链存在或区间不相交。66196条路径和17568个NDN顶只是有限回归。"
+
+  - id: T019
+    title: "任意次固定 E 数 NDN 提升、迭代根行计数与参数整性同余"
+    type: theorem
+    status: proved
+    orders: "任意旧饱和面积链、固定 e≥1、任意提升次数 ell≥0；区间计数为 ell≥1"
+    assumptions: ["使用第32节 NDN 根行构造和每步任选行交错；旧链参数满足中心缺陷关系"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第33.3—33.4节，定理33.4、推论33.5和定理33.6"
+    code: ["ndn_slack.py::iterated_signature", "ndn_slack.py::iterated_parameters", "ndn_slack.py::iterated_root_row_lengths", "ndn_slack.py::iterated_linear_extension_count"]
+    witnesses:
+      - path: "ndn-slack.json"
+        sha256: "5a87869950a3903115622c2d021d1f92b7f4e80a6ac3d9f7ce998fe17f5c6d81"
+    depends_on: [T017, T018]
+    boundary: "链存在不要求 r 为整数；半整数参数不等于构造失败。不同行交错共享端点，不计作新增两两不相交正式链，也不改变覆盖数。3804条实际迭代链和136338组参数记录只是回归。"
+
+  - id: T020
+    title: "相邻面积保持滑动在无穷多个同面积 NDN 顶纤维中有孤立点"
+    type: theorem
+    status: proved
+    orders: "每个 e≥5，在阶 n=e+1 的显式面积 e+6 纤维中成立"
+    assumptions: ["只使用第32节相邻签名滑动所诱导的盈余单位运输"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第33.5节，定理33.7"
+    code: ["ndn_slack.py::legal_adjacent_transfers", "ndn_slack.py::isolated_top_family", "ndn_slack.py::verify_isolated_fibers"]
+    witnesses:
+      - path: "ndn-slack.json"
+        sha256: "5a87869950a3903115622c2d021d1f92b7f4e80a6ac3d9f7ce998fe17f5c6d81"
+    depends_on: [T018]
+    boundary: "只否定相邻滑动遍历所有合法换顶，不否定全局换顶、跨 E 数递推或其他链构造。五至九 E 的完整分量是有限复核；任意阶孤立性来自逐移动证明。"
 
   - id: R001
     title: "Type B／Type C zeta 与 Type C sweep 的已发表结构复现"
