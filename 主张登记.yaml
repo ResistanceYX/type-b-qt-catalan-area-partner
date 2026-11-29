@@ -1,6 +1,6 @@
 schema_version: 1
 snapshot:
-  through_round: 27
+  through_round: 28
   updated_on: "2026-11-29"
   original_problem_solved: false
   natural_target_independent_partner_found: false
@@ -237,6 +237,38 @@ claims:
         sha256: "4a6523c65dc025e2e377794633a7b88ccebc39e9a3289e13fae0b969684a7ddf"
     depends_on: [T013, T014]
     boundary: "六阶猜想的12个稳定 string 参数多重集已全部联合实现，但稳定分拆公式仍属猜想；只是一般部分链族，未证明完整稳定区路径覆盖、完整路径分解或自然 area partner。有限 MILP 只用于发现，任意阶结论来自显式字公式、精确消元与归纳。"
+
+  - id: T016
+    title: "任意 E 数 N 块面积、稳定端点筛选与面积保持换顶格"
+    type: theorem
+    status: proved
+    orders: "任意合法签名；换顶格秩结论为 e≥1"
+    assumptions: ["稳定端点筛选使用记录的 SL2-string 参数关系；不代表稳定分拆猜想已证明"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第32.1—32.2节，定理32.1、推论32.2和定理32.3"
+    code: ["ndn_coordinates.py::area_from_signature", "ndn_coordinates.py::stable_endpoint_equation", "ndn_coordinates.py::area_preserving_difference"]
+    witnesses:
+      - path: "ndn-coordinates.json"
+        sha256: "a4b5c766565c5b307504504ae3f45a758327a903d8a110bdddeeb900ec466df8"
+    depends_on: [T007, T010]
+    boundary: "端点方程只筛选参数，不证明链存在；秩 e-1 的格只描述面积保持差，不保证签名合法或区间不相交。66196条路径仅为有限回归。"
+
+  - id: T017
+    title: "任意 E 数 NDN 根行、根数坐标、精确计数与固定 E 数奇偶障碍"
+    type: theorem
+    status: proved
+    orders: "任意 NDN 合法签名；参数步为旧顶含 e≥1 个 E 的任意阶提升"
+    assumptions: ["使用第32节 NDN 端点及 SL2-string 中心缺陷参数"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第32.3—32.5节，定理32.4、推论32.5、定理32.6—32.7和推论32.8"
+    code: ["ndn_coordinates.py::root_rows", "ndn_coordinates.py::root_count_word", "ndn_coordinates.py::linear_extension_count", "ndn_coordinates.py::ndn_parameter_step"]
+    witnesses:
+      - path: "ndn-coordinates.json"
+        sha256: "a4b5c766565c5b307504504ae3f45a758327a903d8a110bdddeeb900ec466df8"
+    depends_on: [T003, T009, T016]
+    boundary: "任意阶结论来自根偏序和代数证明；124994个线性扩展只是有限穷举。奇偶障碍仅针对连续固定 E 数且保持 m 的 NDN 提升，不排除奇 E 孤立链或其他递推。本轮不增加链数或覆盖数。"
 
   - id: R001
     title: "Type B／Type C zeta 与 Type C sweep 的已发表结构复现"
