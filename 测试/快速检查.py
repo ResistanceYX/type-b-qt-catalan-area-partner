@@ -1,0 +1,30 @@
+#!/usr/bin/env python3
+"""快速验收：独立见证、篡改反例、主张登记和基础覆盖回归。"""
+
+from __future__ import annotations
+
+import subprocess
+import sys
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def run(*arguments: str) -> None:
+    command = [sys.executable, *arguments]
+    print("+", " ".join(command), flush=True)
+    subprocess.run(command, cwd=ROOT, check=True)
+
+
+def main() -> None:
+    run("测试/只读验证.py", "extra-multiplicity.json")
+    run("-m", "unittest", "discover", "-s", "测试", "-p", "test_*.py", "-v")
+    run("测试/检查登记.py")
+    run("extra_multiplicity.py", "--verify", "extra-multiplicity.json")
+    run("research.py", "covers", "--polynomials", "data/polynomials.json", "--n", "4")
+    print("快速检查全部通过；完整历史回归仍见 文档/复现.md。")
+
+
+if __name__ == "__main__":
+    main()
