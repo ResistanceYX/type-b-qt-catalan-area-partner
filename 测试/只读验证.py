@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""只读复核旧 extra-multiplicity 与新 M4 见证，不导入项目模块。
+"""只读复核 extra-multiplicity、M4 与 M3 联合见证，不导入项目模块。
 
 仅用 Python 标准库独立实现路径合法性、Type B area 和两类覆盖边。
-无 witness_kind 的旧见证仍按第 25 轮规则复核；M4_companion 按第 26 轮规则。
-任意检查失败都抛出 VerificationError；python -O 不会跳过检查。
-本程序不读取目标多项式，不调用构造器或求解器，也不写入任何文件。
+无 witness_kind 的旧见证仍按第 25 轮规则复核；M4_companion 按第 26 轮规则；
+M3_joint 按第 27 轮规则。任意检查失败都抛出 VerificationError；python -O
+不会跳过检查。本程序不读取目标多项式，不调用构造器或求解器，也不写入文件。
 """
 
 from __future__ import annotations
@@ -67,8 +67,8 @@ def cover_kind(lower: str, upper: str) -> str | None:
 def expected_parameters(
     n: int, witness_kind: str = "extra_multiplicity"
 ) -> list[tuple[str, int, int, int]]:
-    """独立转写成果.md 第29或30节的参数，而非导入构造器。"""
-    require(witness_kind in ("extra_multiplicity", "M4_companion"),
+    """独立转写成果.md 第29—31节的参数，而非导入构造器。"""
+    require(witness_kind in ("extra_multiplicity", "M4_companion", "M3_joint"),
             f"未知见证类型：{witness_kind!r}")
     require(isinstance(n, int) and n >= 6, f"当前见证只登记 n≥6，得到 {n!r}")
     square = (n - 1) ** 2
@@ -95,12 +95,21 @@ def expected_parameters(
         for q in range(6, n - 2):
             result.append((f"K{q}", 2, square + 2 * q - 2, n - q - 1))
     result.append(("U2", 2, square, n - 2))
-    if witness_kind == "M4_companion":
+    if witness_kind in ("M4_companion", "M3_joint"):
         result.append(("M4_q1", 4, square - 4, n - 2))
+    if witness_kind == "M3_joint":
+        result.append(("M3_q1", 3, square - 2, n - 2))
+        result.append(("M3_q2", 3, square, n - 3))
     return result
 
 
 def expected_coverage(n: int, witness_kind: str = "extra_multiplicity") -> int:
+    if witness_kind == "M3_joint":
+        if n <= 7:
+            return 18 * n * n - 34 * n + 4
+        if n == 8:
+            return 19 * n * n - 36 * n + 11
+        return n ** 3 + 11 * n * n - 28 * n + 4
     if witness_kind == "M4_companion":
         if n <= 7:
             return 16 * n * n - 30 * n + 4
@@ -115,6 +124,12 @@ def expected_coverage(n: int, witness_kind: str = "extra_multiplicity") -> int:
 
 
 def expected_chain_count(n: int, witness_kind: str = "extra_multiplicity") -> int:
+    if witness_kind == "M3_joint":
+        if n <= 7:
+            return 18
+        if n == 8:
+            return 19
+        return n + 12
     if witness_kind == "M4_companion":
         if n <= 7:
             return 16
@@ -135,7 +150,7 @@ def verify_case(case: object, witness_kind: str = "extra_multiplicity") -> dict:
     chains = case.get("chains")
     require(isinstance(chains, list), f"n={n}：chains 不是列表")
     expected = expected_parameters(n, witness_kind)
-    section = 30 if witness_kind == "M4_companion" else 29
+    section = {"M3_joint": 31, "M4_companion": 30}.get(witness_kind, 29)
     require(len(chains) == len(expected) == expected_chain_count(n, witness_kind),
             f"n={n}：链数不符合第{section}节")
     actual_names = [item.get("name") if isinstance(item, dict) else None for item in chains]
@@ -212,9 +227,14 @@ def verify_case(case: object, witness_kind: str = "extra_multiplicity") -> dict:
             f"n={n}：完整主伴随序列声明应为 {complete_companion}；七、八阶存在错峰引入")
     require(case.get("additional_U2_partition_realized") is True,
             f"n={n}：U2 声明缺失")
-    if witness_kind == "M4_companion":
+    if witness_kind in ("M4_companion", "M3_joint"):
         require(case.get("additional_M4_partition_realized") is True,
                 f"n={n}：M4 声明缺失")
+    if witness_kind == "M3_joint":
+        require(case.get("additional_M3_q1_partition_realized") is True,
+                f"n={n}：M3_q1 声明缺失")
+        require(case.get("additional_M3_q2_partition_realized") is True,
+                f"n={n}：M3_q2 声明缺失")
     return {
         "n": n,
         "chains": len(chains),
@@ -242,9 +262,13 @@ def verify_witness(path: Path, expected_sha256: str | None = None) -> dict:
     require(metadata.get("solver_used") is False,
             "当前任意阶构造不得调用求解器")
     witness_kind = metadata.get("witness_kind", "extra_multiplicity")
-    require(witness_kind in ("extra_multiplicity", "M4_companion"),
+    require(witness_kind in ("extra_multiplicity", "M4_companion", "M3_joint"),
             f"不支持的见证类型：{witness_kind!r}")
     is_m4 = witness_kind == "M4_companion"
+    is_m3 = witness_kind == "M3_joint"
+    if is_m3:
+        require(metadata.get("finite_discovery_solver_used") is True,
+                "第27轮必须保留有限 MILP 发现来源")
 
     cases = raw.get("cases")
     require(isinstance(cases, list), "cases 不是列表")
@@ -254,17 +278,24 @@ def verify_witness(path: Path, expected_sha256: str | None = None) -> dict:
 
     stable = raw.get("order_six_stable_status")
     require(isinstance(stable, dict), "缺六阶稳定区状态")
-    realized_stable = 10 if is_m4 else 9
+    realized_stable = 12 if is_m3 else 10 if is_m4 else 9
     require(stable.get("stable_strings_realized") == realized_stable,
             f"六阶应实现 {realized_stable} 个稳定 string")
     require(stable.get("expected_stable_strings") == 12,
             "六阶猜想稳定 string 总数应为 12")
     require(stable.get("complete_stable_zone") is False,
             "六阶不得声明完整稳定区")
-    remaining = [{"m": 3, "L": 23, "multiplicity": 1},
-                 {"m": 3, "L": 25, "multiplicity": 1}]
-    if not is_m4:
-        remaining.append({"m": 4, "L": 21, "multiplicity": 1})
+    if is_m3:
+        remaining = []
+        require(stable.get("parameter_multiset_only") is True,
+                "第27轮六阶结论仅为参数多重集实现")
+        require(stable.get("stable_partition_formula_proved") is False,
+                "稳定分拆公式仍不得登记为已证明")
+    else:
+        remaining = [{"m": 3, "L": 23, "multiplicity": 1},
+                     {"m": 3, "L": 25, "multiplicity": 1}]
+        if not is_m4:
+            remaining.append({"m": 4, "L": 21, "multiplicity": 1})
     require(stable.get("remaining_multiset") == remaining,
             "六阶剩余稳定 string 多重集不符合相应轮次")
 
@@ -282,7 +313,7 @@ def verify_witness(path: Path, expected_sha256: str | None = None) -> dict:
         require(row.get("all_largest_part_two_multiplicities_completed") is False,
                 f"n={n}：不得声明完成所有最大部分为 2 的重数")
 
-    if is_m4:
+    if is_m4 or is_m3:
         m4_rows = raw.get("M4_parameter_regression")
         require(isinstance(m4_rows, list) and m4_rows, "缺 M4 参数回归")
         for row in m4_rows:
@@ -297,6 +328,122 @@ def verify_witness(path: Path, expected_sha256: str | None = None) -> dict:
             require(row.get("complete_stable_zone") is False,
                     f"n={n}：M4 不得声明完整稳定区")
 
+    affine_records_checked = 0
+    if is_m3:
+        m3_rows = raw.get("M3_parameter_regression")
+        require(isinstance(m3_rows, list) and m3_rows, "缺 M3 参数回归")
+        expected_row_keys = [
+            (n, family)
+            for n in range(6, m3_rows[-1].get("n", 5) + 1)
+            for family in ("M3_q1", "M3_q2")
+        ]
+        require([(row.get("n"), row.get("family")) for row in m3_rows]
+                == expected_row_keys, "M3 参数回归的阶数或族顺序错误")
+        for row in m3_rows:
+            n, family = row["n"], row["family"]
+            offset = 5 if family == "M3_q1" else 6
+            require(row.get("partition") == [3] + [1] * (n - offset),
+                    f"n={n} {family}：指定 hook 分拆错误")
+            require(row.get("specified_partition_realized") is True,
+                    f"n={n} {family}：缺指定分拆实现标记")
+            require(row.get("stable_partition_formula_proved") is False
+                    and row.get("complete_stable_zone") is False,
+                    f"n={n} {family}：稳定区结论越界")
+
+        certificate = raw.get("affine_disjointness_certificate")
+        require(isinstance(certificate, dict), "缺任意阶仿射不相交证书")
+        require(certificate.get("minimum_n") == 10
+                and certificate.get("new_segments") == 24
+                and certificate.get("unchanged_segments") == 63
+                and certificate.get("same_E_segment_pairs") == 1008
+                and certificate.get("new_new_same_E_pairs") == 157
+                and certificate.get("new_unchanged_same_E_pairs") == 851
+                and certificate.get("all_real_infeasible") is True
+                and certificate.get("finite_regression_not_used_as_proof") is True,
+                "仿射证书的范围、计数或证据标签错误")
+        pair_rows = certificate.get("pair_certificates")
+        require(isinstance(pair_rows, list) and len(pair_rows) == 1008,
+                "仿射证书应含1008项逐对记录")
+        require(sum(row.get("E") == 3 for row in pair_rows) == 833
+                and sum(row.get("E") == 2 for row in pair_rows) == 175,
+                "仿射证书的两 E／三 E 分类计数错误")
+        for row in pair_rows:
+            require(row.get("real_infeasible") is True
+                    and row.get("minimum_n") == 10
+                    and row.get("method") == "exact rational Fourier-Motzkin projection",
+                    "仿射逐对记录的方法或结论被篡改")
+        affine_records_checked = len(pair_rows)
+
+        extensions = raw.get("extension_regression")
+        require(isinstance(extensions, list) and extensions, "缺特殊区间回归")
+        extension_keys = [
+            (n, family)
+            for n in range(7, extensions[-1].get("n", 6) + 1)
+            for family in ("M3_q1", "M3_q2", "modified_stable_missing", "M4_q1")
+        ]
+        require([(row.get("n"), row.get("family")) for row in extensions]
+                == extension_keys, "特殊区间回归的阶数或族顺序错误")
+        for row in extensions:
+            require(row.get("coordinate_and_root_algorithms_match") is True
+                    and row.get("closed_form_matches") is True
+                    and row.get("saturated") is True
+                    and row.get("NN_after_lower_endpoint") is True,
+                    "特殊区间的坐标、闭式或前缀标记错误")
+
+        transcription = raw.get("segment_transcription_regression")
+        require(isinstance(transcription, list)
+                and [row.get("n") for row in transcription] == list(range(10, 16)),
+                "段表转写回归应恰覆盖十至十五阶")
+        for row in transcription:
+            require(row.get("segments_expanded") == 87
+                    and row.get("exact_ordered_match_except_102_multiset") is True
+                    and row.get("finite_transcription_check_not_general_proof") is True,
+                    "段表转写记录或证据边界错误")
+
+        bases = raw.get("base_reconstruction")
+        require(isinstance(bases, dict), "缺 K4／K5 最终补图重建")
+        for key, counts in (
+            ("K4_reallocated_at_order_8", (18, 11986, 109, 55)),
+            ("K5_reallocated_at_order_9", (20, 47320, 150, 72)),
+        ):
+            row = bases.get(key, {})
+            require((row.get("previous_chain_count"), row.get("available_paths"),
+                     row.get("memoized_states"), row.get("vertices")) == counts
+                    and row.get("matches_hard_coded_base") is True
+                    and row.get("target_file_read") is False,
+                    f"{key}：重建计数或来源标记错误")
+
+        diagnostics = raw.get("fixed_family_diagnostics")
+        require(isinstance(diagnostics, dict)
+                and diagnostics.get("discovery_only_not_general_proof") is True
+                and diagnostics.get("final_order_six_joint_allocation", {}).get("status")
+                == "feasible", "有限发现诊断的范围或最终状态错误")
+
+        introductions = raw.get("introduction_scheme_regression")
+        require(isinstance(introductions, list) and introductions,
+                "缺 canonical 引入界回归")
+        for row in introductions:
+            n = row.get("n")
+            require(type(n) is int and n >= 10
+                    and row.get("changed_new_low_E_first_block_at_most") == n
+                    and row.get("previous_two_or_three_E_first_block_at_most") == 2 * n - 5
+                    and row.get("new_low_E_first_block") == 2 * n - 4
+                    and row.get("pairwise_disjoint_from_previous") is True
+                    and row.get("finite_regression_not_general_proof") is True,
+                    "canonical 引入界记录错误")
+
+        closed = raw.get("closed_disjointness_regression")
+        require(isinstance(closed, list) and closed, "缺十阶起闭式回归")
+        for row in closed:
+            n = row.get("n")
+            count = expected_chain_count(n, witness_kind)
+            require(row.get("chains") == count
+                    and row.get("pairwise_intersections") == math.comb(count, 2)
+                    and row.get("combined_vertices") == expected_coverage(n, witness_kind)
+                    and row.get("pairwise_disjoint") is True
+                    and row.get("finite_regression_not_general_proof") is True,
+                    f"n={n}：闭式回归计数或证据边界错误")
+
     return {
         "witness": str(path),
         "witness_kind": witness_kind,
@@ -308,6 +455,7 @@ def verify_witness(path: Path, expected_sha256: str | None = None) -> dict:
         "edges_checked": sum(row["edges"] for row in reports),
         "pairwise_intersections_checked": sum(row["intersections"] for row in reports),
         "order_six_stable_strings_realized": realized_stable,
+        "affine_segment_pair_records_checked": affine_records_checked,
         "target_polynomial_read": False,
         "project_modules_imported": False,
         "natural_area_partner_claimed": False,

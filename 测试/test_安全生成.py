@@ -23,7 +23,7 @@ class SafeGenerationTest(unittest.TestCase):
         )
 
     def test_regeneration_requires_explicit_output(self):
-        for module in ("fourteen_chains.py", "companion_sequence.py", "extra_multiplicity.py", "m4_chain.py"):
+        for module in ("fourteen_chains.py", "companion_sequence.py", "extra_multiplicity.py", "m4_chain.py", "m3_chains.py"):
             with self.subTest(module=module):
                 result = self.run_module(module)
                 self.assertNotEqual(result.returncode, 0)
@@ -35,6 +35,7 @@ class SafeGenerationTest(unittest.TestCase):
             ("companion_sequence.py", "companion-sequence.json"),
             ("extra_multiplicity.py", "extra-multiplicity.json"),
             ("m4_chain.py", "m4-chain.json"),
+            ("m3_chains.py", "m3-chains.json"),
         ):
             with self.subTest(module=module):
                 path = ROOT / witness
