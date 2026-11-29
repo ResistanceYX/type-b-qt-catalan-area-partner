@@ -1,6 +1,6 @@
 schema_version: 1
 snapshot:
-  through_round: 26
+  through_round: 27
   updated_on: "2026-11-29"
   original_problem_solved: false
   natural_target_independent_partner_found: false
@@ -172,7 +172,7 @@ claims:
       - path: "extra-multiplicity.json"
         sha256: "da094ffe7e6fbc19d925feafeb33793f8e9a5b8b710c4141d4fae9ad218fa42f"
     depends_on: [T003, T004, T009, T010]
-    boundary: "第25轮历史主张；仅为部分覆盖，U2 只新增指定 (2,2,1^(r-4)) 重数，当时六阶稳定 string 实现9／12。当前更强版本见 T013。"
+    boundary: "第25轮历史主张；仅为部分覆盖，U2 只新增指定 (2,2,1^(r-4)) 重数，当时六阶稳定 string 实现9／12。当前更强版本见 T015。"
 
   - id: T012
     title: "指定 hook 分拆的统一两 E 端点恒等式"
@@ -204,7 +204,39 @@ claims:
       - path: "m4-chain.json"
         sha256: "ada117a15121f920e8d36c876cd9147130d01777eeac77fa7a05d8598e23aede"
     depends_on: [T011, T012]
-    boundary: "一般结论来自根数坐标、N 块比较和 canonical 引理，不来自有限零交集。M4 只新增指定 (4,1^(n-6)) 成员；六阶稳定 string 实现10／12，仅剩 M3_q1、M3_q2；仍非完整稳定区或完整路径分解。"
+    boundary: "第26轮历史主张。一般结论来自根数坐标、N 块比较和 canonical 引理，不来自有限零交集。M4 只新增指定 (4,1^(n-6)) 成员；当时六阶稳定 string 实现10／12，仅剩 M3_q1、M3_q2。当前更强版本见 T015；仍非完整稳定区或完整路径分解。"
+
+  - id: T014
+    title: "四个特殊 NDN 尾部的完整 N 块闭式与任意阶精确仿射不相交引理"
+    type: theorem
+    status: proved
+    orders: "闭式为 n≥7，修改 M4 通用段为 n≥8；不相交结论为任意整数 n≥10"
+    assumptions: ["采用第31节列出的四个根序、24个新／改仿射段和63个未修改旧段"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第31.2—31.3节，引理31.1—31.2"
+    code: ["m3_chains.py::verify_extensions", "affine_disjointness.py::prove_all_disjoint"]
+    witnesses:
+      - path: "m3-chains.json"
+        sha256: "4a6523c65dc025e2e377794633a7b88ccebc39e9a3289e13fae0b969684a7ddf"
+    depends_on: [T009, T010]
+    boundary: "1008个同 E 数段对均由精确有理 Fourier–Motzkin 消元证明实不可行；只处理明确列出的当前 NN 尾部，不自动给出基例、canonical 分离或完整覆盖。十至十五阶展开和十至三十阶路径检查只是回归。"
+
+  - id: T015
+    title: "M3 联合重分配与九阶起 n+12 条两两不相交饱和链"
+    type: theorem
+    status: proved
+    orders: "六、七阶18条；八阶19条；任意 n≥9 为 n+12 条"
+    assumptions: ["采用第31节显式六阶基例、四条特殊根序、K4八阶与K5九阶有限基例及第28节 canonical 规则"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第18—31节，最终陈述为定理31.3和推论31.4"
+    code: ["m3_base_chains.py", "m3_chains.py", "affine_disjointness.py"]
+    witnesses:
+      - path: "m3-chains.json"
+        sha256: "4a6523c65dc025e2e377794633a7b88ccebc39e9a3289e13fae0b969684a7ddf"
+    depends_on: [T013, T014]
+    boundary: "六阶猜想的12个稳定 string 参数多重集已全部联合实现，但稳定分拆公式仍属猜想；只是一般部分链族，未证明完整稳定区路径覆盖、完整路径分解或自然 area partner。有限 MILP 只用于发现，任意阶结论来自显式字公式、精确消元与归纳。"
 
   - id: R001
     title: "Type B／Type C zeta 与 Type C sweep 的已发表结构复现"
