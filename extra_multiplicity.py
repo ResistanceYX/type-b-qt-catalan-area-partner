@@ -625,47 +625,65 @@ def build_analysis(max_n: int = 9, formula_max_n: int = 30, closed_max_n: int = 
 
 
 def verify_witness(path: Path) -> dict:
-    """Independently verify saved paths, parameters, areas and all intersections."""
+    """Verify saved paths through this module's original independent entry point.
+
+    This is intentionally distinct from ``测试/只读验证.py``: the latter uses
+    only the standard library and imports no project module.  Checks here use
+    explicit exceptions so ``python -O`` cannot silently disable them.
+    """
+    require = research.require
     raw = json.loads(path.read_text())
-    assert raw["metadata"]["general_recurrence_reads_target_coefficients"] is False
-    assert raw["metadata"]["solver_used"] is False
+    require(raw["metadata"]["general_recurrence_reads_target_coefficients"] is False,
+            "general recurrence must not read target coefficients")
+    require(raw["metadata"]["solver_used"] is False, "solver flag must be false")
     cases_checked = chains_checked = intersections_checked = vertices_checked = 0
     for case in raw["cases"]:
         n = case["n"]
         legal = set(research.enumerate_paths(n))
         expected = {item[0]: item[1:] for item in expected_parameters(n)}
-        assert len(case["chains"]) == len(expected)
+        require(len(case["chains"]) == len(expected), (n, "chain count"))
         sets = []
         for report in case["chains"]:
             chain = report["paths"]
-            assert report["name"] in expected
+            require(report["name"] in expected, (n, report["name"], "unknown chain"))
             m, length, r = expected[report["name"]]
-            assert (report["m"], report["L"], report["r"]) == (m, length, r)
-            assert len(chain) == len(set(chain)) == length
-            assert set(chain) <= legal
-            assert chain[0] == report["bottom"] and chain[-1] == report["top"]
+            require((report["m"], report["L"], report["r"]) == (m, length, r),
+                    (n, report["name"], "parameters"))
+            require(len(chain) == len(set(chain)) == length,
+                    (n, report["name"], "length or duplicate"))
+            require(set(chain) <= legal, (n, report["name"], "illegal path"))
+            require(chain[0] == report["bottom"] and chain[-1] == report["top"],
+                    (n, report["name"], "endpoints"))
             for lower, upper in zip(chain, chain[1:]):
-                assert upper in research.local_covers(lower, legal)
-            assert [research.area(word) for word in chain] == list(range(m, m + length))
-            assert n * n + 1 - 2 * m - length == 2 * r
+                require(upper in research.local_covers(lower, legal),
+                        (n, report["name"], lower, upper))
+            require([research.area(word) for word in chain] == list(range(m, m + length)),
+                    (n, report["name"], "areas"))
+            require(n * n + 1 - 2 * m - length == 2 * r,
+                    (n, report["name"], "defect"))
             sets.append(set(chain))
             chains_checked += 1
             vertices_checked += len(chain)
         for i, j in itertools.combinations(range(len(sets)), 2):
-            assert not sets[i] & sets[j]
+            require(not sets[i] & sets[j], (n, i, j, "nonempty intersection"))
             intersections_checked += 1
-        assert sum(map(len, sets)) == case["combined_vertices"] == expected_coverage(n)
-        assert case["pairwise_disjoint"] and not case["complete_decomposition"]
-        assert not case["complete_stable_zone"] and case["additional_U2_partition_realized"]
+        require(sum(map(len, sets)) == case["combined_vertices"] == expected_coverage(n),
+                (n, "coverage"))
+        require(case["pairwise_disjoint"] and not case["complete_decomposition"],
+                (n, "decomposition flags"))
+        require(not case["complete_stable_zone"] and case["additional_U2_partition_realized"],
+                (n, "stable/U2 flags"))
         cases_checked += 1
     stable = raw["order_six_stable_status"]
-    assert stable["stable_strings_realized"] == 9 and stable["expected_stable_strings"] == 12
-    assert not stable["complete_stable_zone"]
+    require(stable["stable_strings_realized"] == 9 and stable["expected_stable_strings"] == 12,
+            "order-six stable status")
+    require(not stable["complete_stable_zone"], "complete stable zone must remain false")
     for row in raw["U2_parameter_regression"]:
         n = row["n"]
-        assert row["partition"] == [2, 2] + [1] * (n - 6)
-        assert row["specified_second_partition_realized"]
-        assert not row["all_largest_part_two_multiplicities_completed"]
+        require(row["partition"] == [2, 2] + [1] * (n - 6), (n, "U2 partition"))
+        require(row["specified_second_partition_realized"], (n, "U2 realization"))
+        require(not row["all_largest_part_two_multiplicities_completed"],
+                (n, "largest-part-two overclaim"))
     return {
         "cases_checked": cases_checked,
         "chains_checked": chains_checked,
@@ -677,8 +695,14 @@ def verify_witness(path: Path) -> dict:
 
 
 def main() -> None:
+    if not __debug__:
+        raise RuntimeError("Do not use python -O: internal construction assertions must remain active")
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", type=Path, default=Path(__file__).with_name("extra-multiplicity.json"))
+    parser.add_argument(
+        "--output", type=Path,
+        help="new JSON output; required for regeneration and never overwritten unless --force is given",
+    )
+    parser.add_argument("--force", action="store_true", help="explicitly permit replacing --output")
     parser.add_argument("--max-n", type=int, default=9)
     parser.add_argument("--formula-max-n", type=int, default=30)
     parser.add_argument("--closed-max-n", type=int, default=30)
@@ -687,6 +711,10 @@ def main() -> None:
     if args.verify:
         print(json.dumps(verify_witness(args.verify), ensure_ascii=False, indent=2))
         return
+    if args.output is None:
+        parser.error("regeneration requires an explicit --output; read-only use: --verify WITNESS")
+    if args.output.exists() and not args.force:
+        parser.error(f"refusing to overwrite existing file without --force: {args.output}")
     result = build_analysis(args.max_n, args.formula_max_n, args.closed_max_n)
     args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n")
     print(json.dumps({

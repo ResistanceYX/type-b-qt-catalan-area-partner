@@ -591,8 +591,14 @@ def verify_witness(path: Path) -> dict:
 
 
 def main() -> None:
+    if not __debug__:
+        raise RuntimeError("Do not use python -O: internal construction assertions must remain active")
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", type=Path, default=Path(__file__).with_name("companion-sequence.json"))
+    parser.add_argument(
+        "--output", type=Path,
+        help="new JSON output; required for regeneration and never overwritten unless --force is given",
+    )
+    parser.add_argument("--force", action="store_true", help="explicitly permit replacing --output")
     parser.add_argument("--max-n", type=int, default=9)
     parser.add_argument("--formula-max-n", type=int, default=30)
     parser.add_argument("--closed-max-n", type=int, default=30)
@@ -601,6 +607,10 @@ def main() -> None:
     if args.verify:
         print(json.dumps(verify_witness(args.verify), ensure_ascii=False, indent=2))
         return
+    if args.output is None:
+        parser.error("regeneration requires an explicit --output; read-only use: --verify WITNESS")
+    if args.output.exists() and not args.force:
+        parser.error(f"refusing to overwrite existing file without --force: {args.output}")
     result = build_analysis(args.max_n, args.formula_max_n, args.closed_max_n)
     args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n")
     print(json.dumps({

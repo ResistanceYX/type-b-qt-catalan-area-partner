@@ -1,4 +1,6 @@
-numpy>=1.26
-scipy>=1.11
-# Optional at runtime: only recursive.py solve uses this; verification does not.
-ortools>=9.12,<10
+# Tested with Python 3.12; exact pins keep numerical regressions reproducible.
+numpy==2.2.5
+scipy==1.16.2
+PyYAML==6.0.2
+# Only recursive.py solve uses OR-Tools; read-only verification does not.
+ortools==9.12.4544

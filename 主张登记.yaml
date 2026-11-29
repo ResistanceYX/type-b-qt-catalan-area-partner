@@ -1,0 +1,279 @@
+schema_version: 1
+snapshot:
+  through_round: 25
+  updated_on: "2026-11-29"
+  original_problem_solved: false
+  natural_target_independent_partner_found: false
+  complete_stable_zone_proved: false
+  complete_path_decomposition_for_general_n_proved: false
+notes:
+  - "登记表治理证据标签，不替代数学审稿。"
+  - "有限回归阶数不等于定理适用范围。"
+  - "matches_committed_target 不表示目标已被独立代数重算。"
+
+claims:
+  - id: T001
+    title: "覆盖边恰为山谷 EN→NE 和末步 E→N"
+    type: theorem
+    status: proved
+    orders: "任意 n"
+    assumptions: []
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第2节"
+    code: ["research.py::verify_cell_covers"]
+    witnesses: []
+    depends_on: []
+    boundary: "覆盖分类本身不给出 SL2-string 链分解；n≤7 只是有限回归。"
+
+  - id: T002
+    title: "末步边、山谷边与总覆盖边的精确计数"
+    type: theorem
+    status: proved
+    orders: "任意 n"
+    assumptions: []
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第3—5节"
+    code: ["research.py::verify_cell_covers"]
+    witnesses: []
+    depends_on: [T001]
+    boundary: "边数充足不保证无合并、无遗漏的链规则；未宣称首次发现。"
+
+  - id: T003
+    title: "一般 E／N 比较、NE／NN 饱和区间与稳定单链延拓"
+    type: theorem
+    status: proved
+    orders: "任意 n，满足正文前缀条件"
+    assumptions: ["PEU 与 PNU 合法等正文条件"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第9.1—9.3节"
+    code: ["recursive.py"]
+    witnesses: []
+    depends_on: [T001]
+    boundary: "单链延拓不自动保证不同旧链的延拓互不相交。"
+
+  - id: T004
+    title: "NDN cell 包含与两族任意阶显式单链"
+    type: theorem
+    status: proved
+    orders: "两族分别为 n≥4、n≥3"
+    assumptions: ["使用正文指定的两 E 链顶"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第11节"
+    code: ["stable_zone.py"]
+    witnesses: []
+    depends_on: [T003]
+    boundary: "两族单链不是完整链划分；原 diagonal 延拓存在历史重叠反例。"
+
+  - id: T005
+    title: "任意 meander–bridge 双射的逆序数—缺陷高斯恒等式"
+    type: theorem
+    status: proved
+    orders: "任意 n"
+    assumptions: ["Φ 是正文所述 Type B meander 到普通平衡二进制字的双射"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第8.1—8.2节"
+    code: ["research.py::central_gaussian_coefficients", "defect.py"]
+    witnesses: []
+    depends_on: []
+    boundary: "高斯专门化必要但不充分；链长重数结论须置于 SL2-string 链模型下。"
+
+  - id: T006
+    title: "稳定区起点的 Euler 计数与首个边界缺口"
+    type: theorem
+    status: proved
+    orders: "任意 n"
+    assumptions: ["采用正文定义的稳定区分拆标记"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第8.3节"
+    code: ["defect.py::stable"]
+    witnesses: []
+    depends_on: [T005]
+    boundary: "这是计数定理，不是稳定区路径链分解证明。"
+
+  - id: T007
+    title: "山谷组件缺陷、面积端点、q-ballot 分解与末步拼接"
+    type: theorem
+    status: proved
+    orders: "任意 n 与合法 E 数 e"
+    assumptions: []
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第16节"
+    code: ["valley_components.py"]
+    witnesses: []
+    depends_on: [T005]
+    boundary: "第16.4节只保存历史有限计算；组件定理不排除选择性拼接。"
+
+  - id: T008
+    title: "任意 n≥4 的组件整体高斯位移障碍"
+    type: theorem
+    status: proved
+    orders: "任意 n≥4"
+    assumptions: ["只考虑 F=I+c_e 的组件整体平移"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第17节"
+    code: ["shift_obstruction.py"]
+    witnesses:
+      - path: "shift-obstruction.json"
+        sha256: "836acb6f546c69bd26c477cc192e2019423355bad5ab0091308e35e8c1807ec2"
+    depends_on: [T007]
+    boundary: "只排除整体平移，不排除组件内部修正、部分边选择或组件间匹配。"
+
+  - id: T009
+    title: "任意两 E NDN 区间的三行根链与精确线性扩展计数"
+    type: theorem
+    status: proved
+    orders: "任意合法两 E NDN 上端"
+    assumptions: ["固定正文合法上端及三行根差集"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第23节"
+    code: ["two_e_intervals.py"]
+    witnesses:
+      - path: "two-e-intervals.json"
+        sha256: "690d17c3a1030398c2706a79bb7aa56f643920bc883de623f732971562f9d343"
+    depends_on: [T004]
+    boundary: "只描述固定上端之后的区间选择，不构造旧链基例。"
+
+  - id: T010
+    title: "两 E 面积恒等式、稳定端点判据与任意 b 根数坐标"
+    type: theorem
+    status: proved
+    orders: "任意合法签名"
+    assumptions: ["稳定端点判据使用记录的稳定弦公式"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第27.1节、第28.1节、第29.1节"
+    code: ["fourteen_chains.py", "companion_sequence.py", "extra_multiplicity.py"]
+    witnesses:
+      - path: "extra-multiplicity.json"
+        sha256: "da094ffe7e6fbc19d925feafeb33793f8e9a5b8b710c4141d4fae9ad218fa42f"
+    depends_on: [T009]
+    boundary: "端点判据不证明链存在；有限坐标回归不代替任意阶证明。"
+
+  - id: T011
+    title: "联合重分配、U2 与九阶起 n+9 条两两不相交饱和链"
+    type: theorem
+    status: proved
+    orders: "六、七阶15条；八阶16条；任意 n≥9 为 n+9 条"
+    assumptions: ["采用第29节显式基例、分段根序和 canonical 规则"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第18—29节，最终陈述为定理29.2和推论29.3"
+    code: ["extra_multiplicity.py"]
+    witnesses:
+      - path: "extra-multiplicity.json"
+        sha256: "da094ffe7e6fbc19d925feafeb33793f8e9a5b8b710c4141d4fae9ad218fa42f"
+    depends_on: [T003, T004, T009, T010]
+    boundary: "仅为部分覆盖；U2 只新增指定 (2,2,1^(r-4)) 重数，六阶稳定 string 实现9／12。"
+
+  - id: R001
+    title: "Type B／Type C zeta 与 Type C sweep 的已发表结构复现"
+    type: reproduction
+    status: reproduced
+    orders: "计算回归 n=1,2,3,4"
+    assumptions: ["使用文献中的映射和面积向量约定"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第15.1节；原始出处见 文档/文献.md"
+    code: ["zeta_maps.py"]
+    witnesses:
+      - path: "zeta-counterexamples.json"
+        sha256: "a895a4a73c8918da98a9eec8ef65d7016ee0bdbc14d62dae413879a8cc854cc4"
+    depends_on: []
+    boundary: "复现不宣称首创；Type B 显式 dinv 公式仍只验证至四阶。"
+
+  - id: F001
+    title: "二至六阶目标引导完整路径级链分解"
+    type: finite_witness
+    status: finite_only
+    orders: "n=2,3,4,5,6"
+    assumptions: ["读取各阶提交目标并求解有限链覆盖"]
+    reads_target_coefficients: true
+    conditional_target: false
+    proof: "成果.md 第9.4节；仅为有限计算见证"
+    code: ["research.py::verify_decomposition", "recursive.py"]
+    witnesses:
+      - path: "decompositions.json"
+        sha256: "424be42a10517d290ca279dca29a7b1f8a53354061aa78d86098bc522f64ad3a"
+      - path: "decomposition-n5.json"
+        sha256: "5d4977e5a1024bd6f8e1b0bcd7d0a9e9c187c8167bfb85b0ebb33694e3d98a84"
+      - path: "recursive-decompositions.json"
+        sha256: "9504f52efd06765acbab945650be87fbaa944d8d6de166bf2d6599fc4d0a1f19"
+    depends_on: [D001]
+    boundary: "不是自然统计量或任意阶证明；五、六阶目标仍缺独立原始计算记录。"
+
+  - id: F002
+    title: "三至七阶稳定区参数及首条边界链的有限路径见证"
+    type: finite_witness
+    status: finite_only
+    orders: "n=3,4,5,6,7"
+    assumptions: ["使用保存的旧链锚点与目标无关有限流；旧锚点有目标引导来源"]
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "成果.md 第10—11节"
+    code: ["prefix_flow.py", "stable_zone.py"]
+    witnesses:
+      - path: "stable-zone-decompositions.json"
+        sha256: "a984acefd86119d7fb2b5061dafd136c2b3165f43e987398ffbe7e297e6d9ea3"
+      - path: "stable-boundary-decompositions.json"
+        sha256: "b33e7222c3558a377831024be56bda96fc760bce9a7d7a8c095f1e174f08efa0"
+    depends_on: [F001, C001]
+    boundary: "三阶完整；四至七阶仍为部分覆盖，七阶目标核对有条件性来源限制。"
+
+  - id: C001
+    title: "稳定区分拆公式"
+    type: conjecture
+    status: conjectural
+    orders: "猜想适用于 r≤n-2；现有核对至题库 n≤9"
+    assumptions: ["使用成果.md 第12节的稳定区分拆标记"]
+    reads_target_coefficients: true
+    conditional_target: true
+    proof: "无任意阶证明；猜想起点见 成果.md 第12节"
+    code: ["stable_zone.py", "defect.py"]
+    witnesses: []
+    depends_on: [D001]
+    boundary: "n≤6 匹配记录目标；n=7,8,9 只匹配条件性补全。边界区不能直接沿用。"
+
+  - id: X001
+    title: "六阶若干特殊化不能唯一确定 string 多重集"
+    type: counterexample
+    status: exact_counterexample
+    orders: "n=6"
+    assumptions: ["只讨论 string 参数层面的替代见证"]
+    reads_target_coefficients: true
+    conditional_target: false
+    proof: "成果.md 第13节"
+    code: ["research.py::verify_nonuniqueness_witness", "defect.py"]
+    witnesses:
+      - path: "n6-specialization-nonuniqueness.json"
+        sha256: "40b20490590af4af5a7bcb4c34ffa0557b8b6da88e0d1443707e61021f7698bf"
+      - path: "specialization-nonuniqueness.json"
+        sha256: "b0705efd05db607843098d42b3dc9c3e1f18e1754ff1b6099819c262b53f8d3a"
+    depends_on: [D001]
+    boundary: "不宣称替代组有路径级饱和链实现，也不说明原问题无法组合定义。"
+
+  - id: D001
+    title: "qtBench 提交目标的分阶来源与条件性边界"
+    type: data_provenance
+    status: source_limitation
+    orders: "n=1,...,9"
+    assumptions:
+      - "n=5,6 为题库报告的直接 diagonal-coinvariant 输出，但缺复算代码和原始记录"
+      - "n=7,8,9 为条件性 SL2-string 补全"
+    reads_target_coefficients: true
+    conditional_target: true
+    proof: "data/README.md；官方原题与 checker 链接见 文档/文献.md"
+    code: ["research.py::load_targets"]
+    witnesses:
+      - path: "data/polynomials.json"
+        sha256: "ec4c581946d2b0e686b7f9cc26871c3bfb846c12f7d3709111f99cfbe897cbee"
+    depends_on: []
+    boundary: "读取、重发、对称性和边际检查均不是独立重算；不得把七至九阶写成无条件真值。"

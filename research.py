@@ -20,6 +20,16 @@ from scipy.optimize import Bounds, LinearConstraint, milp
 from scipy.sparse import coo_matrix
 
 
+class VerificationError(ValueError):
+    """A saved witness failed an explicit public verification check."""
+
+
+def require(condition: bool, message: object) -> None:
+    """Raise even under ``python -O``; reserved for public witness checks."""
+    if not condition:
+        raise VerificationError(message)
+
+
 def enumerate_paths(n: int) -> list[str]:
     out: list[str] = []
 
@@ -358,30 +368,47 @@ def statistic_on_chain(m: int, length: int, word: str) -> int:
 
 
 def verify_decomposition(n: int, chains: list[dict], target: collections.Counter) -> dict:
+    """Verify a complete decomposition against an already loaded target.
+
+    ``matches_committed_target`` deliberately does not claim an independent
+    diagonal-coinvariant computation.  All checks here remain active under
+    Python's optimized ``-O`` mode.
+    """
     paths = enumerate_paths(n)
     legal = set(paths)
-    assert len(paths) == math.comb(2 * n, n)
+    require(len(paths) == math.comb(2 * n, n), (n, "path count"))
     seen = []
     reconstructed = collections.Counter()
 
     for chain in chains:
         m, length = int(chain["m"]), int(chain["L"])
         words = chain["paths"]
-        assert len(words) == length, (n, m, length, len(words))
-        assert len(set(words)) == length
-        assert set(words) <= legal
+        require(len(words) == length, (n, m, length, len(words)))
+        require(len(set(words)) == length, (n, m, length, "duplicate path in chain"))
+        require(set(words) <= legal, (n, m, length, "illegal path"))
         areas = [area(word) for word in words]
-        assert areas == list(range(m, m + length)), (n, m, length, areas)
+        require(areas == list(range(m, m + length)), (n, m, length, areas))
         for lower, upper in zip(words, words[1:]):
-            assert upper in local_covers(lower, legal), (n, lower, upper)
+            require(upper in local_covers(lower, legal), (n, lower, upper))
         for word in words:
             a = area(word)
             reconstructed[a, statistic_on_chain(m, length, word)] += 1
         seen.extend(words)
 
-    assert len(seen) == len(set(seen)) == len(paths), (n, len(seen), len(set(seen)), len(paths))
-    assert reconstructed == target, (n, reconstructed - target, target - reconstructed)
-    return {"n": n, "paths": len(paths), "chains": len(chains), "exact_target": True}
+    require(
+        len(seen) == len(set(seen)) == len(paths),
+        (n, len(seen), len(set(seen)), len(paths)),
+    )
+    require(
+        reconstructed == target,
+        (n, reconstructed - target, target - reconstructed),
+    )
+    return {
+        "n": n,
+        "paths": len(paths),
+        "chains": len(chains),
+        "matches_committed_target": True,
+    }
 
 
 def solve_milp(n: int, target: collections.Counter, time_limit: float = 300.0):
