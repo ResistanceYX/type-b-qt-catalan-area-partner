@@ -22,12 +22,13 @@ so component area polynomials are q^(-r_e) B_{2n-e,e}.
 
 Evidence boundary
 -----------------
-The Gaussian-shift infeasibility results are finite exact-cover computations,
-not a proof for general n.  Likewise, classical-statistic edge counts use the
-published low-order targets only as necessary-condition tests.  Neither part is
-presented as a partner construction.  A statistic making every cover good would
-have to be area plus a constant; useful chain rules must select a proper subset
-of final E->N flips.
+The Gaussian-shift infeasibility results saved by this module are historical
+finite exact-cover computations.  shift_obstruction.py now supplies a general
+low-coefficient proof for every n>=4, independently of these solver statuses.
+Likewise, classical-statistic edge counts use the published low-order targets
+only as necessary-condition tests.  Neither part is presented as a partner
+construction.  A statistic making every cover good would have to be area plus
+a constant; useful chain rules must select a proper subset of final E->N flips.
 """
 
 from __future__ import annotations
