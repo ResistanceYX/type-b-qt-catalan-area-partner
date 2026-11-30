@@ -1,6 +1,6 @@
 schema_version: 1
 snapshot:
-  through_round: 29
+  through_round: 30
   updated_on: "2026-11-29"
   original_problem_solved: false
   natural_target_independent_partner_found: false
@@ -317,6 +317,54 @@ claims:
         sha256: "5a87869950a3903115622c2d021d1f92b7f4e80a6ac3d9f7ce998fe17f5c6d81"
     depends_on: [T018]
     boundary: "只否定相邻滑动遍历所有合法换顶，不否定全局换顶、跨 E 数递推或其他链构造。五至九 E 的完整分量是有限复核；任意阶孤立性来自逐移动证明。"
+
+  - id: T021
+    title: "二行标准表双射、面积反演平移、固定形状面积区间与跨层覆盖"
+    type: theorem
+    status: proved
+    orders: "任意 n 与 0≤k≤n"
+    assumptions: ["使用第34节 ballot 前缀、NE 反演数和 Type B area 约定"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第34.1—34.4节，定理34.1—34.4"
+    code: ["two_row.py::tableau_from_word", "two_row.py::word_from_tableau", "two_row.py::inversion_shift", "two_row.py::extreme_words", "two_row.py::verify_two_row"]
+    witnesses:
+      - path: "two-row.json"
+        sha256: "537182fb2be59df7821da4094afd2a21730d7a91ccd88300a56efb2c59711570"
+    depends_on: [T001]
+    boundary: "面积坐标和固定形状连通不给出第二统计量；各层分布不必回文，末步边必须跨层处理。66196条路径和285861条边只是转写回归，不是任意阶证明，也不增加正式链。"
+
+  - id: T022
+    title: "中心对称 Dyck 闭包双射与零面积 dinv 对反序轨道公式"
+    type: theorem
+    status: proved
+    orders: "任意 n；轨道公式限于零面积前缀 (NE)^n"
+    assumptions: ["使用第34.5节 Type A 面积向量、dinv 与无标号对反序约定"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第34.5节，定理34.5及其后的轨道计算"
+    code: ["two_row.py::central_closure", "two_row.py::central_open", "two_row.py::verify_zero_area_orbits"]
+    witnesses:
+      - path: "two-row.json"
+        sha256: "537182fb2be59df7821da4094afd2a21730d7a91ccd88300a56efb2c59711570"
+    depends_on: []
+    boundary: "零面积轨道恒等式不证明一般 q,t 对称性；NNENENEE 的面积向量反序使 dinv 从3变为6。中心闭包不是自然 area partner。"
+
+  - id: X002
+    title: "二行表直接 descent／cocharge 与 evacuation 候选的二阶精确反例"
+    type: counterexample
+    status: exact_counterexample
+    orders: "n=2；另有中心反序 dinv 的显式字反例"
+    assumptions: ["只比较固定二阶参考目标与明确列出的 major、comajor/cocharge 及其 evacuation 版本"]
+    reads_target_coefficients: true
+    conditional_target: false
+    proof: "成果.md 第34.6节；完整试错见 思维过程/第30轮-2026-11-29.md"
+    code: ["two_row.py::candidate_counterexamples", "two_row.py::evacuate_two_row"]
+    witnesses:
+      - path: "two-row.json"
+        sha256: "537182fb2be59df7821da4094afd2a21730d7a91ccd88300a56efb2c59711570"
+    depends_on: [D001, T021]
+    boundary: "固定二阶参考只用于证伪，不参与坐标构造。只排除明确候选，不排除跨形状 cocyclage、最高权晶体能量、其他 evacuation 配对或复杂折叠。"
 
   - id: R001
     title: "Type B／Type C zeta 与 Type C sweep 的已发表结构复现"
