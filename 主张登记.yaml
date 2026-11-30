@@ -1,6 +1,6 @@
 schema_version: 1
 snapshot:
-  through_round: 37
+  through_round: 38
   segment: null
   updated_on: "2026-11-30"
   original_problem_solved: false
@@ -478,6 +478,22 @@ claims:
         sha256: "bdd1fd0128b741b37ed85c16335140fad10d4fbe6e2c309b3540274ca4999392"
     depends_on: [T028, T029]
     boundary: "任意阶结论来自唯一逆分解、高度比较、反演拼接、形状偏移和缺陷公式；17576条路径、8162条切返山谷、8162条非保留末步边及8162条有向缺陷运输只是回归。本轮给出自然跨类别双射和全部面积公式，但旋转与缺陷对合不保持area，提升后下端没有统一等增量；单位提升覆盖端差不表示覆盖边、单位缺陷配对、目标q,t对称或饱和链。本定理不读取目标、不给出自然partner或完整分解，也不增加正式链。"
+
+  - id: T031
+    title: "非保留末步边上的共轭对合、精确面积运输与绝对单位差分类"
+    type: theorem
+    status: proved
+    orders: "任意 n≥1；非单位族适用于任意 n≥3"
+    assumptions: ["使用第38—43节的promotion、首次返回、本原Dyck分解、循环旋转和缺陷对合约定"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第43.1—43.4节，定理43.1—43.2和推论43.3—43.4"
+    code: ["conjugated_transport.py::finite_parameters", "conjugated_transport.py::terminal_involution_record", "conjugated_transport.py::forward_positive_unit_count", "conjugated_transport.py::forward_negative_unit_count", "conjugated_transport.py::verify_conjugated_transport", "conjugated_transport.py::verify_witness"]
+    witnesses:
+      - path: "conjugated-transport.json"
+        sha256: "38a057208b9746a0cd10aeb40f1cac67218883979b9fa2a7adab530e9593bb07"
+    depends_on: [T029, T030]
+    boundary: "任意阶结论来自共轭、唯一分解、旧面积公式和Catalan—ballot计数；17576条路径、8162条有向末步边与4081个无序对只是回归。对合在非保留末步子集内完整、前驱唯一且无像合并，但不保持area，不普遍给出单位差，也不把对应字变成覆盖边。NENNEE(NE)^(n-3)族对每个n≥3给出提升面积差3。本定理不读取目标、不给出自然partner、饱和链或完整分解，也不增加正式链。"
 
   - id: X005
     title: "四种轨道 comajor 末步闭包的二阶共同平坦图反例"
