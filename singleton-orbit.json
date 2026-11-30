@@ -1,0 +1,146 @@
+{
+  "metadata": {
+    "construction_reads_target_coefficients": false,
+    "target_file_read": false,
+    "solver_used": false,
+    "old_official_family_modified": false,
+    "general_proof": "文档/定理/单格根行运动轨道.md",
+    "arbitrary_order_explicit_orbit_for_n_at_least_3": true,
+    "order_two_period": 2,
+    "finite_regressions_are_not_general_proofs": true,
+    "new_chains_added": 0,
+    "coverage_or_string_parameters_changed": false,
+    "natural_area_partner_found": false,
+    "complete_path_decomposition": false
+  },
+  "generation": {
+    "case_max_n": 10,
+    "formula_max_n": 60
+  },
+  "closed_formula_regression": {
+    "orders_checked": [
+      1,
+      60
+    ],
+    "orders_count": 60,
+    "words_checked": 3660,
+    "distinct_words_checked": 3658,
+    "interior_E_formula": "e(V_n,t)=n-floor(t/2) for 1<=t<=2n-2",
+    "first_segment_area": "t*(n-1)-floor((t-1)^2/4)",
+    "second_segment_area": "n^2-n+1-e^2-(e if 2n-t is even else 0)",
+    "order_two_exception": "V_2,0=V_2,2=NENN and V_2,1=V_2,3=NNEE; period 2",
+    "finite_checks_are_not_general_proof": true
+  },
+  "transition_regression": [
+    {
+      "n": 1,
+      "transitions": 2,
+      "closed_ideal_checks": 2,
+      "minimal_complement_checks": 2,
+      "generated_ideal_checks": 2,
+      "independent_rowmotion_checks": 2,
+      "distinct_words": 2,
+      "period": 2,
+      "transition_records_sha256": "ce59c2e9eff7b67b39bb5fd9d278b6ec1a79ece0866b1ecba433966bcd1bf87f"
+    },
+    {
+      "n": 2,
+      "transitions": 4,
+      "closed_ideal_checks": 4,
+      "minimal_complement_checks": 4,
+      "generated_ideal_checks": 4,
+      "independent_rowmotion_checks": 4,
+      "distinct_words": 2,
+      "period": 2,
+      "transition_records_sha256": "ba4944e2fd348864e83b44fb75aa841e04bc5dbbf7525e3d52794e5b6f683df2"
+    },
+    {
+      "n": 3,
+      "transitions": 6,
+      "closed_ideal_checks": 6,
+      "minimal_complement_checks": 6,
+      "generated_ideal_checks": 6,
+      "independent_rowmotion_checks": 6,
+      "distinct_words": 6,
+      "period": 6,
+      "transition_records_sha256": "5719e39d33851c2e9c71486695de20fb206062ced717ce7b4e3489a2e0d6be83"
+    },
+    {
+      "n": 4,
+      "transitions": 8,
+      "closed_ideal_checks": 8,
+      "minimal_complement_checks": 8,
+      "generated_ideal_checks": 8,
+      "independent_rowmotion_checks": 8,
+      "distinct_words": 8,
+      "period": 8,
+      "transition_records_sha256": "2f537f8456c7d87e67897e576355cf3b3a8f3d5946beb6c2a70f050d2c7f3557"
+    },
+    {
+      "n": 5,
+      "transitions": 10,
+      "closed_ideal_checks": 10,
+      "minimal_complement_checks": 10,
+      "generated_ideal_checks": 10,
+      "independent_rowmotion_checks": 10,
+      "distinct_words": 10,
+      "period": 10,
+      "transition_records_sha256": "63fb5f5bb2e904ea09425f4f694e0147bc5c95031ccedca9ac021a12f5212afb"
+    },
+    {
+      "n": 6,
+      "transitions": 12,
+      "closed_ideal_checks": 12,
+      "minimal_complement_checks": 12,
+      "generated_ideal_checks": 12,
+      "independent_rowmotion_checks": 12,
+      "distinct_words": 12,
+      "period": 12,
+      "transition_records_sha256": "6d032bca48b2e356256df1718fc098b2e3d913b7b0d34526227f42f2b9da9787"
+    },
+    {
+      "n": 7,
+      "transitions": 14,
+      "closed_ideal_checks": 14,
+      "minimal_complement_checks": 14,
+      "generated_ideal_checks": 14,
+      "independent_rowmotion_checks": 14,
+      "distinct_words": 14,
+      "period": 14,
+      "transition_records_sha256": "4fc322e879201daa2d77b6b5452dbdb8c11b66446b718498de46a9301f817f0b"
+    },
+    {
+      "n": 8,
+      "transitions": 16,
+      "closed_ideal_checks": 16,
+      "minimal_complement_checks": 16,
+      "generated_ideal_checks": 16,
+      "independent_rowmotion_checks": 16,
+      "distinct_words": 16,
+      "period": 16,
+      "transition_records_sha256": "32299f28223919d94d4b9278aac6557968e3bfa76af1a362a590c14ee399b3c5"
+    },
+    {
+      "n": 9,
+      "transitions": 18,
+      "closed_ideal_checks": 18,
+      "minimal_complement_checks": 18,
+      "generated_ideal_checks": 18,
+      "independent_rowmotion_checks": 18,
+      "distinct_words": 18,
+      "period": 18,
+      "transition_records_sha256": "140783c43a93c4db8c87b26165dc53ed4f53349168edc0a2423f1269740bb638"
+    },
+    {
+      "n": 10,
+      "transitions": 20,
+      "closed_ideal_checks": 20,
+      "minimal_complement_checks": 20,
+      "generated_ideal_checks": 20,
+      "independent_rowmotion_checks": 20,
+      "distinct_words": 20,
+      "period": 20,
+      "transition_records_sha256": "6df76a4c19d04d837cc224869c6eda7e7f82f5bc34f1e0d61f5af6ed911b777b"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 schema_version: 1
 snapshot:
-  through_round: 41
+  through_round: 50
   segment: null
   updated_on: "2026-11-30"
   original_problem_solved: false
@@ -574,6 +574,230 @@ claims:
         sha256: "eb9008f33ada4b2c2280c44b0eb0da25ef36cf7488075de3c54facc59f7c3590"
     depends_on: []
     boundary: "轨道长只可能为2d（d|n），a_{2d}=(1/(2d))sum_{e|d}mu(e)binomial(2d/e,d/e)；总轨道数 o_n=(1/(2n))sum_{d|n}phi(n/d)binomial(2d,d)。一至八十阶闭式、Burnside与q-Lucas交叉检查及一至八阶实际轨道是回归。已知CSP与旋转模型不宣称首创；没有构造新平衡字等变双射，也没有把面积秩多项式误用于CSP。"
+
+  - id: T037
+    title: "斜带主行运动轨道的显式路径字、面积与主轴计数"
+    type: theorem
+    status: proved
+    orders: "任意 n≥1 与 0≤r≤2n-1"
+    assumptions: ["I_{n,r}={(i,j)∈T_n:j-i≤r}；W_{n,r}=N^(r+1)A_{2n-r-1}，其中 A_l 从 E 开始交替使用 E/N"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第47.1—47.2节，定理47.1；文档/定理/斜带轨道与饱和精炼.md"
+    code: ["band_refinement.py::band_ideal", "band_refinement.py::principal_word", "band_refinement.py::band_area", "band_refinement.py::band_axis_count", "band_refinement.py::verify_closed_formulas"]
+    witnesses:
+      - path: "band-refinement.json"
+        sha256: "5a736dc211288db32f431a400f633513464dce02e9ac72a0988a0e8cf96dbb7b"
+    depends_on: [T034, T035]
+    boundary: "W_{n,r} 的面积理想恰为 I_{n,r}，且 Row(I_{n,r})=I_{n,r+1}（满理想后回到空理想），故给出空—满理想所在长度2n主轨道的显式代表。area(W_{n,r})=rn-floor(r²/4)，k(W_{n,r})=floor((r+1)/2)。一至八阶实际路径、72次斜带行运动循环及一至八十阶闭式只是回归；主轨道面积序列、Gaussian CSP 和折叠秩都不是目标 partner，也不增加正式链。"
+
+  - id: T038
+    title: "主行运动跳的全部对角顺序饱和精炼及其阶乘计数"
+    type: theorem
+    status: proved
+    orders: "任意 n≥1；一至四阶作全精炼穷举回归"
+    assumptions: ["每次行运动跳把补集极小元整条对角线 D_{n,r} 加入；每条对角线内部任选根序"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第47.3节，定理47.2；文档/定理/斜带轨道与饱和精炼.md"
+    code: ["band_refinement.py::diagonal_cells", "band_refinement.py::diagonal_size", "band_refinement.py::refinement_multiplicity", "band_refinement.py::refined_ideal_chain", "band_refinement.py::all_refinement_choices"]
+    witnesses:
+      - path: "band-refinement.json"
+        sha256: "5a736dc211288db32f431a400f633513464dce02e9ac72a0988a0e8cf96dbb7b"
+    depends_on: [T001, T037]
+    boundary: "|D_{n,r}|=n-floor((r+1)/2)，大小依次为 n,n-1,n-1,…,1,1；任意内部顺序都保持根理想并逐格增加面积1，故得到面积0,1,…,n²的空—满饱和链。不同顺序不产生同一链，正确总数为 n!∏_{h=1}^{n-1}(h!)²；一至四阶的1、2、24、3456条全部重放只是回归，五阶不穷举是计算上限。各链共享顶点，不是互不相交正式链族，计数不能相加为目标 string 重数；也没有把既有逐行主链换名。"
+
+  - id: T039
+    title: "斜带饱和精炼的折叠秩跳序列分类与旧主链区别"
+    type: theorem
+    status: proved
+    orders: "任意 n≥1；旧逐行主链的区别对任意 n≥3"
+    assumptions: ["中心折叠秩跳中离轴格贡献2、主轴格贡献1；轴最后规范精炼按每条对角线 i 坐标递增"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第47.4节，定理47.3；文档/定理/斜带轨道与饱和精炼.md"
+    code: ["band_refinement.py::canonical_root_order", "band_refinement.py::folded_jump_sequence_multiplicity", "band_refinement.py::refined_word_chain", "band_refinement.py::verify_order"]
+    witnesses:
+      - path: "band-refinement.json"
+        sha256: "5a736dc211288db32f431a400f633513464dce02e9ac72a0988a0e8cf96dbb7b"
+    depends_on: [T034, T038]
+    boundary: "第 r=2s 条对角线唯一主轴格为 (n-s-1,n+s)，奇数对角线无主轴格；各偶数块的轴位置可独立选择，恰有 n! 种折叠秩跳序列。二阶旧逐行主链恰为一种斜带精炼，三阶起旧链第三条新增格进入对角差2而第一对角线尚未完成，故不属于本族。这些序列尚未与目标 t-统计量连接，不给出自然 partner、完整分解或新增正式链。"
+
+  - id: T040
+    title: "斜带精炼的轴码—Lehmer—排列双射、常数纤维与带重数双变量恒等式"
+    type: theorem
+    status: proved
+    orders: "任意 n≥1；排列穷举回归至八阶，全精炼穷举回归至四阶"
+    assumptions: ["使用第47节斜带精炼和中心折叠秩跳；Lehmer码采用零基轴位置与标准可用值列表解码"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第48.1—48.2节，定理48.1—48.2；文档/定理/轴码与主轨道障碍.md"
+    code: ["axis_lehmer.py::axis_code_from_choice", "axis_lehmer.py::code_from_folded_jumps", "axis_lehmer.py::permutation_from_code", "axis_lehmer.py::code_from_permutation", "axis_lehmer.py::code_fibre_multiplicity", "axis_lehmer.py::q_factorial_coefficients"]
+    witnesses:
+      - path: "axis-lehmer.json"
+        sha256: "9c6a53655d232237f1a468eddd82e594b24a50c29db395233a6af98e1704e8d8"
+    depends_on: [T039]
+    boundary: "折叠秩跳序列而非整条精炼与排列一一对应；固定码的离轴顺序纤维恒为 F_n=∏_{h=1}^{n-1}(h!)²，反演分布为 F_n[n]_t!，双变量式为 F_n[n²+1]_q[n]_t!。Lehmer码和反演公式是标准工具，新内容是轴位置运输。双变量式按链选择对重复路径顶点计重数，t标记依赖链而不是路径本身，故不是路径划分、自然partner或目标Cat(B_n;q,t)。46233个排列与3483条精炼只是有限回归。"
+
+  - id: T041
+    title: "当前 K_(n-3) 链顶造成的任意阶固定族直接替换障碍"
+    type: theorem
+    status: proved
+    orders: "任意 n≥9；九至十六阶核对实际companion链顶，九阶另核对当前正式链族K6"
+    assumptions: ["保留包括K_(n-3)在内的全部其他当前正式链，只考虑用一条斜带精炼直接替换主链"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第48.3节，定理48.3；文档/定理/轴码与主轨道障碍.md"
+    code: ["axis_lehmer.py::companion_obstruction", "companion_sequence.py::companion_top", "companion_sequence.py::companion_parameters", "m3_chains.py::extended_chains"]
+    witnesses:
+      - path: "axis-lehmer.json"
+        sha256: "9c6a53655d232237f1a468eddd82e594b24a50c29db395233a6af98e1704e8d8"
+    depends_on: [T015, T037, T038]
+    boundary: "当前K_(n-3)的顶为 N^(2n-4)ENEN=W_(n,2n-5)，面积n²-6、轴格数n-2、参数(2,n²-7,2)。每条斜带精炼都含全部主轨道顶点，故必与该固定旧链相交。只排除固定其他旧链的直接替换，不排除重分配K_(n-3)、联合修改其他链或全新链族，不是一般不存在证明；新增正式链数为0。"
+
+  - id: T042
+    title: "非纯斜带饱和主链绕行与任意阶备选不相交族"
+    type: theorem
+    status: proved
+    orders: "任意 n≥9；十阶起用一般字公式、E层和精确消元，九阶特殊基例单独复核"
+    assumptions: ["保留当前全部非主链，仅替换主链；采用第49节首块右旋、中间块左旋和固定十四格尾部根序"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第49节，定理49.1—49.4；文档/定理/主链绕行与备选不相交族.md；试错见 思维过程/第44轮-2026-11-30.md"
+    code: ["band_detour.py::detour_root_order", "band_detour.py::detour_e_layers", "band_detour.py::canonical_alignment", "band_detour.py::prove_affine_certificates", "band_detour.py::alternative_family"]
+    witnesses:
+      - path: "band-detour.json"
+        sha256: "048aaadc2787a9d8797307b72cdafd681f8e330218c358764c0ecfc9ab3fd3c9"
+    depends_on: [T014, T015, T038, T041]
+    boundary: "十阶起至少三个连续主轨道顶被旧非主链占用；候选根序是饱和线性扩展但不是纯斜带精炼。十一个二／三E字与87个旧尾段的493个同E段对全部实不可行；canonical基例同面积同E层只剩面积偏移-14、-9、-8、-6，且四处首N块不同。九至十二阶及九至八十阶闭式只是回归，一般结论由根序、轴位置、区间和精确消元证明。备选族仍有n+12条链、覆盖n³+11n²-28n+4，新增链数和覆盖增量均为0；不是自然partner、完整稳定区或完整路径分解。"
+
+  - id: T043
+    title: "主轨道占用精确分类与非纯斜带绕行的最优保真度"
+    type: theorem
+    status: proved
+    orders: "轨道面积双公式任意n；精确占用与最优性任意n≥10；绕行顶点集合任意n≥9；九阶最优性明确不成立"
+    assumptions: ["固定当前全部非主链，只讨论主行运动轨道顶点的占用和主链替换；使用第49节绕行链"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第50节，引理50.1、定理50.2—50.4；文档/定理/主轨道占用与最优保真度.md；试错见 思维过程/第45轮-2026-11-30.md"
+    code: ["orbit_fidelity.py::orbit_area_from_e", "orbit_fidelity.py::canonical_orbit_area_matches", "orbit_fidelity.py::prove_old_tail_certificates", "orbit_fidelity.py::expected_detour_orbit_r"]
+    witnesses:
+      - path: "orbit-fidelity.json"
+        sha256: "5fc08714b66512a9c4c1c3ef81aa878c81076ee9823472be43485789df86c446"
+    depends_on: [T037, T041, T042]
+    boundary: "同一E层轨道面积为n²-e²-e与n²-e²。十阶起非主链恰好占用r=2n-7,2n-6,2n-5，绕行恰保留其余2n-3项并达到相容性上界。九阶非主链只占1项，上界17而通用绕行保留15项，不倒填最优。九至十二阶和十至八十阶核对只是回归，一般结论由E层区间、显式字、根理想和174条精确证书证明。最优仅指主轨道保真度，新增链数和覆盖增量均为0，不是自然partner或完整路径分解。"
+
+  - id: T044
+    title: "单格根行运动轨道的显式 N 块字、根理想、面积、E 数与周期"
+    type: theorem
+    status: proved
+    orders: "任意 n≥1；n≥3 时周期为 2n，一、二阶实际周期均为 2"
+    assumptions: ["使用第51节从单格根 {(n-1,n)} 出发的分段显式字 V_(n,t)"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第51节，定义51.1、定理51.2、引理51.3—51.4和定理51.5；文档/定理/单格根行运动轨道.md"
+    code: ["singleton_orbit.py::expected_generators", "singleton_orbit.py::verify_closed_formulas", "singleton_orbit.py::verify_transition_order", "singleton_orbit.py::verify_witness"]
+    witnesses:
+      - path: "singleton-orbit.json"
+        sha256: "e4d2fb6de855d0a09e2dc49742ed45c3cf2b99d90cf4e78a89f70a31b48560e1"
+    depends_on: [T034, T035]
+    boundary: "这是第二条显式行运动轨道，不是主斜带轨道。一至十阶110个真实过渡和一至六十阶3660个字只是回归；轨道面积—E数生成式不是目标partner，不增加正式链或旧族覆盖。"
+
+  - id: T045
+    title: "两条显式轨道之间的饱和 N 块运输、精确交点分类与去重链族"
+    type: theorem
+    status: proved
+    orders: "运输构造任意 n≥1；精确交点分类与去重族任意 n≥3，二阶例外单列"
+    assumptions: ["使用第47节主轨道 W_(n,r)、第51节单格根轨道 V_(n,t) 和第52节块移动 tau_k"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第52节，引理52.1、定理52.2、推论52.3和定理52.4—52.5；文档/定理/轨道间N块运输.md"
+    code: ["orbit_transport.py::transport_chain", "orbit_transport.py::verify_chain_formulas", "orbit_transport.py::verify_transport_case", "orbit_transport.py::verify_formula_range", "orbit_transport.py::verify_witness"]
+    witnesses:
+      - path: "orbit-transport.json"
+        sha256: "779bb871b834b47c8625c5217c7b50b5141eaa31159345f7123c1d0e6899651e"
+    depends_on: [T016, T037, T044]
+    boundary: "去重后有2n-2条两两不相交饱和链，覆盖(n-1)(2n+1)个不同顶点并使用(n-1)(2n-1)条不同边；该族与旧正式族有交点，未加入旧族。末链不是目标最长弦，正确理由是零面积锚点与长度，不是错误撤回过的统一中心条件。有限运输记录不替代一般证明。"
+
+  - id: T046
+    title: "完整 N 块覆盖、两条内部末步影子与运输增广图的精确路径覆盖"
+    type: theorem
+    status: proved
+    orders: "完整块覆盖任意合法路径；内部影子、最小路径覆盖和图内最长弦障碍任意 n≥3"
+    assumptions: ["增广图只使用去重运输顶点、全部运输边及顶点集内部的末步覆盖 omega"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第53节，引理53.1、定理53.2—53.3、引理53.4和定理53.5；文档/定理/末步影子与路径覆盖.md"
+    code: ["terminal_shadow.py::verify_block_cover_range", "terminal_shadow.py::transport_components", "terminal_shadow.py::build_augmented_graph", "terminal_shadow.py::verify_shadow_range", "terminal_shadow.py::verify_witness"]
+    witnesses:
+      - path: "terminal-shadow.json"
+        sha256: "7dbb315ad916a03130dcc97443f72df6a71940ec4873a3fcc28f657e9087cf14"
+    depends_on: [T001, T045]
+    boundary: "内部末步边恰有3n-3条，增广图最小路径覆盖数仍为2n-2；两个换接说明末步边可参与最小覆盖但不能减少路径数。经过零面积锚点的图内路径至多有max(n(n-1)/2+1,2n-1)个顶点，故不能完成目标最长弦；只限制当前图，不排除图外延拓。第47轮统一中心障碍理由已撤回，其余运输结论不变。"
+
+  - id: T047
+    title: "半 poset 列延拓、顶部截口、最小交点数与两个链顶的重分配"
+    type: theorem
+    status: proved
+    orders: "列延拓和顶部秩分类任意 n≥3；精确两个交点、最小交点数和扩展覆盖任意 n≥5，三、四阶例外单列"
+    assumptions: ["使用第54节下半根理想 L_n、固定列序、显式 U_(f,r),S_f 及运输分量 P,Q"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第54节，引理54.1、定理54.2、引理54.3和定理54.4—54.6；文档/定理/半poset列延拓与顶部截口.md"
+    code: ["half_poset_extension.py::half_poset_chain", "half_poset_extension.py::verify_top_filters", "half_poset_extension.py::verify_intersections", "half_poset_extension.py::verify_extended_path_cover", "half_poset_extension.py::verify_witness"]
+    witnesses:
+      - path: "half-poset-extension.json"
+        sha256: "ed3e4f54404558e7f8b7ace0cb531b1d9b375779f51603fca5eabc3faa58efc7"
+    depends_on: [T046]
+    boundary: "H_n含n²+1个顶点并逐秩覆盖0至n²，是不同于旧主链和纯斜带精炼的新实现。任何从B顶端到满理想的饱和尾部至少与旧运输顶点额外相交2次，列序达到该下界；删去P,Q链顶后有2n-2条显式路径。该覆盖不宣称最小，也不是完整E_n分解；精确最小值由T050补全。"
+
+  - id: T048
+    title: "扩并运输顶点上的完整诱导覆盖边分类"
+    type: theorem
+    status: proved
+    orders: "任意 n≥5；一般跨边公式适用于 n≥6，五阶两条例外单列"
+    assumptions: ["顶点集恰为第52节去重运输顶点与第54节列序尾部的并集；保留该集内全部真实覆盖边"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第55.1—55.2节，定理55.1—55.2；文档/定理/诱导覆盖与入口亏格.md"
+    code: ["induced_path_cover.py::induced_cover_edges", "induced_path_cover.py::expected_edge_families", "induced_path_cover.py::expected_induced_edges", "induced_path_cover.py::verify_edge_classification", "induced_path_cover.py::verify_witness"]
+    witnesses:
+      - path: "induced-path-cover.json"
+        sha256: "4c64e92202bceb7e23ccdf5e912613b343e91518a4c6bd81c1520b95bf226a2c"
+    depends_on: [T046, T047]
+    boundary: "旧顶点间除运输边和末步影子外恰有n条补充山谷边；六阶起尾部之外恰有三条旧／新跨边，五阶另有两条。六阶起总边数为(5n²+3n+2)/2，五阶为73。穷尽性来自E数候选压缩和正逆块操作的逐块比较，不来自有限集合相等；边分类本身不给出路径最小值。"
+
+  - id: T049
+    title: "有向无环图的入口亏格下界、扩并诱导图源集与统一前驱证书"
+    type: theorem
+    status: proved
+    orders: "入口亏格适用于任意有向无环图及任意顶点集；源集和统一证书适用于任意 n≥5"
+    assumptions: ["路径覆盖无重复、无遗漏；Gamma^-(X) 表示X中顶点的全部直接前驱"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第55.2—55.3节，引理55.3—55.4和定理55.5；文档/定理/诱导覆盖与入口亏格.md"
+    code: ["induced_path_cover.py::expected_sources", "induced_path_cover.py::entry_certificate", "induced_path_cover.py::verify_sources_and_entry_certificate", "induced_path_cover.py::verify_witness"]
+    witnesses:
+      - path: "induced-path-cover.json"
+        sha256: "4c64e92202bceb7e23ccdf5e912613b343e91518a4c6bd81c1520b95bf226a2c"
+    depends_on: [T048]
+    boundary: "任意路径覆盖满足p≥|X|-|Gamma^-(X)|。完整源集有2n-6个源；证书再加入A0,B1,P0,R2,Q0,P2,R4,S3八个源外顶点，得到|X|=2n+2、前驱数5和下界2n-3。五阶R4多出的前驱U31已由S3统一收集；该证明不是有限最大匹配，也不处理完整E_n。"
+
+  - id: T050
+    title: "含最长链 H_n 的扩并诱导图精确最小路径覆盖"
+    type: theorem
+    status: proved
+    orders: "任意 n≥5"
+    assumptions: ["只讨论第55节完整诱导图；路径须顶点两两不相交、无遗漏且逐边饱和"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第55.4节，定理55.6；结合T049下界；文档/定理/诱导覆盖与入口亏格.md"
+    code: ["induced_path_cover.py::optimal_path_cover", "induced_path_cover.py::verify_optimal_path_cover", "induced_path_cover.py::verify_formula_range", "induced_path_cover.py::verify_witness"]
+    witnesses:
+      - path: "induced-path-cover.json"
+        sha256: "4c64e92202bceb7e23ccdf5e912613b343e91518a4c6bd81c1520b95bf226a2c"
+    depends_on: [T047, T049]
+    boundary: "H_n,A*C3,C_t(4≤t≤2n-4),P^-,Q^-给出2n-3条路径，与入口下界相等，故pc(Ghat_n)=2n-3且最优覆盖包含n²+1顶点的H_n。第54节2n-2覆盖正确但不最优。最小值只属于指定扩并诱导图，不是完整E_n的路径覆盖数；新增正式目标链数为0，旧正式族不变，未给出目标string参数、自然partner、完整稳定区或完整路径分解。五至九阶有限匹配仅为交叉检查。"
 
   - id: X005
     title: "四种轨道 comajor 末步闭包的二阶共同平坦图反例"
