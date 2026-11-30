@@ -1,0 +1,453 @@
+{
+  "metadata": {
+    "witness_kind": "return-defects-round35-v1",
+    "round": 35,
+    "date": "2026-11-30",
+    "max_n": 8,
+    "general_theorem_reference": "成果.md §40",
+    "construction_reads_target_coefficients": false,
+    "target_file_read": false,
+    "solver_used": false,
+    "project_dependency": "promotion_covers.py",
+    "closed_formulas_checked_through_order": 80,
+    "convolution_identities_checked_through_order": 40,
+    "general_results": [
+      "For a cutting valley w=AQ, the cover return is k+h when Q has first return h, and is absent exactly when Q has no return.",
+      "Finite joint counts are Catalan(k-1) Catalan(t-1) binomial(2n-2k-2t,n-k-t).",
+      "The no-return count at fixed k is Catalan(k-1) binomial(2n-2k,n-k)/2.",
+      "The defect-magnitude polynomial is palindromic under e -> 2n-1-e.",
+      "Total cutting-valley defect mass equals all valley edges, (n-1)binomial(2n,n)/2."
+    ],
+    "path_level_defect_involution_constructed": false,
+    "new_chains_added_to_official_family": 0,
+    "chain_count_or_coverage_changed": false,
+    "natural_area_partner_found": false,
+    "complete_path_decomposition": false,
+    "finite_regressions_are_not_general_proofs": true
+  },
+  "return_defect_regression": [
+    {
+      "n": 1,
+      "paths_checked": 2,
+      "cutting_valleys_checked": 0,
+      "finite_return_cutting_valleys": 0,
+      "no_return_cutting_valleys": 0,
+      "finite_by_original_k_and_return_gap_t": {},
+      "no_return_by_original_k": {},
+      "finite_by_return_gap_t": {},
+      "defect_magnitude_coefficients": {},
+      "palindrome_partner_exponent_sum": 1,
+      "defect_palindrome_checked": true,
+      "total_abs_defect": 0,
+      "all_valley_edges": 0,
+      "total_defect_mass_equals_all_valley_edges": true,
+      "mean_abs_defect_identity_checked": true,
+      "return_defect_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finite_regression_not_general_proof": true
+    },
+    {
+      "n": 2,
+      "paths_checked": 6,
+      "cutting_valleys_checked": 2,
+      "finite_return_cutting_valleys": 1,
+      "no_return_cutting_valleys": 1,
+      "finite_by_original_k_and_return_gap_t": {
+        "1,1": 1
+      },
+      "no_return_by_original_k": {
+        "1": 1
+      },
+      "finite_by_return_gap_t": {
+        "1": 1
+      },
+      "defect_magnitude_coefficients": {
+        "1": 1,
+        "2": 1
+      },
+      "palindrome_partner_exponent_sum": 3,
+      "defect_palindrome_checked": true,
+      "total_abs_defect": 3,
+      "all_valley_edges": 3,
+      "total_defect_mass_equals_all_valley_edges": true,
+      "mean_abs_defect_identity_checked": true,
+      "return_defect_rows_sha256": "8299f7cae779e0a9ce3e816fffeb318610c12939126336b58ba4408b7d0fe630",
+      "finite_regression_not_general_proof": true
+    },
+    {
+      "n": 3,
+      "paths_checked": 20,
+      "cutting_valleys_checked": 8,
+      "finite_return_cutting_valleys": 4,
+      "no_return_cutting_valleys": 4,
+      "finite_by_original_k_and_return_gap_t": {
+        "1,1": 2,
+        "1,2": 1,
+        "2,1": 1
+      },
+      "no_return_by_original_k": {
+        "1": 3,
+        "2": 1
+      },
+      "finite_by_return_gap_t": {
+        "1": 3,
+        "2": 1
+      },
+      "defect_magnitude_coefficients": {
+        "1": 3,
+        "2": 1,
+        "3": 1,
+        "4": 3
+      },
+      "palindrome_partner_exponent_sum": 5,
+      "defect_palindrome_checked": true,
+      "total_abs_defect": 20,
+      "all_valley_edges": 20,
+      "total_defect_mass_equals_all_valley_edges": true,
+      "mean_abs_defect_identity_checked": true,
+      "return_defect_rows_sha256": "103f4c9d54ddc9672d400331d6b170880bbd3426a91be96e62fc626f8b24de3f",
+      "finite_regression_not_general_proof": true
+    },
+    {
+      "n": 4,
+      "paths_checked": 70,
+      "cutting_valleys_checked": 30,
+      "finite_return_cutting_valleys": 15,
+      "no_return_cutting_valleys": 15,
+      "finite_by_original_k_and_return_gap_t": {
+        "1,1": 6,
+        "1,2": 2,
+        "1,3": 2,
+        "2,1": 2,
+        "2,2": 1,
+        "3,1": 2
+      },
+      "no_return_by_original_k": {
+        "1": 10,
+        "2": 3,
+        "3": 2
+      },
+      "finite_by_return_gap_t": {
+        "1": 10,
+        "2": 3,
+        "3": 2
+      },
+      "defect_magnitude_coefficients": {
+        "1": 10,
+        "2": 2,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 10
+      },
+      "palindrome_partner_exponent_sum": 7,
+      "defect_palindrome_checked": true,
+      "total_abs_defect": 105,
+      "all_valley_edges": 105,
+      "total_defect_mass_equals_all_valley_edges": true,
+      "mean_abs_defect_identity_checked": true,
+      "return_defect_rows_sha256": "892fe971408591bc4459210b259c03009f8f047fb47a41ef0df548aee87aa4a0",
+      "finite_regression_not_general_proof": true
+    },
+    {
+      "n": 5,
+      "paths_checked": 252,
+      "cutting_valleys_checked": 112,
+      "finite_return_cutting_valleys": 56,
+      "no_return_cutting_valleys": 56,
+      "finite_by_original_k_and_return_gap_t": {
+        "1,1": 20,
+        "1,2": 6,
+        "1,3": 4,
+        "1,4": 5,
+        "2,1": 6,
+        "2,2": 2,
+        "2,3": 2,
+        "3,1": 4,
+        "3,2": 2,
+        "4,1": 5
+      },
+      "no_return_by_original_k": {
+        "1": 35,
+        "2": 10,
+        "3": 6,
+        "4": 5
+      },
+      "finite_by_return_gap_t": {
+        "1": 35,
+        "2": 10,
+        "3": 6,
+        "4": 5
+      },
+      "defect_magnitude_coefficients": {
+        "1": 35,
+        "2": 5,
+        "3": 10,
+        "4": 6,
+        "5": 6,
+        "6": 10,
+        "7": 5,
+        "8": 35
+      },
+      "palindrome_partner_exponent_sum": 9,
+      "defect_palindrome_checked": true,
+      "total_abs_defect": 504,
+      "all_valley_edges": 504,
+      "total_defect_mass_equals_all_valley_edges": true,
+      "mean_abs_defect_identity_checked": true,
+      "return_defect_rows_sha256": "70e7d0a6a8598c8cb43c6a0b0722dc58bb5371b4c6ee189d3e560d5b91f3df82",
+      "finite_regression_not_general_proof": true
+    },
+    {
+      "n": 6,
+      "paths_checked": 924,
+      "cutting_valleys_checked": 420,
+      "finite_return_cutting_valleys": 210,
+      "no_return_cutting_valleys": 210,
+      "finite_by_original_k_and_return_gap_t": {
+        "1,1": 70,
+        "1,2": 20,
+        "1,3": 12,
+        "1,4": 10,
+        "1,5": 14,
+        "2,1": 20,
+        "2,2": 6,
+        "2,3": 4,
+        "2,4": 5,
+        "3,1": 12,
+        "3,2": 4,
+        "3,3": 4,
+        "4,1": 10,
+        "4,2": 5,
+        "5,1": 14
+      },
+      "no_return_by_original_k": {
+        "1": 126,
+        "2": 35,
+        "3": 20,
+        "4": 15,
+        "5": 14
+      },
+      "finite_by_return_gap_t": {
+        "1": 126,
+        "2": 35,
+        "3": 20,
+        "4": 15,
+        "5": 14
+      },
+      "defect_magnitude_coefficients": {
+        "1": 126,
+        "2": 14,
+        "3": 35,
+        "4": 15,
+        "5": 20,
+        "6": 20,
+        "7": 15,
+        "8": 35,
+        "9": 14,
+        "10": 126
+      },
+      "palindrome_partner_exponent_sum": 11,
+      "defect_palindrome_checked": true,
+      "total_abs_defect": 2310,
+      "all_valley_edges": 2310,
+      "total_defect_mass_equals_all_valley_edges": true,
+      "mean_abs_defect_identity_checked": true,
+      "return_defect_rows_sha256": "5434409f2623d5e2d173b6f23afeb5e348a545f616d358bcc2d2a0e218ac7352",
+      "finite_regression_not_general_proof": true
+    },
+    {
+      "n": 7,
+      "paths_checked": 3432,
+      "cutting_valleys_checked": 1584,
+      "finite_return_cutting_valleys": 792,
+      "no_return_cutting_valleys": 792,
+      "finite_by_original_k_and_return_gap_t": {
+        "1,1": 252,
+        "1,2": 70,
+        "1,3": 40,
+        "1,4": 30,
+        "1,5": 28,
+        "1,6": 42,
+        "2,1": 70,
+        "2,2": 20,
+        "2,3": 12,
+        "2,4": 10,
+        "2,5": 14,
+        "3,1": 40,
+        "3,2": 12,
+        "3,3": 8,
+        "3,4": 10,
+        "4,1": 30,
+        "4,2": 10,
+        "4,3": 10,
+        "5,1": 28,
+        "5,2": 14,
+        "6,1": 42
+      },
+      "no_return_by_original_k": {
+        "1": 462,
+        "2": 126,
+        "3": 70,
+        "4": 50,
+        "5": 42,
+        "6": 42
+      },
+      "finite_by_return_gap_t": {
+        "1": 462,
+        "2": 126,
+        "3": 70,
+        "4": 50,
+        "5": 42,
+        "6": 42
+      },
+      "defect_magnitude_coefficients": {
+        "1": 462,
+        "2": 42,
+        "3": 126,
+        "4": 42,
+        "5": 70,
+        "6": 50,
+        "7": 50,
+        "8": 70,
+        "9": 42,
+        "10": 126,
+        "11": 42,
+        "12": 462
+      },
+      "palindrome_partner_exponent_sum": 13,
+      "defect_palindrome_checked": true,
+      "total_abs_defect": 10296,
+      "all_valley_edges": 10296,
+      "total_defect_mass_equals_all_valley_edges": true,
+      "mean_abs_defect_identity_checked": true,
+      "return_defect_rows_sha256": "7b0007fff48e70cb0209a7c99446fd19ad67b61d85b19e47be5b9538ecf9e92b",
+      "finite_regression_not_general_proof": true
+    },
+    {
+      "n": 8,
+      "paths_checked": 12870,
+      "cutting_valleys_checked": 6006,
+      "finite_return_cutting_valleys": 3003,
+      "no_return_cutting_valleys": 3003,
+      "finite_by_original_k_and_return_gap_t": {
+        "1,1": 924,
+        "1,2": 252,
+        "1,3": 140,
+        "1,4": 100,
+        "1,5": 84,
+        "1,6": 84,
+        "1,7": 132,
+        "2,1": 252,
+        "2,2": 70,
+        "2,3": 40,
+        "2,4": 30,
+        "2,5": 28,
+        "2,6": 42,
+        "3,1": 140,
+        "3,2": 40,
+        "3,3": 24,
+        "3,4": 20,
+        "3,5": 28,
+        "4,1": 100,
+        "4,2": 30,
+        "4,3": 20,
+        "4,4": 25,
+        "5,1": 84,
+        "5,2": 28,
+        "5,3": 28,
+        "6,1": 84,
+        "6,2": 42,
+        "7,1": 132
+      },
+      "no_return_by_original_k": {
+        "1": 1716,
+        "2": 462,
+        "3": 252,
+        "4": 175,
+        "5": 140,
+        "6": 126,
+        "7": 132
+      },
+      "finite_by_return_gap_t": {
+        "1": 1716,
+        "2": 462,
+        "3": 252,
+        "4": 175,
+        "5": 140,
+        "6": 126,
+        "7": 132
+      },
+      "defect_magnitude_coefficients": {
+        "1": 1716,
+        "2": 132,
+        "3": 462,
+        "4": 126,
+        "5": 252,
+        "6": 140,
+        "7": 175,
+        "8": 175,
+        "9": 140,
+        "10": 252,
+        "11": 126,
+        "12": 462,
+        "13": 132,
+        "14": 1716
+      },
+      "palindrome_partner_exponent_sum": 15,
+      "defect_palindrome_checked": true,
+      "total_abs_defect": 45045,
+      "all_valley_edges": 45045,
+      "total_defect_mass_equals_all_valley_edges": true,
+      "mean_abs_defect_identity_checked": true,
+      "return_defect_rows_sha256": "cd22f8a0c7eb8395bfc17861ccccd3e7fc77b56be952b31d5e09b434543303e6",
+      "finite_regression_not_general_proof": true
+    }
+  ],
+  "representative_examples": {
+    "finite_return": {
+      "word": "NENE",
+      "cover": "NNEE",
+      "primitive_dyck_prefix": "NE",
+      "nonnegative_suffix": "NE",
+      "first_return_k": 1,
+      "suffix_first_return_h": 1,
+      "cover_first_return_ell": 2,
+      "finite_return_gap_t": 1,
+      "promoted_area_gap": -1,
+      "defect_magnitude": 1
+    },
+    "no_return": {
+      "word": "NENN",
+      "cover": "NNEN",
+      "primitive_dyck_prefix": "NE",
+      "nonnegative_suffix": "NN",
+      "first_return_k": 1,
+      "suffix_first_return_h": null,
+      "cover_first_return_ell": null,
+      "finite_return_gap_t": null,
+      "promoted_area_gap": -2,
+      "defect_magnitude": 2
+    },
+    "defect_polynomials": {
+      "1": {},
+      "2": {
+        "1": 1,
+        "2": 1
+      },
+      "3": {
+        "1": 3,
+        "2": 1,
+        "3": 1,
+        "4": 3
+      },
+      "4": {
+        "1": 10,
+        "2": 2,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 10
+      }
+    }
+  }
+}
