@@ -10,14 +10,14 @@ import tempfile
 import unittest
 from pathlib import Path
 
-import band_refinement as br
-import orbit_transport as ot
-import research
-import singleton_orbit as so
+from typeb.rowmotion import band_refinement as br
+from typeb.rowmotion import orbit_transport as ot
+from typeb.core import research
+from typeb.rowmotion import singleton_orbit as so
 
 
 ROOT = Path(__file__).resolve().parents[1]
-WITNESS = ROOT / "orbit-transport.json"
+WITNESS = ROOT / "见证/行运动/orbit-transport.json"
 COMMITTED_HASH = "779bb871b834b47c8625c5217c7b50b5141eaa31159345f7123c1d0e6899651e"
 
 

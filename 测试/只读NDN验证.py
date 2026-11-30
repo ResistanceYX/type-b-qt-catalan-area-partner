@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""只读复核 ndn-coordinates.json；不导入项目模块、不读取目标、不写文件。
+"""只读复核 见证/坐标/ndn-coordinates.json；不导入项目模块、不读取目标、不写文件。
 
 仅用 Python 标准库独立实现 Type B 路径、area、根理想、局部覆盖、根行、
 根数坐标和全部行交错。所有检查均显式抛错，python3 -O 不会跳过验证。

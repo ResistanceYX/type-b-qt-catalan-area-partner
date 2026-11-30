@@ -13,8 +13,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
-import research
-import two_row as tr
+from typeb.core import research
+from typeb.coordinates import two_row as tr
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -199,7 +199,7 @@ class RoundThirtyTest(unittest.TestCase):
     def test_cli_overwrite_optimized_and_committed_hash(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "rebuilt.json"
-            base = [sys.executable, "two_row.py", "--max-n", "4",
+            base = [sys.executable, "src/typeb/coordinates/two_row.py", "--max-n", "4",
                     "--evacuation-max-n", "4", "--orbit-max-n", "8"]
             result = subprocess.run(base + ["--output", str(output)], cwd=ROOT,
                                     text=True, capture_output=True)
@@ -209,13 +209,13 @@ class RoundThirtyTest(unittest.TestCase):
                                    text=True, capture_output=True)
             self.assertNotEqual(again.returncode, 0)
             self.assertIn("refusing to overwrite", again.stderr)
-            verified = subprocess.run([sys.executable, "two_row.py", "--verify", str(output)],
+            verified = subprocess.run([sys.executable, "src/typeb/coordinates/two_row.py", "--verify", str(output)],
                                       cwd=ROOT, text=True, capture_output=True)
             self.assertEqual(verified.returncode, 0, verified.stdout + verified.stderr)
-            optimized = subprocess.run([sys.executable, "-O", "two_row.py", "--verify", str(output)],
+            optimized = subprocess.run([sys.executable, "-O", "src/typeb/coordinates/two_row.py", "--verify", str(output)],
                                        cwd=ROOT, text=True, capture_output=True)
             self.assertNotEqual(optimized.returncode, 0)
-        committed = ROOT / "two-row.json"
+        committed = ROOT / "见证/坐标/two-row.json"
         self.assertEqual(hashlib.sha256(committed.read_bytes()).hexdigest(), COMMITTED_HASH)
 
 

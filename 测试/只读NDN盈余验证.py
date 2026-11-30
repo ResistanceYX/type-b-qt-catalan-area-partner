@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""只读复核 ndn-slack.json；不导入项目模块、不读取目标、不写文件。
+"""只读复核 见证/坐标/ndn-slack.json；不导入项目模块、不读取目标、不写文件。
 
 仅用 Python 标准库独立实现路径、area、E 盈余、NDN 根坐标、实际迭代链、
 参数闭式和孤立纤维。所有检查显式抛错，python3 -O 不会跳过验证。

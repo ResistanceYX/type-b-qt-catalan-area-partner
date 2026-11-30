@@ -14,7 +14,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-import return_defects as defects
+from typeb.transport import return_defects as defects
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -182,7 +182,7 @@ class RoundThirtyFiveTest(unittest.TestCase):
             self.run_read_only(path, expected=1, digest="0" * 64)
 
     def test_committed_independent_normal_optimized_and_hash(self):
-        committed = ROOT / "return-defects.json"
+        committed = ROOT / "见证/运输/return-defects.json"
         self.assertEqual(hashlib.sha256(committed.read_bytes()).hexdigest(), COMMITTED_HASH)
         for optimized in (False, True):
             result = self.run_read_only(committed, optimized=optimized, digest=COMMITTED_HASH)
@@ -198,7 +198,7 @@ class RoundThirtyFiveTest(unittest.TestCase):
     def test_cli_safety_determinism_and_dependency_boundary(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "rebuilt.json"
-            base = [sys.executable, "return_defects.py", "--max-n", "3"]
+            base = [sys.executable, "src/typeb/transport/return_defects.py", "--max-n", "3"]
             result = subprocess.run(base + ["--output", str(output)], cwd=ROOT,
                                     text=True, capture_output=True)
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
@@ -207,30 +207,33 @@ class RoundThirtyFiveTest(unittest.TestCase):
                                    text=True, capture_output=True)
             self.assertNotEqual(again.returncode, 0)
             self.assertIn("refusing to overwrite", again.stderr)
-            verified = subprocess.run([sys.executable, "return_defects.py", "--verify", str(output)],
+            verified = subprocess.run([sys.executable, "src/typeb/transport/return_defects.py", "--verify", str(output)],
                                       cwd=ROOT, text=True, capture_output=True)
             self.assertEqual(verified.returncode, 0, verified.stdout + verified.stderr)
-            optimized = subprocess.run([sys.executable, "-O", "return_defects.py",
+            optimized = subprocess.run([sys.executable, "-O", "src/typeb/transport/return_defects.py",
                                         "--verify", str(output)], cwd=ROOT,
                                        text=True, capture_output=True)
             self.assertNotEqual(optimized.returncode, 0)
         imports = {}
-        for filename in ("return_defects.py", "测试/只读返回缺陷验证.py"):
+        for filename in ("src/typeb/transport/return_defects.py", "测试/只读返回缺陷验证.py"):
             tree = ast.parse((ROOT / filename).read_text())
             found = set()
             for node in ast.walk(tree):
                 if isinstance(node, ast.Import):
                     found.update(alias.name for alias in node.names)
                 elif isinstance(node, ast.ImportFrom):
-                    found.add(node.module)
+                    if node.module.startswith("typeb."):
+                        found.update(f"{node.module}.{alias.name}" for alias in node.names)
+                    else:
+                        found.add(node.module)
             imports[filename] = found
-        self.assertLessEqual(imports["return_defects.py"],
+        self.assertLessEqual(imports["src/typeb/transport/return_defects.py"],
                              {"__future__", "argparse", "collections", "hashlib", "json",
-                              "math", "pathlib", "promotion_covers"})
+                              "math", "pathlib", "typeb.transport.promotion_covers"})
         self.assertLessEqual(imports["测试/只读返回缺陷验证.py"],
                              {"__future__", "argparse", "collections", "hashlib", "json",
                               "math", "pathlib"})
-        self.assertNotIn("promotion_covers", imports["测试/只读返回缺陷验证.py"])
+        self.assertNotIn("typeb.transport.promotion_covers", imports["测试/只读返回缺陷验证.py"])
 
 
 if __name__ == "__main__":

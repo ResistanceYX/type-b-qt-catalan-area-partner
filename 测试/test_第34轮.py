@@ -14,7 +14,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-import promotion_covers as covers
+from typeb.transport import promotion_covers as covers
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -146,7 +146,7 @@ class RoundThirtyFourTest(unittest.TestCase):
             self.run_read_only(path, expected=1, digest="0" * 64)
 
     def test_committed_independent_normal_optimized_and_hash(self):
-        committed = ROOT / "promotion-covers.json"
+        committed = ROOT / "见证/运输/promotion-covers.json"
         self.assertEqual(hashlib.sha256(committed.read_bytes()).hexdigest(), COMMITTED_HASH)
         for optimized in (False, True):
             result = self.run_read_only(committed, optimized=optimized,
@@ -160,7 +160,7 @@ class RoundThirtyFourTest(unittest.TestCase):
     def test_cli_safety_determinism_and_standard_library_independence(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "rebuilt.json"
-            base = [sys.executable, "promotion_covers.py", "--max-n", "3"]
+            base = [sys.executable, "src/typeb/transport/promotion_covers.py", "--max-n", "3"]
             result = subprocess.run(base + ["--output", str(output)], cwd=ROOT,
                                     text=True, capture_output=True)
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
@@ -169,17 +169,17 @@ class RoundThirtyFourTest(unittest.TestCase):
                                    text=True, capture_output=True)
             self.assertNotEqual(again.returncode, 0)
             self.assertIn("refusing to overwrite", again.stderr)
-            verified = subprocess.run([sys.executable, "promotion_covers.py",
+            verified = subprocess.run([sys.executable, "src/typeb/transport/promotion_covers.py",
                                        "--verify", str(output)], cwd=ROOT,
                                       text=True, capture_output=True)
             self.assertEqual(verified.returncode, 0, verified.stdout + verified.stderr)
-            optimized = subprocess.run([sys.executable, "-O", "promotion_covers.py",
+            optimized = subprocess.run([sys.executable, "-O", "src/typeb/transport/promotion_covers.py",
                                         "--verify", str(output)], cwd=ROOT,
                                        text=True, capture_output=True)
             self.assertNotEqual(optimized.returncode, 0)
         allowed = {"__future__", "argparse", "collections", "hashlib", "json", "math",
                    "pathlib", "typing"}
-        for filename in ("promotion_covers.py", "测试/只读覆盖提升验证.py"):
+        for filename in ("src/typeb/transport/promotion_covers.py", "测试/只读覆盖提升验证.py"):
             tree = ast.parse((ROOT / filename).read_text())
             imports = set()
             for node in ast.walk(tree):

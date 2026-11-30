@@ -5,8 +5,8 @@ from __future__ import annotations
 
 import unittest
 
-import affine_disjointness as affine
-import m3_chains as current
+from typeb.chains import affine_disjointness as affine
+from typeb.chains import m3_chains as current
 
 
 class RoundTwentySevenTest(unittest.TestCase):

@@ -13,9 +13,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CHECKER = ROOT / "测试" / "只读验证.py"
-WITNESS = ROOT / "extra-multiplicity.json"
-M4_WITNESS = ROOT / "m4-chain.json"
-M3_WITNESS = ROOT / "m3-chains.json"
+WITNESS = ROOT / "见证/链族/extra-multiplicity.json"
+M4_WITNESS = ROOT / "见证/链族/m4-chain.json"
+M3_WITNESS = ROOT / "见证/链族/m3-chains.json"
 
 
 class ReadOnlyVerifierTest(unittest.TestCase):

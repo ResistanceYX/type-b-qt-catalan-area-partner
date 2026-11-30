@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent, read-only verifier for terminal-transport.json (round 31A).
+"""Independent, read-only verifier for 见证/运输/terminal-transport.json (round 31A).
 
 Uses only the standard library.  It imports no project module, reads no target
 file, writes no file, and retains explicit checks under python3 -O.

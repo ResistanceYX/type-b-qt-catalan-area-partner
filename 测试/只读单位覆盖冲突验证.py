@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent standard-library verifier for unit-cover-conflicts.json.
+"""Independent standard-library verifier for 见证/运输/unit-cover-conflicts.json.
 
 No project module or target file is imported/read and no file is written.
 Ballot words, JDT promotion, unit block families, preserved covers, high-NE

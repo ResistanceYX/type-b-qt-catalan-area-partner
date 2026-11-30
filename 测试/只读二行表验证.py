@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent standard-library checker for two-row.json.
+"""Independent standard-library checker for 见证/坐标/two-row.json.
 
 Reads only the supplied witness, imports no project module, opens no target file
 and writes nothing.  All public checks use require(), including under python -O.

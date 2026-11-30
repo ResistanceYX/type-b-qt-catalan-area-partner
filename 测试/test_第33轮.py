@@ -13,8 +13,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
-import promotion_transport as promotion
-import research
+from typeb.transport import promotion_transport as promotion
+from typeb.core import research
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -176,7 +176,7 @@ class RoundThirtyThreeTest(unittest.TestCase):
     def test_cli_safety_and_committed_hash(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "rebuilt.json"
-            base = [sys.executable, "promotion_transport.py", "--max-n", "3"]
+            base = [sys.executable, "src/typeb/transport/promotion_transport.py", "--max-n", "3"]
             result = subprocess.run(base + ["--output", str(output)], cwd=ROOT,
                                     text=True, capture_output=True)
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
@@ -185,15 +185,15 @@ class RoundThirtyThreeTest(unittest.TestCase):
                                    text=True, capture_output=True)
             self.assertNotEqual(again.returncode, 0)
             self.assertIn("refusing to overwrite", again.stderr)
-            verified = subprocess.run([sys.executable, "promotion_transport.py",
+            verified = subprocess.run([sys.executable, "src/typeb/transport/promotion_transport.py",
                                        "--verify", str(output)], cwd=ROOT,
                                       text=True, capture_output=True)
             self.assertEqual(verified.returncode, 0, verified.stdout + verified.stderr)
-            optimized = subprocess.run([sys.executable, "-O", "promotion_transport.py",
+            optimized = subprocess.run([sys.executable, "-O", "src/typeb/transport/promotion_transport.py",
                                         "--verify", str(output)], cwd=ROOT,
                                        text=True, capture_output=True)
             self.assertNotEqual(optimized.returncode, 0)
-        committed = ROOT / "promotion-transport.json"
+        committed = ROOT / "见证/运输/promotion-transport.json"
         self.assertEqual(hashlib.sha256(committed.read_bytes()).hexdigest(), COMMITTED_HASH)
 
 

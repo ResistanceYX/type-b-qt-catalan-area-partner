@@ -10,13 +10,13 @@ import tempfile
 import unittest
 from pathlib import Path
 
-import central_dynamics as cd
-import research
-import singleton_orbit as so
+from typeb.rowmotion import central_dynamics as cd
+from typeb.core import research
+from typeb.rowmotion import singleton_orbit as so
 
 
 ROOT = Path(__file__).resolve().parents[1]
-WITNESS = ROOT / "singleton-orbit.json"
+WITNESS = ROOT / "见证/行运动/singleton-orbit.json"
 COMMITTED_HASH = "e4d2fb6de855d0a09e2dc49742ed45c3cf2b99d90cf4e78a89f70a31b48560e1"
 
 
@@ -83,7 +83,7 @@ class RoundFortySixTest(unittest.TestCase):
         self.assertEqual(words, ["NENN", "NNEE", "NENN", "NNEE"])
         self.assertEqual(research.path_cells(words[0]), frozenset({(1, 2)}))
         for n in range(3, 16):
-            self.assertNotIn(so.singleton_word(n, 0), set(__import__("band_refinement").principal_orbit(n)))
+            self.assertNotIn(so.singleton_word(n, 0), set(__import__("typeb.rowmotion.band_refinement", fromlist=["principal_orbit"]).principal_orbit(n)))
 
     def test_deterministic_witness_tampering_and_scope(self):
         metadata = self.analysis["metadata"]

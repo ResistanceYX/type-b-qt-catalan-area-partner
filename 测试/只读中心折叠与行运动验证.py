@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent standard-library verifier for central-dynamics.json.
+"""Independent standard-library verifier for 见证/行运动/central-dynamics.json.
 
 No project module or target file is imported/read and no file is written.  Ballot
 words, both root posets, central folding, generator and toggle rowmotion, cover

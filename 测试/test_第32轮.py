@@ -13,10 +13,10 @@ import tempfile
 import unittest
 from pathlib import Path
 
-import closure_energy as closure
-import research
-import terminal_transport as terminal
-import valley_transport as valley
+from typeb.transport import closure_energy as closure
+from typeb.core import research
+from typeb.transport import terminal_transport as terminal
+from typeb.transport import valley_transport as valley
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -206,7 +206,7 @@ class RoundThirtyTwoTest(unittest.TestCase):
     def test_cli_safety_and_committed_hash(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "rebuilt.json"
-            base = [sys.executable, "closure_energy.py", "--max-n", "4"]
+            base = [sys.executable, "src/typeb/transport/closure_energy.py", "--max-n", "4"]
             result = subprocess.run(base + ["--output", str(output)], cwd=ROOT,
                                     text=True, capture_output=True)
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
@@ -215,15 +215,15 @@ class RoundThirtyTwoTest(unittest.TestCase):
                                    text=True, capture_output=True)
             self.assertNotEqual(again.returncode, 0)
             self.assertIn("refusing to overwrite", again.stderr)
-            verified = subprocess.run([sys.executable, "closure_energy.py",
+            verified = subprocess.run([sys.executable, "src/typeb/transport/closure_energy.py",
                                        "--verify", str(output)], cwd=ROOT,
                                       text=True, capture_output=True)
             self.assertEqual(verified.returncode, 0, verified.stdout + verified.stderr)
-            optimized = subprocess.run([sys.executable, "-O", "closure_energy.py",
+            optimized = subprocess.run([sys.executable, "-O", "src/typeb/transport/closure_energy.py",
                                         "--verify", str(output)], cwd=ROOT,
                                        text=True, capture_output=True)
             self.assertNotEqual(optimized.returncode, 0)
-        committed = ROOT / "closure-energy.json"
+        committed = ROOT / "见证/运输/closure-energy.json"
         self.assertEqual(hashlib.sha256(committed.read_bytes()).hexdigest(), COMMITTED_HASH)
 
 

@@ -14,9 +14,9 @@ import tempfile
 import unittest
 from pathlib import Path
 
-import central_dynamics as cd
-import research
-import two_row
+from typeb.rowmotion import central_dynamics as cd
+from typeb.core import research
+from typeb.coordinates import two_row
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -196,7 +196,7 @@ class RoundFortyOneTest(unittest.TestCase):
             self.run_read_only(path, expected=1, digest="0" * 64)
 
     def test_committed_independent_normal_optimized_and_hash(self):
-        committed = ROOT / "central-dynamics.json"
+        committed = ROOT / "见证/行运动/central-dynamics.json"
         self.assertEqual(hashlib.sha256(committed.read_bytes()).hexdigest(), COMMITTED_HASH)
         for optimized in (False, True):
             result = self.run_read_only(committed, optimized=optimized, digest=COMMITTED_HASH)
@@ -216,7 +216,7 @@ class RoundFortyOneTest(unittest.TestCase):
     def test_cli_safety_determinism_and_optimized_project_rejection(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "rebuilt.json"
-            base = [sys.executable, "central_dynamics.py", "--max-n", "3"]
+            base = [sys.executable, "src/typeb/rowmotion/central_dynamics.py", "--max-n", "3"]
             result = subprocess.run(base + ["--output", str(output)], cwd=ROOT,
                                     text=True, capture_output=True)
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
@@ -225,18 +225,18 @@ class RoundFortyOneTest(unittest.TestCase):
                                    text=True, capture_output=True)
             self.assertNotEqual(again.returncode, 0)
             self.assertIn("refusing to overwrite", again.stderr)
-            verified = subprocess.run([sys.executable, "central_dynamics.py",
+            verified = subprocess.run([sys.executable, "src/typeb/rowmotion/central_dynamics.py",
                                        "--verify", str(output)], cwd=ROOT,
                                       text=True, capture_output=True)
             self.assertEqual(verified.returncode, 0, verified.stdout + verified.stderr)
-            optimized = subprocess.run([sys.executable, "-O", "central_dynamics.py",
+            optimized = subprocess.run([sys.executable, "-O", "src/typeb/rowmotion/central_dynamics.py",
                                         "--verify", str(output)], cwd=ROOT,
                                        text=True, capture_output=True)
             self.assertNotEqual(optimized.returncode, 0)
 
     def test_dependency_boundary_and_explicit_exceptions(self):
         imports = {}
-        for filename in ("central_dynamics.py", "测试/只读中心折叠与行运动验证.py"):
+        for filename in ("src/typeb/rowmotion/central_dynamics.py", "测试/只读中心折叠与行运动验证.py"):
             source = (ROOT / filename).read_text()
             tree = ast.parse(source)
             self.assertFalse(any(isinstance(node, ast.Assert) for node in ast.walk(tree)))
@@ -246,16 +246,19 @@ class RoundFortyOneTest(unittest.TestCase):
                 if isinstance(node, ast.Import):
                     found.update(alias.name for alias in node.names)
                 elif isinstance(node, ast.ImportFrom):
-                    found.add(node.module)
+                    if node.module.startswith("typeb."):
+                        found.update(f"{node.module}.{alias.name}" for alias in node.names)
+                    else:
+                        found.add(node.module)
             imports[filename] = found
-        self.assertLessEqual(imports["central_dynamics.py"], {
+        self.assertLessEqual(imports["src/typeb/rowmotion/central_dynamics.py"], {
             "__future__", "argparse", "collections", "hashlib", "json", "math",
-            "pathlib", "research", "two_row",
+            "pathlib", "typeb.core.research", "typeb.coordinates.two_row",
         })
         self.assertLessEqual(imports["测试/只读中心折叠与行运动验证.py"], {
             "__future__", "argparse", "collections", "hashlib", "json", "math", "pathlib",
         })
-        for forbidden in ("research", "two_row", "central_dynamics"):
+        for forbidden in ("typeb.core.research", "typeb.coordinates.two_row", "typeb.rowmotion.central_dynamics"):
             self.assertNotIn(forbidden, imports["测试/只读中心折叠与行运动验证.py"])
 
 

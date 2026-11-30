@@ -10,15 +10,15 @@ import tempfile
 import unittest
 from pathlib import Path
 
-import affine_disjointness as ad
-import band_detour as bd
-import companion_sequence as companion
-import m3_chains
-import research
+from typeb.chains import affine_disjointness as ad
+from typeb.rowmotion import band_detour as bd
+from typeb.chains import companion_sequence as companion
+from typeb.chains import m3_chains
+from typeb.core import research
 
 
 ROOT = Path(__file__).resolve().parents[1]
-WITNESS = ROOT / "band-detour.json"
+WITNESS = ROOT / "见证/行运动/band-detour.json"
 COMMITTED_HASH = "048aaadc2787a9d8797307b72cdafd681f8e330218c358764c0ecfc9ab3fd3c9"
 
 

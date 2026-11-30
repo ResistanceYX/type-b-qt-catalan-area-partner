@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent standard-library verifier for promotion-transport.json.
+"""Independent standard-library verifier for 见证/运输/promotion-transport.json.
 
 No project module or target file is imported/read and no file is written.
 Both JDT slides and word formulas are reconstructed here.  Explicit exceptions

@@ -13,9 +13,9 @@ import tempfile
 import unittest
 from pathlib import Path
 
-import area_transport as transport
-import promotion_covers as pc
-import return_defects as rd
+from typeb.transport import area_transport as transport
+from typeb.transport import promotion_covers as pc
+from typeb.transport import return_defects as rd
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -163,7 +163,7 @@ class RoundThirtySevenTest(unittest.TestCase):
             self.run_read_only(path, expected=1, digest="0" * 64)
 
     def test_committed_independent_normal_optimized_and_hash(self):
-        committed = ROOT / "area-transport.json"
+        committed = ROOT / "见证/运输/area-transport.json"
         self.assertEqual(hashlib.sha256(committed.read_bytes()).hexdigest(), COMMITTED_HASH)
         for optimized in (False, True):
             result = self.run_read_only(committed, optimized=optimized, digest=COMMITTED_HASH)
@@ -180,7 +180,7 @@ class RoundThirtySevenTest(unittest.TestCase):
     def test_cli_safety_determinism_and_optimized_project_rejection(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "rebuilt.json"
-            base = [sys.executable, "area_transport.py", "--max-n", "3"]
+            base = [sys.executable, "src/typeb/transport/area_transport.py", "--max-n", "3"]
             result = subprocess.run(base + ["--output", str(output)], cwd=ROOT,
                                     text=True, capture_output=True)
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
@@ -189,18 +189,18 @@ class RoundThirtySevenTest(unittest.TestCase):
                                    text=True, capture_output=True)
             self.assertNotEqual(again.returncode, 0)
             self.assertIn("refusing to overwrite", again.stderr)
-            verified = subprocess.run([sys.executable, "area_transport.py",
+            verified = subprocess.run([sys.executable, "src/typeb/transport/area_transport.py",
                                        "--verify", str(output)], cwd=ROOT,
                                       text=True, capture_output=True)
             self.assertEqual(verified.returncode, 0, verified.stdout + verified.stderr)
-            optimized = subprocess.run([sys.executable, "-O", "area_transport.py",
+            optimized = subprocess.run([sys.executable, "-O", "src/typeb/transport/area_transport.py",
                                         "--verify", str(output)], cwd=ROOT,
                                        text=True, capture_output=True)
             self.assertNotEqual(optimized.returncode, 0)
 
     def test_dependency_boundary_and_explicit_exceptions(self):
         imports = {}
-        for filename in ("area_transport.py", "测试/只读面积运输验证.py"):
+        for filename in ("src/typeb/transport/area_transport.py", "测试/只读面积运输验证.py"):
             tree = ast.parse((ROOT / filename).read_text())
             self.assertFalse(any(isinstance(node, ast.Assert) for node in ast.walk(tree)))
             found = set()
@@ -208,17 +208,20 @@ class RoundThirtySevenTest(unittest.TestCase):
                 if isinstance(node, ast.Import):
                     found.update(alias.name for alias in node.names)
                 elif isinstance(node, ast.ImportFrom):
-                    found.add(node.module)
+                    if node.module.startswith("typeb."):
+                        found.update(f"{node.module}.{alias.name}" for alias in node.names)
+                    else:
+                        found.add(node.module)
             imports[filename] = found
-        self.assertLessEqual(imports["area_transport.py"], {
+        self.assertLessEqual(imports["src/typeb/transport/area_transport.py"], {
             "__future__", "argparse", "collections", "hashlib", "json", "pathlib",
-            "promotion_covers", "return_defects", "defect_involution",
+            "typeb.transport.promotion_covers", "typeb.transport.return_defects", "typeb.transport.defect_involution",
         })
         self.assertLessEqual(imports["测试/只读面积运输验证.py"], {
             "__future__", "argparse", "collections", "hashlib", "json", "math", "pathlib",
         })
-        for forbidden in ("promotion_covers", "return_defects", "defect_involution",
-                          "area_transport"):
+        for forbidden in ("typeb.transport.promotion_covers", "typeb.transport.return_defects", "typeb.transport.defect_involution",
+                          "typeb.transport.area_transport"):
             self.assertNotIn(forbidden, imports["测试/只读面积运输验证.py"])
 
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent standard-library verifier for band-refinement.json (round 42)."""
+"""Independent standard-library verifier for 见证/行运动/band-refinement.json (round 42)."""
 
 from __future__ import annotations
 

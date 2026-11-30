@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent standard-library verifier for closure-energy.json.
+"""Independent standard-library verifier for 见证/运输/closure-energy.json.
 
 No project module or target file is imported/read, and no file is written.
 The flat graphs are rebuilt from explicit adjacency rather than imported from

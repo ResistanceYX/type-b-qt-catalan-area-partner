@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent standard-library verifier for valley-transport.json.
+"""Independent standard-library verifier for 见证/运输/valley-transport.json.
 
 No project module or target file is imported/read, and no file is written.  All
 checks use explicit ``require`` calls so ``python3 -O`` remains effective.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent standard-library verifier for return-defects.json.
+"""Independent standard-library verifier for 见证/运输/return-defects.json.
 
 No project module or target file is imported/read and no file is written.
 JDT, word formulas, suffix returns, defect polynomials and digests are rebuilt.

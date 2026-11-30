@@ -10,16 +10,16 @@ import tempfile
 import unittest
 from pathlib import Path
 
-import band_refinement as br
-import half_poset_extension as he
-import orbit_transport as ot
-import principal_chains as pc
-import research
-import singleton_orbit as so
+from typeb.rowmotion import band_refinement as br
+from typeb.rowmotion import half_poset_extension as he
+from typeb.rowmotion import orbit_transport as ot
+from typeb.chains import principal_chains as pc
+from typeb.core import research
+from typeb.rowmotion import singleton_orbit as so
 
 
 ROOT = Path(__file__).resolve().parents[1]
-WITNESS = ROOT / "half-poset-extension.json"
+WITNESS = ROOT / "见证/行运动/half-poset-extension.json"
 COMMITTED_HASH = "ed3e4f54404558e7f8b7ace0cb531b1d9b375779f51603fca5eabc3faa58efc7"
 
 

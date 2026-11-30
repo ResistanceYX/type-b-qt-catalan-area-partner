@@ -16,11 +16,11 @@ import tempfile
 import unittest
 from pathlib import Path
 
-import axis_lehmer as al
-import band_refinement as br
-import central_dynamics as cd
-import m3_chains
-import research
+from typeb.rowmotion import axis_lehmer as al
+from typeb.rowmotion import band_refinement as br
+from typeb.rowmotion import central_dynamics as cd
+from typeb.chains import m3_chains
+from typeb.core import research
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -224,7 +224,7 @@ class RoundFortyThreeTest(unittest.TestCase):
             self.run_read_only(path, expected=1, digest="0" * 64)
 
     def test_committed_independent_normal_optimized_and_hash(self):
-        committed = ROOT / "axis-lehmer.json"
+        committed = ROOT / "见证/行运动/axis-lehmer.json"
         self.assertEqual(hashlib.sha256(committed.read_bytes()).hexdigest(), COMMITTED_HASH)
         for optimized in (False, True):
             result = self.run_read_only(committed, optimized, digest=COMMITTED_HASH)
@@ -243,7 +243,7 @@ class RoundFortyThreeTest(unittest.TestCase):
     def test_cli_safety_determinism_dependencies_and_optimized_rejection(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "rebuilt.json"
-            base = [sys.executable, "axis_lehmer.py", "--max-n", "3"]
+            base = [sys.executable, "src/typeb/rowmotion/axis_lehmer.py", "--max-n", "3"]
             result = subprocess.run(base + ["--output", str(output)], cwd=ROOT,
                                     text=True, capture_output=True)
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
@@ -252,17 +252,17 @@ class RoundFortyThreeTest(unittest.TestCase):
                                    text=True, capture_output=True)
             self.assertNotEqual(again.returncode, 0)
             self.assertIn("refusing to overwrite", again.stderr)
-            verified = subprocess.run([sys.executable, "axis_lehmer.py",
+            verified = subprocess.run([sys.executable, "src/typeb/rowmotion/axis_lehmer.py",
                                        "--verify", str(output)], cwd=ROOT,
                                       text=True, capture_output=True)
             self.assertEqual(verified.returncode, 0, verified.stdout + verified.stderr)
-            optimized = subprocess.run([sys.executable, "-O", "axis_lehmer.py",
+            optimized = subprocess.run([sys.executable, "-O", "src/typeb/rowmotion/axis_lehmer.py",
                                         "--verify", str(output)], cwd=ROOT,
                                        text=True, capture_output=True)
             self.assertNotEqual(optimized.returncode, 0)
 
         imports = {}
-        for filename in ("axis_lehmer.py", "测试/只读轴码与主轨道障碍验证.py",
+        for filename in ("src/typeb/rowmotion/axis_lehmer.py", "测试/只读轴码与主轨道障碍验证.py",
                          "测试/test_第43轮.py"):
             source = (ROOT / filename).read_text()
             tree = ast.parse(source)
@@ -275,21 +275,24 @@ class RoundFortyThreeTest(unittest.TestCase):
                 if isinstance(node, ast.Import):
                     found.update(alias.name for alias in node.names)
                 elif isinstance(node, ast.ImportFrom):
-                    found.add(node.module)
+                    if node.module.startswith("typeb."):
+                        found.update(f"{node.module}.{alias.name}" for alias in node.names)
+                    else:
+                        found.add(node.module)
             imports[filename] = found
-        self.assertLessEqual(imports["axis_lehmer.py"], {
+        self.assertLessEqual(imports["src/typeb/rowmotion/axis_lehmer.py"], {
             "__future__", "argparse", "collections", "hashlib", "itertools", "json",
-            "math", "pathlib", "band_refinement", "central_dynamics",
-            "companion_sequence", "research",
+            "math", "pathlib", "typeb.rowmotion.band_refinement", "typeb.rowmotion.central_dynamics",
+            "typeb.chains.companion_sequence", "typeb.core.research",
         })
         self.assertLessEqual(imports["测试/只读轴码与主轨道障碍验证.py"], {
             "__future__", "argparse", "collections", "hashlib", "itertools", "json",
             "math", "pathlib",
         })
-        self.assertNotIn("research", imports["测试/只读轴码与主轨道障碍验证.py"])
-        self.assertNotIn("central_dynamics", imports["测试/只读轴码与主轨道障碍验证.py"])
-        self.assertNotIn("band_refinement", imports["测试/只读轴码与主轨道障碍验证.py"])
-        self.assertNotIn("axis_lehmer", imports["测试/只读轴码与主轨道障碍验证.py"])
+        self.assertNotIn("typeb.core.research", imports["测试/只读轴码与主轨道障碍验证.py"])
+        self.assertNotIn("typeb.rowmotion.central_dynamics", imports["测试/只读轴码与主轨道障碍验证.py"])
+        self.assertNotIn("typeb.rowmotion.band_refinement", imports["测试/只读轴码与主轨道障碍验证.py"])
+        self.assertNotIn("typeb.rowmotion.axis_lehmer", imports["测试/只读轴码与主轨道障碍验证.py"])
 
 
 if __name__ == "__main__":

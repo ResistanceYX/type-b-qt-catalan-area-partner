@@ -10,16 +10,16 @@ import tempfile
 import unittest
 from pathlib import Path
 
-import affine_disjointness as ad
-import band_detour as bd
-import band_refinement as br
-import companion_sequence as companion
-import orbit_fidelity as of
-import research
+from typeb.chains import affine_disjointness as ad
+from typeb.rowmotion import band_detour as bd
+from typeb.rowmotion import band_refinement as br
+from typeb.chains import companion_sequence as companion
+from typeb.rowmotion import orbit_fidelity as of
+from typeb.core import research
 
 
 ROOT = Path(__file__).resolve().parents[1]
-WITNESS = ROOT / "orbit-fidelity.json"
+WITNESS = ROOT / "见证/行运动/orbit-fidelity.json"
 COMMITTED_HASH = "5fc08714b66512a9c4c1c3ef81aa878c81076ee9823472be43485789df86c446"
 
 

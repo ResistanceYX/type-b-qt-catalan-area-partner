@@ -10,13 +10,13 @@ import tempfile
 import unittest
 from pathlib import Path
 
-import orbit_transport as ot
-import research
-import terminal_shadow as ts
+from typeb.rowmotion import orbit_transport as ot
+from typeb.core import research
+from typeb.rowmotion import terminal_shadow as ts
 
 
 ROOT = Path(__file__).resolve().parents[1]
-WITNESS = ROOT / "terminal-shadow.json"
+WITNESS = ROOT / "见证/行运动/terminal-shadow.json"
 COMMITTED_HASH = "7dbb315ad916a03130dcc97443f72df6a71940ec4873a3fcc28f657e9087cf14"
 
 

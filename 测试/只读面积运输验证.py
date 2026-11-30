@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent standard-library verifier for area-transport.json.
+"""Independent standard-library verifier for 见证/运输/area-transport.json.
 
 No project module or target file is imported/read and no file is written.
 JDT, rotations, defect pairings and every area-transport digest are rebuilt.

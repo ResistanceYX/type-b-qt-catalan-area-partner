@@ -14,9 +14,9 @@ import unittest
 from fractions import Fraction
 from pathlib import Path
 
-import ndn_coordinates as nd
-import ndn_slack as ns
-import research
+from typeb.coordinates import ndn_coordinates as nd
+from typeb.coordinates import ndn_slack as ns
+from typeb.core import research
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -201,7 +201,7 @@ class RoundTwentyNineTest(unittest.TestCase):
     def test_cli_overwrite_optimized_and_project_verification(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "rebuilt.json"
-            base = [sys.executable, "ndn_slack.py", "--max-n", "4",
+            base = [sys.executable, "src/typeb/coordinates/ndn_slack.py", "--max-n", "4",
                     "--iteration-base-max-n", "3", "--iteration-steps", "2",
                     "--parameter-max-n0", "4", "--parameter-steps", "4",
                     "--isolated-max-e", "7", "--component-max-e", "6"]
@@ -214,14 +214,14 @@ class RoundTwentyNineTest(unittest.TestCase):
             self.assertNotEqual(again.returncode, 0)
             self.assertIn("refusing to overwrite", again.stderr)
             verified = subprocess.run(
-                [sys.executable, "ndn_slack.py", "--verify", str(output)],
+                [sys.executable, "src/typeb/coordinates/ndn_slack.py", "--verify", str(output)],
                 cwd=ROOT, text=True, capture_output=True)
             self.assertEqual(verified.returncode, 0, verified.stdout + verified.stderr)
             optimized = subprocess.run(
-                [sys.executable, "-O", "ndn_slack.py", "--verify", str(output)],
+                [sys.executable, "-O", "src/typeb/coordinates/ndn_slack.py", "--verify", str(output)],
                 cwd=ROOT, text=True, capture_output=True)
             self.assertNotEqual(optimized.returncode, 0)
-        committed = ROOT / "ndn-slack.json"
+        committed = ROOT / "见证/坐标/ndn-slack.json"
         self.assertEqual(hashlib.sha256(committed.read_bytes()).hexdigest(), COMMITTED_HASH)
 
 

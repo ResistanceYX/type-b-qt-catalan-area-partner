@@ -23,7 +23,7 @@ class SafeGenerationTest(unittest.TestCase):
         )
 
     def test_regeneration_requires_explicit_output(self):
-        for module in ("fourteen_chains.py", "companion_sequence.py", "extra_multiplicity.py", "m4_chain.py", "m3_chains.py"):
+        for module in ("src/typeb/chains/fourteen_chains.py", "src/typeb/chains/companion_sequence.py", "src/typeb/chains/extra_multiplicity.py", "src/typeb/chains/m4_chain.py", "src/typeb/chains/m3_chains.py"):
             with self.subTest(module=module):
                 result = self.run_module(module)
                 self.assertNotEqual(result.returncode, 0)
@@ -31,11 +31,11 @@ class SafeGenerationTest(unittest.TestCase):
 
     def test_existing_committed_witness_is_not_overwritten(self):
         for module, witness in (
-            ("fourteen_chains.py", "fourteen-chains.json"),
-            ("companion_sequence.py", "companion-sequence.json"),
-            ("extra_multiplicity.py", "extra-multiplicity.json"),
-            ("m4_chain.py", "m4-chain.json"),
-            ("m3_chains.py", "m3-chains.json"),
+            ("src/typeb/chains/fourteen_chains.py", "见证/链族/fourteen-chains.json"),
+            ("src/typeb/chains/companion_sequence.py", "见证/链族/companion-sequence.json"),
+            ("src/typeb/chains/extra_multiplicity.py", "见证/链族/extra-multiplicity.json"),
+            ("src/typeb/chains/m4_chain.py", "见证/链族/m4-chain.json"),
+            ("src/typeb/chains/m3_chains.py", "见证/链族/m3-chains.json"),
         ):
             with self.subTest(module=module):
                 path = ROOT / witness
@@ -50,9 +50,9 @@ class SafeGenerationTest(unittest.TestCase):
 class TargetLabelTest(unittest.TestCase):
     def test_matches_committed_target_label(self):
         result = subprocess.run(
-            [sys.executable, "research.py", "verify",
+            [sys.executable, "src/typeb/core/research.py", "verify",
              "--polynomials", "data/polynomials.json",
-             "--decompositions", "decompositions.json"],
+             "--decompositions", "见证/分解/decompositions.json"],
             cwd=ROOT, text=True, capture_output=True, check=False,
         )
         self.assertEqual(result.returncode, 0, result.stderr)
@@ -67,9 +67,9 @@ class TargetLabelTest(unittest.TestCase):
             altered = Path(directory) / "targets.json"
             altered.write_text(json.dumps(raw))
             result = subprocess.run(
-                [sys.executable, "-O", "research.py", "verify",
+                [sys.executable, "-O", "src/typeb/core/research.py", "verify",
                  "--polynomials", str(altered),
-                 "--decompositions", "decompositions.json"],
+                 "--decompositions", "见证/分解/decompositions.json"],
                 cwd=ROOT, text=True, capture_output=True, check=False,
             )
         self.assertNotEqual(result.returncode, 0)

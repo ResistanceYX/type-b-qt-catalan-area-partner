@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent standard-library verifier for augmented-cover-obstruction.json.
+"""Independent standard-library verifier for 见证/运输/augmented-cover-obstruction.json.
 
 No project module or target file is imported/read and no file is written.  The
 verifier rebuilds ballot words, area, JDT promotion, cover transport, diagonal

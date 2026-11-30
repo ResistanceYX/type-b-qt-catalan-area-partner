@@ -13,8 +13,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
-import ndn_coordinates as ndn
-import two_e_intervals
+from typeb.coordinates import ndn_coordinates as ndn
+from typeb.chains import two_e_intervals
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -132,7 +132,7 @@ class RoundTwentyEightTest(unittest.TestCase):
 
     def test_cli_overwrite_and_optimized_read_only(self):
         output = Path(self.temp.name) / "cli.json"
-        command = [sys.executable, str(ROOT / "ndn_coordinates.py"),
+        command = [sys.executable, str(ROOT / "src/typeb/coordinates/ndn_coordinates.py"),
                    "--max-n", "3", "--exhaustive-max-n", "3", "--parameter-max-n", "3",
                    "--output", str(output)]
         subprocess.run(command, cwd=ROOT, check=True, capture_output=True, text=True)
@@ -146,7 +146,7 @@ class RoundTwentyEightTest(unittest.TestCase):
                 cwd=ROOT, check=True, capture_output=True, text=True,
             )
             self.assertEqual(json.loads(checked.stdout)["sha256"], digest)
-        rejected = subprocess.run([sys.executable, "-O", str(ROOT / "ndn_coordinates.py"),
+        rejected = subprocess.run([sys.executable, "-O", str(ROOT / "src/typeb/coordinates/ndn_coordinates.py"),
                                    "--verify", str(output)], cwd=ROOT, capture_output=True)
         self.assertNotEqual(rejected.returncode, 0)
 

@@ -12,14 +12,14 @@ import tempfile
 import unittest
 from pathlib import Path
 
-import half_poset_extension as hpe
-import induced_path_cover as ipc
-import research
-import terminal_shadow as ts
+from typeb.rowmotion import half_poset_extension as hpe
+from typeb.rowmotion import induced_path_cover as ipc
+from typeb.core import research
+from typeb.rowmotion import terminal_shadow as ts
 
 
 ROOT = Path(__file__).resolve().parents[1]
-WITNESS = ROOT / "induced-path-cover.json"
+WITNESS = ROOT / "见证/行运动/induced-path-cover.json"
 COMMITTED_HASH = "4c64e92202bceb7e23ccdf5e912613b343e91518a4c6bd81c1520b95bf226a2c"
 
 
@@ -129,7 +129,7 @@ class RoundFiftyTest(unittest.TestCase):
 
     def test_optimized_mode_and_overwrite_refusal(self):
         optimized = subprocess.run(
-            [sys.executable, "-O", "induced_path_cover.py", "--verify", str(WITNESS)],
+            [sys.executable, "-O", "src/typeb/rowmotion/induced_path_cover.py", "--verify", str(WITNESS)],
             cwd=ROOT, text=True, capture_output=True, check=False,
         )
         self.assertNotEqual(optimized.returncode, 0)
@@ -138,7 +138,7 @@ class RoundFiftyTest(unittest.TestCase):
             output = Path(directory) / "existing.json"
             output.write_text("do not overwrite\n", encoding="utf-8")
             refused = subprocess.run(
-                [sys.executable, "induced_path_cover.py", "--output", str(output)],
+                [sys.executable, "src/typeb/rowmotion/induced_path_cover.py", "--output", str(output)],
                 cwd=ROOT, text=True, capture_output=True, check=False,
             )
             self.assertNotEqual(refused.returncode, 0)

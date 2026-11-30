@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent standard-library verifier for conjugated-transport.json.
+"""Independent standard-library verifier for 见证/运输/conjugated-transport.json.
 
 No project module or target file is imported/read and no file is written.
 JDT, both involutions, rotations, conjugated pairs and all digests are rebuilt.

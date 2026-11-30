@@ -13,8 +13,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
-import augmented_cover_obstruction as ao
-import promotion_covers as pc
+from typeb.transport import augmented_cover_obstruction as ao
+from typeb.transport import promotion_covers as pc
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -155,7 +155,7 @@ class RoundFortyTest(unittest.TestCase):
             self.run_read_only(path, expected=1, digest="0" * 64)
 
     def test_committed_independent_normal_optimized_and_hash(self):
-        committed = ROOT / "augmented-cover-obstruction.json"
+        committed = ROOT / "见证/运输/augmented-cover-obstruction.json"
         self.assertEqual(hashlib.sha256(committed.read_bytes()).hexdigest(), COMMITTED_HASH)
         for optimized in (False, True):
             result = self.run_read_only(committed, optimized=optimized, digest=COMMITTED_HASH)
@@ -173,7 +173,7 @@ class RoundFortyTest(unittest.TestCase):
     def test_cli_safety_determinism_and_optimized_project_rejection(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "rebuilt.json"
-            base = [sys.executable, "augmented_cover_obstruction.py", "--max-n", "3"]
+            base = [sys.executable, "src/typeb/transport/augmented_cover_obstruction.py", "--max-n", "3"]
             result = subprocess.run(base + ["--output", str(output)], cwd=ROOT,
                                     text=True, capture_output=True)
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
@@ -182,18 +182,18 @@ class RoundFortyTest(unittest.TestCase):
                                    text=True, capture_output=True)
             self.assertNotEqual(again.returncode, 0)
             self.assertIn("refusing to overwrite", again.stderr)
-            verified = subprocess.run([sys.executable, "augmented_cover_obstruction.py",
+            verified = subprocess.run([sys.executable, "src/typeb/transport/augmented_cover_obstruction.py",
                                        "--verify", str(output)], cwd=ROOT,
                                       text=True, capture_output=True)
             self.assertEqual(verified.returncode, 0, verified.stdout + verified.stderr)
-            optimized = subprocess.run([sys.executable, "-O", "augmented_cover_obstruction.py",
+            optimized = subprocess.run([sys.executable, "-O", "src/typeb/transport/augmented_cover_obstruction.py",
                                         "--verify", str(output)], cwd=ROOT,
                                        text=True, capture_output=True)
             self.assertNotEqual(optimized.returncode, 0)
 
     def test_dependency_boundary_and_explicit_exceptions(self):
         imports = {}
-        for filename in ("augmented_cover_obstruction.py", "测试/只读增广覆盖障碍验证.py"):
+        for filename in ("src/typeb/transport/augmented_cover_obstruction.py", "测试/只读增广覆盖障碍验证.py"):
             tree = ast.parse((ROOT / filename).read_text())
             self.assertFalse(any(isinstance(node, ast.Assert) for node in ast.walk(tree)))
             found = set()
@@ -201,17 +201,20 @@ class RoundFortyTest(unittest.TestCase):
                 if isinstance(node, ast.Import):
                     found.update(alias.name for alias in node.names)
                 elif isinstance(node, ast.ImportFrom):
-                    found.add(node.module)
+                    if node.module.startswith("typeb."):
+                        found.update(f"{node.module}.{alias.name}" for alias in node.names)
+                    else:
+                        found.add(node.module)
             imports[filename] = found
-        self.assertLessEqual(imports["augmented_cover_obstruction.py"], {
+        self.assertLessEqual(imports["src/typeb/transport/augmented_cover_obstruction.py"], {
             "__future__", "argparse", "collections", "hashlib", "json", "pathlib",
-            "promotion_covers", "unit_cover_conflicts",
+            "typeb.transport.promotion_covers", "typeb.transport.unit_cover_conflicts",
         })
         self.assertLessEqual(imports["测试/只读增广覆盖障碍验证.py"], {
             "__future__", "argparse", "collections", "hashlib", "json", "math", "pathlib",
         })
-        for forbidden in ("promotion_covers", "unit_cover_conflicts",
-                          "augmented_cover_obstruction"):
+        for forbidden in ("typeb.transport.promotion_covers", "typeb.transport.unit_cover_conflicts",
+                          "typeb.transport.augmented_cover_obstruction"):
             self.assertNotIn(forbidden, imports["测试/只读增广覆盖障碍验证.py"])
 
 
