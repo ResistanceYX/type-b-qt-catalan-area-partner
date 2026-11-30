@@ -11,6 +11,7 @@ notes:
   - "登记表治理证据标签，不替代数学审稿。"
   - "有限回归阶数不等于定理适用范围。"
   - "matches_committed_target 不表示目标已被独立代数重算。"
+  - "proof 中的原成果节号是稳定历史编号；当前正式正文由 文档/定理/README.md 逐节索引。"
 
 claims:
   - id: T001
@@ -21,8 +22,8 @@ claims:
     assumptions: []
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第2节"
-    code: ["research.py::verify_cell_covers"]
+    proof: "原成果 第2节；当前正文：文档/定理/覆盖与计数.md"
+    code: ["src/typeb/core/research.py::verify_cell_covers"]
     witnesses: []
     depends_on: []
     boundary: "覆盖分类本身不给出 SL2-string 链分解；n≤7 只是有限回归。"
@@ -35,8 +36,8 @@ claims:
     assumptions: []
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第3—5节"
-    code: ["research.py::verify_cell_covers"]
+    proof: "原成果 第3—5节；当前正文：文档/定理/覆盖与计数.md"
+    code: ["src/typeb/core/research.py::verify_cell_covers"]
     witnesses: []
     depends_on: [T001]
     boundary: "边数充足不保证无合并、无遗漏的链规则；未宣称首次发现。"
@@ -49,8 +50,8 @@ claims:
     assumptions: ["PEU 与 PNU 合法等正文条件"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第9.1—9.3节"
-    code: ["recursive.py"]
+    proof: "原成果 第9.1—9.3节；当前正文：文档/定理/稳定区与有限见证.md"
+    code: ["src/typeb/core/recursive.py"]
     witnesses: []
     depends_on: [T001]
     boundary: "单链延拓不自动保证不同旧链的延拓互不相交。"
@@ -63,8 +64,8 @@ claims:
     assumptions: ["使用正文指定的两 E 链顶"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第11节"
-    code: ["stable_zone.py"]
+    proof: "原成果 第11节；当前正文：文档/定理/前缀与递归.md"
+    code: ["src/typeb/core/stable_zone.py"]
     witnesses: []
     depends_on: [T003]
     boundary: "两族单链不是完整链划分；原 diagonal 延拓存在历史重叠反例。"
@@ -77,8 +78,8 @@ claims:
     assumptions: ["Φ 是正文所述 Type B meander 到普通平衡二进制字的双射"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第8.1—8.2节"
-    code: ["research.py::central_gaussian_coefficients", "defect.py"]
+    proof: "原成果 第8.1—8.2节；当前正文：文档/定理/缺陷与组件.md"
+    code: ["src/typeb/core/research.py::central_gaussian_coefficients", "src/typeb/core/defect.py"]
     witnesses: []
     depends_on: []
     boundary: "高斯专门化必要但不充分；链长重数结论须置于 SL2-string 链模型下。"
@@ -91,8 +92,8 @@ claims:
     assumptions: ["采用正文定义的稳定区分拆标记"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第8.3节"
-    code: ["defect.py::stable"]
+    proof: "原成果 第8.3节；当前正文：文档/定理/缺陷与组件.md"
+    code: ["src/typeb/core/defect.py::stable"]
     witnesses: []
     depends_on: [T005]
     boundary: "这是计数定理，不是稳定区路径链分解证明。"
@@ -105,8 +106,8 @@ claims:
     assumptions: []
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第16节"
-    code: ["valley_components.py"]
+    proof: "原成果 第16节；当前正文：文档/定理/缺陷与组件.md"
+    code: ["src/typeb/core/valley_components.py"]
     witnesses: []
     depends_on: [T005]
     boundary: "第16.4节只保存历史有限计算；组件定理不排除选择性拼接。"
@@ -119,10 +120,10 @@ claims:
     assumptions: ["只考虑 F=I+c_e 的组件整体平移"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第17节"
-    code: ["shift_obstruction.py"]
+    proof: "原成果 第17节；当前正文：文档/定理/缺陷与组件.md"
+    code: ["src/typeb/core/shift_obstruction.py"]
     witnesses:
-      - path: "shift-obstruction.json"
+      - path: "见证/反例/shift-obstruction.json"
         sha256: "836acb6f546c69bd26c477cc192e2019423355bad5ab0091308e35e8c1807ec2"
     depends_on: [T007]
     boundary: "只排除整体平移，不排除组件内部修正、部分边选择或组件间匹配。"
@@ -135,10 +136,10 @@ claims:
     assumptions: ["固定正文合法上端及三行根差集"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第23节"
-    code: ["two_e_intervals.py"]
+    proof: "原成果 第23节；当前正文：文档/定理/两E区间.md"
+    code: ["src/typeb/chains/two_e_intervals.py"]
     witnesses:
-      - path: "two-e-intervals.json"
+      - path: "见证/链族/two-e-intervals.json"
         sha256: "690d17c3a1030398c2706a79bb7aa56f643920bc883de623f732971562f9d343"
     depends_on: [T004]
     boundary: "只描述固定上端之后的区间选择，不构造旧链基例。"
@@ -151,10 +152,10 @@ claims:
     assumptions: ["稳定端点判据使用记录的稳定弦公式"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第27.1节、第28.1节、第29.1节"
-    code: ["fourteen_chains.py", "companion_sequence.py", "extra_multiplicity.py"]
+    proof: "原成果 第27.1节、第28.1节、第29.1节；当前正文：文档/定理/两E区间.md、文档/定理/当前链族.md"
+    code: ["src/typeb/chains/fourteen_chains.py", "src/typeb/chains/companion_sequence.py", "src/typeb/chains/extra_multiplicity.py"]
     witnesses:
-      - path: "extra-multiplicity.json"
+      - path: "见证/链族/extra-multiplicity.json"
         sha256: "da094ffe7e6fbc19d925feafeb33793f8e9a5b8b710c4141d4fae9ad218fa42f"
     depends_on: [T009]
     boundary: "端点判据不证明链存在；有限坐标回归不代替任意阶证明。"
@@ -167,10 +168,10 @@ claims:
     assumptions: ["采用第29节显式基例、分段根序和 canonical 规则"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第18—29节，最终陈述为定理29.2和推论29.3"
-    code: ["extra_multiplicity.py"]
+    proof: "原成果 第18—29节，最终陈述为定理29.2和推论29.3；当前正文：文档/定理/主链与基础链族.md、文档/定理/混合链与八链族.md、文档/定理/两E区间.md、文档/定理/稳定边界与十二链族.md、文档/定理/当前链族.md"
+    code: ["src/typeb/chains/extra_multiplicity.py"]
     witnesses:
-      - path: "extra-multiplicity.json"
+      - path: "见证/链族/extra-multiplicity.json"
         sha256: "da094ffe7e6fbc19d925feafeb33793f8e9a5b8b710c4141d4fae9ad218fa42f"
     depends_on: [T003, T004, T009, T010]
     boundary: "第25轮历史主张；仅为部分覆盖，U2 只新增指定 (2,2,1^(r-4)) 重数，当时六阶稳定 string 实现9／12。当前更强版本见 T015。"
@@ -183,10 +184,10 @@ claims:
     assumptions: ["lambda=(m,1^(r-m)) 且 r=n-q-1；使用记录的两 E 面积与稳定参数公式"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第30.1节，定理30.1"
-    code: ["m4_chain.py::verify_unified_endpoints"]
+    proof: "原成果 第30.1节，定理30.1；当前正文：文档/定理/两E区间.md"
+    code: ["src/typeb/chains/m4_chain.py::verify_unified_endpoints"]
     witnesses:
-      - path: "m4-chain.json"
+      - path: "见证/链族/m4-chain.json"
         sha256: "ada117a15121f920e8d36c876cd9147130d01777eeac77fa7a05d8598e23aede"
     depends_on: [T010]
     boundary: "只给出端点、面积与参数恒等式，不自动给出最低阶基例、饱和区间、递推或不相交链；稳定区分拆公式本身仍是猜想。"
@@ -199,10 +200,10 @@ claims:
     assumptions: ["采用第30节显式 M4 基例、根序、N 块闭式和第28节 canonical 规则"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第18—30节，最终陈述为定理30.4和推论30.5；M4 构造见引理30.2—30.3"
-    code: ["m4_chain.py"]
+    proof: "原成果 第18—30节，最终陈述为定理30.4和推论30.5；M4 构造见引理30.2—30.3；当前正文：文档/定理/主链与基础链族.md、文档/定理/混合链与八链族.md、文档/定理/两E区间.md、文档/定理/稳定边界与十二链族.md、文档/定理/当前链族.md"
+    code: ["src/typeb/chains/m4_chain.py"]
     witnesses:
-      - path: "m4-chain.json"
+      - path: "见证/链族/m4-chain.json"
         sha256: "ada117a15121f920e8d36c876cd9147130d01777eeac77fa7a05d8598e23aede"
     depends_on: [T011, T012]
     boundary: "第26轮历史主张。一般结论来自根数坐标、N 块比较和 canonical 引理，不来自有限零交集。M4 只新增指定 (4,1^(n-6)) 成员；当时六阶稳定 string 实现10／12，仅剩 M3_q1、M3_q2。当前更强版本见 T015；仍非完整稳定区或完整路径分解。"
@@ -215,10 +216,10 @@ claims:
     assumptions: ["采用第31节列出的四个根序、24个新／改仿射段和63个未修改旧段"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第31.2—31.3节，引理31.1—31.2"
-    code: ["m3_chains.py::verify_extensions", "affine_disjointness.py::prove_all_disjoint"]
+    proof: "原成果 第31.2—31.3节，引理31.1—31.2；当前正文：文档/定理/当前链族.md"
+    code: ["src/typeb/chains/m3_chains.py::verify_extensions", "src/typeb/chains/affine_disjointness.py::prove_all_disjoint"]
     witnesses:
-      - path: "m3-chains.json"
+      - path: "见证/链族/m3-chains.json"
         sha256: "4a6523c65dc025e2e377794633a7b88ccebc39e9a3289e13fae0b969684a7ddf"
     depends_on: [T009, T010]
     boundary: "1008个同 E 数段对均由精确有理 Fourier–Motzkin 消元证明实不可行；只处理明确列出的当前 NN 尾部，不自动给出基例、canonical 分离或完整覆盖。十至十五阶展开和十至三十阶路径检查只是回归。"
@@ -231,10 +232,10 @@ claims:
     assumptions: ["采用第31节显式六阶基例、四条特殊根序、K4八阶与K5九阶有限基例及第28节 canonical 规则"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第18—31节，最终陈述为定理31.3和推论31.4"
-    code: ["m3_base_chains.py", "m3_chains.py", "affine_disjointness.py"]
+    proof: "原成果 第18—31节，最终陈述为定理31.3和推论31.4；当前正文：文档/定理/主链与基础链族.md、文档/定理/混合链与八链族.md、文档/定理/两E区间.md、文档/定理/稳定边界与十二链族.md、文档/定理/当前链族.md"
+    code: ["src/typeb/chains/m3_base_chains.py", "src/typeb/chains/m3_chains.py", "src/typeb/chains/affine_disjointness.py"]
     witnesses:
-      - path: "m3-chains.json"
+      - path: "见证/链族/m3-chains.json"
         sha256: "4a6523c65dc025e2e377794633a7b88ccebc39e9a3289e13fae0b969684a7ddf"
     depends_on: [T013, T014]
     boundary: "六阶猜想的12个稳定 string 参数多重集已全部联合实现，但稳定分拆公式仍属猜想；只是一般部分链族，未证明完整稳定区路径覆盖、完整路径分解或自然 area partner。有限 MILP 只用于发现，任意阶结论来自显式字公式、精确消元与归纳。"
@@ -247,10 +248,10 @@ claims:
     assumptions: ["稳定端点筛选使用记录的 SL2-string 参数关系；不代表稳定分拆猜想已证明"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第32.1—32.2节，定理32.1、推论32.2和定理32.3"
-    code: ["ndn_coordinates.py::area_from_signature", "ndn_coordinates.py::stable_endpoint_equation", "ndn_coordinates.py::area_preserving_difference"]
+    proof: "原成果 第32.1—32.2节，定理32.1、推论32.2和定理32.3；当前正文：文档/定理/任意E区间.md"
+    code: ["src/typeb/coordinates/ndn_coordinates.py::area_from_signature", "src/typeb/coordinates/ndn_coordinates.py::stable_endpoint_equation", "src/typeb/coordinates/ndn_coordinates.py::area_preserving_difference"]
     witnesses:
-      - path: "ndn-coordinates.json"
+      - path: "见证/坐标/ndn-coordinates.json"
         sha256: "a4b5c766565c5b307504504ae3f45a758327a903d8a110bdddeeb900ec466df8"
     depends_on: [T007, T010]
     boundary: "端点方程只筛选参数，不证明链存在；秩 e-1 的格只描述面积保持差，不保证签名合法或区间不相交。66196条路径仅为有限回归。"
@@ -263,10 +264,10 @@ claims:
     assumptions: ["使用第32节 NDN 端点及 SL2-string 中心缺陷参数"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第32.3—32.5节，定理32.4、推论32.5、定理32.6—32.7和推论32.8"
-    code: ["ndn_coordinates.py::root_rows", "ndn_coordinates.py::root_count_word", "ndn_coordinates.py::linear_extension_count", "ndn_coordinates.py::ndn_parameter_step"]
+    proof: "原成果 第32.3—32.5节，定理32.4、推论32.5、定理32.6—32.7和推论32.8；当前正文：文档/定理/任意E区间.md"
+    code: ["src/typeb/coordinates/ndn_coordinates.py::root_rows", "src/typeb/coordinates/ndn_coordinates.py::root_count_word", "src/typeb/coordinates/ndn_coordinates.py::linear_extension_count", "src/typeb/coordinates/ndn_coordinates.py::ndn_parameter_step"]
     witnesses:
-      - path: "ndn-coordinates.json"
+      - path: "见证/坐标/ndn-coordinates.json"
         sha256: "a4b5c766565c5b307504504ae3f45a758327a903d8a110bdddeeb900ec466df8"
     depends_on: [T003, T009, T016]
     boundary: "任意阶结论来自根偏序和代数证明；124994个线性扩展只是有限穷举。奇偶障碍仅针对连续固定 E 数且保持 m 的 NDN 提升，不排除奇 E 孤立链或其他递推。本轮不增加链数或覆盖数。"
@@ -279,10 +280,10 @@ claims:
     assumptions: ["稳定端点筛选使用记录的 SL2-string 参数关系；不代表稳定分拆猜想已证明"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第33.1—33.2节，定理33.1—33.2和推论33.3"
-    code: ["ndn_slack.py::slack_from_signature", "ndn_slack.py::signature_from_slack", "ndn_slack.py::area_from_slack", "ndn_slack.py::stable_slack_equation"]
+    proof: "原成果 第33.1—33.2节，定理33.1—33.2和推论33.3；当前正文：文档/定理/E盈余与迭代.md"
+    code: ["src/typeb/coordinates/ndn_slack.py::slack_from_signature", "src/typeb/coordinates/ndn_slack.py::signature_from_slack", "src/typeb/coordinates/ndn_slack.py::area_from_slack", "src/typeb/coordinates/ndn_slack.py::stable_slack_equation"]
     witnesses:
-      - path: "ndn-slack.json"
+      - path: "见证/坐标/ndn-slack.json"
         sha256: "5a87869950a3903115622c2d021d1f92b7f4e80a6ac3d9f7ce998fe17f5c6d81"
     depends_on: [T016]
     boundary: "盈余双射与面积恒等式不自动给出 area partner；稳定筛选不证明基例、链存在或区间不相交。66196条路径和17568个NDN顶只是有限回归。"
@@ -295,10 +296,10 @@ claims:
     assumptions: ["使用第32节 NDN 根行构造和每步任选行交错；旧链参数满足中心缺陷关系"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第33.3—33.4节，定理33.4、推论33.5和定理33.6"
-    code: ["ndn_slack.py::iterated_signature", "ndn_slack.py::iterated_parameters", "ndn_slack.py::iterated_root_row_lengths", "ndn_slack.py::iterated_linear_extension_count"]
+    proof: "原成果 第33.3—33.4节，定理33.4、推论33.5和定理33.6；当前正文：文档/定理/E盈余与迭代.md"
+    code: ["src/typeb/coordinates/ndn_slack.py::iterated_signature", "src/typeb/coordinates/ndn_slack.py::iterated_parameters", "src/typeb/coordinates/ndn_slack.py::iterated_root_row_lengths", "src/typeb/coordinates/ndn_slack.py::iterated_linear_extension_count"]
     witnesses:
-      - path: "ndn-slack.json"
+      - path: "见证/坐标/ndn-slack.json"
         sha256: "5a87869950a3903115622c2d021d1f92b7f4e80a6ac3d9f7ce998fe17f5c6d81"
     depends_on: [T017, T018]
     boundary: "链存在不要求 r 为整数；半整数参数不等于构造失败。不同行交错共享端点，不计作新增两两不相交正式链，也不改变覆盖数。3804条实际迭代链和136338组参数记录只是回归。"
@@ -311,10 +312,10 @@ claims:
     assumptions: ["只使用第32节相邻签名滑动所诱导的盈余单位运输"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第33.5节，定理33.7"
-    code: ["ndn_slack.py::legal_adjacent_transfers", "ndn_slack.py::isolated_top_family", "ndn_slack.py::verify_isolated_fibers"]
+    proof: "原成果 第33.5节，定理33.7；当前正文：文档/定理/E盈余与迭代.md"
+    code: ["src/typeb/coordinates/ndn_slack.py::legal_adjacent_transfers", "src/typeb/coordinates/ndn_slack.py::isolated_top_family", "src/typeb/coordinates/ndn_slack.py::verify_isolated_fibers"]
     witnesses:
-      - path: "ndn-slack.json"
+      - path: "见证/坐标/ndn-slack.json"
         sha256: "5a87869950a3903115622c2d021d1f92b7f4e80a6ac3d9f7ce998fe17f5c6d81"
     depends_on: [T018]
     boundary: "只否定相邻滑动遍历所有合法换顶，不否定全局换顶、跨 E 数递推或其他链构造。五至九 E 的完整分量是有限复核；任意阶孤立性来自逐移动证明。"
@@ -327,10 +328,10 @@ claims:
     assumptions: ["使用第34节 ballot 前缀、NE 反演数和 Type B area 约定"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第34.1—34.4节，定理34.1—34.4"
-    code: ["two_row.py::tableau_from_word", "two_row.py::word_from_tableau", "two_row.py::inversion_shift", "two_row.py::extreme_words", "two_row.py::verify_two_row"]
+    proof: "原成果 第34.1—34.4节，定理34.1—34.4；当前正文：文档/定理/二行表与折叠.md"
+    code: ["src/typeb/coordinates/two_row.py::tableau_from_word", "src/typeb/coordinates/two_row.py::word_from_tableau", "src/typeb/coordinates/two_row.py::inversion_shift", "src/typeb/coordinates/two_row.py::extreme_words", "src/typeb/coordinates/two_row.py::verify_two_row"]
     witnesses:
-      - path: "two-row.json"
+      - path: "见证/坐标/two-row.json"
         sha256: "537182fb2be59df7821da4094afd2a21730d7a91ccd88300a56efb2c59711570"
     depends_on: [T001]
     boundary: "面积坐标和固定形状连通不给出第二统计量；各层分布不必回文，末步边必须跨层处理。66196条路径和285861条边只是转写回归，不是任意阶证明，也不增加正式链。"
@@ -343,10 +344,10 @@ claims:
     assumptions: ["使用第34.5节 Type A 面积向量、dinv 与无标号对反序约定"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第34.5节，定理34.5及其后的轨道计算"
-    code: ["two_row.py::central_closure", "two_row.py::central_open", "two_row.py::verify_zero_area_orbits"]
+    proof: "原成果 第34.5节，定理34.5及其后的轨道计算；当前正文：文档/定理/二行表与折叠.md"
+    code: ["src/typeb/coordinates/two_row.py::central_closure", "src/typeb/coordinates/two_row.py::central_open", "src/typeb/coordinates/two_row.py::verify_zero_area_orbits"]
     witnesses:
-      - path: "two-row.json"
+      - path: "见证/坐标/two-row.json"
         sha256: "537182fb2be59df7821da4094afd2a21730d7a91ccd88300a56efb2c59711570"
     depends_on: []
     boundary: "零面积轨道恒等式不证明一般 q,t 对称性；NNENENEE 的面积向量反序使 dinv 从3变为6。中心闭包不是自然 area partner。"
@@ -359,10 +360,10 @@ claims:
     assumptions: ["使用第35节奇长度 meander、descent、comajor 与既约 comajor 定义"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第35.1—35.3节，定理35.1—35.3"
-    code: ["terminal_transport.py::transport_record", "terminal_transport.py::reduced_comajor", "terminal_transport.py::reduced_comajor_maximizers", "terminal_transport.py::verify_terminal_transport"]
+    proof: "原成果 第35.1—35.3节，定理35.1—35.3；当前正文：文档/定理/末步运输与既约comajor.md"
+    code: ["src/typeb/transport/terminal_transport.py::transport_record", "src/typeb/transport/terminal_transport.py::reduced_comajor", "src/typeb/transport/terminal_transport.py::reduced_comajor_maximizers", "src/typeb/transport/terminal_transport.py::verify_terminal_transport"]
     witnesses:
-      - path: "terminal-transport.json"
+      - path: "见证/运输/terminal-transport.json"
         sha256: "07d2e56a6bbb87c274e5b87f1c2cb616eefc329fe167cabdb30f2047163eee5a"
     depends_on: [T002, T021]
     boundary: "第3节完美匹配不是新成果；新增的是运输递推、R 的不变性与端点及 1+q 因子化。66196条路径和33098个匹配对只是回归。R 本身不是 partner，有限区间无空缺未登记为定理，也不增加正式链。"
@@ -375,10 +376,10 @@ claims:
     assumptions: ["使用第35—36节的既约 comajor、平坦覆盖和 SL2-string 链长约定"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第36.1—36.4节，定理36.1—36.4、命题36.5和定理36.6"
-    code: ["valley_transport.py::valley_record", "valley_transport.py::flat_components", "valley_transport.py::expected_quartets", "valley_transport.py::verify_valley_transport"]
+    proof: "原成果 第36.1—36.4节，定理36.1—36.4、命题36.5和定理36.6；当前正文：文档/定理/山谷运输与平坦链.md"
+    code: ["src/typeb/transport/valley_transport.py::valley_record", "src/typeb/transport/valley_transport.py::flat_components", "src/typeb/transport/valley_transport.py::expected_quartets", "src/typeb/transport/valley_transport.py::verify_valley_transport"]
     witnesses:
-      - path: "valley-transport.json"
+      - path: "见证/运输/valley-transport.json"
         sha256: "bcb0b36ed879ce8bb1c6d174b42eb7137690afd9496e44ab0fd9c1571f1933ec"
     depends_on: [T001, T023]
     boundary: "任意阶结论来自局部字公式、图分量分类和 ballot 计数；66196条路径、252763条山谷边和26365个平坦分量只是回归。平坦图是完整路径划分但不是目标 string 分解；长度障碍只排除仅使用 R 平坦边，不排除非平坦山谷边或其他统计量，也不增加正式链。"
@@ -391,10 +392,10 @@ claims:
     assumptions: ["使用第37节末步匹配、完整 comajor、平坦覆盖和 SL2-string 链长约定"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第37.1—37.5节，定理37.1—37.5"
-    code: ["closure_energy.py::energy_record", "closure_energy.py::expected_valley_deltas", "closure_energy.py::flat_components", "closure_energy.py::extreme_words", "closure_energy.py::verify_closure_energy"]
+    proof: "原成果 第37.1—37.5节，定理37.1—37.5；当前正文：文档/定理/末步闭包能量.md"
+    code: ["src/typeb/transport/closure_energy.py::energy_record", "src/typeb/transport/closure_energy.py::expected_valley_deltas", "src/typeb/transport/closure_energy.py::flat_components", "src/typeb/transport/closure_energy.py::extreme_words", "src/typeb/transport/closure_energy.py::verify_closure_energy"]
     witnesses:
-      - path: "closure-energy.json"
+      - path: "见证/运输/closure-energy.json"
         sha256: "7b1792c2c6553f7e46b21345bfaac25b4665ae7ebcb7565e0018a6d0d3381dd9"
     depends_on: [T023, T024]
     boundary: "任意阶结论来自后缀恒等式、descent 位置估计、完整山谷差分与图分类；66196条路径、252763条山谷边和两种平坦分量只是回归。上闭包缺平坦山谷，下闭包最大能量仅为n²-1；只排除两种直接闭包坐标，不否定其他末步不变函数、跨形状cocyclage或晶体能量，也不增加正式链。"
@@ -407,10 +408,10 @@ claims:
     assumptions: ["使用第38节的标准 promotion、NE 反演数、固定形状面积平移与末步对约定"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第38.1—38.4节，定理38.1—38.3和推论38.4"
-    code: ["promotion_transport.py::core_and_terminal_letter", "promotion_transport.py::expected_inversion_delta", "promotion_transport.py::terminal_promotion_record", "promotion_transport.py::expected_kind_counts", "promotion_transport.py::verify_promotion"]
+    proof: "原成果 第38.1—38.4节，定理38.1—38.3和推论38.4；当前正文：文档/定理/二行表提升.md"
+    code: ["src/typeb/transport/promotion_transport.py::core_and_terminal_letter", "src/typeb/transport/promotion_transport.py::expected_inversion_delta", "src/typeb/transport/promotion_transport.py::terminal_promotion_record", "src/typeb/transport/promotion_transport.py::expected_kind_counts", "src/typeb/transport/promotion_transport.py::verify_promotion"]
     witnesses:
-      - path: "promotion-transport.json"
+      - path: "见证/运输/promotion-transport.json"
         sha256: "bcfeb203f6e4077f52c38c4f4ad759be14a198b701984cabbfeafbcadc409306"
     depends_on: [T001, T021, T023]
     boundary: "任意阶结论来自JDT滑动、反演数比较、固定形状平移和反射计数；17576条偶长度路径、8788个末步对和26364次提升只是回归。只有Catalan例外族在提升后保持末步覆盖，其余两类面积差为2；promotion轨道不能直接当成原覆盖图中的string链，本定理不给出自然partner或完整分解，也不增加正式链。"
@@ -423,10 +424,10 @@ claims:
     assumptions: ["使用第38—39节的标准 promotion、首次返回、山谷覆盖和固定形状面积平移约定"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第39.1—39.4节，定理39.1—39.2、引理39.3、恒等式39.4和定理39.5"
-    code: ["promotion_covers.py::valley_record", "promotion_covers.py::expected_cutting_by_k", "promotion_covers.py::convolution_identity", "promotion_covers.py::expected_counts", "promotion_covers.py::verify_witness"]
+    proof: "原成果 第39.1—39.4节，定理39.1—39.2、引理39.3、恒等式39.4和定理39.5；当前正文：文档/定理/覆盖提升.md"
+    code: ["src/typeb/transport/promotion_covers.py::valley_record", "src/typeb/transport/promotion_covers.py::expected_cutting_by_k", "src/typeb/transport/promotion_covers.py::convolution_identity", "src/typeb/transport/promotion_covers.py::expected_counts", "src/typeb/transport/promotion_covers.py::verify_witness"]
     witnesses:
-      - path: "promotion-covers.json"
+      - path: "见证/运输/promotion-covers.json"
         sha256: "95777d4eba1e344f88a05bd115f1b4a0faa1f1a661fee19d63304cfcdb6448b6"
     depends_on: [T002, T026]
     boundary: "任意阶结论来自字公式、反演差分、反射计数和形式生成函数；17576条路径、58283条山谷边和67071条覆盖边只是回归。保返山谷仍为覆盖，切返山谷的像有严格负面积差；保留边占多数不给出string链分解，非保留边之间的数量相等也不是自然双射。本定理不读取目标、不给出自然partner或完整分解，也不增加正式链。"
@@ -439,10 +440,10 @@ claims:
     assumptions: ["使用第38—40节的标准 promotion、首次返回、本原 Dyck 前缀、非负后缀和缺陷幅值约定"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第40.1—40.4节，定理40.1—40.2、引理40.3、推论40.4和定理40.5—40.6"
-    code: ["return_defects.py::cutting_record", "return_defects.py::expected_finite_by_pair", "return_defects.py::expected_no_return_by_k", "return_defects.py::defect_polynomial", "return_defects.py::verify_witness"]
+    proof: "原成果 第40.1—40.4节，定理40.1—40.2、引理40.3、推论40.4和定理40.5—40.6；当前正文：文档/定理/返回缺陷.md"
+    code: ["src/typeb/transport/return_defects.py::cutting_record", "src/typeb/transport/return_defects.py::expected_finite_by_pair", "src/typeb/transport/return_defects.py::expected_no_return_by_k", "src/typeb/transport/return_defects.py::defect_polynomial", "src/typeb/transport/return_defects.py::verify_witness"]
     witnesses:
-      - path: "return-defects.json"
+      - path: "见证/运输/return-defects.json"
         sha256: "f661750e2b66cd3f05715d4cbab82267f0e0b3fa0509bd26d57cbab1204cfdc9"
     depends_on: [T027]
     boundary: "任意阶结论来自字分解、高度比较、反射计数和生成函数恒等式；17576条路径、8162条切返山谷与58283总缺陷幅值只是回归。第40节的回文证明本身只使用计数，路径级解释由T029补充；缺陷多项式不是目标q,t对称，总缺陷质量等于山谷边数不是自然单位配对，加入非保留末步边后不能直接沿用该回文。本定理不读取目标、不给出自然partner或完整分解，也不增加正式链。"
@@ -455,10 +456,10 @@ claims:
     assumptions: ["使用第40—41节的首次返回、本原 Dyck 分解、有限返回类 F(n,t)、无返回类 N(n,t) 与缺陷幅值约定"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第41.1—41.4节，定理41.1、定义41.2、定理41.3和推论41.4"
-    code: ["defect_involution.py::return_involution", "defect_involution.py::cutting_involution", "defect_involution.py::verify_defect_involution", "defect_involution.py::verify_witness"]
+    proof: "原成果 第41.1—41.4节，定理41.1、定义41.2、定理41.3和推论41.4；当前正文：文档/定理/缺陷对合.md"
+    code: ["src/typeb/transport/defect_involution.py::return_involution", "src/typeb/transport/defect_involution.py::cutting_involution", "src/typeb/transport/defect_involution.py::verify_defect_involution", "src/typeb/transport/defect_involution.py::verify_witness"]
     witnesses:
-      - path: "defect-involution.json"
+      - path: "见证/运输/defect-involution.json"
         sha256: "6662f486247ab8433b04fb9123eea3224bf3baf2dac18bd3c7852f7cb7901b25"
     depends_on: [T028]
     boundary: "任意阶结论来自两种唯一分解、高度比较和互逆计算；17576条非负字、8162条切返山谷与4081个缺陷对只是回归。路径级对合解释切返缺陷回文，但不保持area，不处理非保留末步边，不给出单位缺陷配对、目标q,t对称或饱和链。本定理不读取目标、不给出自然partner或完整分解，也不增加正式链。"
@@ -471,10 +472,10 @@ claims:
     assumptions: ["使用第38—42节的promotion、首次返回、本原Dyck分解、固定形状面积平移与缺陷对合约定"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第42.1—42.4节，定理42.1、引理42.2和定理42.3—42.4"
-    code: ["area_transport.py::last_primitive_suffix", "area_transport.py::terminal_record", "area_transport.py::rotation_record", "area_transport.py::defect_area_record", "area_transport.py::verify_area_transport", "area_transport.py::verify_witness"]
+    proof: "原成果 第42.1—42.4节，定理42.1、引理42.2和定理42.3—42.4；当前正文：文档/定理/面积运输.md"
+    code: ["src/typeb/transport/area_transport.py::last_primitive_suffix", "src/typeb/transport/area_transport.py::terminal_record", "src/typeb/transport/area_transport.py::rotation_record", "src/typeb/transport/area_transport.py::defect_area_record", "src/typeb/transport/area_transport.py::verify_area_transport", "src/typeb/transport/area_transport.py::verify_witness"]
     witnesses:
-      - path: "area-transport.json"
+      - path: "见证/运输/area-transport.json"
         sha256: "bdd1fd0128b741b37ed85c16335140fad10d4fbe6e2c309b3540274ca4999392"
     depends_on: [T028, T029]
     boundary: "任意阶结论来自唯一逆分解、高度比较、反演拼接、形状偏移和缺陷公式；17576条路径、8162条切返山谷、8162条非保留末步边及8162条有向缺陷运输只是回归。本轮给出自然跨类别双射和全部面积公式，但旋转与缺陷对合不保持area，提升后下端没有统一等增量；单位提升覆盖端差不表示覆盖边、单位缺陷配对、目标q,t对称或饱和链。本定理不读取目标、不给出自然partner或完整分解，也不增加正式链。"
@@ -487,10 +488,10 @@ claims:
     assumptions: ["使用第38—43节的promotion、首次返回、本原Dyck分解、循环旋转和缺陷对合约定"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第43.1—43.4节，定理43.1—43.2和推论43.3—43.4"
-    code: ["conjugated_transport.py::finite_parameters", "conjugated_transport.py::terminal_involution_record", "conjugated_transport.py::forward_positive_unit_count", "conjugated_transport.py::forward_negative_unit_count", "conjugated_transport.py::verify_conjugated_transport", "conjugated_transport.py::verify_witness"]
+    proof: "原成果 第43.1—43.4节，定理43.1—43.2和推论43.3—43.4；当前正文：文档/定理/共轭运输.md"
+    code: ["src/typeb/transport/conjugated_transport.py::finite_parameters", "src/typeb/transport/conjugated_transport.py::terminal_involution_record", "src/typeb/transport/conjugated_transport.py::forward_positive_unit_count", "src/typeb/transport/conjugated_transport.py::forward_negative_unit_count", "src/typeb/transport/conjugated_transport.py::verify_conjugated_transport", "src/typeb/transport/conjugated_transport.py::verify_witness"]
     witnesses:
-      - path: "conjugated-transport.json"
+      - path: "见证/运输/conjugated-transport.json"
         sha256: "38a057208b9746a0cd10aeb40f1cac67218883979b9fa2a7adab530e9593bb07"
     depends_on: [T029, T030]
     boundary: "任意阶结论来自共轭、唯一分解、旧面积公式和Catalan—ballot计数；17576条路径、8162条有向末步边与4081个无序对只是回归。对合在非保留末步子集内完整、前驱唯一且无像合并，但不保持area，不普遍给出单位差，也不把对应字变成覆盖边。NENNEE(NE)^(n-3)族对每个n≥3给出提升面积差3。本定理不读取目标、不给出自然partner、饱和链或完整分解，也不增加正式链。"
@@ -503,10 +504,10 @@ claims:
     assumptions: ["使用第38—44节的promotion、保留覆盖、共轭对合、有限返回方向及本原Dyck块分解约定"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第44.1—44.6节，定理44.1、推论44.2、引理44.3和定理44.4"
-    code: ["unit_cover_conflicts.py::unit_pair_record", "unit_cover_conflicts.py::high_ne_stable_preimage", "unit_cover_conflicts.py::diagonal_unit_pair_count", "unit_cover_conflicts.py::verify_unit_conflicts", "unit_cover_conflicts.py::verify_witness"]
+    proof: "原成果 第44.1—44.6节，定理44.1、推论44.2、引理44.3和定理44.4；当前正文：文档/定理/单位覆盖冲突.md"
+    code: ["src/typeb/transport/unit_cover_conflicts.py::unit_pair_record", "src/typeb/transport/unit_cover_conflicts.py::high_ne_stable_preimage", "src/typeb/transport/unit_cover_conflicts.py::diagonal_unit_pair_count", "src/typeb/transport/unit_cover_conflicts.py::verify_unit_conflicts", "src/typeb/transport/unit_cover_conflicts.py::verify_witness"]
     witnesses:
-      - path: "unit-cover-conflicts.json"
+      - path: "见证/运输/unit-cover-conflicts.json"
         sha256: "3a4dcdd86168bcd6fe427135c1d54b62764a984d243e5afbb177bdb592c65bb0"
     depends_on: [T027, T031]
     boundary: "任意阶结论来自提升字公式、等长前缀比较、N数方向、高位NE峰构造与Catalan—ballot计数；17576条路径、1538个单位对、50747条保留覆盖、2794条好覆盖和2787个冲突目标只是回归。真实好覆盖恰来自正差对角类A=R，共2G_n条且目标互异；每个n≥2恰有2G_n-1个好目标已有保留前驱，全N是唯一例外。只否定全部好边与全部保留边的直接并集具有前驱唯一性，不排除其他规范选择或删除规则，也未计算并集全部冲突重数。本定理不读取目标、不给出自然partner、饱和链或完整分解，也不增加正式链。"
@@ -519,10 +520,10 @@ claims:
     assumptions: ["候选边集仅为保留提升覆盖与第44节好单位提升覆盖的并集", "完整分解要求由area覆盖边组成且关于最大秩n²秩对称"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第45.1—45.4节，引理45.1、定理45.2、引理45.3和定理45.4"
-    code: ["augmented_cover_obstruction.py::collision_words", "augmented_cover_obstruction.py::candidate_record", "augmented_cover_obstruction.py::good_original_source_roles", "augmented_cover_obstruction.py::verify_closed_families", "augmented_cover_obstruction.py::verify_witness"]
+    proof: "原成果 第45.1—45.4节，引理45.1、定理45.2、引理45.3和定理45.4；当前正文：文档/定理/增广覆盖障碍.md"
+    code: ["src/typeb/transport/augmented_cover_obstruction.py::collision_words", "src/typeb/transport/augmented_cover_obstruction.py::candidate_record", "src/typeb/transport/augmented_cover_obstruction.py::good_original_source_roles", "src/typeb/transport/augmented_cover_obstruction.py::verify_closed_families", "src/typeb/transport/augmented_cover_obstruction.py::verify_witness"]
     witnesses:
-      - path: "augmented-cover-obstruction.json"
+      - path: "见证/运输/augmented-cover-obstruction.json"
         sha256: "b1eda3a67d34bf595d9c7be712c13098429748c3f4dfee72c0101f2aca36983f"
     depends_on: [T027, T032]
     boundary: "任意阶结论来自显式字族、普通覆盖的完整局部分类、首次返回与对角块后缀排除、面积求和和秩对称性；一至八阶17576条路径、50747条保留边、2794条好边、53541条候选边、7个有限孤立顶及16006个保留族多前驱目标只是回归，有限总数不是一般公式。孤立族z_n=NEN^(2n-3)E的面积为n(n-2)，且2area(z_n)-n²=n(n-4)；四阶恰在中心秩，只被强制为单点链，不是不可能性反例。正面积顶点没有前驱本身不是障碍，必须同时无出边且偏心。只排除使用明确候选边集的完整秩对称饱和链分解，不排除非单位对对应边、其他非保留边或全新运输。本定理不读取目标、不给出自然partner或完整分解，也不增加正式链。"
@@ -535,10 +536,10 @@ claims:
     assumptions: ["Sigma(D)=D rho(D)，rho 为反序并互换 N/E；k(D)=#N(D)-n"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第46.1—46.2节；文档/定理/中心折叠与行运动.md"
-    code: ["central_dynamics.py::folded_ideal", "central_dynamics.py::shape_excess", "central_dynamics.py::detailed_record", "central_dynamics.py::verify_order"]
+    proof: "原成果 第46.1—46.2节；文档/定理/中心折叠与行运动.md"
+    code: ["src/typeb/rowmotion/central_dynamics.py::folded_ideal", "src/typeb/rowmotion/central_dynamics.py::shape_excess", "src/typeb/rowmotion/central_dynamics.py::detailed_record", "src/typeb/rowmotion/central_dynamics.py::verify_order"]
     witnesses:
-      - path: "central-dynamics.json"
+      - path: "见证/行运动/central-dynamics.json"
         sha256: "eb9008f33ada4b2c2280c44b0eb0da25ef36cf7488075de3c54facc59f7c3590"
     depends_on: [T027]
     boundary: "恒等式为 area_A(Sigma(D))=2area(D)-k(D)，其中 J∩T_n=I、J=I∪theta(I)、|I∩Delta_n|=k；k=0 的普通 Dyck 路径给出面积加倍。17576条路径只是回归，不是任意阶证明。折叠面积不是自然 partner，也不是目标 string。"
@@ -551,10 +552,10 @@ claims:
     assumptions: ["行运动采用补集极小生成元定义；toggle 采用 reverse linear extension，即 maximal-first"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第46.3—46.4节；文档/定理/中心折叠与行运动.md"
-    code: ["central_dynamics.py::rowmotion", "central_dynamics.py::toggle_rowmotion", "central_dynamics.py::verify_order"]
+    proof: "原成果 第46.3—46.4节；文档/定理/中心折叠与行运动.md"
+    code: ["src/typeb/rowmotion/central_dynamics.py::rowmotion", "src/typeb/rowmotion/central_dynamics.py::toggle_rowmotion", "src/typeb/rowmotion/central_dynamics.py::verify_order"]
     witnesses:
-      - path: "central-dynamics.json"
+      - path: "见证/行运动/central-dynamics.json"
         sha256: "eb9008f33ada4b2c2280c44b0eb0da25ef36cf7488075de3c54facc59f7c3590"
     depends_on: [T001, T034]
     boundary: "Row_A(J)∩T_n=Row_B(I)，且 Row_A(J)=Row_B(I)∪theta(Row_B(I))。山谷覆盖折叠后增加一对离轴格，末步覆盖增加一个主轴格。17576次等变、17576次生成元/toggle一致、58283条山谷边及8788条末步边仅为回归；没有给出目标二维统计量或完整分解。"
@@ -567,10 +568,10 @@ claims:
     assumptions: ["引用已发表 Type B 根 poset 行运动的周期与普通 Gaussian 二项式 CSP；平衡字不动点由周期块直接计数"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第46.5节；文档/定理/中心折叠与行运动.md；文献边界见 文档/文献.md 第4节"
-    code: ["central_dynamics.py::gaussian_root_value", "central_dynamics.py::primitive_balanced_necklace_count", "central_dynamics.py::expected_orbit_histogram", "central_dynamics.py::verify_closed_formulas"]
+    proof: "原成果 第46.5节；文档/定理/中心折叠与行运动.md；文献边界见 文档/文献.md 第4节"
+    code: ["src/typeb/rowmotion/central_dynamics.py::gaussian_root_value", "src/typeb/rowmotion/central_dynamics.py::primitive_balanced_necklace_count", "src/typeb/rowmotion/central_dynamics.py::expected_orbit_histogram", "src/typeb/rowmotion/central_dynamics.py::verify_closed_formulas"]
     witnesses:
-      - path: "central-dynamics.json"
+      - path: "见证/行运动/central-dynamics.json"
         sha256: "eb9008f33ada4b2c2280c44b0eb0da25ef36cf7488075de3c54facc59f7c3590"
     depends_on: []
     boundary: "轨道长只可能为2d（d|n），a_{2d}=(1/(2d))sum_{e|d}mu(e)binomial(2d/e,d/e)；总轨道数 o_n=(1/(2n))sum_{d|n}phi(n/d)binomial(2d,d)。一至八十阶闭式、Burnside与q-Lucas交叉检查及一至八阶实际轨道是回归。已知CSP与旋转模型不宣称首创；没有构造新平衡字等变双射，也没有把面积秩多项式误用于CSP。"
@@ -583,10 +584,10 @@ claims:
     assumptions: ["I_{n,r}={(i,j)∈T_n:j-i≤r}；W_{n,r}=N^(r+1)A_{2n-r-1}，其中 A_l 从 E 开始交替使用 E/N"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第47.1—47.2节，定理47.1；文档/定理/斜带轨道与饱和精炼.md"
-    code: ["band_refinement.py::band_ideal", "band_refinement.py::principal_word", "band_refinement.py::band_area", "band_refinement.py::band_axis_count", "band_refinement.py::verify_closed_formulas"]
+    proof: "原成果 第47.1—47.2节，定理47.1；文档/定理/斜带轨道与饱和精炼.md"
+    code: ["src/typeb/rowmotion/band_refinement.py::band_ideal", "src/typeb/rowmotion/band_refinement.py::principal_word", "src/typeb/rowmotion/band_refinement.py::band_area", "src/typeb/rowmotion/band_refinement.py::band_axis_count", "src/typeb/rowmotion/band_refinement.py::verify_closed_formulas"]
     witnesses:
-      - path: "band-refinement.json"
+      - path: "见证/行运动/band-refinement.json"
         sha256: "5a736dc211288db32f431a400f633513464dce02e9ac72a0988a0e8cf96dbb7b"
     depends_on: [T034, T035]
     boundary: "W_{n,r} 的面积理想恰为 I_{n,r}，且 Row(I_{n,r})=I_{n,r+1}（满理想后回到空理想），故给出空—满理想所在长度2n主轨道的显式代表。area(W_{n,r})=rn-floor(r²/4)，k(W_{n,r})=floor((r+1)/2)。一至八阶实际路径、72次斜带行运动循环及一至八十阶闭式只是回归；主轨道面积序列、Gaussian CSP 和折叠秩都不是目标 partner，也不增加正式链。"
@@ -599,10 +600,10 @@ claims:
     assumptions: ["每次行运动跳把补集极小元整条对角线 D_{n,r} 加入；每条对角线内部任选根序"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第47.3节，定理47.2；文档/定理/斜带轨道与饱和精炼.md"
-    code: ["band_refinement.py::diagonal_cells", "band_refinement.py::diagonal_size", "band_refinement.py::refinement_multiplicity", "band_refinement.py::refined_ideal_chain", "band_refinement.py::all_refinement_choices"]
+    proof: "原成果 第47.3节，定理47.2；文档/定理/斜带轨道与饱和精炼.md"
+    code: ["src/typeb/rowmotion/band_refinement.py::diagonal_cells", "src/typeb/rowmotion/band_refinement.py::diagonal_size", "src/typeb/rowmotion/band_refinement.py::refinement_multiplicity", "src/typeb/rowmotion/band_refinement.py::refined_ideal_chain", "src/typeb/rowmotion/band_refinement.py::all_refinement_choices"]
     witnesses:
-      - path: "band-refinement.json"
+      - path: "见证/行运动/band-refinement.json"
         sha256: "5a736dc211288db32f431a400f633513464dce02e9ac72a0988a0e8cf96dbb7b"
     depends_on: [T001, T037]
     boundary: "|D_{n,r}|=n-floor((r+1)/2)，大小依次为 n,n-1,n-1,…,1,1；任意内部顺序都保持根理想并逐格增加面积1，故得到面积0,1,…,n²的空—满饱和链。不同顺序不产生同一链，正确总数为 n!∏_{h=1}^{n-1}(h!)²；一至四阶的1、2、24、3456条全部重放只是回归，五阶不穷举是计算上限。各链共享顶点，不是互不相交正式链族，计数不能相加为目标 string 重数；也没有把既有逐行主链换名。"
@@ -615,10 +616,10 @@ claims:
     assumptions: ["中心折叠秩跳中离轴格贡献2、主轴格贡献1；轴最后规范精炼按每条对角线 i 坐标递增"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第47.4节，定理47.3；文档/定理/斜带轨道与饱和精炼.md"
-    code: ["band_refinement.py::canonical_root_order", "band_refinement.py::folded_jump_sequence_multiplicity", "band_refinement.py::refined_word_chain", "band_refinement.py::verify_order"]
+    proof: "原成果 第47.4节，定理47.3；文档/定理/斜带轨道与饱和精炼.md"
+    code: ["src/typeb/rowmotion/band_refinement.py::canonical_root_order", "src/typeb/rowmotion/band_refinement.py::folded_jump_sequence_multiplicity", "src/typeb/rowmotion/band_refinement.py::refined_word_chain", "src/typeb/rowmotion/band_refinement.py::verify_order"]
     witnesses:
-      - path: "band-refinement.json"
+      - path: "见证/行运动/band-refinement.json"
         sha256: "5a736dc211288db32f431a400f633513464dce02e9ac72a0988a0e8cf96dbb7b"
     depends_on: [T034, T038]
     boundary: "第 r=2s 条对角线唯一主轴格为 (n-s-1,n+s)，奇数对角线无主轴格；各偶数块的轴位置可独立选择，恰有 n! 种折叠秩跳序列。二阶旧逐行主链恰为一种斜带精炼，三阶起旧链第三条新增格进入对角差2而第一对角线尚未完成，故不属于本族。这些序列尚未与目标 t-统计量连接，不给出自然 partner、完整分解或新增正式链。"
@@ -631,10 +632,10 @@ claims:
     assumptions: ["使用第47节斜带精炼和中心折叠秩跳；Lehmer码采用零基轴位置与标准可用值列表解码"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第48.1—48.2节，定理48.1—48.2；文档/定理/轴码与主轨道障碍.md"
-    code: ["axis_lehmer.py::axis_code_from_choice", "axis_lehmer.py::code_from_folded_jumps", "axis_lehmer.py::permutation_from_code", "axis_lehmer.py::code_from_permutation", "axis_lehmer.py::code_fibre_multiplicity", "axis_lehmer.py::q_factorial_coefficients"]
+    proof: "原成果 第48.1—48.2节，定理48.1—48.2；文档/定理/轴码与主轨道障碍.md"
+    code: ["src/typeb/rowmotion/axis_lehmer.py::axis_code_from_choice", "src/typeb/rowmotion/axis_lehmer.py::code_from_folded_jumps", "src/typeb/rowmotion/axis_lehmer.py::permutation_from_code", "src/typeb/rowmotion/axis_lehmer.py::code_from_permutation", "src/typeb/rowmotion/axis_lehmer.py::code_fibre_multiplicity", "src/typeb/rowmotion/axis_lehmer.py::q_factorial_coefficients"]
     witnesses:
-      - path: "axis-lehmer.json"
+      - path: "见证/行运动/axis-lehmer.json"
         sha256: "9c6a53655d232237f1a468eddd82e594b24a50c29db395233a6af98e1704e8d8"
     depends_on: [T039]
     boundary: "折叠秩跳序列而非整条精炼与排列一一对应；固定码的离轴顺序纤维恒为 F_n=∏_{h=1}^{n-1}(h!)²，反演分布为 F_n[n]_t!，双变量式为 F_n[n²+1]_q[n]_t!。Lehmer码和反演公式是标准工具，新内容是轴位置运输。双变量式按链选择对重复路径顶点计重数，t标记依赖链而不是路径本身，故不是路径划分、自然partner或目标Cat(B_n;q,t)。46233个排列与3483条精炼只是有限回归。"
@@ -647,10 +648,10 @@ claims:
     assumptions: ["保留包括K_(n-3)在内的全部其他当前正式链，只考虑用一条斜带精炼直接替换主链"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第48.3节，定理48.3；文档/定理/轴码与主轨道障碍.md"
-    code: ["axis_lehmer.py::companion_obstruction", "companion_sequence.py::companion_top", "companion_sequence.py::companion_parameters", "m3_chains.py::extended_chains"]
+    proof: "原成果 第48.3节，定理48.3；文档/定理/轴码与主轨道障碍.md"
+    code: ["src/typeb/rowmotion/axis_lehmer.py::companion_obstruction", "src/typeb/chains/companion_sequence.py::companion_top", "src/typeb/chains/companion_sequence.py::companion_parameters", "src/typeb/chains/m3_chains.py::extended_chains"]
     witnesses:
-      - path: "axis-lehmer.json"
+      - path: "见证/行运动/axis-lehmer.json"
         sha256: "9c6a53655d232237f1a468eddd82e594b24a50c29db395233a6af98e1704e8d8"
     depends_on: [T015, T037, T038]
     boundary: "当前K_(n-3)的顶为 N^(2n-4)ENEN=W_(n,2n-5)，面积n²-6、轴格数n-2、参数(2,n²-7,2)。每条斜带精炼都含全部主轨道顶点，故必与该固定旧链相交。只排除固定其他旧链的直接替换，不排除重分配K_(n-3)、联合修改其他链或全新链族，不是一般不存在证明；新增正式链数为0。"
@@ -663,10 +664,10 @@ claims:
     assumptions: ["保留当前全部非主链，仅替换主链；采用第49节首块右旋、中间块左旋和固定十四格尾部根序"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第49节，定理49.1—49.4；文档/定理/主链绕行与备选不相交族.md；试错见 思维过程/第44轮-2026-11-30.md"
-    code: ["band_detour.py::detour_root_order", "band_detour.py::detour_e_layers", "band_detour.py::canonical_alignment", "band_detour.py::prove_affine_certificates", "band_detour.py::alternative_family"]
+    proof: "原成果 第49节，定理49.1—49.4；文档/定理/主链绕行与备选不相交族.md；试错见 思维过程/第44轮-2026-11-30.md"
+    code: ["src/typeb/rowmotion/band_detour.py::detour_root_order", "src/typeb/rowmotion/band_detour.py::detour_e_layers", "src/typeb/rowmotion/band_detour.py::canonical_alignment", "src/typeb/rowmotion/band_detour.py::prove_affine_certificates", "src/typeb/rowmotion/band_detour.py::alternative_family"]
     witnesses:
-      - path: "band-detour.json"
+      - path: "见证/行运动/band-detour.json"
         sha256: "048aaadc2787a9d8797307b72cdafd681f8e330218c358764c0ecfc9ab3fd3c9"
     depends_on: [T014, T015, T038, T041]
     boundary: "十阶起至少三个连续主轨道顶被旧非主链占用；候选根序是饱和线性扩展但不是纯斜带精炼。十一个二／三E字与87个旧尾段的493个同E段对全部实不可行；canonical基例同面积同E层只剩面积偏移-14、-9、-8、-6，且四处首N块不同。九至十二阶及九至八十阶闭式只是回归，一般结论由根序、轴位置、区间和精确消元证明。备选族仍有n+12条链、覆盖n³+11n²-28n+4，新增链数和覆盖增量均为0；不是自然partner、完整稳定区或完整路径分解。"
@@ -679,10 +680,10 @@ claims:
     assumptions: ["固定当前全部非主链，只讨论主行运动轨道顶点的占用和主链替换；使用第49节绕行链"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第50节，引理50.1、定理50.2—50.4；文档/定理/主轨道占用与最优保真度.md；试错见 思维过程/第45轮-2026-11-30.md"
-    code: ["orbit_fidelity.py::orbit_area_from_e", "orbit_fidelity.py::canonical_orbit_area_matches", "orbit_fidelity.py::prove_old_tail_certificates", "orbit_fidelity.py::expected_detour_orbit_r"]
+    proof: "原成果 第50节，引理50.1、定理50.2—50.4；文档/定理/主轨道占用与最优保真度.md；试错见 思维过程/第45轮-2026-11-30.md"
+    code: ["src/typeb/rowmotion/orbit_fidelity.py::orbit_area_from_e", "src/typeb/rowmotion/orbit_fidelity.py::canonical_orbit_area_matches", "src/typeb/rowmotion/orbit_fidelity.py::prove_old_tail_certificates", "src/typeb/rowmotion/orbit_fidelity.py::expected_detour_orbit_r"]
     witnesses:
-      - path: "orbit-fidelity.json"
+      - path: "见证/行运动/orbit-fidelity.json"
         sha256: "5fc08714b66512a9c4c1c3ef81aa878c81076ee9823472be43485789df86c446"
     depends_on: [T037, T041, T042]
     boundary: "同一E层轨道面积为n²-e²-e与n²-e²。十阶起非主链恰好占用r=2n-7,2n-6,2n-5，绕行恰保留其余2n-3项并达到相容性上界。九阶非主链只占1项，上界17而通用绕行保留15项，不倒填最优。九至十二阶和十至八十阶核对只是回归，一般结论由E层区间、显式字、根理想和174条精确证书证明。最优仅指主轨道保真度，新增链数和覆盖增量均为0，不是自然partner或完整路径分解。"
@@ -695,10 +696,10 @@ claims:
     assumptions: ["使用第51节从单格根 {(n-1,n)} 出发的分段显式字 V_(n,t)"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第51节，定义51.1、定理51.2、引理51.3—51.4和定理51.5；文档/定理/单格根行运动轨道.md"
-    code: ["singleton_orbit.py::expected_generators", "singleton_orbit.py::verify_closed_formulas", "singleton_orbit.py::verify_transition_order", "singleton_orbit.py::verify_witness"]
+    proof: "原成果 第51节，定义51.1、定理51.2、引理51.3—51.4和定理51.5；文档/定理/单格根行运动轨道.md"
+    code: ["src/typeb/rowmotion/singleton_orbit.py::expected_generators", "src/typeb/rowmotion/singleton_orbit.py::verify_closed_formulas", "src/typeb/rowmotion/singleton_orbit.py::verify_transition_order", "src/typeb/rowmotion/singleton_orbit.py::verify_witness"]
     witnesses:
-      - path: "singleton-orbit.json"
+      - path: "见证/行运动/singleton-orbit.json"
         sha256: "e4d2fb6de855d0a09e2dc49742ed45c3cf2b99d90cf4e78a89f70a31b48560e1"
     depends_on: [T034, T035]
     boundary: "这是第二条显式行运动轨道，不是主斜带轨道。一至十阶110个真实过渡和一至六十阶3660个字只是回归；轨道面积—E数生成式不是目标partner，不增加正式链或旧族覆盖。"
@@ -711,10 +712,10 @@ claims:
     assumptions: ["使用第47节主轨道 W_(n,r)、第51节单格根轨道 V_(n,t) 和第52节块移动 tau_k"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第52节，引理52.1、定理52.2、推论52.3和定理52.4—52.5；文档/定理/轨道间N块运输.md"
-    code: ["orbit_transport.py::transport_chain", "orbit_transport.py::verify_chain_formulas", "orbit_transport.py::verify_transport_case", "orbit_transport.py::verify_formula_range", "orbit_transport.py::verify_witness"]
+    proof: "原成果 第52节，引理52.1、定理52.2、推论52.3和定理52.4—52.5；文档/定理/轨道间N块运输.md"
+    code: ["src/typeb/rowmotion/orbit_transport.py::transport_chain", "src/typeb/rowmotion/orbit_transport.py::verify_chain_formulas", "src/typeb/rowmotion/orbit_transport.py::verify_transport_case", "src/typeb/rowmotion/orbit_transport.py::verify_formula_range", "src/typeb/rowmotion/orbit_transport.py::verify_witness"]
     witnesses:
-      - path: "orbit-transport.json"
+      - path: "见证/行运动/orbit-transport.json"
         sha256: "779bb871b834b47c8625c5217c7b50b5141eaa31159345f7123c1d0e6899651e"
     depends_on: [T016, T037, T044]
     boundary: "去重后有2n-2条两两不相交饱和链，覆盖(n-1)(2n+1)个不同顶点并使用(n-1)(2n-1)条不同边；该族与旧正式族有交点，未加入旧族。末链不是目标最长弦，正确理由是零面积锚点与长度，不是错误撤回过的统一中心条件。有限运输记录不替代一般证明。"
@@ -727,10 +728,10 @@ claims:
     assumptions: ["增广图只使用去重运输顶点、全部运输边及顶点集内部的末步覆盖 omega"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第53节，引理53.1、定理53.2—53.3、引理53.4和定理53.5；文档/定理/末步影子与路径覆盖.md"
-    code: ["terminal_shadow.py::verify_block_cover_range", "terminal_shadow.py::transport_components", "terminal_shadow.py::build_augmented_graph", "terminal_shadow.py::verify_shadow_range", "terminal_shadow.py::verify_witness"]
+    proof: "原成果 第53节，引理53.1、定理53.2—53.3、引理53.4和定理53.5；文档/定理/末步影子与路径覆盖.md"
+    code: ["src/typeb/rowmotion/terminal_shadow.py::verify_block_cover_range", "src/typeb/rowmotion/terminal_shadow.py::transport_components", "src/typeb/rowmotion/terminal_shadow.py::build_augmented_graph", "src/typeb/rowmotion/terminal_shadow.py::verify_shadow_range", "src/typeb/rowmotion/terminal_shadow.py::verify_witness"]
     witnesses:
-      - path: "terminal-shadow.json"
+      - path: "见证/行运动/terminal-shadow.json"
         sha256: "7dbb315ad916a03130dcc97443f72df6a71940ec4873a3fcc28f657e9087cf14"
     depends_on: [T001, T045]
     boundary: "内部末步边恰有3n-3条，增广图最小路径覆盖数仍为2n-2；两个换接说明末步边可参与最小覆盖但不能减少路径数。经过零面积锚点的图内路径至多有max(n(n-1)/2+1,2n-1)个顶点，故不能完成目标最长弦；只限制当前图，不排除图外延拓。第47轮统一中心障碍理由已撤回，其余运输结论不变。"
@@ -743,10 +744,10 @@ claims:
     assumptions: ["使用第54节下半根理想 L_n、固定列序、显式 U_(f,r),S_f 及运输分量 P,Q"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第54节，引理54.1、定理54.2、引理54.3和定理54.4—54.6；文档/定理/半poset列延拓与顶部截口.md"
-    code: ["half_poset_extension.py::half_poset_chain", "half_poset_extension.py::verify_top_filters", "half_poset_extension.py::verify_intersections", "half_poset_extension.py::verify_extended_path_cover", "half_poset_extension.py::verify_witness"]
+    proof: "原成果 第54节，引理54.1、定理54.2、引理54.3和定理54.4—54.6；文档/定理/半poset列延拓与顶部截口.md"
+    code: ["src/typeb/rowmotion/half_poset_extension.py::half_poset_chain", "src/typeb/rowmotion/half_poset_extension.py::verify_top_filters", "src/typeb/rowmotion/half_poset_extension.py::verify_intersections", "src/typeb/rowmotion/half_poset_extension.py::verify_extended_path_cover", "src/typeb/rowmotion/half_poset_extension.py::verify_witness"]
     witnesses:
-      - path: "half-poset-extension.json"
+      - path: "见证/行运动/half-poset-extension.json"
         sha256: "ed3e4f54404558e7f8b7ace0cb531b1d9b375779f51603fca5eabc3faa58efc7"
     depends_on: [T046]
     boundary: "H_n含n²+1个顶点并逐秩覆盖0至n²，是不同于旧主链和纯斜带精炼的新实现。任何从B顶端到满理想的饱和尾部至少与旧运输顶点额外相交2次，列序达到该下界；删去P,Q链顶后有2n-2条显式路径。该覆盖不宣称最小，也不是完整E_n分解；精确最小值由T050补全。"
@@ -759,10 +760,10 @@ claims:
     assumptions: ["顶点集恰为第52节去重运输顶点与第54节列序尾部的并集；保留该集内全部真实覆盖边"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第55.1—55.2节，定理55.1—55.2；文档/定理/诱导覆盖与入口亏格.md"
-    code: ["induced_path_cover.py::induced_cover_edges", "induced_path_cover.py::expected_edge_families", "induced_path_cover.py::expected_induced_edges", "induced_path_cover.py::verify_edge_classification", "induced_path_cover.py::verify_witness"]
+    proof: "原成果 第55.1—55.2节，定理55.1—55.2；文档/定理/诱导覆盖与入口亏格.md"
+    code: ["src/typeb/rowmotion/induced_path_cover.py::induced_cover_edges", "src/typeb/rowmotion/induced_path_cover.py::expected_edge_families", "src/typeb/rowmotion/induced_path_cover.py::expected_induced_edges", "src/typeb/rowmotion/induced_path_cover.py::verify_edge_classification", "src/typeb/rowmotion/induced_path_cover.py::verify_witness"]
     witnesses:
-      - path: "induced-path-cover.json"
+      - path: "见证/行运动/induced-path-cover.json"
         sha256: "4c64e92202bceb7e23ccdf5e912613b343e91518a4c6bd81c1520b95bf226a2c"
     depends_on: [T046, T047]
     boundary: "旧顶点间除运输边和末步影子外恰有n条补充山谷边；六阶起尾部之外恰有三条旧／新跨边，五阶另有两条。六阶起总边数为(5n²+3n+2)/2，五阶为73。穷尽性来自E数候选压缩和正逆块操作的逐块比较，不来自有限集合相等；边分类本身不给出路径最小值。"
@@ -775,10 +776,10 @@ claims:
     assumptions: ["路径覆盖无重复、无遗漏；Gamma^-(X) 表示X中顶点的全部直接前驱"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第55.2—55.3节，引理55.3—55.4和定理55.5；文档/定理/诱导覆盖与入口亏格.md"
-    code: ["induced_path_cover.py::expected_sources", "induced_path_cover.py::entry_certificate", "induced_path_cover.py::verify_sources_and_entry_certificate", "induced_path_cover.py::verify_witness"]
+    proof: "原成果 第55.2—55.3节，引理55.3—55.4和定理55.5；文档/定理/诱导覆盖与入口亏格.md"
+    code: ["src/typeb/rowmotion/induced_path_cover.py::expected_sources", "src/typeb/rowmotion/induced_path_cover.py::entry_certificate", "src/typeb/rowmotion/induced_path_cover.py::verify_sources_and_entry_certificate", "src/typeb/rowmotion/induced_path_cover.py::verify_witness"]
     witnesses:
-      - path: "induced-path-cover.json"
+      - path: "见证/行运动/induced-path-cover.json"
         sha256: "4c64e92202bceb7e23ccdf5e912613b343e91518a4c6bd81c1520b95bf226a2c"
     depends_on: [T048]
     boundary: "任意路径覆盖满足p≥|X|-|Gamma^-(X)|。完整源集有2n-6个源；证书再加入A0,B1,P0,R2,Q0,P2,R4,S3八个源外顶点，得到|X|=2n+2、前驱数5和下界2n-3。五阶R4多出的前驱U31已由S3统一收集；该证明不是有限最大匹配，也不处理完整E_n。"
@@ -791,10 +792,10 @@ claims:
     assumptions: ["只讨论第55节完整诱导图；路径须顶点两两不相交、无遗漏且逐边饱和"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第55.4节，定理55.6；结合T049下界；文档/定理/诱导覆盖与入口亏格.md"
-    code: ["induced_path_cover.py::optimal_path_cover", "induced_path_cover.py::verify_optimal_path_cover", "induced_path_cover.py::verify_formula_range", "induced_path_cover.py::verify_witness"]
+    proof: "原成果 第55.4节，定理55.6；结合T049下界；文档/定理/诱导覆盖与入口亏格.md"
+    code: ["src/typeb/rowmotion/induced_path_cover.py::optimal_path_cover", "src/typeb/rowmotion/induced_path_cover.py::verify_optimal_path_cover", "src/typeb/rowmotion/induced_path_cover.py::verify_formula_range", "src/typeb/rowmotion/induced_path_cover.py::verify_witness"]
     witnesses:
-      - path: "induced-path-cover.json"
+      - path: "见证/行运动/induced-path-cover.json"
         sha256: "4c64e92202bceb7e23ccdf5e912613b343e91518a4c6bd81c1520b95bf226a2c"
     depends_on: [T047, T049]
     boundary: "H_n,A*C3,C_t(4≤t≤2n-4),P^-,Q^-给出2n-3条路径，与入口下界相等，故pc(Ghat_n)=2n-3且最优覆盖包含n²+1顶点的H_n。第54节2n-2覆盖正确但不最优。最小值只属于指定扩并诱导图，不是完整E_n的路径覆盖数；新增正式目标链数为0，旧正式族不变，未给出目标string参数、自然partner、完整稳定区或完整路径分解。五至九阶有限匹配仅为交叉检查。"
@@ -807,10 +808,10 @@ claims:
     assumptions: ["只比较固定二阶参考目标的string长度与min-upper、min-lower、max-upper、max-lower四种直接平坦图"]
     reads_target_coefficients: true
     conditional_target: false
-    proof: "成果.md 第38.5节，命题38.5；完整试错见 思维过程/第33轮-2026-11-30.md"
-    code: ["promotion_transport.py::orbit_comajor", "promotion_transport.py::orbit_closure_energy", "promotion_transport.py::order_two_orbit_counterexample"]
+    proof: "原成果 第38.5节，命题38.5；完整试错见 思维过程/第33轮-2026-11-30.md；当前正文：文档/定理/二行表提升.md"
+    code: ["src/typeb/transport/promotion_transport.py::orbit_comajor", "src/typeb/transport/promotion_transport.py::orbit_closure_energy", "src/typeb/transport/promotion_transport.py::order_two_orbit_counterexample"]
     witnesses:
-      - path: "promotion-transport.json"
+      - path: "见证/运输/promotion-transport.json"
         sha256: "bcfeb203f6e4077f52c38c4f4ad759be14a198b701984cabbfeafbcadc409306"
     depends_on: [D001, T026]
     boundary: "固定二阶参考只用于证伪，不参与轨道、能量或平坦图构造。四种图都只有顶点数4和2的分量，不能提供所需长度5和1的string；只排除这四种直接平坦图，不排除其他提升不变量、非平坦运输、cocyclage或晶体能量。"
@@ -823,10 +824,10 @@ claims:
     assumptions: ["只比较固定二阶参考目标的 string 长度与第36节平坦图分量"]
     reads_target_coefficients: true
     conditional_target: false
-    proof: "成果.md 第36.4节；完整试错见 思维过程/第31轮-2026-11-30.md"
-    code: ["valley_transport.py::candidate_obstruction"]
+    proof: "原成果 第36.4节；完整试错见 思维过程/第31轮-2026-11-30.md；当前正文：文档/定理/山谷运输与平坦链.md"
+    code: ["src/typeb/transport/valley_transport.py::candidate_obstruction"]
     witnesses:
-      - path: "valley-transport.json"
+      - path: "见证/运输/valley-transport.json"
         sha256: "bcb0b36ed879ce8bb1c6d174b42eb7137690afd9496e44ab0fd9c1571f1933ec"
     depends_on: [D001, T024]
     boundary: "固定二阶参考只用于证伪，不参与山谷公式或平坦图构造。目标所需长度为1和5，而平坦图有三条长度2的链；一般障碍由定理36.6独立证明。本反例不排除允许非平坦山谷边的运输。"
@@ -839,10 +840,10 @@ claims:
     assumptions: ["只比较固定二阶参考目标与明确列出的 major、comajor/cocharge 及其 evacuation 版本"]
     reads_target_coefficients: true
     conditional_target: false
-    proof: "成果.md 第34.6节；完整试错见 思维过程/第30轮-2026-11-29.md"
-    code: ["two_row.py::candidate_counterexamples", "two_row.py::evacuate_two_row"]
+    proof: "原成果 第34.6节；完整试错见 思维过程/第30轮-2026-11-29.md；当前正文：文档/定理/二行表与折叠.md"
+    code: ["src/typeb/coordinates/two_row.py::candidate_counterexamples", "src/typeb/coordinates/two_row.py::evacuate_two_row"]
     witnesses:
-      - path: "two-row.json"
+      - path: "见证/坐标/two-row.json"
         sha256: "537182fb2be59df7821da4094afd2a21730d7a91ccd88300a56efb2c59711570"
     depends_on: [D001, T021]
     boundary: "固定二阶参考只用于证伪，不参与坐标构造。只排除明确候选，不排除跨形状 cocyclage、最高权晶体能量、其他 evacuation 配对或复杂折叠。"
@@ -855,10 +856,10 @@ claims:
     assumptions: ["只比较 R=cc-des 本身与固定二阶参考目标"]
     reads_target_coefficients: true
     conditional_target: false
-    proof: "成果.md 第35.4节；NENE 的 area=0、R=2，而参考目标要求4"
-    code: ["terminal_transport.py::candidate_counterexample"]
+    proof: "原成果 第35.4节；NENE 的 area=0、R=2，而参考目标要求4；当前正文：文档/定理/末步运输与既约comajor.md"
+    code: ["src/typeb/transport/terminal_transport.py::candidate_counterexample"]
     witnesses:
-      - path: "terminal-transport.json"
+      - path: "见证/运输/terminal-transport.json"
         sha256: "07d2e56a6bbb87c274e5b87f1c2cb616eefc329fe167cabdb30f2047163eee5a"
     depends_on: [D001, T023]
     boundary: "固定二阶数值只用于证伪，不参与 R 或运输构造。只排除 R 本身，不排除其他奇长度前缀统计量、跨形状 cocyclage、晶体能量或复杂运输。"
@@ -871,10 +872,10 @@ claims:
     assumptions: ["使用文献中的映射和面积向量约定"]
     reads_target_coefficients: false
     conditional_target: false
-    proof: "成果.md 第15.1节；原始出处见 文档/文献.md"
-    code: ["zeta_maps.py"]
+    proof: "原成果 第15.1节；原始出处见 文档/文献.md；当前正文：文档/定理/失败路线与zeta复现.md"
+    code: ["src/typeb/core/zeta_maps.py"]
     witnesses:
-      - path: "zeta-counterexamples.json"
+      - path: "见证/反例/zeta-counterexamples.json"
         sha256: "a895a4a73c8918da98a9eec8ef65d7016ee0bdbc14d62dae413879a8cc854cc4"
     depends_on: []
     boundary: "复现不宣称首创；Type B 显式 dinv 公式仍只验证至四阶。"
@@ -887,14 +888,14 @@ claims:
     assumptions: ["读取各阶提交目标并求解有限链覆盖"]
     reads_target_coefficients: true
     conditional_target: false
-    proof: "成果.md 第9.4节；仅为有限计算见证"
-    code: ["research.py::verify_decomposition", "recursive.py"]
+    proof: "原成果 第9.4节；仅为有限计算见证；当前正文：文档/定理/稳定区与有限见证.md"
+    code: ["src/typeb/core/research.py::verify_decomposition", "src/typeb/core/recursive.py"]
     witnesses:
-      - path: "decompositions.json"
+      - path: "见证/分解/decompositions.json"
         sha256: "424be42a10517d290ca279dca29a7b1f8a53354061aa78d86098bc522f64ad3a"
-      - path: "decomposition-n5.json"
+      - path: "见证/分解/decomposition-n5.json"
         sha256: "5d4977e5a1024bd6f8e1b0bcd7d0a9e9c187c8167bfb85b0ebb33694e3d98a84"
-      - path: "recursive-decompositions.json"
+      - path: "见证/分解/recursive-decompositions.json"
         sha256: "9504f52efd06765acbab945650be87fbaa944d8d6de166bf2d6599fc4d0a1f19"
     depends_on: [D001]
     boundary: "不是自然统计量或任意阶证明；五、六阶目标仍缺独立原始计算记录。"
@@ -907,12 +908,12 @@ claims:
     assumptions: ["使用保存的旧链锚点与目标无关有限流；旧锚点有目标引导来源"]
     reads_target_coefficients: false
     conditional_target: true
-    proof: "成果.md 第10—11节"
-    code: ["prefix_flow.py", "stable_zone.py"]
+    proof: "原成果 第10—11节；当前正文：文档/定理/稳定区与有限见证.md、文档/定理/前缀与递归.md"
+    code: ["src/typeb/core/prefix_flow.py", "src/typeb/core/stable_zone.py"]
     witnesses:
-      - path: "stable-zone-decompositions.json"
+      - path: "见证/分解/stable-zone-decompositions.json"
         sha256: "a984acefd86119d7fb2b5061dafd136c2b3165f43e987398ffbe7e297e6d9ea3"
-      - path: "stable-boundary-decompositions.json"
+      - path: "见证/分解/stable-boundary-decompositions.json"
         sha256: "b33e7222c3558a377831024be56bda96fc760bce9a7d7a8c095f1e174f08efa0"
     depends_on: [F001, C001]
     boundary: "三阶完整；四至七阶仍为部分覆盖，七阶目标核对有条件性来源限制。"
@@ -922,11 +923,11 @@ claims:
     type: conjecture
     status: conjectural
     orders: "猜想适用于 r≤n-2；现有核对至题库 n≤9"
-    assumptions: ["使用成果.md 第12节的稳定区分拆标记"]
+    assumptions: ["使用原成果第12节的稳定区分拆标记；当前正文见文档/定理/稳定区与有限见证.md"]
     reads_target_coefficients: true
     conditional_target: true
-    proof: "无任意阶证明；猜想起点见 成果.md 第12节"
-    code: ["stable_zone.py", "defect.py"]
+    proof: "无任意阶证明；猜想起点见 原成果 第12节；当前正文：文档/定理/稳定区与有限见证.md"
+    code: ["src/typeb/core/stable_zone.py", "src/typeb/core/defect.py"]
     witnesses: []
     depends_on: [D001]
     boundary: "n≤6 匹配记录目标；n=7,8,9 只匹配条件性补全。边界区不能直接沿用。"
@@ -939,12 +940,12 @@ claims:
     assumptions: ["只讨论 string 参数层面的替代见证"]
     reads_target_coefficients: true
     conditional_target: false
-    proof: "成果.md 第13节"
-    code: ["research.py::verify_nonuniqueness_witness", "defect.py"]
+    proof: "原成果 第13节；当前正文：文档/定理/稳定区与有限见证.md"
+    code: ["src/typeb/core/research.py::verify_nonuniqueness_witness", "src/typeb/core/defect.py"]
     witnesses:
-      - path: "n6-specialization-nonuniqueness.json"
+      - path: "见证/反例/n6-specialization-nonuniqueness.json"
         sha256: "40b20490590af4af5a7bcb4c34ffa0557b8b6da88e0d1443707e61021f7698bf"
-      - path: "specialization-nonuniqueness.json"
+      - path: "见证/反例/specialization-nonuniqueness.json"
         sha256: "b0705efd05db607843098d42b3dc9c3e1f18e1754ff1b6099819c262b53f8d3a"
     depends_on: [D001]
     boundary: "不宣称替代组有路径级饱和链实现，也不说明原问题无法组合定义。"
@@ -960,7 +961,7 @@ claims:
     reads_target_coefficients: true
     conditional_target: true
     proof: "data/README.md；官方原题与 checker 链接见 文档/文献.md"
-    code: ["research.py::load_targets"]
+    code: ["src/typeb/core/research.py::load_targets"]
     witnesses:
       - path: "data/polynomials.json"
         sha256: "ec4c581946d2b0e686b7f9cc26871c3bfb846c12f7d3709111f99cfbe897cbee"
