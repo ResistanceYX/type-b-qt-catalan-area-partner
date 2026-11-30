@@ -1,7 +1,7 @@
 schema_version: 1
 snapshot:
   through_round: 31
-  segment: "A"
+  segment: "B"
   updated_on: "2026-11-30"
   original_problem_solved: false
   natural_target_independent_partner_found: false
@@ -366,6 +366,38 @@ claims:
         sha256: "07d2e56a6bbb87c274e5b87f1c2cb616eefc329fe167cabdb30f2047163eee5a"
     depends_on: [T002, T021]
     boundary: "第3节完美匹配不是新成果；新增的是运输递推、R 的不变性与端点及 1+q 因子化。66196条路径和33098个匹配对只是回归。R 本身不是 partner，有限区间无空缺未登记为定理，也不增加正式链。"
+
+  - id: T024
+    title: "山谷三对 descent 运输、既约 comajor 平坦链分解、精确计数与任意阶长度障碍"
+    type: theorem
+    status: proved
+    orders: "任意 ballot 字与任意 n；完整目标分解障碍为 n≥2"
+    assumptions: ["使用第35—36节的既约 comajor、平坦覆盖和 SL2-string 链长约定"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第36.1—36.4节，定理36.1—36.4、命题36.5和定理36.6"
+    code: ["valley_transport.py::valley_record", "valley_transport.py::flat_components", "valley_transport.py::expected_quartets", "valley_transport.py::verify_valley_transport"]
+    witnesses:
+      - path: "valley-transport.json"
+        sha256: "bcb0b36ed879ce8bb1c6d174b42eb7137690afd9496e44ab0fd9c1571f1933ec"
+    depends_on: [T001, T023]
+    boundary: "任意阶结论来自局部字公式、图分量分类和 ballot 计数；66196条路径、252763条山谷边和26365个平坦分量只是回归。平坦图是完整路径划分但不是目标 string 分解；长度障碍只排除仅使用 R 平坦边，不排除非平坦山谷边或其他统计量，也不增加正式链。"
+
+  - id: X004
+    title: "二阶平坦图缺少目标所需链长的精确反例"
+    type: counterexample
+    status: exact_counterexample
+    orders: "n=2"
+    assumptions: ["只比较固定二阶参考目标的 string 长度与第36节平坦图分量"]
+    reads_target_coefficients: true
+    conditional_target: false
+    proof: "成果.md 第36.4节；完整试错见 思维过程/第31轮B-2026-11-30.md"
+    code: ["valley_transport.py::candidate_obstruction"]
+    witnesses:
+      - path: "valley-transport.json"
+        sha256: "bcb0b36ed879ce8bb1c6d174b42eb7137690afd9496e44ab0fd9c1571f1933ec"
+    depends_on: [D001, T024]
+    boundary: "固定二阶参考只用于证伪，不参与山谷公式或平坦图构造。目标所需长度为1和5，而平坦图有三条长度2的链；一般障碍由定理36.6独立证明。本反例不排除允许非平坦山谷边的运输。"
 
   - id: X002
     title: "二行表直接 descent／cocharge 与 evacuation 候选的二阶精确反例"
