@@ -1,6 +1,6 @@
 schema_version: 1
 snapshot:
-  through_round: 33
+  through_round: 34
   segment: null
   updated_on: "2026-11-30"
   original_problem_solved: false
@@ -414,6 +414,22 @@ claims:
         sha256: "bcfeb203f6e4077f52c38c4f4ad759be14a198b701984cabbfeafbcadc409306"
     depends_on: [T001, T021, T023]
     boundary: "任意阶结论来自JDT滑动、反演数比较、固定形状平移和反射计数；17576条偶长度路径、8788个末步对和26364次提升只是回归。只有Catalan例外族在提升后保持末步覆盖，其余两类面积差为2；promotion轨道不能直接当成原覆盖图中的string链，本定理不给出自然partner或完整分解，也不增加正式链。"
+
+  - id: T027
+    title: "山谷覆盖的保返／切返提升运输、逐返回参数计数、卷积恒等式与全部覆盖边闭式"
+    type: theorem
+    status: proved
+    orders: "任意山谷覆盖、任意 n≥1；卷积恒等式适用于任意 N≥0"
+    assumptions: ["使用第38—39节的标准 promotion、首次返回、山谷覆盖和固定形状面积平移约定"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第39.1—39.4节，定理39.1—39.2、引理39.3、恒等式39.4和定理39.5"
+    code: ["promotion_covers.py::valley_record", "promotion_covers.py::expected_cutting_by_k", "promotion_covers.py::convolution_identity", "promotion_covers.py::expected_counts", "promotion_covers.py::verify_witness"]
+    witnesses:
+      - path: "promotion-covers.json"
+        sha256: "95777d4eba1e344f88a05bd115f1b4a0faa1f1a661fee19d63304cfcdb6448b6"
+    depends_on: [T002, T026]
+    boundary: "任意阶结论来自字公式、反演差分、反射计数和形式生成函数；17576条路径、58283条山谷边和67071条覆盖边只是回归。保返山谷仍为覆盖，切返山谷的像有严格负面积差；保留边占多数不给出string链分解，非保留边之间的数量相等也不是自然双射。本定理不读取目标、不给出自然partner或完整分解，也不增加正式链。"
 
   - id: X005
     title: "四种轨道 comajor 末步闭包的二阶共同平坦图反例"
