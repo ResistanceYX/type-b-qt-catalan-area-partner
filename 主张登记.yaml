@@ -1,7 +1,8 @@
 schema_version: 1
 snapshot:
-  through_round: 30
-  updated_on: "2026-11-29"
+  through_round: 31
+  segment: "A"
+  updated_on: "2026-11-30"
   original_problem_solved: false
   natural_target_independent_partner_found: false
   complete_stable_zone_proved: false
@@ -350,6 +351,22 @@ claims:
     depends_on: []
     boundary: "零面积轨道恒等式不证明一般 q,t 对称性；NNENENEE 的面积向量反序使 dinv 从3变为6。中心闭包不是自然 area partner。"
 
+  - id: T023
+    title: "最大条目运输、既约 comajor 端点与 area 联合生成函数因子化"
+    type: theorem
+    status: proved
+    orders: "任意 n；comajor 上界适用于任意 ballot 前缀长度"
+    assumptions: ["使用第35节奇长度 meander、descent、comajor 与既约 comajor 定义"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第35.1—35.3节，定理35.1—35.3"
+    code: ["terminal_transport.py::transport_record", "terminal_transport.py::reduced_comajor", "terminal_transport.py::reduced_comajor_maximizers", "terminal_transport.py::verify_terminal_transport"]
+    witnesses:
+      - path: "terminal-transport.json"
+        sha256: "07d2e56a6bbb87c274e5b87f1c2cb616eefc329fe167cabdb30f2047163eee5a"
+    depends_on: [T002, T021]
+    boundary: "第3节完美匹配不是新成果；新增的是运输递推、R 的不变性与端点及 1+q 因子化。66196条路径和33098个匹配对只是回归。R 本身不是 partner，有限区间无空缺未登记为定理，也不增加正式链。"
+
   - id: X002
     title: "二行表直接 descent／cocharge 与 evacuation 候选的二阶精确反例"
     type: counterexample
@@ -365,6 +382,22 @@ claims:
         sha256: "537182fb2be59df7821da4094afd2a21730d7a91ccd88300a56efb2c59711570"
     depends_on: [D001, T021]
     boundary: "固定二阶参考只用于证伪，不参与坐标构造。只排除明确候选，不排除跨形状 cocyclage、最高权晶体能量、其他 evacuation 配对或复杂折叠。"
+
+  - id: X003
+    title: "既约 comajor 在二阶零面积纤维的精确反例"
+    type: counterexample
+    status: exact_counterexample
+    orders: "n=2"
+    assumptions: ["只比较 R=cc-des 本身与固定二阶参考目标"]
+    reads_target_coefficients: true
+    conditional_target: false
+    proof: "成果.md 第35.4节；NENE 的 area=0、R=2，而参考目标要求4"
+    code: ["terminal_transport.py::candidate_counterexample"]
+    witnesses:
+      - path: "terminal-transport.json"
+        sha256: "07d2e56a6bbb87c274e5b87f1c2cb616eefc329fe167cabdb30f2047163eee5a"
+    depends_on: [D001, T023]
+    boundary: "固定二阶数值只用于证伪，不参与 R 或运输构造。只排除 R 本身，不排除其他奇长度前缀统计量、跨形状 cocyclage、晶体能量或复杂运输。"
 
   - id: R001
     title: "Type B／Type C zeta 与 Type C sweep 的已发表结构复现"
