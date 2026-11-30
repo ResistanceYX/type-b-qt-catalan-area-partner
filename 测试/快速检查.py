@@ -35,6 +35,7 @@ def main() -> None:
     run("测试/只读共轭运输验证.py", "conjugated-transport.json")
     run("测试/只读单位覆盖冲突验证.py", "unit-cover-conflicts.json")
     run("测试/只读增广覆盖障碍验证.py", "augmented-cover-obstruction.json")
+    run("测试/只读中心折叠与行运动验证.py", "central-dynamics.json")
     run("-m", "unittest", "discover", "-s", "测试", "-p", "test_*.py", "-v")
     run("测试/检查登记.py")
     run("extra_multiplicity.py", "--verify", "extra-multiplicity.json")
@@ -54,6 +55,7 @@ def main() -> None:
     run("conjugated_transport.py", "--verify", "conjugated-transport.json")
     run("unit_cover_conflicts.py", "--verify", "unit-cover-conflicts.json")
     run("augmented_cover_obstruction.py", "--verify", "augmented-cover-obstruction.json")
+    run("central_dynamics.py", "--verify", "central-dynamics.json")
     run("research.py", "covers", "--polynomials", "data/polynomials.json", "--n", "4")
     print("快速检查全部通过；完整历史回归仍见 文档/复现.md。")
 
