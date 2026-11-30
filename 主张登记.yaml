@@ -1,6 +1,6 @@
 schema_version: 1
 snapshot:
-  through_round: 35
+  through_round: 36
   segment: null
   updated_on: "2026-11-30"
   original_problem_solved: false
@@ -445,7 +445,23 @@ claims:
       - path: "return-defects.json"
         sha256: "f661750e2b66cd3f05715d4cbab82267f0e0b3fa0509bd26d57cbab1204cfdc9"
     depends_on: [T027]
-    boundary: "任意阶结论来自字分解、高度比较、反射计数和生成函数恒等式；17576条路径、8162条切返山谷与58283总缺陷幅值只是回归。缺陷多项式回文不是路径级对合或目标q,t对称，总缺陷质量等于山谷边数不是自然单位配对；加入非保留末步边后不能直接沿用该回文。本定理不读取目标、不给出自然partner或完整分解，也不增加正式链。"
+    boundary: "任意阶结论来自字分解、高度比较、反射计数和生成函数恒等式；17576条路径、8162条切返山谷与58283总缺陷幅值只是回归。第40节的回文证明本身只使用计数，路径级解释由T029补充；缺陷多项式不是目标q,t对称，总缺陷质量等于山谷边数不是自然单位配对，加入非保留末步边后不能直接沿用该回文。本定理不读取目标、不给出自然partner或完整分解，也不增加正式链。"
+
+  - id: T029
+    title: "非负字返回对合与切返山谷的路径级缺陷对合"
+    type: theorem
+    status: proved
+    orders: "任意 m≥1 的非空偶长度非负字；任意 n≥1 与 1≤t<n 的切返山谷分层"
+    assumptions: ["使用第40—41节的首次返回、本原 Dyck 分解、有限返回类 F(n,t)、无返回类 N(n,t) 与缺陷幅值约定"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第41.1—41.4节，定理41.1、定义41.2、定理41.3和推论41.4"
+    code: ["defect_involution.py::return_involution", "defect_involution.py::cutting_involution", "defect_involution.py::verify_defect_involution", "defect_involution.py::verify_witness"]
+    witnesses:
+      - path: "defect-involution.json"
+        sha256: "6662f486247ab8433b04fb9123eea3224bf3baf2dac18bd3c7852f7cb7901b25"
+    depends_on: [T028]
+    boundary: "任意阶结论来自两种唯一分解、高度比较和互逆计算；17576条非负字、8162条切返山谷与4081个缺陷对只是回归。路径级对合解释切返缺陷回文，但不保持area，不处理非保留末步边，不给出单位缺陷配对、目标q,t对称或饱和链。本定理不读取目标、不给出自然partner或完整分解，也不增加正式链。"
 
   - id: X005
     title: "四种轨道 comajor 末步闭包的二阶共同平坦图反例"
