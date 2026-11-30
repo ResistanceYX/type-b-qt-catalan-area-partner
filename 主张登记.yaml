@@ -1,6 +1,6 @@
 schema_version: 1
 snapshot:
-  through_round: 36
+  through_round: 37
   segment: null
   updated_on: "2026-11-30"
   original_problem_solved: false
@@ -462,6 +462,22 @@ claims:
         sha256: "6662f486247ab8433b04fb9123eea3224bf3baf2dac18bd3c7852f7cb7901b25"
     depends_on: [T028]
     boundary: "任意阶结论来自两种唯一分解、高度比较和互逆计算；17576条非负字、8162条切返山谷与4081个缺陷对只是回归。路径级对合解释切返缺陷回文，但不保持area，不处理非保留末步边，不给出单位缺陷配对、目标q,t对称或饱和链。本定理不读取目标、不给出自然partner或完整分解，也不增加正式链。"
+
+  - id: T030
+    title: "切返山谷—非保留末步边的循环旋转双射与精确面积运输"
+    type: theorem
+    status: proved
+    orders: "任意 n≥1 的切返山谷、非保留末步边与缺陷对合双向运输"
+    assumptions: ["使用第38—42节的promotion、首次返回、本原Dyck分解、固定形状面积平移与缺陷对合约定"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第42.1—42.4节，定理42.1、引理42.2和定理42.3—42.4"
+    code: ["area_transport.py::last_primitive_suffix", "area_transport.py::terminal_record", "area_transport.py::rotation_record", "area_transport.py::defect_area_record", "area_transport.py::verify_area_transport", "area_transport.py::verify_witness"]
+    witnesses:
+      - path: "area-transport.json"
+        sha256: "bdd1fd0128b741b37ed85c16335140fad10d4fbe6e2c309b3540274ca4999392"
+    depends_on: [T028, T029]
+    boundary: "任意阶结论来自唯一逆分解、高度比较、反演拼接、形状偏移和缺陷公式；17576条路径、8162条切返山谷、8162条非保留末步边及8162条有向缺陷运输只是回归。本轮给出自然跨类别双射和全部面积公式，但旋转与缺陷对合不保持area，提升后下端没有统一等增量；单位提升覆盖端差不表示覆盖边、单位缺陷配对、目标q,t对称或饱和链。本定理不读取目标、不给出自然partner或完整分解，也不增加正式链。"
 
   - id: X005
     title: "四种轨道 comajor 末步闭包的二阶共同平坦图反例"
