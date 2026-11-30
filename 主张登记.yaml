@@ -1,6 +1,6 @@
 schema_version: 1
 snapshot:
-  through_round: 32
+  through_round: 33
   segment: null
   updated_on: "2026-11-30"
   original_problem_solved: false
@@ -398,6 +398,38 @@ claims:
         sha256: "7b1792c2c6553f7e46b21345bfaac25b4665ae7ebcb7565e0018a6d0d3381dd9"
     depends_on: [T023, T024]
     boundary: "任意阶结论来自后缀恒等式、descent 位置估计、完整山谷差分与图分类；66196条路径、252763条山谷边和两种平坦分量只是回归。上闭包缺平坦山谷，下闭包最大能量仅为n²-1；只排除两种直接闭包坐标，不否定其他末步不变函数、跨形状cocyclage或晶体能量，也不增加正式链。"
+
+  - id: T026
+    title: "二行表 promotion 的首次返回字公式、反演数／面积运输、末步三分類与精确计数"
+    type: theorem
+    status: proved
+    orders: "任意非空 ballot 字、任意奇长度末步前缀与任意 n"
+    assumptions: ["使用第38节的标准 promotion、NE 反演数、固定形状面积平移与末步对约定"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第38.1—38.4节，定理38.1—38.3和推论38.4"
+    code: ["promotion_transport.py::core_and_terminal_letter", "promotion_transport.py::expected_inversion_delta", "promotion_transport.py::terminal_promotion_record", "promotion_transport.py::expected_kind_counts", "promotion_transport.py::verify_promotion"]
+    witnesses:
+      - path: "promotion-transport.json"
+        sha256: "bcfeb203f6e4077f52c38c4f4ad759be14a198b701984cabbfeafbcadc409306"
+    depends_on: [T001, T021, T023]
+    boundary: "任意阶结论来自JDT滑动、反演数比较、固定形状平移和反射计数；17576条偶长度路径、8788个末步对和26364次提升只是回归。只有Catalan例外族在提升后保持末步覆盖，其余两类面积差为2；promotion轨道不能直接当成原覆盖图中的string链，本定理不给出自然partner或完整分解，也不增加正式链。"
+
+  - id: X005
+    title: "四种轨道 comajor 末步闭包的二阶共同平坦图反例"
+    type: counterexample
+    status: exact_counterexample
+    orders: "n=2"
+    assumptions: ["只比较固定二阶参考目标的string长度与min-upper、min-lower、max-upper、max-lower四种直接平坦图"]
+    reads_target_coefficients: true
+    conditional_target: false
+    proof: "成果.md 第38.5节，命题38.5；完整试错见 思维过程/第33轮-2026-11-30.md"
+    code: ["promotion_transport.py::orbit_comajor", "promotion_transport.py::orbit_closure_energy", "promotion_transport.py::order_two_orbit_counterexample"]
+    witnesses:
+      - path: "promotion-transport.json"
+        sha256: "bcfeb203f6e4077f52c38c4f4ad759be14a198b701984cabbfeafbcadc409306"
+    depends_on: [D001, T026]
+    boundary: "固定二阶参考只用于证伪，不参与轨道、能量或平坦图构造。四种图都只有顶点数4和2的分量，不能提供所需长度5和1的string；只排除这四种直接平坦图，不排除其他提升不变量、非平坦运输、cocyclage或晶体能量。"
 
   - id: X004
     title: "二阶平坦图缺少目标所需链长的精确反例"
