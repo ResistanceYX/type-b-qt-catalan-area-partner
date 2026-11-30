@@ -26,8 +26,8 @@ def require(condition: bool, message: str) -> None:
 def main() -> None:
     raw = yaml.safe_load((ROOT / "主张登记.yaml").read_text())
     require(isinstance(raw, dict) and raw.get("schema_version") == 1, "登记 schema 错误")
-    require(raw["snapshot"]["through_round"] == 38, "登记快照应覆盖至第38轮")
-    require(raw["snapshot"].get("segment") is None, "第38轮不属于第31轮分段")
+    require(raw["snapshot"]["through_round"] == 39, "登记快照应覆盖至第39轮")
+    require(raw["snapshot"].get("segment") is None, "第39轮不属于第31轮分段")
     require(raw["snapshot"]["original_problem_solved"] is False, "不得登记原问题已解决")
     claims = raw.get("claims")
     require(isinstance(claims, list) and claims, "claims 不能为空")

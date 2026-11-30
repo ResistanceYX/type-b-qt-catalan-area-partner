@@ -33,6 +33,7 @@ def main() -> None:
     run("测试/只读缺陷对合验证.py", "defect-involution.json")
     run("测试/只读面积运输验证.py", "area-transport.json")
     run("测试/只读共轭运输验证.py", "conjugated-transport.json")
+    run("测试/只读单位覆盖冲突验证.py", "unit-cover-conflicts.json")
     run("-m", "unittest", "discover", "-s", "测试", "-p", "test_*.py", "-v")
     run("测试/检查登记.py")
     run("extra_multiplicity.py", "--verify", "extra-multiplicity.json")
@@ -50,6 +51,7 @@ def main() -> None:
     run("defect_involution.py", "--verify", "defect-involution.json")
     run("area_transport.py", "--verify", "area-transport.json")
     run("conjugated_transport.py", "--verify", "conjugated-transport.json")
+    run("unit_cover_conflicts.py", "--verify", "unit-cover-conflicts.json")
     run("research.py", "covers", "--polynomials", "data/polynomials.json", "--n", "4")
     print("快速检查全部通过；完整历史回归仍见 文档/复现.md。")
 
