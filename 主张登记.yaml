@@ -1,6 +1,6 @@
 schema_version: 1
 snapshot:
-  through_round: 34
+  through_round: 35
   segment: null
   updated_on: "2026-11-30"
   original_problem_solved: false
@@ -430,6 +430,22 @@ claims:
         sha256: "95777d4eba1e344f88a05bd115f1b4a0faa1f1a661fee19d63304cfcdb6448b6"
     depends_on: [T002, T026]
     boundary: "任意阶结论来自字公式、反演差分、反射计数和形式生成函数；17576条路径、58283条山谷边和67071条覆盖边只是回归。保返山谷仍为覆盖，切返山谷的像有严格负面积差；保留边占多数不给出string链分解，非保留边之间的数量相等也不是自然双射。本定理不读取目标、不给出自然partner或完整分解，也不增加正式链。"
+
+  - id: T028
+    title: "切返山谷的后缀首次返回提升律、联合返回计数、缺陷回文与总缺陷质量恒等式"
+    type: theorem
+    status: proved
+    orders: "任意切返山谷与任意 n≥1"
+    assumptions: ["使用第38—40节的标准 promotion、首次返回、本原 Dyck 前缀、非负后缀和缺陷幅值约定"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第40.1—40.4节，定理40.1—40.2、引理40.3、推论40.4和定理40.5—40.6"
+    code: ["return_defects.py::cutting_record", "return_defects.py::expected_finite_by_pair", "return_defects.py::expected_no_return_by_k", "return_defects.py::defect_polynomial", "return_defects.py::verify_witness"]
+    witnesses:
+      - path: "return-defects.json"
+        sha256: "f661750e2b66cd3f05715d4cbab82267f0e0b3fa0509bd26d57cbab1204cfdc9"
+    depends_on: [T027]
+    boundary: "任意阶结论来自字分解、高度比较、反射计数和生成函数恒等式；17576条路径、8162条切返山谷与58283总缺陷幅值只是回归。缺陷多项式回文不是路径级对合或目标q,t对称，总缺陷质量等于山谷边数不是自然单位配对；加入非保留末步边后不能直接沿用该回文。本定理不读取目标、不给出自然partner或完整分解，也不增加正式链。"
 
   - id: X005
     title: "四种轨道 comajor 末步闭包的二阶共同平坦图反例"
