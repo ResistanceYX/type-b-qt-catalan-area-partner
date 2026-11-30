@@ -1,6 +1,6 @@
 schema_version: 1
 snapshot:
-  through_round: 40
+  through_round: 41
   segment: null
   updated_on: "2026-11-30"
   original_problem_solved: false
@@ -527,6 +527,54 @@ claims:
     depends_on: [T027, T032]
     boundary: "任意阶结论来自显式字族、普通覆盖的完整局部分类、首次返回与对角块后缀排除、面积求和和秩对称性；一至八阶17576条路径、50747条保留边、2794条好边、53541条候选边、7个有限孤立顶及16006个保留族多前驱目标只是回归，有限总数不是一般公式。孤立族z_n=NEN^(2n-3)E的面积为n(n-2)，且2area(z_n)-n²=n(n-4)；四阶恰在中心秩，只被强制为单点链，不是不可能性反例。正面积顶点没有前驱本身不是障碍，必须同时无出边且偏心。只排除使用明确候选边集的完整秩对称饱和链分解，不排除非单位对对应边、其他非保留边或全新运输。本定理不读取目标、不给出自然partner或完整分解，也不增加正式链。"
 
+  - id: T034
+    title: "中心折叠保理想并给出主轴修正面积恒等式"
+    type: theorem
+    status: proved
+    orders: "任意 n"
+    assumptions: ["Sigma(D)=D rho(D)，rho 为反序并互换 N/E；k(D)=#N(D)-n"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第46.1—46.2节；文档/定理/中心折叠与行运动.md"
+    code: ["central_dynamics.py::folded_ideal", "central_dynamics.py::shape_excess", "central_dynamics.py::detailed_record", "central_dynamics.py::verify_order"]
+    witnesses:
+      - path: "central-dynamics.json"
+        sha256: "eb9008f33ada4b2c2280c44b0eb0da25ef36cf7488075de3c54facc59f7c3590"
+    depends_on: [T027]
+    boundary: "恒等式为 area_A(Sigma(D))=2area(D)-k(D)，其中 J∩T_n=I、J=I∪theta(I)、|I∩Delta_n|=k；k=0 的普通 Dyck 路径给出面积加倍。17576条路径只是回归，不是任意阶证明。折叠面积不是自然 partner，也不是目标 string。"
+
+  - id: T035
+    title: "中心折叠与行运动等变，并运输两类覆盖的秩跳"
+    type: theorem
+    status: proved
+    orders: "任意 n"
+    assumptions: ["行运动采用补集极小生成元定义；toggle 采用 reverse linear extension，即 maximal-first"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第46.3—46.4节；文档/定理/中心折叠与行运动.md"
+    code: ["central_dynamics.py::rowmotion", "central_dynamics.py::toggle_rowmotion", "central_dynamics.py::verify_order"]
+    witnesses:
+      - path: "central-dynamics.json"
+        sha256: "eb9008f33ada4b2c2280c44b0eb0da25ef36cf7488075de3c54facc59f7c3590"
+    depends_on: [T001, T034]
+    boundary: "Row_A(J)∩T_n=Row_B(I)，且 Row_A(J)=Row_B(I)∪theta(Row_B(I))。山谷覆盖折叠后增加一对离轴格，末步覆盖增加一个主轴格。17576次等变、17576次生成元/toggle一致、58283条山谷边及8788条末步边仅为回归；没有给出目标二维统计量或完整分解。"
+
+  - id: T036
+    title: "Type B 根理想行运动轨道长度与重数的任意阶 Burnside—Möbius 公式"
+    type: theorem
+    status: proved
+    orders: "任意 n"
+    assumptions: ["引用已发表 Type B 根 poset 行运动的周期与普通 Gaussian 二项式 CSP；平衡字不动点由周期块直接计数"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第46.5节；文档/定理/中心折叠与行运动.md；文献边界见 文档/文献.md 第4节"
+    code: ["central_dynamics.py::gaussian_root_value", "central_dynamics.py::primitive_balanced_necklace_count", "central_dynamics.py::expected_orbit_histogram", "central_dynamics.py::verify_closed_formulas"]
+    witnesses:
+      - path: "central-dynamics.json"
+        sha256: "eb9008f33ada4b2c2280c44b0eb0da25ef36cf7488075de3c54facc59f7c3590"
+    depends_on: []
+    boundary: "轨道长只可能为2d（d|n），a_{2d}=(1/(2d))sum_{e|d}mu(e)binomial(2d/e,d/e)；总轨道数 o_n=(1/(2n))sum_{d|n}phi(n/d)binomial(2d,d)。一至八十阶闭式、Burnside与q-Lucas交叉检查及一至八阶实际轨道是回归。已知CSP与旋转模型不宣称首创；没有构造新平衡字等变双射，也没有把面积秩多项式误用于CSP。"
+
   - id: X005
     title: "四种轨道 comajor 末步闭包的二阶共同平坦图反例"
     type: counterexample
@@ -551,7 +599,7 @@ claims:
     assumptions: ["只比较固定二阶参考目标的 string 长度与第36节平坦图分量"]
     reads_target_coefficients: true
     conditional_target: false
-    proof: "成果.md 第36.4节；完整试错见 思维过程/第31轮B-2026-11-30.md"
+    proof: "成果.md 第36.4节；完整试错见 思维过程/第31轮-2026-11-30.md"
     code: ["valley_transport.py::candidate_obstruction"]
     witnesses:
       - path: "valley-transport.json"
