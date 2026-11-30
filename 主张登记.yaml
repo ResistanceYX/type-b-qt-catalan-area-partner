@@ -1,6 +1,6 @@
 schema_version: 1
 snapshot:
-  through_round: 40
+  through_round: 32
   segment: null
   updated_on: "2026-11-30"
   original_problem_solved: false
@@ -399,150 +399,6 @@ claims:
     depends_on: [T023, T024]
     boundary: "任意阶结论来自后缀恒等式、descent 位置估计、完整山谷差分与图分类；66196条路径、252763条山谷边和两种平坦分量只是回归。上闭包缺平坦山谷，下闭包最大能量仅为n²-1；只排除两种直接闭包坐标，不否定其他末步不变函数、跨形状cocyclage或晶体能量，也不增加正式链。"
 
-  - id: T026
-    title: "二行表 promotion 的首次返回字公式、反演数／面积运输、末步三分類与精确计数"
-    type: theorem
-    status: proved
-    orders: "任意非空 ballot 字、任意奇长度末步前缀与任意 n"
-    assumptions: ["使用第38节的标准 promotion、NE 反演数、固定形状面积平移与末步对约定"]
-    reads_target_coefficients: false
-    conditional_target: false
-    proof: "成果.md 第38.1—38.4节，定理38.1—38.3和推论38.4"
-    code: ["promotion_transport.py::core_and_terminal_letter", "promotion_transport.py::expected_inversion_delta", "promotion_transport.py::terminal_promotion_record", "promotion_transport.py::expected_kind_counts", "promotion_transport.py::verify_promotion"]
-    witnesses:
-      - path: "promotion-transport.json"
-        sha256: "bcfeb203f6e4077f52c38c4f4ad759be14a198b701984cabbfeafbcadc409306"
-    depends_on: [T001, T021, T023]
-    boundary: "任意阶结论来自JDT滑动、反演数比较、固定形状平移和反射计数；17576条偶长度路径、8788个末步对和26364次提升只是回归。只有Catalan例外族在提升后保持末步覆盖，其余两类面积差为2；promotion轨道不能直接当成原覆盖图中的string链，本定理不给出自然partner或完整分解，也不增加正式链。"
-
-  - id: T027
-    title: "山谷覆盖的保返／切返提升运输、逐返回参数计数、卷积恒等式与全部覆盖边闭式"
-    type: theorem
-    status: proved
-    orders: "任意山谷覆盖、任意 n≥1；卷积恒等式适用于任意 N≥0"
-    assumptions: ["使用第38—39节的标准 promotion、首次返回、山谷覆盖和固定形状面积平移约定"]
-    reads_target_coefficients: false
-    conditional_target: false
-    proof: "成果.md 第39.1—39.4节，定理39.1—39.2、引理39.3、恒等式39.4和定理39.5"
-    code: ["promotion_covers.py::valley_record", "promotion_covers.py::expected_cutting_by_k", "promotion_covers.py::convolution_identity", "promotion_covers.py::expected_counts", "promotion_covers.py::verify_witness"]
-    witnesses:
-      - path: "promotion-covers.json"
-        sha256: "95777d4eba1e344f88a05bd115f1b4a0faa1f1a661fee19d63304cfcdb6448b6"
-    depends_on: [T002, T026]
-    boundary: "任意阶结论来自字公式、反演差分、反射计数和形式生成函数；17576条路径、58283条山谷边和67071条覆盖边只是回归。保返山谷仍为覆盖，切返山谷的像有严格负面积差；保留边占多数不给出string链分解，非保留边之间的数量相等也不是自然双射。本定理不读取目标、不给出自然partner或完整分解，也不增加正式链。"
-
-  - id: T028
-    title: "切返山谷的后缀首次返回提升律、联合返回计数、缺陷回文与总缺陷质量恒等式"
-    type: theorem
-    status: proved
-    orders: "任意切返山谷与任意 n≥1"
-    assumptions: ["使用第38—40节的标准 promotion、首次返回、本原 Dyck 前缀、非负后缀和缺陷幅值约定"]
-    reads_target_coefficients: false
-    conditional_target: false
-    proof: "成果.md 第40.1—40.4节，定理40.1—40.2、引理40.3、推论40.4和定理40.5—40.6"
-    code: ["return_defects.py::cutting_record", "return_defects.py::expected_finite_by_pair", "return_defects.py::expected_no_return_by_k", "return_defects.py::defect_polynomial", "return_defects.py::verify_witness"]
-    witnesses:
-      - path: "return-defects.json"
-        sha256: "f661750e2b66cd3f05715d4cbab82267f0e0b3fa0509bd26d57cbab1204cfdc9"
-    depends_on: [T027]
-    boundary: "任意阶结论来自字分解、高度比较、反射计数和生成函数恒等式；17576条路径、8162条切返山谷与58283总缺陷幅值只是回归。第40节的回文证明本身只使用计数，路径级解释由T029补充；缺陷多项式不是目标q,t对称，总缺陷质量等于山谷边数不是自然单位配对，加入非保留末步边后不能直接沿用该回文。本定理不读取目标、不给出自然partner或完整分解，也不增加正式链。"
-
-  - id: T029
-    title: "非负字返回对合与切返山谷的路径级缺陷对合"
-    type: theorem
-    status: proved
-    orders: "任意 m≥1 的非空偶长度非负字；任意 n≥1 与 1≤t<n 的切返山谷分层"
-    assumptions: ["使用第40—41节的首次返回、本原 Dyck 分解、有限返回类 F(n,t)、无返回类 N(n,t) 与缺陷幅值约定"]
-    reads_target_coefficients: false
-    conditional_target: false
-    proof: "成果.md 第41.1—41.4节，定理41.1、定义41.2、定理41.3和推论41.4"
-    code: ["defect_involution.py::return_involution", "defect_involution.py::cutting_involution", "defect_involution.py::verify_defect_involution", "defect_involution.py::verify_witness"]
-    witnesses:
-      - path: "defect-involution.json"
-        sha256: "6662f486247ab8433b04fb9123eea3224bf3baf2dac18bd3c7852f7cb7901b25"
-    depends_on: [T028]
-    boundary: "任意阶结论来自两种唯一分解、高度比较和互逆计算；17576条非负字、8162条切返山谷与4081个缺陷对只是回归。路径级对合解释切返缺陷回文，但不保持area，不处理非保留末步边，不给出单位缺陷配对、目标q,t对称或饱和链。本定理不读取目标、不给出自然partner或完整分解，也不增加正式链。"
-
-  - id: T030
-    title: "切返山谷—非保留末步边的循环旋转双射与精确面积运输"
-    type: theorem
-    status: proved
-    orders: "任意 n≥1 的切返山谷、非保留末步边与缺陷对合双向运输"
-    assumptions: ["使用第38—42节的promotion、首次返回、本原Dyck分解、固定形状面积平移与缺陷对合约定"]
-    reads_target_coefficients: false
-    conditional_target: false
-    proof: "成果.md 第42.1—42.4节，定理42.1、引理42.2和定理42.3—42.4"
-    code: ["area_transport.py::last_primitive_suffix", "area_transport.py::terminal_record", "area_transport.py::rotation_record", "area_transport.py::defect_area_record", "area_transport.py::verify_area_transport", "area_transport.py::verify_witness"]
-    witnesses:
-      - path: "area-transport.json"
-        sha256: "bdd1fd0128b741b37ed85c16335140fad10d4fbe6e2c309b3540274ca4999392"
-    depends_on: [T028, T029]
-    boundary: "任意阶结论来自唯一逆分解、高度比较、反演拼接、形状偏移和缺陷公式；17576条路径、8162条切返山谷、8162条非保留末步边及8162条有向缺陷运输只是回归。本轮给出自然跨类别双射和全部面积公式，但旋转与缺陷对合不保持area，提升后下端没有统一等增量；单位提升覆盖端差不表示覆盖边、单位缺陷配对、目标q,t对称或饱和链。本定理不读取目标、不给出自然partner或完整分解，也不增加正式链。"
-
-  - id: T031
-    title: "非保留末步边上的共轭对合、精确面积运输与绝对单位差分类"
-    type: theorem
-    status: proved
-    orders: "任意 n≥1；非单位族适用于任意 n≥3"
-    assumptions: ["使用第38—43节的promotion、首次返回、本原Dyck分解、循环旋转和缺陷对合约定"]
-    reads_target_coefficients: false
-    conditional_target: false
-    proof: "成果.md 第43.1—43.4节，定理43.1—43.2和推论43.3—43.4"
-    code: ["conjugated_transport.py::finite_parameters", "conjugated_transport.py::terminal_involution_record", "conjugated_transport.py::forward_positive_unit_count", "conjugated_transport.py::forward_negative_unit_count", "conjugated_transport.py::verify_conjugated_transport", "conjugated_transport.py::verify_witness"]
-    witnesses:
-      - path: "conjugated-transport.json"
-        sha256: "38a057208b9746a0cd10aeb40f1cac67218883979b9fa2a7adab530e9593bb07"
-    depends_on: [T029, T030]
-    boundary: "任意阶结论来自共轭、唯一分解、旧面积公式和Catalan—ballot计数；17576条路径、8162条有向末步边与4081个无序对只是回归。对合在非保留末步子集内完整、前驱唯一且无像合并，但不保持area，不普遍给出单位差，也不把对应字变成覆盖边。NENNEE(NE)^(n-3)族对每个n≥3给出提升面积差3。本定理不读取目标、不给出自然partner、饱和链或完整分解，也不增加正式链。"
-
-  - id: T032
-    title: "单位提升覆盖的对角判据、闭式计数及与保留覆盖的精确前驱冲突"
-    type: theorem
-    status: proved
-    orders: "任意 n≥1 的单位对与闭式；前驱冲突结论为任意 n≥2"
-    assumptions: ["使用第38—44节的promotion、保留覆盖、共轭对合、有限返回方向及本原Dyck块分解约定"]
-    reads_target_coefficients: false
-    conditional_target: false
-    proof: "成果.md 第44.1—44.6节，定理44.1、推论44.2、引理44.3和定理44.4"
-    code: ["unit_cover_conflicts.py::unit_pair_record", "unit_cover_conflicts.py::high_ne_stable_preimage", "unit_cover_conflicts.py::diagonal_unit_pair_count", "unit_cover_conflicts.py::verify_unit_conflicts", "unit_cover_conflicts.py::verify_witness"]
-    witnesses:
-      - path: "unit-cover-conflicts.json"
-        sha256: "3a4dcdd86168bcd6fe427135c1d54b62764a984d243e5afbb177bdb592c65bb0"
-    depends_on: [T027, T031]
-    boundary: "任意阶结论来自提升字公式、等长前缀比较、N数方向、高位NE峰构造与Catalan—ballot计数；17576条路径、1538个单位对、50747条保留覆盖、2794条好覆盖和2787个冲突目标只是回归。真实好覆盖恰来自正差对角类A=R，共2G_n条且目标互异；每个n≥2恰有2G_n-1个好目标已有保留前驱，全N是唯一例外。只否定全部好边与全部保留边的直接并集具有前驱唯一性，不排除其他规范选择或删除规则，也未计算并集全部冲突重数。本定理不读取目标、不给出自然partner、饱和链或完整分解，也不增加正式链。"
-
-  - id: T033
-    title: "增广提升覆盖的任意阶孤立顶族、保留族多前驱族与秩对称障碍"
-    type: theorem
-    status: proved
-    orders: "多前驱族与孤立族为任意 n≥3；完整分解障碍为 n=3 及任意 n≥5"
-    assumptions: ["候选边集仅为保留提升覆盖与第44节好单位提升覆盖的并集", "完整分解要求由area覆盖边组成且关于最大秩n²秩对称"]
-    reads_target_coefficients: false
-    conditional_target: false
-    proof: "成果.md 第45.1—45.4节，引理45.1、定理45.2、引理45.3和定理45.4"
-    code: ["augmented_cover_obstruction.py::collision_words", "augmented_cover_obstruction.py::candidate_record", "augmented_cover_obstruction.py::good_original_source_roles", "augmented_cover_obstruction.py::verify_closed_families", "augmented_cover_obstruction.py::verify_witness"]
-    witnesses:
-      - path: "augmented-cover-obstruction.json"
-        sha256: "b1eda3a67d34bf595d9c7be712c13098429748c3f4dfee72c0101f2aca36983f"
-    depends_on: [T027, T032]
-    boundary: "任意阶结论来自显式字族、普通覆盖的完整局部分类、首次返回与对角块后缀排除、面积求和和秩对称性；一至八阶17576条路径、50747条保留边、2794条好边、53541条候选边、7个有限孤立顶及16006个保留族多前驱目标只是回归，有限总数不是一般公式。孤立族z_n=NEN^(2n-3)E的面积为n(n-2)，且2area(z_n)-n²=n(n-4)；四阶恰在中心秩，只被强制为单点链，不是不可能性反例。正面积顶点没有前驱本身不是障碍，必须同时无出边且偏心。只排除使用明确候选边集的完整秩对称饱和链分解，不排除非单位对对应边、其他非保留边或全新运输。本定理不读取目标、不给出自然partner或完整分解，也不增加正式链。"
-
-  - id: X005
-    title: "四种轨道 comajor 末步闭包的二阶共同平坦图反例"
-    type: counterexample
-    status: exact_counterexample
-    orders: "n=2"
-    assumptions: ["只比较固定二阶参考目标的string长度与min-upper、min-lower、max-upper、max-lower四种直接平坦图"]
-    reads_target_coefficients: true
-    conditional_target: false
-    proof: "成果.md 第38.5节，命题38.5；完整试错见 思维过程/第33轮-2026-11-30.md"
-    code: ["promotion_transport.py::orbit_comajor", "promotion_transport.py::orbit_closure_energy", "promotion_transport.py::order_two_orbit_counterexample"]
-    witnesses:
-      - path: "promotion-transport.json"
-        sha256: "bcfeb203f6e4077f52c38c4f4ad759be14a198b701984cabbfeafbcadc409306"
-    depends_on: [D001, T026]
-    boundary: "固定二阶参考只用于证伪，不参与轨道、能量或平坦图构造。四种图都只有顶点数4和2的分量，不能提供所需长度5和1的string；只排除这四种直接平坦图，不排除其他提升不变量、非平坦运输、cocyclage或晶体能量。"
-
   - id: X004
     title: "二阶平坦图缺少目标所需链长的精确反例"
     type: counterexample
@@ -551,7 +407,7 @@ claims:
     assumptions: ["只比较固定二阶参考目标的 string 长度与第36节平坦图分量"]
     reads_target_coefficients: true
     conditional_target: false
-    proof: "成果.md 第36.4节；完整试错见 思维过程/第31轮-2026-11-30.md"
+    proof: "成果.md 第36.4节；完整试错见 思维过程/第31轮B-2026-11-30.md"
     code: ["valley_transport.py::candidate_obstruction"]
     witnesses:
       - path: "valley-transport.json"
