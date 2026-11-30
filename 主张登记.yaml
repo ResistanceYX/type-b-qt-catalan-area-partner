@@ -1,6 +1,6 @@
 schema_version: 1
 snapshot:
-  through_round: 39
+  through_round: 40
   segment: null
   updated_on: "2026-11-30"
   original_problem_solved: false
@@ -510,6 +510,22 @@ claims:
         sha256: "3a4dcdd86168bcd6fe427135c1d54b62764a984d243e5afbb177bdb592c65bb0"
     depends_on: [T027, T031]
     boundary: "任意阶结论来自提升字公式、等长前缀比较、N数方向、高位NE峰构造与Catalan—ballot计数；17576条路径、1538个单位对、50747条保留覆盖、2794条好覆盖和2787个冲突目标只是回归。真实好覆盖恰来自正差对角类A=R，共2G_n条且目标互异；每个n≥2恰有2G_n-1个好目标已有保留前驱，全N是唯一例外。只否定全部好边与全部保留边的直接并集具有前驱唯一性，不排除其他规范选择或删除规则，也未计算并集全部冲突重数。本定理不读取目标、不给出自然partner、饱和链或完整分解，也不增加正式链。"
+
+  - id: T033
+    title: "增广提升覆盖的任意阶孤立顶族、保留族多前驱族与秩对称障碍"
+    type: theorem
+    status: proved
+    orders: "多前驱族与孤立族为任意 n≥3；完整分解障碍为 n=3 及任意 n≥5"
+    assumptions: ["候选边集仅为保留提升覆盖与第44节好单位提升覆盖的并集", "完整分解要求由area覆盖边组成且关于最大秩n²秩对称"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第45.1—45.4节，引理45.1、定理45.2、引理45.3和定理45.4"
+    code: ["augmented_cover_obstruction.py::collision_words", "augmented_cover_obstruction.py::candidate_record", "augmented_cover_obstruction.py::good_original_source_roles", "augmented_cover_obstruction.py::verify_closed_families", "augmented_cover_obstruction.py::verify_witness"]
+    witnesses:
+      - path: "augmented-cover-obstruction.json"
+        sha256: "b1eda3a67d34bf595d9c7be712c13098429748c3f4dfee72c0101f2aca36983f"
+    depends_on: [T027, T032]
+    boundary: "任意阶结论来自显式字族、普通覆盖的完整局部分类、首次返回与对角块后缀排除、面积求和和秩对称性；一至八阶17576条路径、50747条保留边、2794条好边、53541条候选边、7个有限孤立顶及16006个保留族多前驱目标只是回归，有限总数不是一般公式。孤立族z_n=NEN^(2n-3)E的面积为n(n-2)，且2area(z_n)-n²=n(n-4)；四阶恰在中心秩，只被强制为单点链，不是不可能性反例。正面积顶点没有前驱本身不是障碍，必须同时无出边且偏心。只排除使用明确候选边集的完整秩对称饱和链分解，不排除非单位对对应边、其他非保留边或全新运输。本定理不读取目标、不给出自然partner或完整分解，也不增加正式链。"
 
   - id: X005
     title: "四种轨道 comajor 末步闭包的二阶共同平坦图反例"
