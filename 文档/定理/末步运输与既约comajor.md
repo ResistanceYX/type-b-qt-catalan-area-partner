@@ -61,7 +61,7 @@ $$
 ```bash
 python3 测试/只读末步运输验证.py terminal-transport.json
 python3 terminal_transport.py --verify terminal-transport.json
-python3 -m unittest 测试/test_第31轮A.py -v
+python3 -m unittest 测试/test_第31轮.py -v
 ```
 
 正式见证记录一至九阶 66196 条路径和 33098 个匹配对。只读验证器独立重算全部四个顶层字段，不导入项目模块、不读取目标文件、不写文件；有限回归不代替第 35 节的一般证明。
