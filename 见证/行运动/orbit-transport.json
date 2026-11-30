@@ -1,0 +1,183 @@
+{
+  "metadata": {
+    "construction_reads_target_coefficients": false,
+    "target_file_read": false,
+    "solver_used": false,
+    "old_official_family_modified": false,
+    "general_proof": "文档/定理/轨道间N块运输.md",
+    "arbitrary_order_saturated_transports": true,
+    "disjoint_transport_components_for_n_at_least_3": "2n-2",
+    "unique_transport_vertices_for_n_at_least_3": "(n-1)(2n+1)",
+    "rank_symmetric_target_string_family": false,
+    "new_official_chains_added": 0,
+    "official_coverage_changed": false,
+    "natural_area_partner_found": false,
+    "complete_path_decomposition": false,
+    "finite_regressions_are_not_general_proofs": true
+  },
+  "generation": {
+    "case_max_n": 10,
+    "formula_max_n": 60
+  },
+  "case_regression": [
+    {
+      "n": 1,
+      "chains": 2,
+      "edges_with_multiplicity": 0,
+      "vertices_with_multiplicity": 2,
+      "transport_records_sha256": "be23493b4413d65b6a7f947776d2c692ff8964522c5949250c3da0d8d58d19f5",
+      "unique_edges": 0,
+      "unique_vertices": 2
+    },
+    {
+      "n": 2,
+      "chains": 4,
+      "edges_with_multiplicity": 4,
+      "vertices_with_multiplicity": 8,
+      "transport_records_sha256": "31165201fe1cd872214ba8151a7a38710bd28cdb85a793c7a4a13ed116a5121b",
+      "unique_edges": 2,
+      "unique_vertices": 4,
+      "order_two_exception": "chains 0,2 coincide and chains 1,3 coincide"
+    },
+    {
+      "n": 3,
+      "chains": 6,
+      "edges_with_multiplicity": 12,
+      "vertices_with_multiplicity": 18,
+      "transport_records_sha256": "96513ee3627a1bed738ee40a8220567e275538b8d43c837957de58d0c20e566d",
+      "unique_edges": 10,
+      "unique_vertices": 14,
+      "repeated_edges": 2,
+      "shared_vertex_excess": 4,
+      "disjoint_components": 4,
+      "overlap_classes": [
+        "0 and 2 share W_1",
+        "1 is a prefix of 2n-1"
+      ]
+    },
+    {
+      "n": 4,
+      "chains": 8,
+      "edges_with_multiplicity": 24,
+      "vertices_with_multiplicity": 32,
+      "transport_records_sha256": "4730e66425f3f180edf128c722786b54b2220b11546e0914022558182e7208d7",
+      "unique_edges": 21,
+      "unique_vertices": 27,
+      "repeated_edges": 3,
+      "shared_vertex_excess": 5,
+      "disjoint_components": 6,
+      "overlap_classes": [
+        "0 and 2 share W_1",
+        "1 is a prefix of 2n-1"
+      ]
+    },
+    {
+      "n": 5,
+      "chains": 10,
+      "edges_with_multiplicity": 40,
+      "vertices_with_multiplicity": 50,
+      "transport_records_sha256": "eee8df57bec587539ad824ca589423f57b1da255a599bbf981df97e1a6481e8b",
+      "unique_edges": 36,
+      "unique_vertices": 44,
+      "repeated_edges": 4,
+      "shared_vertex_excess": 6,
+      "disjoint_components": 8,
+      "overlap_classes": [
+        "0 and 2 share W_1",
+        "1 is a prefix of 2n-1"
+      ]
+    },
+    {
+      "n": 6,
+      "chains": 12,
+      "edges_with_multiplicity": 60,
+      "vertices_with_multiplicity": 72,
+      "transport_records_sha256": "c1a7dc9ef00205234ff3cef112280e9426c36bbb3210a696180246264f3c32f4",
+      "unique_edges": 55,
+      "unique_vertices": 65,
+      "repeated_edges": 5,
+      "shared_vertex_excess": 7,
+      "disjoint_components": 10,
+      "overlap_classes": [
+        "0 and 2 share W_1",
+        "1 is a prefix of 2n-1"
+      ]
+    },
+    {
+      "n": 7,
+      "chains": 14,
+      "edges_with_multiplicity": 84,
+      "vertices_with_multiplicity": 98,
+      "transport_records_sha256": "cfe30768a522c2405abf3e616b7004ee177b5c1cb2448a3d4fcdae8c360fa764",
+      "unique_edges": 78,
+      "unique_vertices": 90,
+      "repeated_edges": 6,
+      "shared_vertex_excess": 8,
+      "disjoint_components": 12,
+      "overlap_classes": [
+        "0 and 2 share W_1",
+        "1 is a prefix of 2n-1"
+      ]
+    },
+    {
+      "n": 8,
+      "chains": 16,
+      "edges_with_multiplicity": 112,
+      "vertices_with_multiplicity": 128,
+      "transport_records_sha256": "052769638340b0a79772dd967225602d755a7a0b1b9cb9ec734cdc8c5fc0abff",
+      "unique_edges": 105,
+      "unique_vertices": 119,
+      "repeated_edges": 7,
+      "shared_vertex_excess": 9,
+      "disjoint_components": 14,
+      "overlap_classes": [
+        "0 and 2 share W_1",
+        "1 is a prefix of 2n-1"
+      ]
+    },
+    {
+      "n": 9,
+      "chains": 18,
+      "edges_with_multiplicity": 144,
+      "vertices_with_multiplicity": 162,
+      "transport_records_sha256": "82d129719ca8539f0925879edb5b912ddba41ffce8e80a0f8b8c81a067ca2217",
+      "unique_edges": 136,
+      "unique_vertices": 152,
+      "repeated_edges": 8,
+      "shared_vertex_excess": 10,
+      "disjoint_components": 16,
+      "overlap_classes": [
+        "0 and 2 share W_1",
+        "1 is a prefix of 2n-1"
+      ]
+    },
+    {
+      "n": 10,
+      "chains": 20,
+      "edges_with_multiplicity": 180,
+      "vertices_with_multiplicity": 200,
+      "transport_records_sha256": "1815795516e326a7df001cae856e0ebf2370fc7f234443a3c1479a403dbb1ad7",
+      "unique_edges": 171,
+      "unique_vertices": 189,
+      "repeated_edges": 9,
+      "shared_vertex_excess": 11,
+      "disjoint_components": 18,
+      "overlap_classes": [
+        "0 and 2 share W_1",
+        "1 is a prefix of 2n-1"
+      ]
+    }
+  ],
+  "closed_formula_regression": {
+    "orders_checked": [
+      11,
+      60
+    ],
+    "orders_count": 50,
+    "chains_checked": 3550,
+    "edges_checked_with_multiplicity": 143300,
+    "vertices_checked_with_multiplicity": 146850,
+    "general_counts": "edges=2n(n-1), vertices=2n^2 before overlap removal",
+    "finite_checks_are_not_general_proof": true
+  }
+}

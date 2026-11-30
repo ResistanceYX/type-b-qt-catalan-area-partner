@@ -1,0 +1,280 @@
+{
+  "metadata": {
+    "witness_kind": "induced-cover-entry-deficiency-round50-v1",
+    "round": 50,
+    "date": "2026-11-30",
+    "construction_reads_target_coefficients": false,
+    "target_file_read": false,
+    "solver_used": false,
+    "old_official_family_modified": false,
+    "general_proof": "文档/定理/诱导覆盖与入口亏格.md",
+    "complete_induced_cover_classification": true,
+    "minimum_path_cover_for_n_at_least_5": "2n-3",
+    "optimal_cover_contains_round49_longest_chain": true,
+    "round49_2n_minus_2_cover_nonminimal": true,
+    "new_official_chains_added": 0,
+    "official_coverage_changed": false,
+    "natural_area_partner_found": false,
+    "complete_path_decomposition": false,
+    "finite_regressions_are_not_general_proofs": true
+  },
+  "generation": {
+    "case_max_n": 10,
+    "formula_max_n": 40
+  },
+  "case_regression": [
+    {
+      "n": 5,
+      "edge_classification": {
+        "n": 5,
+        "vertices": 57,
+        "edges": 73,
+        "family_sizes": {
+          "component": 36,
+          "terminal_shadow": 12,
+          "old_additional": 5,
+          "column_tail": 15,
+          "additional_cross": 3,
+          "order_five_exception": 2
+        },
+        "edge_count_formula_for_n_at_least_6": "(5n^2+3n+2)/2",
+        "order_five_additional_edges": 2,
+        "complete_induced_classification_checked": true,
+        "edge_set_sha256": "73e320ea393df590ce76462529aeb115ad58a1e590a92be2bbf9e0290875ef8a"
+      },
+      "optimal_cover": {
+        "paths": 7,
+        "vertices": 57,
+        "minimum_saturated_path_cover": 7,
+        "contains_n2_plus_1_vertex_chain": true,
+        "round49_2n_minus_2_cover_is_nonminimal": true,
+        "entry_deficiency_certificate": {
+          "sources": 4,
+          "source_formula": "2n-6",
+          "certificate_vertices": 12,
+          "certificate_predecessors": 5,
+          "entry_deficiency": 7,
+          "minimum_path_lower_bound": 7,
+          "sources_sha256": "f8b7696c877e9db9482ca38d633b1abb62778dd300a8250d08bd441d7d5bf6e9",
+          "certificate_sha256": "ee05bceac8e127af87d1171afe9ee18440d99d0dbd7bb0ad7f7009ee4ed483e4",
+          "certificate_predecessors_sha256": "917a855055bf5c364d8aa2e09d176fad481c81099f703f7e85b261d5d662e15c"
+        },
+        "cover_sha256": "90a097e73bdabb6fc9e74bbf187f4ea9aa66428bdfd376ba8f5a9d02d7304d75"
+      },
+      "finite_checks_are_not_general_proof": true
+    },
+    {
+      "n": 6,
+      "edge_classification": {
+        "n": 6,
+        "vertices": 84,
+        "edges": 100,
+        "family_sizes": {
+          "component": 55,
+          "terminal_shadow": 15,
+          "old_additional": 6,
+          "column_tail": 21,
+          "additional_cross": 3,
+          "order_five_exception": 0
+        },
+        "edge_count_formula_for_n_at_least_6": "(5n^2+3n+2)/2",
+        "order_five_additional_edges": 0,
+        "complete_induced_classification_checked": true,
+        "edge_set_sha256": "62566e201b51f129447885c79e1fbae736f77ed2c4e40b4144f80d0f6988be60"
+      },
+      "optimal_cover": {
+        "paths": 9,
+        "vertices": 84,
+        "minimum_saturated_path_cover": 9,
+        "contains_n2_plus_1_vertex_chain": true,
+        "round49_2n_minus_2_cover_is_nonminimal": true,
+        "entry_deficiency_certificate": {
+          "sources": 6,
+          "source_formula": "2n-6",
+          "certificate_vertices": 14,
+          "certificate_predecessors": 5,
+          "entry_deficiency": 9,
+          "minimum_path_lower_bound": 9,
+          "sources_sha256": "cad4c9b4e992d8639e9ec728126d3c24cc46b0d9fd37a12e25323e35a51eda07",
+          "certificate_sha256": "f475615c56fee2267476c5b2ae061126f8469ea8c380ec6e58e84d1b2a587ea9",
+          "certificate_predecessors_sha256": "c74f07b00d62acbb1e389edd90be7ffbcc0e5b9d80f58f7ac5a9eeb9a0355247"
+        },
+        "cover_sha256": "27b4e117baaa4b1faf5c19f9e1e37b7227412cbe34ffd5fa7e16c53a74eb6196"
+      },
+      "finite_checks_are_not_general_proof": true
+    },
+    {
+      "n": 7,
+      "edge_classification": {
+        "n": 7,
+        "vertices": 116,
+        "edges": 134,
+        "family_sizes": {
+          "component": 78,
+          "terminal_shadow": 18,
+          "old_additional": 7,
+          "column_tail": 28,
+          "additional_cross": 3,
+          "order_five_exception": 0
+        },
+        "edge_count_formula_for_n_at_least_6": "(5n^2+3n+2)/2",
+        "order_five_additional_edges": 0,
+        "complete_induced_classification_checked": true,
+        "edge_set_sha256": "f7a4fa99596872a0571005057f6bac37079275ec6dc386bc066beb7c639115f7"
+      },
+      "optimal_cover": {
+        "paths": 11,
+        "vertices": 116,
+        "minimum_saturated_path_cover": 11,
+        "contains_n2_plus_1_vertex_chain": true,
+        "round49_2n_minus_2_cover_is_nonminimal": true,
+        "entry_deficiency_certificate": {
+          "sources": 8,
+          "source_formula": "2n-6",
+          "certificate_vertices": 16,
+          "certificate_predecessors": 5,
+          "entry_deficiency": 11,
+          "minimum_path_lower_bound": 11,
+          "sources_sha256": "3d3e0e9bd69b03e8cbfafcb2b347f7e758bdc49158cf0c811d5ae80544d81c2c",
+          "certificate_sha256": "5fd19a7fddf6d5b48a4fbe23a0b01483f79d802769b0e02e1a00e2852b66d450",
+          "certificate_predecessors_sha256": "17dd20dd40bebfa18b1fb74d3a1ca7768db4cb05859c1cde8cf4fc5ddbc0c9e8"
+        },
+        "cover_sha256": "3ca74772e4db64baef67861f9b0209178edf00dfb580d33b82a9b4c710082288"
+      },
+      "finite_checks_are_not_general_proof": true
+    },
+    {
+      "n": 8,
+      "edge_classification": {
+        "n": 8,
+        "vertices": 153,
+        "edges": 173,
+        "family_sizes": {
+          "component": 105,
+          "terminal_shadow": 21,
+          "old_additional": 8,
+          "column_tail": 36,
+          "additional_cross": 3,
+          "order_five_exception": 0
+        },
+        "edge_count_formula_for_n_at_least_6": "(5n^2+3n+2)/2",
+        "order_five_additional_edges": 0,
+        "complete_induced_classification_checked": true,
+        "edge_set_sha256": "04c0b53af760ad9f2526ac06a262af7ac8db024d2418e8b7f982c3e3439ede4c"
+      },
+      "optimal_cover": {
+        "paths": 13,
+        "vertices": 153,
+        "minimum_saturated_path_cover": 13,
+        "contains_n2_plus_1_vertex_chain": true,
+        "round49_2n_minus_2_cover_is_nonminimal": true,
+        "entry_deficiency_certificate": {
+          "sources": 10,
+          "source_formula": "2n-6",
+          "certificate_vertices": 18,
+          "certificate_predecessors": 5,
+          "entry_deficiency": 13,
+          "minimum_path_lower_bound": 13,
+          "sources_sha256": "60129ed896c20f08ccbb75d066512dd34ddafb548d1cefea8b78cac250efa6a4",
+          "certificate_sha256": "8196342a7d95c9e31f0b93fc838ff138932e6dac4341da522e48eaa5bc035d80",
+          "certificate_predecessors_sha256": "21ad2320ae51dfa20c2e83eed2c2a0c122c1aea49e0413f0012a47548528ceac"
+        },
+        "cover_sha256": "d8ed045067e8982537c8a4c423a2334db02359e49bfdcc7dd96a402fa1cf68c7"
+      },
+      "finite_checks_are_not_general_proof": true
+    },
+    {
+      "n": 9,
+      "edge_classification": {
+        "n": 9,
+        "vertices": 195,
+        "edges": 217,
+        "family_sizes": {
+          "component": 136,
+          "terminal_shadow": 24,
+          "old_additional": 9,
+          "column_tail": 45,
+          "additional_cross": 3,
+          "order_five_exception": 0
+        },
+        "edge_count_formula_for_n_at_least_6": "(5n^2+3n+2)/2",
+        "order_five_additional_edges": 0,
+        "complete_induced_classification_checked": true,
+        "edge_set_sha256": "5f0a37c5563b61b0eb4dd00889e4a9df52ab55ecbbcfa0c0c0103d5e58e9fd49"
+      },
+      "optimal_cover": {
+        "paths": 15,
+        "vertices": 195,
+        "minimum_saturated_path_cover": 15,
+        "contains_n2_plus_1_vertex_chain": true,
+        "round49_2n_minus_2_cover_is_nonminimal": true,
+        "entry_deficiency_certificate": {
+          "sources": 12,
+          "source_formula": "2n-6",
+          "certificate_vertices": 20,
+          "certificate_predecessors": 5,
+          "entry_deficiency": 15,
+          "minimum_path_lower_bound": 15,
+          "sources_sha256": "cd7ee3288a79ccd7859b2582648718332f6af6fa554fed6e323b88ae8db99287",
+          "certificate_sha256": "95f4e1cb868ff7c8acd0ff901f75ef77548b4956efc47a159cb7eed7ebd9bfd6",
+          "certificate_predecessors_sha256": "c9b26206c3fecf98fdc4c45a51656560bfa707957ac061eee4e5fd7539c75030"
+        },
+        "cover_sha256": "5e0cbcc14cb1f8f66f1454e0654823f7269af1032087f56a0963e1dd42e2a36d"
+      },
+      "finite_checks_are_not_general_proof": true
+    },
+    {
+      "n": 10,
+      "edge_classification": {
+        "n": 10,
+        "vertices": 242,
+        "edges": 266,
+        "family_sizes": {
+          "component": 171,
+          "terminal_shadow": 27,
+          "old_additional": 10,
+          "column_tail": 55,
+          "additional_cross": 3,
+          "order_five_exception": 0
+        },
+        "edge_count_formula_for_n_at_least_6": "(5n^2+3n+2)/2",
+        "order_five_additional_edges": 0,
+        "complete_induced_classification_checked": true,
+        "edge_set_sha256": "0790e5d31a3590dabde28d68ceee5f5a2005afeae172768220deed5726f76afa"
+      },
+      "optimal_cover": {
+        "paths": 17,
+        "vertices": 242,
+        "minimum_saturated_path_cover": 17,
+        "contains_n2_plus_1_vertex_chain": true,
+        "round49_2n_minus_2_cover_is_nonminimal": true,
+        "entry_deficiency_certificate": {
+          "sources": 14,
+          "source_formula": "2n-6",
+          "certificate_vertices": 22,
+          "certificate_predecessors": 5,
+          "entry_deficiency": 17,
+          "minimum_path_lower_bound": 17,
+          "sources_sha256": "85a359cbcbfd47703b2ee374c035d83dcad8b7eacb0bba5014623047ce599cb3",
+          "certificate_sha256": "a2e1ce2bf8b023954282ffafd721cc6877753fd6e9b535113d037558b69b4f4d",
+          "certificate_predecessors_sha256": "294667d9610b35dd2f787b7d65bfc426f631c64b308f634e6f5afae29e428010"
+        },
+        "cover_sha256": "14d3c33a16e99df567f28e278876e6288ec856ccc971d574ceb74b89f040d328"
+      },
+      "finite_checks_are_not_general_proof": true
+    }
+  ],
+  "closed_formula_regression": {
+    "orders_checked": [
+      11,
+      40
+    ],
+    "orders_count": 30,
+    "vertices_checked": 53915,
+    "induced_edges_checked": 55565,
+    "path_cover_vertices_checked": 53915,
+    "minimum_path_cover_formula_for_n_at_least_5": "2n-3",
+    "contains_longest_chain": true,
+    "finite_checks_are_not_general_proof": true
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "metadata": {
+    "construction_reads_target_coefficients": false,
+    "target_file_read": false,
+    "solver_used": false,
+    "old_official_family_modified": false,
+    "alternative_family_constructed": true,
+    "new_chains_added": 0,
+    "coverage_or_string_parameters_changed": false,
+    "candidate_is_band_refinement": false,
+    "candidate_is_saturated_principal_chain": true,
+    "order_nine_is_explicit_finite_base": true,
+    "arbitrary_order_disjointness_for_n_at_least_10_uses_exact_affine_certificates": true,
+    "arbitrary_order_proof_also_uses_prefix_and_E_layer_exclusions": true,
+    "canonical_base_handled_separately": true,
+    "canonical_same_area_same_E_offsets": [
+      -14,
+      -9,
+      -8,
+      -6
+    ],
+    "canonical_four_words_separated_by_first_N_blocks": true,
+    "finite_regressions_are_not_general_proofs": true,
+    "natural_area_partner_found": false,
+    "complete_path_decomposition": false
+  },
+  "generation": {
+    "case_max_n": 12,
+    "formula_max_n": 80
+  },
+  "case_regression": [
+    {
+      "n": 9,
+      "chains": 21,
+      "candidate_vertices": 82,
+      "candidate_parameters": [
+        0,
+        82,
+        0
+      ],
+      "candidate_nonprincipal_pairs_checked": 20,
+      "canonical_key_words_checked_against_root_construction": 4,
+      "candidate_pairwise_disjoint_from_all_nonprincipal_chains": true,
+      "combined_vertices": 1372,
+      "candidate_chain_sha256": "c413c2686f032945aadf3bde93d40ecfc36378d8eb71ffd4b8d70cb768e54494",
+      "finite_regression_not_standalone_general_proof": true
+    },
+    {
+      "n": 10,
+      "chains": 22,
+      "candidate_vertices": 101,
+      "candidate_parameters": [
+        0,
+        101,
+        0
+      ],
+      "candidate_nonprincipal_pairs_checked": 21,
+      "canonical_key_words_checked_against_root_construction": 4,
+      "candidate_pairwise_disjoint_from_all_nonprincipal_chains": true,
+      "combined_vertices": 1824,
+      "candidate_chain_sha256": "12122a88d2fcdd2d3ddfcee19f5fe2ba3b84b63fcc1ac4549d657525ea189b76",
+      "finite_regression_not_standalone_general_proof": true
+    },
+    {
+      "n": 11,
+      "chains": 23,
+      "candidate_vertices": 122,
+      "candidate_parameters": [
+        0,
+        122,
+        0
+      ],
+      "candidate_nonprincipal_pairs_checked": 22,
+      "canonical_key_words_checked_against_root_construction": 4,
+      "candidate_pairwise_disjoint_from_all_nonprincipal_chains": true,
+      "combined_vertices": 2358,
+      "candidate_chain_sha256": "c9a3ee0a95df70e17727906466b509e15456f05414f2db4a4c464d18c10873ff",
+      "finite_regression_not_standalone_general_proof": true
+    },
+    {
+      "n": 12,
+      "chains": 24,
+      "candidate_vertices": 145,
+      "candidate_parameters": [
+        0,
+        145,
+        0
+      ],
+      "candidate_nonprincipal_pairs_checked": 23,
+      "canonical_key_words_checked_against_root_construction": 4,
+      "candidate_pairwise_disjoint_from_all_nonprincipal_chains": true,
+      "combined_vertices": 2980,
+      "candidate_chain_sha256": "6d4aefa6dd2f6be8c79afdfab4b86feac7863bc580cd9c22ff196662596ebf97",
+      "finite_regression_not_standalone_general_proof": true
+    }
+  ],
+  "closed_formula_regression": {
+    "orders_checked": [
+      9,
+      80
+    ],
+    "orders_count": 72,
+    "root_order_cardinality_checked": true,
+    "prefix_formulas_checked": true,
+    "all_detour_E_layer_formulas_checked": true,
+    "E_two_and_three_areas_checked": true,
+    "tail_low_E_words_checked": true,
+    "canonical_E_layer_formulas_checked": true,
+    "canonical_same_area_same_E_area_offsets": [
+      -14,
+      -9,
+      -8,
+      -6
+    ],
+    "canonical_four_first_N_block_exclusions_checked_per_order": true,
+    "canonical_low_E_suffix_separations_checked": 72,
+    "orbit_word_formula_checks": 288,
+    "generic_companion_membership_checks_from_order_10": 142
+  },
+  "affine_certificates": {
+    "minimum_n": 10,
+    "old_and_changed_tail_segments": 87,
+    "candidate_low_E_segments": 11,
+    "candidate_same_E_pairs": 493,
+    "candidate_all_real_infeasible": true,
+    "candidate_pair_records_sha256": "6d7a376cbf1d59d9130474ad60a08070f04d7338654e30dc76e25b83ad9b8c55",
+    "orbit_low_words": 4,
+    "orbit_same_E_pairs": 174,
+    "orbit_pairs_not_proved_infeasible": {
+      "W_2n-7": [
+        "102:W"
+      ],
+      "W_2n-6": [
+        "102:W"
+      ],
+      "W_2n-5": [],
+      "W_2n-4": []
+    },
+    "orbit_pair_records_sha256": "41407a870a2d7a25fa0c851a707f39e60fbb8ebed2f2bf8f6d9b9c577921e96e",
+    "method": "exact rational Fourier-Motzkin projection; no real solution implies no integer solution",
+    "finite_path_enumeration_used": false,
+    "target_coefficients_read": false
+  }
+}
