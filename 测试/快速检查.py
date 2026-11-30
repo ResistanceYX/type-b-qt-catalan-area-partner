@@ -24,6 +24,7 @@ def main() -> None:
     run("测试/只读NDN验证.py", "ndn-coordinates.json")
     run("测试/只读NDN盈余验证.py", "ndn-slack.json")
     run("测试/只读二行表验证.py", "two-row.json")
+    run("测试/只读末步运输验证.py", "terminal-transport.json")
     run("-m", "unittest", "discover", "-s", "测试", "-p", "test_*.py", "-v")
     run("测试/检查登记.py")
     run("extra_multiplicity.py", "--verify", "extra-multiplicity.json")
@@ -32,6 +33,7 @@ def main() -> None:
     run("ndn_coordinates.py", "--verify", "ndn-coordinates.json")
     run("ndn_slack.py", "--verify", "ndn-slack.json")
     run("two_row.py", "--verify", "two-row.json")
+    run("terminal_transport.py", "--verify", "terminal-transport.json")
     run("research.py", "covers", "--polynomials", "data/polynomials.json", "--n", "4")
     print("快速检查全部通过；完整历史回归仍见 文档/复现.md。")
 
