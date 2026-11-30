@@ -1,6 +1,6 @@
 schema_version: 1
 snapshot:
-  through_round: 38
+  through_round: 39
   segment: null
   updated_on: "2026-11-30"
   original_problem_solved: false
@@ -494,6 +494,22 @@ claims:
         sha256: "38a057208b9746a0cd10aeb40f1cac67218883979b9fa2a7adab530e9593bb07"
     depends_on: [T029, T030]
     boundary: "任意阶结论来自共轭、唯一分解、旧面积公式和Catalan—ballot计数；17576条路径、8162条有向末步边与4081个无序对只是回归。对合在非保留末步子集内完整、前驱唯一且无像合并，但不保持area，不普遍给出单位差，也不把对应字变成覆盖边。NENNEE(NE)^(n-3)族对每个n≥3给出提升面积差3。本定理不读取目标、不给出自然partner、饱和链或完整分解，也不增加正式链。"
+
+  - id: T032
+    title: "单位提升覆盖的对角判据、闭式计数及与保留覆盖的精确前驱冲突"
+    type: theorem
+    status: proved
+    orders: "任意 n≥1 的单位对与闭式；前驱冲突结论为任意 n≥2"
+    assumptions: ["使用第38—44节的promotion、保留覆盖、共轭对合、有限返回方向及本原Dyck块分解约定"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "成果.md 第44.1—44.6节，定理44.1、推论44.2、引理44.3和定理44.4"
+    code: ["unit_cover_conflicts.py::unit_pair_record", "unit_cover_conflicts.py::high_ne_stable_preimage", "unit_cover_conflicts.py::diagonal_unit_pair_count", "unit_cover_conflicts.py::verify_unit_conflicts", "unit_cover_conflicts.py::verify_witness"]
+    witnesses:
+      - path: "unit-cover-conflicts.json"
+        sha256: "3a4dcdd86168bcd6fe427135c1d54b62764a984d243e5afbb177bdb592c65bb0"
+    depends_on: [T027, T031]
+    boundary: "任意阶结论来自提升字公式、等长前缀比较、N数方向、高位NE峰构造与Catalan—ballot计数；17576条路径、1538个单位对、50747条保留覆盖、2794条好覆盖和2787个冲突目标只是回归。真实好覆盖恰来自正差对角类A=R，共2G_n条且目标互异；每个n≥2恰有2G_n-1个好目标已有保留前驱，全N是唯一例外。只否定全部好边与全部保留边的直接并集具有前驱唯一性，不排除其他规范选择或删除规则，也未计算并集全部冲突重数。本定理不读取目标、不给出自然partner、饱和链或完整分解，也不增加正式链。"
 
   - id: X005
     title: "四种轨道 comajor 末步闭包的二阶共同平坦图反例"
