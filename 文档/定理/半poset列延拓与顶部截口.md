@@ -1,6 +1,6 @@
 # 半 poset 列延拓、顶部截口与最小交点数
 
-对应 `成果.md` 第 54 节。沿用第 52—53 节的运输链，特别记
+对应 [原成果第 54 节](半poset列延拓与顶部截口.md)。沿用第 52—53 节的运输链，特别记
 $$
 B=C_{2n-1},\qquad P=C_{2n-3},\qquad Q=C_{2n-2}.
 $$
@@ -275,7 +275,7 @@ $$
 ## 6. 定向实现、见证与证据边界
 
 新增文件为
-`half_poset_extension.py`、`half-poset-extension.json` 与 `测试/test_第49轮.py`。实现包括：
+`src/typeb/rowmotion/half_poset_extension.py`、`见证/行运动/half-poset-extension.json` 与 `测试/test_第49轮.py`。实现包括：
 
 - 下半根理想、补集列根序和 $U_{f,r},S_f$ 闭式；
 - 完整链 $H_n$ 的面积、覆盖边、参数及与旧主链／纯斜带精炼的区别；
@@ -292,7 +292,7 @@ ed3e4f54404558e7f8b7ace0cb531b1d9b375779f51603fca5eabc3faa58efc7
 定向复核命令为
 
 ```bash
-python3 half_poset_extension.py --verify half-poset-extension.json
+python3 src/typeb/rowmotion/half_poset_extension.py --verify 见证/行运动/half-poset-extension.json
 python3 -m unittest -v 测试.test_第49轮
 ```
 

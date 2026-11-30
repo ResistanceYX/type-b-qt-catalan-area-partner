@@ -1,6 +1,6 @@
 # 主轨道与单格根轨道之间的 N 块运输
 
-对应 `成果.md` 第 52 节。沿用第 47 节主轨道 $W_{n,r}$ 与第 51 节单格根轨道 $V_{n,t}$。本文把两条轨道之间的面积差解释为显式饱和覆盖链，并精确分类全部交点。所得运输族不是目标秩对称 string 族，也不加入或修改旧正式链族。
+对应 [原成果第 52 节](轨道间N块运输.md)。沿用第 47 节主轨道 $W_{n,r}$ 与第 51 节单格根轨道 $V_{n,t}$。本文把两条轨道之间的面积差解释为显式饱和覆盖链，并精确分类全部交点。所得运输族不是目标秩对称 string 族，也不加入或修改旧正式链族。
 
 ## 1. 固定 E 层的 N 块覆盖引理
 
@@ -272,7 +272,7 @@ $$
 
 ## 6. 实现与定向见证
 
-新增 `orbit_transport.py` 与 `测试/test_第47轮.py`。实现包括 N 块覆盖、四条运输规则、精确交点分类和去重后的 $2n-2$ 个分量。正式见证 `orbit-transport.json` 的 SHA-256 为
+新增 `src/typeb/rowmotion/orbit_transport.py` 与 `测试/test_第47轮.py`。实现包括 N 块覆盖、四条运输规则、精确交点分类和去重后的 $2n-2$ 个分量。正式见证 `见证/行运动/orbit-transport.json` 的 SHA-256 为
 
 ```text
 779bb871b834b47c8625c5217c7b50b5141eaa31159345f7123c1d0e6899651e
@@ -281,7 +281,7 @@ $$
 定向复核命令为
 
 ```bash
-python3 orbit_transport.py --verify orbit-transport.json
+python3 src/typeb/rowmotion/orbit_transport.py --verify 见证/行运动/orbit-transport.json
 python3 -m unittest -v 测试.test_第47轮
 ```
 
