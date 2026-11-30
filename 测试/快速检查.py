@@ -28,6 +28,7 @@ def main() -> None:
     run("测试/只读山谷运输验证.py", "valley-transport.json")
     run("测试/只读闭包能量验证.py", "closure-energy.json")
     run("测试/只读提升运输验证.py", "promotion-transport.json")
+    run("测试/只读覆盖提升验证.py", "promotion-covers.json")
     run("-m", "unittest", "discover", "-s", "测试", "-p", "test_*.py", "-v")
     run("测试/检查登记.py")
     run("extra_multiplicity.py", "--verify", "extra-multiplicity.json")
@@ -40,6 +41,7 @@ def main() -> None:
     run("valley_transport.py", "--verify", "valley-transport.json")
     run("closure_energy.py", "--verify", "closure-energy.json")
     run("promotion_transport.py", "--verify", "promotion-transport.json")
+    run("promotion_covers.py", "--verify", "promotion-covers.json")
     run("research.py", "covers", "--polynomials", "data/polynomials.json", "--n", "4")
     print("快速检查全部通过；完整历史回归仍见 文档/复现.md。")
 
