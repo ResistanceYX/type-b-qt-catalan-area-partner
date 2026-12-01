@@ -1,8 +1,8 @@
 schema_version: 1
 snapshot:
-  through_round: 50
+  through_round: 70
   segment: null
-  updated_on: "2026-11-30"
+  updated_on: "2026-12-01"
   original_problem_solved: false
   natural_target_independent_partner_found: false
   complete_stable_zone_proved: false
@@ -799,6 +799,618 @@ claims:
         sha256: "4c64e92202bceb7e23ccdf5e912613b343e91518a4c6bd81c1520b95bf226a2c"
     depends_on: [T047, T049]
     boundary: "H_n,A*C3,C_t(4≤t≤2n-4),P^-,Q^-给出2n-3条路径，与入口下界相等，故pc(Ghat_n)=2n-3且最优覆盖包含n²+1顶点的H_n。第54节2n-2覆盖正确但不最优。最小值只属于指定扩并诱导图，不是完整E_n的路径覆盖数；新增正式目标链数为0，旧正式族不变，未给出目标string参数、自然partner、完整稳定区或完整路径分解。五至九阶有限匹配仅为交叉检查。"
+
+  - id: T051
+    title: "第50轮固定最优覆盖的任意阶弦参数奇偶性障碍"
+    type: theorem
+    status: proved
+    orders: "任意 n≥5"
+    assumptions: ["只讨论第55节列出的固定最优覆盖；使用SL2-string模型及已证明的对角特殊化"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第57.1—57.4节，引理57.1、定理57.2和推论57.3；当前正文：文档/定理/最优覆盖的弦参数障碍.md"
+    code: ["src/typeb/rowmotion/optimal_cover_strings.py::closed_parameters", "src/typeb/rowmotion/optimal_cover_strings.py::verify_order", "src/typeb/rowmotion/optimal_cover_strings.py::verify_formula_range", "src/typeb/rowmotion/optimal_cover_strings.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/optimal-cover-string-obstruction.json"
+        sha256: "f9859337b35a87d554f10240a46db0db82f0e432c686d63ec0f095d2554a40b4"
+    depends_on: [T005, T050]
+    boundary: "A*C3等路径的长度高斯起点秩非整数，故固定覆盖不能原样成为目标string链族。只排除该固定覆盖，不排除其他换接、截口、延拓或自然partner。r_req仅为模型强制参数，负值不单独作为障碍；高斯容量通过不等于完整目标相容。五阶P^-,Q^-共享容量超额、六阶C4零容量及五至九阶目标审计均为有限结论，七至九阶目标仍为条件性补全。新增正式目标链数为0。"
+
+  - id: T052
+    title: "扩并诱导图所有最小路径覆盖的目标长度奇偶性禁阻"
+    type: theorem
+    status: proved
+    orders: "任意 n≥5；奇数阶加强为任意路径数覆盖均不可能全通过"
+    assumptions: ["只讨论第55节固定扩并诱导图；全长度整性通过指每条路径满足L≡n²+1 (mod 2)，这只是目标SL2-string的必要条件"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第58.1—58.5节，引理58.1—58.3、定理58.4和推论58.5；当前正文：文档/定理/最小覆盖的奇偶性禁阻.md"
+    code: ["src/typeb/rowmotion/minimum_cover_parity.py::global_minimum_parity", "src/typeb/rowmotion/minimum_cover_parity.py::isolated_c5_record", "src/typeb/rowmotion/minimum_cover_parity.py::verify_order", "src/typeb/rowmotion/minimum_cover_parity.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/minimum-cover-parity.json"
+        sha256: "ba9cda8becdbedcbd3323a65d344989758829effbe5b6508abc2736003821171"
+    depends_on: [T005, T050, T051]
+    boundary: "五阶由57个顶点的总数奇偶性排除；n≥6时C5为孤立分量且在每个最小覆盖中被强制保留，但2κ=n²-n+5恒为奇数。全局总数障碍恰在n≡1,2 (mod 4)出现；奇数n≥7另由孤立C5的奇数顶点数排除任意路径数覆盖。偶数阶全单点覆盖只通过长度奇偶性，不通过后续目标证明。结论不扩张到完整E_n、图外延拓或自然partner；匹配枚举和有限回归均未充当一般证明，新增正式目标链数为0。"
+
+  - id: T053
+    title: "图外单顶点延拓构造任意阶全长度整性路径覆盖"
+    type: theorem
+    status: proved
+    orders: "任意 n≥5；高斯容量和保存目标审计分别为有限阶结论"
+    assumptions: ["只覆盖第55节顶点集与显式新增顶点的并；全长度整性仅是目标SL2-string的第一道必要条件"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第59.1—59.5节，引理59.1—59.3和定理59.4；当前正文：文档/定理/图外延拓与长度整性.md"
+    code: ["src/typeb/rowmotion/external_integral_augmentation.py::verify_bottom_area_separation", "src/typeb/rowmotion/external_integral_augmentation.py::augmentation", "src/typeb/rowmotion/external_integral_augmentation.py::verify_order", "src/typeb/rowmotion/external_integral_augmentation.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/external-integral-augmentation.json"
+        sha256: "bf82cd7460e08f0f759ddb49efe95652c6d270af5cae585b88c1d9a354154db3"
+    depends_on: [T005, T050, T051, T052]
+    boundary: "每条失败中间链prepend一个源底端图外前驱，A*C3 append图外后继Z_n；路径数仍为2n-3，恰添加2n-5-floor((n-1)/2)个不同顶点，所有长度满足L≡n²+1 (mod 2)。底面积互异和完整诱导边分类给出任意阶无碰撞证明。不主张新图最小性、最少外部添加数或完整E_n覆盖；任意阶高斯容量不在T053中证明，而由T054补全。五、六阶容量仍失败，第53轮见证中的七至四十阶通过仅为有限回归；另设目标读取审计中，五至九阶除H_n外无完整(m,L)匹配，七至九阶仍为条件性补全。新增正式目标链数为0，自然partner和完整分解仍未解决；该冻结族原样完整目标string实现的任意阶排除由T055补全。"
+
+  - id: T054
+    title: "高斯系数三差分归纳与扩增覆盖的任意阶共享容量分类"
+    type: theorem
+    status: proved
+    orders: "主秩下界任意 n≥5；第53轮冻结扩增覆盖全部容量通过当且仅当 n≥7；精确低阶基例为 5≤n≤15"
+    assumptions: ["使用第59节冻结的图外扩增覆盖及其实际秩组，不修改路径、端点或新增顶点", "使用Sylvester关于矩形分拆秩大小的单峰性定理", "使用Vivek Dhand 2014定理1.1：a,b≥8d且2d≤k≤ab/2时D(a,b;k)≥d；主秩迭代用d=1，十六阶起非主秩用d=2"]
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第60.1—60.5节，定理60.1—60.2；当前正文：文档/定理/高斯容量的差分归纳.md；外部定理出处见 文档/文献.md"
+    code: ["src/typeb/rowmotion/gaussian_capacity_induction.py::induction_certificate", "src/typeb/rowmotion/gaussian_capacity_induction.py::rank_records", "src/typeb/rowmotion/gaussian_capacity_induction.py::verify_demand_two_theorem", "src/typeb/rowmotion/gaussian_capacity_induction.py::build_analysis", "src/typeb/rowmotion/gaussian_capacity_induction.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/gaussian-capacity-induction.json"
+        sha256: "201fca9b803ad3ebade50827b3b0f66a91b302dc448f8196b3267dca60a24f6d"
+    depends_on: [T005, T053]
+    boundary: "由q-Pascal三差分递推和显式截止点证明d_beta≥n-3，五至十四阶为精确基例；独占秩alpha与全部上部共享秩由十六阶起Dhand d=2及五至十五阶基例覆盖。五阶P^-,Q^-在kappa=11需求2、容量1，六阶C4与扩增C5在kappa=17需求2、容量0，故仅这两阶容量失败。容量只是对角长度重数的必要条件，不是完整(m,L)或目标string相容；第53轮五至九阶构造后审计不变，有限零匹配不得外推。主构造和主见证不读目标、不用求解器或匹配枚举；五至六十阶1036组记录及更大范围测试均为回归而非一般证明。不主张完整E_n覆盖、新图最小性、最少外部添加数、自然partner、完整稳定区或完整路径分解；新增正式目标链数为0，旧正式族覆盖率不变；容量必要而非充分由T055的任意阶端点—长度禁阻进一步证实。"
+
+  - id: T055
+    title: "高位根滤子的互异分拆公式与截顶弦的任意阶端点—长度线性禁阻"
+    type: theorem
+    status: proved
+    orders: "高位面积公式适用于 0≤h<2n；P^-、Q^- 分别禁阻及冻结扩增族排除适用于任意 n≥5"
+    assumptions:
+      - "使用Type B路径的根理想—面积表示、目标面积特化和第57节对角SL2-string特殊化"
+      - "只讨论第59节冻结扩增族中未经修改的P^-、Q^-及其精确端点参数"
+      - "非负实数松弛已经足够；实际整数实现是其特例"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第61.1—61.6节，引理61.1—61.3和定理61.4；当前正文：文档/定理/端点与长度的线性障碍.md"
+    code: ["src/typeb/rowmotion/endpoint_length_obstruction.py::root_filter_partition", "src/typeb/rowmotion/endpoint_length_obstruction.py::special_counts", "src/typeb/rowmotion/endpoint_length_obstruction.py::verify_general_weight_split", "src/typeb/rowmotion/endpoint_length_obstruction.py::endpoint_record", "src/typeb/rowmotion/endpoint_length_obstruction.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/endpoint-length-obstruction.json"
+        sha256: "4860b606df5efd9339a215371f53440cb4b690ca56d1db08ca2c42f9ffc89cfe"
+    depends_on: [T005, T051, T053]
+    boundary: "补集根滤子经(i,j)->(i,2n-1-j)变为分量偏序序理想；大小h<2n时三角边界由钩形下闭包自动排除，故高位面积系数为互异分拆数。两个零平衡的逐弦权重均非负，而P^-、Q^-分别在P、Q证书中权重为1，故各自由非负实线性代数迫使系数为零；不需要二者同时出现。没有假定i+j≤n²的总次数界，没有把负r_req单独作为障碍，也不据此排除其他负参数弦、换接、延拓、其他路径覆盖或自然partner。探索性LP/MILP仅用于发现候选权重，不是证明输入；正式证书与确定性见证不使用求解器、匹配枚举或保存目标。五至八阶17478条路径、132个根滤子和五至十阶26056个实变量位置只是回归。五至六十阶见证含112个平衡和112个单链证书，一般结论来自第61节。新增正式目标链数为0，旧正式族覆盖不变，完整E_n覆盖、新图最小性、最少外部添加数、完整稳定区和完整路径分解仍未解决。"
+
+  - id: T056
+    title: "顶深五层消元、第四高斯行实数关系与奇数阶顶深七层加强"
+    type: theorem
+    status: proved
+    orders: "顶深0至5分类和第四高斯行关系适用于任意 n≥5；顶深6至7完整分类适用于任意奇数 n≥5"
+    assumptions:
+      - "使用u=m、v=n²-M坐标以及目标面积特化和第57节对角SL2-string特殊化"
+      - "使用第61节高位互异分拆公式和非最长u=0弦的零支持"
+      - "一般证书中的弦族只需非负实数；实际整数实现是其特例"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第62.1—62.5节，引理62.1、定理62.2—62.3和推论62.4；当前正文：文档/定理/顶深消元与奇偶性.md"
+    code: ["src/typeb/rowmotion/top_depth_parity.py::stable_counts", "src/typeb/rowmotion/top_depth_parity.py::verify_order", "src/typeb/rowmotion/top_depth_parity.py::repair_record", "src/typeb/rowmotion/top_depth_parity.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/top-depth-parity.json"
+        sha256: "626a00be21612aa34b25b4eac925bc95e6531f5b777aac26cab02e0693e24173"
+    depends_on: [T005, T055]
+    boundary: "任意阶强制最长弦、(u,v)=(1,3),(1,5)各一次，顶深1,2,4全空，并有a=x_(4,2,6)、b=x_(4,1,7)的a+b=2及0≤a≤1；奇数阶另有a=b=1且顶深6,7其他弦全空。固定P^-、Q^-链顶时唯一可能替换分别为(m,M,L)=(1,N-5,N-5)、(1,N-3,N-3)，但不证明旧路径能实际延拓为这些长弦。未证明κ≤n稳定三角、全部r≤n-2稳定string、任意可行弦族的顶深行差分公式、路径级实现、完整稳定区或自然partner；第57轮只证明所定义活动弦阵列的行差分。探索阶段曾读取保存目标作候选对照；正式构建、证明和验证不读目标。五至六十阶记录及八项测试只是回归，一般结论来自第62节。新增正式目标链数为0，旧覆盖不变。"
+
+  - id: T057
+    title: "高位互异分拆交错和、Sylvester 统计量保持与活动弦三重恒等式"
+    type: theorem
+    status: proved
+    orders: "生成恒等式适用于全部互异分拆；有限截断适用于任意 n≥5 的 0≤h<2n；强制聚合项适用于任意阶 h≤5 及奇数阶 h≤7"
+    assumptions:
+      - "使用第61节高位根滤子—互异分拆双射和第62节顶深消元"
+      - "使用经典Sylvester奇数分拆—互异分拆双射及其长度等于交错和的保持性"
+      - "活动弦阵列为正文明确定义的普通分拆阵列；不假定它已是任意阶真实目标分解"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第63.1—63.4节，定理63.1—63.3；当前正文：文档/定理/高位交错和与稳定弦.md"
+    code: ["src/typeb/rowmotion/high_area_alternating.py::sylvester_image", "src/typeb/rowmotion/high_area_alternating.py::active_pair_from_odd", "src/typeb/rowmotion/high_area_alternating.py::verify_identity", "src/typeb/rowmotion/high_area_alternating.py::forced_prefix", "src/typeb/rowmotion/high_area_alternating.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/high-area-alternating.json"
+        sha256: "188195e006e9098e9a8f7cf8e686f0ad781a9fdda29dcf4fb07a8dfe7086e5fa"
+    depends_on: [T005, T055, T056]
+    boundary: "证明交错和、奇数分拆部分数和普通分拆活动弦的二重生成恒等式，以及所定义阵列在整个0≤h<2n区域与交错和逐项等价；该阵列行数b_v满足互异分拆数差分。任意阶h≤5、奇数阶h≤7的强制聚合项与交错和一致，但参数计数不识别具体路径的逐点分配。未证明完整目标的高位交错和公式、稳定弦阵列的真实目标性、任意可行族的行差分或低位统计量。五至六十阶记录、前十六层和五至九阶路径只是回归；正式构建与验证不读保存目标。新增正式目标链数为0，旧覆盖不变，原问题未解决。"
+
+  - id: T058
+    title: "高位互异分拆尾部饱和链及实际路径分解"
+    type: theorem
+    status: proved
+    orders: "尾部分链与Sylvester最大部分递推适用于全部互异／奇数分拆；实际路径分解与链段计数适用于任意 n≥5 的 0≤h<2n"
+    assumptions:
+      - "使用第61节高位根滤子—互异分拆双射和路径—根理想双射"
+      - "使用第63节Sylvester统计量保持与活动弦恒等式"
+      - "高位链段按互异分拆删去最大部分后的尾部分组，逆路径由显式根理想构造"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第64.1—64.4节，定理64.1、引理64.2、定理64.3—64.4；当前正文：文档/定理/高位尾部饱和链.md"
+    code: ["src/typeb/rowmotion/high_area_tail_chains.py::tail_decompose", "src/typeb/rowmotion/high_area_tail_chains.py::tail_parameters", "src/typeb/rowmotion/high_area_tail_chains.py::verify_tail_recursion", "src/typeb/rowmotion/high_area_tail_chains.py::path_from_partition", "src/typeb/rowmotion/high_area_tail_chains.py::path_regression", "src/typeb/rowmotion/high_area_tail_chains.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/high-area-tail-chains.json"
+        sha256: "bfab55955b1c94609af9217871ee920c61b6e586daa95acf855b136502d5485f"
+    depends_on: [T055, T057]
+    boundary: "全部互异分拆按尾部唯一分链，每步只将最大部分加1，大小与交错和同步加1且移位图一格饱和；经逆根滤子构造成为实际高位路径的两两不相交、无遗漏饱和链段，精确实现第63节候选P_n^alt。固定n时链段长2n-v，总数p_distinct(2n-1)。未证明任何低位延拓、完整目标高位相等、完整string链、自然partner、完整稳定区或完整路径分解。大小不超过18的253对分拆和五至九阶66098条路径、520条高位路径、103条链段、417条边只是回归；正式构建与验证不读保存目标、不用求解器。新增正式目标链数为0，旧正式族及覆盖率不变，原问题未解决。"
+
+  - id: T059
+    title: "全路径根滤子—楼梯互异分拆双射、面积公式与逆字构造"
+    type: theorem
+    status: proved
+    orders: "任意 n≥1；双向有限路径回归为 n=1,...,9"
+    assumptions:
+      - "使用Type B路径的根理想—面积表示和坐标变换Phi(i,j)=(i,2n-1-j)"
+      - "互异分拆移位图必须装入U_n；不再附加根滤子大小小于2n的高位限制"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第65.1—65.2节，定理65.1及端点公式；当前正文：文档/定理/全局互异分拆坐标.md"
+    code: ["src/typeb/rowmotion/global_strict_partition.py::root_filter_partition", "src/typeb/rowmotion/global_strict_partition.py::fitted_strict_partitions", "src/typeb/rowmotion/global_strict_partition.py::path_from_partition", "src/typeb/rowmotion/global_strict_partition.py::path_regression", "src/typeb/rowmotion/global_strict_partition.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/global-strict-partition.json"
+        sha256: "634b35c264a4e5e73d09f5e92c7be1294af438d981c0f89975468f3ddc1f7c65"
+    depends_on: [T055]
+    boundary: "U_n中的合法分量前驱仍属于U_n，故行连续、非空行不重启和相邻行严格下降在全区域成立；第61节h<2n只是自动满足三角边界的充分条件。任意路径D唯一对应装入delta_n的互异分拆mu，且area(D)=n²-|mu|；逆根理想可构造实际字并独立复核。一至九阶66196条路径及相同数目的装入分拆只是实现回归，不是任意阶证明来源。全局坐标不自动给出正确第二统计量、低位对合、完整目标或完整路径分解；主构建与见证不读目标、不用求解器。"
+
+  - id: T060
+    title: "C002 与对称性强制的角区公式及逐格楼梯补余大小障碍"
+    type: theorem
+    status: proved
+    orders: "条件角区公式沿用C002的适用范围；补余大小算术例为任意 n≥2"
+    assumptions:
+      - "目标结论明确假定C002高位交错和公式与目标q,t对称性"
+      - "补余障碍只讨论楼梯内逐格取补及保持格数的几何重排"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第65.4—65.5节，定理65.3与命题65.4；当前正文：文档/定理/全局互异分拆坐标.md"
+    code: ["src/typeb/rowmotion/global_strict_partition.py::conditional_corner_terms", "src/typeb/rowmotion/global_strict_partition.py::complement_obstruction"]
+    witnesses:
+      - path: "见证/行运动/global-strict-partition.json"
+        sha256: "634b35c264a4e5e73d09f5e92c7be1294af438d981c0f89975468f3ddc1f7c65"
+    depends_on: [T059, C002]
+    boundary: "高位|mu|=h、alpha(mu)=a的对称像必须满足|nu|=n²-a、s=n²-h；聚合上恰强制0≤area<2n且s>n²-2n的角区，为sum_{|mu|<2n}q^alpha(mu)t^(n²-|mu|)。它不能强制整个低面积带，三阶低面积15项中角区仅10项。mu=(2,1)的逐格补余大小n²-3与所需n²-1不同，故直接补余不可能实现该对称像；不排除改变大小的删行、加倍、共轭或其他对合。条件公式不是C002证明，也不是逐路径低位构造。"
+
+  - id: T061
+    title: "两个互异分拆边界修正的精确次顶系数与最长弦任意阶禁阻"
+    type: theorem
+    status: proved
+    orders: "精确系数适用于任意 n≥2；全局 partner 反例适用于任意 n≥3"
+    assumptions:
+      - "只讨论第66节显式定义的part_prefix与simple两个修正"
+      - "使用全路径楼梯互异分拆双射、目标q,t对称性和高斯对角特殊化强制的唯一最长SL2-string"
+      - "第61轮已撤回第60轮原稿的高斯第二指数单变量边际论证；当前证明不使用该错误前提"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第66.1—66.3节，引理66.1—66.2、定理66.3与修正后的推论66.4；补充说明见第67.1节；当前正文：文档/定理/边界修正与高斯障碍.md、文档/定理/双删角与第二系数.md"
+    code: ["src/typeb/rowmotion/boundary_correction_obstruction.py::prefix_correction", "src/typeb/rowmotion/boundary_correction_obstruction.py::simple_correction", "src/typeb/rowmotion/boundary_correction_obstruction.py::near_full_partitions", "src/typeb/rowmotion/boundary_correction_obstruction.py::longest_string_certificate", "src/typeb/rowmotion/boundary_correction_obstruction.py::marginal_certificate", "src/typeb/rowmotion/boundary_correction_obstruction.py::explicit_witness_pair", "src/typeb/rowmotion/boundary_correction_obstruction.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/boundary-correction-obstruction.json"
+        sha256: "b1439c4b6a41cf935ef6289dc93e96845d0c41d96f06e6a646a149f788f533c1"
+    depends_on: [T005, T059]
+    boundary: "两个候选均有0≤c≤r、在|mu|<2n保持交错和并修复满楼梯端点。大小N-1的装入分拆恰为满楼梯n个删角；非首行n-1个删角均饱和到s=N-1，首行删角不饱和，且s≤|mu|排除更低大小，故N与N-1系数精确为1和n-1。面积N-1只有一条路径，唯一最长弦强制其高位项为q^(N-1)t；对称性故强制面积1、指数N-1的目标系数为1，从而任意n≥3排除两个候选。证明不读保存目标、不假定C002、不使用求解器，也不把高斯二项式当作t边际。二阶负回归固定目标t边际(1,2,1,1,1)与高斯系数(1,1,2,1,1)的区别。N-2公式由第61轮T063另行证明；只排除两个明确规则，不排除其他完整分拆统计量。"
+
+  - id: T062
+    title: "C002 条件下面积一频谱与非负逐格加权修正的删角障碍"
+    type: theorem
+    status: proved
+    orders: "任意 n≥2，在相应阶假定C002高位公式与目标q,t对称性"
+    assumptions:
+      - "明确假定C002与目标q,t对称性；不把该假定写成已证事实"
+      - "加权类仅含每阶固定、非负、逐格可加的c_w(mu)=sum_{x in Y(mu)}w_x"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第66.2节与第66.4节，条件频谱(66.7)及定理66.5；当前正文：文档/定理/边界修正与高斯障碍.md"
+    code: ["src/typeb/rowmotion/boundary_correction_obstruction.py::conditional_area_one_exponents", "src/typeb/rowmotion/boundary_correction_obstruction.py::additive_corner_obstruction", "src/typeb/rowmotion/boundary_correction_obstruction.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/boundary-correction-obstruction.json"
+        sha256: "b1439c4b6a41cf935ef6289dc93e96845d0c41d96f06e6a646a149f788f533c1"
+    depends_on: [T059, T060, C002]
+    boundary: "高位alpha=1分拆恰为(1)与(m+1,m)，其对称像强制面积一指数N-1,N-3,...,N-2n+1，但不指定逐路径配对。满楼梯端点迫使c_w(delta_n)=binom(n,2)，n个删角的亏量却须遍历0,...,n-1，逐角等式迫使角格权重和为binom(n,2)+floor(n/2)，与非负性和总权重上界矛盾。仅条件性排除固定非负逐格加权修正；不证明或否定C002，不排除前缀激活、跨行比较、其他非局部统计量或完整目标的其他实现。"
+
+  - id: T063
+    title: "大小 N-2 的双删角分类、候选精确第二系数与最长弦禁阻"
+    type: theorem
+    status: proved
+    orders: "双删角分类与逐对象公式适用于任意 n≥2；精确系数公式区分 n=2 与任意 n≥3；第二层独立反例适用于任意 n≥4"
+    assumptions:
+      - "只讨论第66节的part_prefix与simple及其在第67节双删角上的值"
+      - "目标系数使用高斯对角特殊化强制的唯一最长SL2-string和q,t对称性，不使用C002或高斯t边际"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第67.1—67.4节，定理67.1—67.2、推论67.3与定理67.4；当前正文：文档/定理/双删角与第二系数.md"
+    code: ["src/typeb/rowmotion/double_corner_coefficient.py::double_corner_partitions", "src/typeb/rowmotion/double_corner_coefficient.py::second_coefficient_certificate", "src/typeb/rowmotion/double_corner_coefficient.py::double_corner_regression", "src/typeb/rowmotion/double_corner_coefficient.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/double-corner-coefficient.json"
+        sha256: "40dabeee969893267e5f0d242d8d9910e29a4a5c08a7add72eaad4e45ebf343c"
+    depends_on: [T005, T059, T061]
+    boundary: "大小N-2的装入互异分拆恰为满楼梯两个不同行的末格删除，共binom(n,2)个。非首行行对给出c=r、s=N-2；含首行行对在n≥3给出c=r-1、s=N-4；二阶唯一对象(2)例外饱和。因此候选N-2系数在n=2为1、n≥3为binom(n-1,2)。面积N-2只有一条路径，唯一最长弦强制q^(N-2)t^2，对称性强制面积2、指数N-2的目标系数为1，故n≥4有独立第二层反例；n=3本层不区分但已由T061排除。二至九阶枚举和二至三十阶闭式算术只是回归，主证明不读目标、不用求解器。二至六阶目标审计单独进行，五、六阶来源限制不变。不排除改变双删角值的其他非局部统计量，不证明C002或自然partner。"
+
+  - id: T064
+    title: "显式最长链 H_n 前缀的首次亏量与旧主链 P_n 的完整最长弦正实现"
+    type: theorem
+    status: proved
+    orders: "任意 n≥3；有限实现回归覆盖H_n前缀与P_n算术三至三十阶、P_n全根坐标三至十二阶"
+    assumptions:
+      - "H_n为第54节显式最长链，P_n为第18—20节旧主链，均按面积0至N排列"
+      - "只计算第66节part_prefix与simple两个候选；最长弦逐顶点要求s=N-area"
+      - "H_n前缀约束以主动选定该链实现最长弦为条件，不假定任意目标分解采用该前缀"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第68.1—68.5节，引理68.1、68.3、68.6、定理68.2、68.4、68.7与推论68.5；当前正文：文档/定理/显式最长链上的候选统计量.md"
+    code: ["src/typeb/rowmotion/explicit_chain_statistics.py::prefix_partition", "src/typeb/rowmotion/explicit_chain_statistics.py::prefix_certificate", "src/typeb/rowmotion/explicit_chain_statistics.py::principal_partition", "src/typeb/rowmotion/explicit_chain_statistics.py::principal_chain_certificate", "src/typeb/rowmotion/explicit_chain_statistics.py::chain_choice_control", "src/typeb/rowmotion/explicit_chain_statistics.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/explicit-chain-statistics.json"
+        sha256: "e60e0e2965bf3a32ff3eaed2c58a2200ab2bfcba4e06dde057112cb7dae54755"
+    depends_on: [T001, T047, T059, T061, T063]
+    boundary: "H_n[a]在0≤a≤n-1的分拆由满楼梯删去第n-a,…,n-1行末格得到。两个候选在a≤n-2均s=N-a，在a=n-1首次c=r-1、s=N-n-1，比该链要求N-n+1低2。反之，P_n形状(NE)^(e-1)N^pEN^q的分拆为满楼梯前e-1行后接q+1；e≥2由满首行饱和，e=1及终端由r=0饱和，故两个候选在整条P_n均s=N-area。两链面积1已不同，面积n-1分别失败与成功；因此H_n结果不排除其他链实现，P_n结果也不修复T061、T063的全局排除。若s=|mu|-2d且选定H_n，前缀才条件性强制d=0。证明不读保存目标、不用求解器或C002；有限检查不替代一般证明，不构成完整目标分解或自然partner。"
+
+  - id: T065
+    title: "前缀信用递推、两个候选的任意阶比较、完整相等判据与统一分歧族"
+    type: theorem
+    status: proved
+    orders: "递推、信用平衡、候选比较与相等判据适用于任意 n≥1 和全部装入互异分拆；首个统一分歧族适用于任意 n≥5，另两族分别适用于 n≥5、n≥6；五阶首次分歧为完整有限分类"
+    assumptions:
+      - "使用第65节全路径楼梯互异分拆坐标及第66节part_prefix、simple的显式定义"
+      - "空分拆首部分取0；不存在的后继奇数位置部分取0"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第69.1—69.3节，引理69.1、定理69.2—69.4及三个统一族公式；当前正文：文档/定理/前缀信用与零亏量选择.md"
+    code: ["src/typeb/rowmotion/prefix_credit_selection.py::prefix_credit_certificate", "src/typeb/rowmotion/prefix_credit_selection.py::uniform_divergence_certificate", "src/typeb/rowmotion/prefix_credit_selection.py::credit_regression", "src/typeb/rowmotion/prefix_credit_selection.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/prefix-credit-selection.json"
+        sha256: "b712d0219a5143d06972c4f50bfae170a19a026e5111cbb9afcbf4b2a9fd1941"
+    depends_on: [T059, T061, T063]
+    boundary: "令u=2n-1-mu_1，R_1=u，R_{j+1}=[R_j-e_j-o_j]_+，则part_prefix逐行亏量为min(e_j,R_j)，且d_pp=u-R_{m+1}-W。由此任意阶有0≤d_pp≤min(r,u)=d_sim和c_sim≤c_pp≤r，并给出r≤u与r>u两种情形的完整相等、严格分歧判据。一至四阶完全相等，五阶252个对象中恰有(5,3,2,1)、(4,3,2,1)两个严格分歧；(2n-5,3,2,1)等三个统一族证明此后每阶存在分歧并覆盖不同r,u regime。该比较不表示两个已排除候选被修复，不给出最大差值的一般公式，也不构造自然partner。主构建不读保存目标、不用求解器；一至九阶66196个对象及二至三十阶统一族只是实现回归。"
+
+  - id: T066
+    title: "任意整数尺寸亏量的近满零亏量唯一选择、满首行饱和类排除与最长弦两端刚性"
+    type: theorem
+    status: proved
+    orders: "零亏量唯一选择适用于任意 n≥2；满首行饱和类在任意 n≥3 由单删角排除、在任意 n≥4 另有双删角矛盾；两端刚性与P_n/H_n不相容适用于任意 n≥3；条件链选择按正文边界"
+    assumptions:
+      - "零选择只假定s_d(mu)=|mu|-2d(mu)是正确partner，d为任意整数值函数，不假定0≤d≤r、高位不变性、C002或单调性"
+      - "使用目标q,t对称性和高斯对角特殊化强制的唯一最长SL2-string，以及面积N,N-1,N-2与面积0的单路径纤维"
+      - "P_n或H_n的稀疏选择以主动选定该链实现最长弦为条件；两端刚性不假定尺寸亏量形式"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第69.4—69.6节，定理69.5—69.7、推论69.8与定理69.9；当前正文：文档/定理/前缀信用与零亏量选择.md"
+    code: ["src/typeb/rowmotion/prefix_credit_selection.py::candidate_zero_defect_certificate", "src/typeb/rowmotion/prefix_credit_selection.py::zero_defect_regression", "src/typeb/rowmotion/prefix_credit_selection.py::endpoint_rigidity_certificate", "src/typeb/rowmotion/prefix_credit_selection.py::chain_corner_selection", "src/typeb/rowmotion/prefix_credit_selection.py::chain_rigidity_certificate", "src/typeb/rowmotion/prefix_credit_selection.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/prefix-credit-selection.json"
+        sha256: "b712d0219a5143d06972c4f50bfae170a19a026e5111cbb9afcbf4b2a9fd1941"
+    depends_on: [T005, T059, T061, T063, T064]
+    boundary: "任意正确s_d必须在面积一的n个单删角中恰有一个d=0，并在面积二的binom(n,2)个双删角中恰有一个d=0；面积固定后不必检查其他大小。因此mu_1=2n-1蕴含d=0的整个满首行饱和类被排除，统一恢复并加强两个旧候选的近满排除，但不排除所有非局部规则。任意正确partner的两条最长弦路径实现必须在每端深度0,1,2相同，故面积一已不同的P_n,H_n不能同时实现最长弦。选定P_n时Z_1={n}、Z_2={(n-1,n)}；选定H_n时Z_1={n-1}、Z_2={(n-2,n-1)}。三阶H_3[2]对应(4,2,1)，旧候选d=1，未来选择H_3的规则才条件性要求修成0。唯一选择不是充分构造，刚性不外推到深度二以上，不相容不预选未知partner应使用哪条链；不证明或否定C002，不构造对称对合或自然低位统计量，原问题未解决。"
+
+  - id: T067
+    title: "交错和为二的四族完整分类与面积二无条件前置亏量"
+    type: theorem
+    status: proved
+    orders: "分类与计数适用于任意互异分拆；零亏量唯一性适用于任意 n≥2；d=0,1各一次适用于任意 n≥5；奇数 n≥5 另有d=2恰两次；八阶只证明现有特殊化的下一层锐利边界"
+    assumptions:
+      - "使用相邻配对alpha=sum_j(x_j-y_j)、第65节全路径互异分拆坐标和第67节双删角分类"
+      - "亏量结论假定s_d(mu)=|mu|-2d(mu)是正确partner，d为任意整数值函数，并使用q,t对称性"
+      - "高位前置段只使用定理63.3已经强制的面积—对角项和定理69.5，不使用C002或保存目标"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第70.1—70.2节定理70.1—70.2及第70.4节命题70.5；当前正文：文档/定理/面积二上段频谱与双删角亏量.md"
+    code: ["src/typeb/rowmotion/area_two_conditional_spectrum.py::alpha_two_records", "src/typeb/rowmotion/area_two_conditional_spectrum.py::classification_regression", "src/typeb/rowmotion/area_two_conditional_spectrum.py::unconditional_area_two_certificate", "src/typeb/rowmotion/area_two_conditional_spectrum.py::build_analysis", "src/typeb/rowmotion/area_two_conditional_spectrum.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/area-two-conditional-spectrum.json"
+        sha256: "88f633ed0da03ad9f1a4e999d69b165c880f10066d927291dace615a0af5d869"
+    depends_on: [T057, T059, T063, T066]
+    boundary: "alpha=2恰为(2)、(m+2,m)、(a+1,a,1)、(a+1,a,b+1,b)四族；大小2k的计数为floor((k+1)/2)，奇数大小为空。无需C002即有任意n≥2的d=0唯一、任意n≥5的d=0,1各一次及奇数阶d=2两次；三、四阶不补出d=1唯一性。面积二负亏量需分别处理d=-1的面积N唯一端点边界与d<=-2的次数界，不作全局非负性宣称。八阶h=6的(2,1,2)差异只是参数层非强制证书，不是路径级或实际目标反例。聚合强制不指定具体双删角，不给出完整面积二频谱或自然partner。"
+
+  - id: T068
+    title: "C002 条件下面积二上段频谱、双删角亏量与残余计数"
+    type: theorem
+    status: proved
+    orders: "任意 n≥2，在相应阶假定C002高位公式、目标q,t对称性及正确partner；尺寸亏量形式仅在相应陈述中另外假定"
+    assumptions:
+      - "明确假定C002与目标q,t对称性，不把C002写成已证事实"
+      - "使用定理70.1的alpha=2完整分类；亏量版本另假定s_d=|mu|-2d是正确partner"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第70.3—70.6节，定理70.3、推论70.4、旧候选诊断及单独保存目标审计；当前正文：文档/定理/面积二上段频谱与双删角亏量.md"
+    code: ["src/typeb/rowmotion/area_two_conditional_spectrum.py::conditional_area_two_certificate", "src/typeb/rowmotion/area_two_conditional_spectrum.py::named_candidate_area_two_certificate", "src/typeb/rowmotion/area_two_conditional_spectrum.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/area-two-conditional-spectrum.json"
+        sha256: "88f633ed0da03ad9f1a4e999d69b165c880f10066d927291dace615a0af5d869"
+    depends_on: [T067, C002]
+    boundary: "对1<=k<n，面积二指数N-2k的条件重数为floor((k+1)/2)；尺寸亏量j=k-1的条件重数为1+floor(j/2)。强制项共floor(n²/4)个，仍有floor((n-1)²/4)个残余项，其指数至多N-2n，尺寸亏量至少n-1；n≥3时残余非空且未确定。两个旧候选只在二阶满足这些条件面积二约束，三阶d=1多一个且缺残余，n≥4零亏量已超额；这不是新的全局排除。主证明和主见证不读保存目标；二至九阶目标审计单独运行，七至九阶仍为条件性补全。不证明或否定C002，不指定逐路径分配，不修复旧候选或解决原问题。"
+
+  - id: T069
+    title: "固定交错和切片、低面积无条件前置频谱与整数尺寸亏量传播"
+    type: theorem
+    status: proved
+    orders: "固定切片适用于任意a和互异分拆；低面积结论适用于任意n≥2，并按H_n^{forced}=2,5,7区分二至四阶、偶数阶及奇数阶；截尾计数适用于任意n"
+    assumptions:
+      - "固定切片只使用定理63.1已证明的Sylvester—活动弦恒等式和普通分拆共轭，不使用C002或保存目标"
+      - "低面积系数使用目标q,t对称性；n≥5使用定理63.3，二至四阶只使用深度0,1,2的唯一最长弦与单路径纤维"
+      - "亏量结论另假定s_d(mu)=|mu|-2d(mu)是正确partner且d为整数值函数；系数公式本身不需要该形式"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第71.1—71.4节，定理71.1—71.4、引理71.3及第71.4节引理71.5；当前正文：文档/定理/固定交错和切片与低面积亏量.md"
+    code: ["src/typeb/rowmotion/fixed_alpha_low_area.py::fixed_alpha_count", "src/typeb/rowmotion/fixed_alpha_low_area.py::fixed_alpha_regression", "src/typeb/rowmotion/fixed_alpha_low_area.py::low_area_fiber_counts", "src/typeb/rowmotion/fixed_alpha_low_area.py::unconditional_low_area_certificate", "src/typeb/rowmotion/fixed_alpha_low_area.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/fixed-alpha-low-area.json"
+        sha256: "3962a21a6f550f935caf8b41859dc52c029c3fa4eb0c0dfebfc36318d45e29d7"
+    depends_on: [T057, T059, T066, T067]
+    boundary: "G_a(u)=product_{j=1}^a(1-u^j)^(-1)，故固定alpha=a、偶数位置和r的重数为各部分不超过a的普通分拆数p_a(r)，a=0采用空积。对a<=H_n^{forced}及r<=floor((H_n^{forced}-a)/2)，低面积系数p_a(r)无需C002即被强制；整数尺寸亏量d在面积至多min(N,H_n^{forced}+2)上非负，a<=H_n^{forced}的残余d至少floor((H_n^{forced}-a)/2)+1。截尾平方递推精确计算面积纤维总数和残余条数，但不列残余指数、不分配具体路径。非负性不外推到所示面积之外，偶数阶h=6仍未强制，自然partner与原问题未解决。此处H_n^{forced}是整数强制深度，不是既有显式最长链H_n。"
+
+  - id: T070
+    title: "C002 条件下完整低面积角区的有界分拆频谱与精确残余计数"
+    type: theorem
+    status: proved
+    orders: "任意n≥2、0<=a<2n及正文给定r范围；均以该阶C002、q,t对称性和正确partner为条件"
+    assumptions:
+      - "明确假定C002对全部0<=h<2n成立，不把C002写成定理"
+      - "使用定理71.1的固定切片、定理65.3的对称角区和引理71.5的面积纤维计数；亏量版本另假定整数尺寸亏量形式"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第71.5—71.6节，定理71.6及单独保存目标审计；当前正文：文档/定理/固定交错和切片与低面积亏量.md"
+    code: ["src/typeb/rowmotion/fixed_alpha_low_area.py::conditional_low_area_certificate", "src/typeb/rowmotion/fixed_alpha_low_area.py::target_audit", "src/typeb/rowmotion/fixed_alpha_low_area.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/fixed-alpha-low-area.json"
+        sha256: "3962a21a6f550f935caf8b41859dc52c029c3fa4eb0c0dfebfc36318d45e29d7"
+    depends_on: [T060, T069, C002]
+    boundary: "对0<=a<2n、0<=r<=n-1-floor(a/2)，角区系数为p_a(r)；整数尺寸亏量版本在面积至多min(N,2n+1)上条件性非负。残余d至少n-floor(a/2)，指数至多N-2n-(a mod2)，条数由A_n(a)减有界分拆前缀和精确给出。面积一条件残余为零，面积二恢复floor((n-1)^2/4)；其他残余指数仍未确定。主证明和主见证不读目标；二至九阶审计分离，七至九阶仍是条件性补全。不证明或否定C002，不构造逐路径对称对合或完整低面积带公式。"
+
+  - id: T071
+    title: "全路径首部分饱和链分解、链长端点与高位链接口"
+    type: theorem
+    status: proved
+    orders: "任意 n≥1；直接路径与旧高位接口有限回归为一至八阶"
+    assumptions:
+      - "使用第65节全路径根滤子—楼梯互异分拆双射和第64节尾部无限链"
+      - "空尾部链单独包含空分拆及(1),...,(2n-1)；非空尾部按首部分从tau_1+1增至2n-1"
+      - "面积—交错和多项式只是原始候选，不假定C002或目标逐路径分配"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第72.1—72.3节，引理72.1、定理72.2—72.3及公式(72.4)—(72.18)；当前正文：文档/定理/全路径首部分饱和链.md"
+    code: ["src/typeb/rowmotion/global_first_part_chains.py::chain_members", "src/typeb/rowmotion/global_first_part_chains.py::chain_decompose", "src/typeb/rowmotion/global_first_part_chains.py::chain_parameters", "src/typeb/rowmotion/global_first_part_chains.py::chain_regression", "src/typeb/rowmotion/global_first_part_chains.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/global-first-part-chains.json"
+        sha256: "c081cbb0c7bb5ebed937f244becc40c95447d6a0b38b8ecc64fe97a9d701e78d"
+    depends_on: [T058, T059]
+    boundary: "删去第一部分恰把D_n尾部对应到D_{n-1}，故任意阶链数为binom(2n-2,n-1)，全部binom(2n,n)条路径被恰好覆盖一次，边数为两者之差。每步只增加首部分，实际根理想恰减少一格。链长为2n（空尾部）或2n-1-tau_1，area+alpha=N-2(tau_1+tau_3+...)，末端大小2n-1+|tau|。触及高位区的链有p_distinct(2n-1)条，其高位前缀与第58轮一致；若v<2n，高位后恰增加|tau|个顶点。一至八阶17576条路径、4707条链和12869条边仅为实现回归。该完整饱和路径链覆盖不等于完整目标string分解，不构造自然partner、逐路径对称对合或残余频谱，不证明C002。"
+
+  - id: T072
+    title: "首部分全局链的唯一最长弦端点分离与长度障碍"
+    type: theorem
+    status: proved
+    orders: "任意 n≥2；二至四十阶有限算术重放"
+    assumptions:
+      - "使用高斯对角特殊化强制的唯一最长目标弦H_n=q^N+q^(N-1)t+...+t^N及目标q,t对称性所确定的端点"
+      - "只排除把T071的首部分链原样作为完整目标SL2-string分解"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第72.4节定理72.4；当前正文：文档/定理/全路径首部分饱和链.md"
+    code: ["src/typeb/rowmotion/global_first_part_chains.py::longest_string_obstruction", "src/typeb/rowmotion/global_first_part_chains.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/global-first-part-chains.json"
+        sha256: "c081cbb0c7bb5ebed937f244becc40c95447d6a0b38b8ecc64fe97a9d701e78d"
+    depends_on: [T005, T059, T071]
+    boundary: "n≥2时最高面积端空分拆位于长2n的空尾部链，零面积端delta_n位于长2的delta_{n-1}尾部链；H_n同时含两个端点且有N+1个顶点，故既要求同链又与两条链的长度均不相容。一阶不触发。该障碍不使用C002、保存目标或求解器，不排除链间粘接、换接、其他饱和边、低位重新标号或其他统计量，也不证明或否定C002；原问题仍未解决。"
+
+  - id: T073
+    title: "任意整数尺寸亏量的目标弦端点判据与首部分整链条件"
+    type: theorem
+    status: proved
+    orders: "一般判据和原始整链条件适用于任意 n≥1；simple 完整首部分链原样禁阻适用于任意 n≥2；有限计数为一至八阶"
+    assumptions:
+      - "一般判据只假定s_d(mu)=|mu|-2d(mu)，d为任意整数值函数，不假定非负性、上下界、高位不变性或C002"
+      - "目标弦只使用(qt)^m[L]_{q,t}的形式及实际面积公式，不读取目标系数；首部分链使用T071的参数"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第73.1—73.2节定理73.1—73.2及第73.4节定理73.5；当前正文：文档/定理/尺寸亏量弦边与跨链换接.md"
+    code: ["src/typeb/rowmotion/defect_preserving_rewiring.py::string_defect_certificate", "src/typeb/rowmotion/defect_preserving_rewiring.py::chain_profile", "src/typeb/rowmotion/defect_preserving_rewiring.py::cover_regression", "src/typeb/rowmotion/defect_preserving_rewiring.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/defect-preserving-rewiring.json"
+        sha256: "b4c97f04461a29719ebf5367f34fe89dcfe92b8b9965f436cba5f1a05de770d8"
+    depends_on: [T061, T071]
+    boundary: "端点大小v,e唯一强制整链恒定亏量(v+e-n²)/2；每条目标弦边必须保持d，恒定area+s仍不充分，奇数分子排除整数赋值且负亏量合法。原始首部分链成弦当且仅当u_tau=(n-1)²-|tau|；空尾部只在一阶成立。simple下二阶起没有完整首部分链原样成弦，但不排除拆链、跨链重连或其他统计量，也不撤销simple已有的全局排除。一至八阶原始成弦尾部数1,0,1,2,7,12,52,92及合计167只是有限回归，不是一般重数公式。未构造实际换接或完整目标分解，不证明或否定C002，原问题未解决。"
+
+  - id: T074
+    title: "simple 候选全部一格覆盖的亏量分类与高位后精确分裂"
+    type: theorem
+    status: proved
+    orders: "覆盖分类、首部分链公式及高位后分裂适用于任意 n≥1 和相应全部装入互异分拆；直接有限回归为一至八阶"
+    assumptions:
+      - "令r=mu_2+mu_4+...、w=2n-1-mu_1，空分拆首部分为0，simple亏量d=min(r,w)"
+      - "使用第65节一格覆盖坐标和T071的首部分链；不把保持亏量当成完整目标弦的充分条件"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第73.3—73.6节定理73.3—73.4、定理73.6及有限回归表；当前正文：文档/定理/尺寸亏量弦边与跨链换接.md"
+    code: ["src/typeb/rowmotion/defect_preserving_rewiring.py::defect_parameters", "src/typeb/rowmotion/defect_preserving_rewiring.py::one_cell_covers", "src/typeb/rowmotion/defect_preserving_rewiring.py::cover_kind", "src/typeb/rowmotion/defect_preserving_rewiring.py::simple_transition", "src/typeb/rowmotion/defect_preserving_rewiring.py::chain_profile", "src/typeb/rowmotion/defect_preserving_rewiring.py::cover_regression", "src/typeb/rowmotion/defect_preserving_rewiring.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/defect-preserving-rewiring.json"
+        sha256: "b4c97f04461a29719ebf5367f34fe89dcfe92b8b9965f436cba5f1a05de770d8"
+    depends_on: [T061, T071, T073]
+    boundary: "首部分边保持d当且仅当w>r，否则d减1且s跳升3；非首行奇数位置边总保持d；偶数位置边保持d当且仅当r>=w，否则d增1且s下降1。新增末尾按一基位置奇偶归类，空到(1)属首部分边；所有非首部分边都是跨T071链的边。链上d=min(R,L-1-k)，保持／断开原边数max(L-R-1,0)／min(R,L-1)。触及高位区时，高位后|tau|-R个顶点保持R，其余R个依次为R-1,...,0，同层原边也为|tau|-R条。一至八阶67071条覆盖、54209条保持边、389／12480条原链保持／断开边及324=76+248个高位后顶点只是回归；76与高位链段数有限合计相等不得外推。未选择或构造实际跨链匹配，未构造完整目标弦分解，C002和自然partner仍未解决。"
+
+  - id: T075
+    title: "simple 零亏量定层图的完整结构与全部实际跨链最长弦实现"
+    type: theorem
+    status: proved
+    orders: "图结构、全部源汇链参数化及逐点最长弦公式适用于任意 n≥1；图与规范实际路径回归为一至七阶，全部源汇链的实际路径独立复核为一至四阶"
+    assumptions:
+      - "只讨论simple候选的零亏量层，令r=mu_2+mu_4+...、w=2n-1-mu_1、d=min(r,w)，不恢复simple为全局正确partner"
+      - "目标弦只使用(qt)^m[L]_{q,t}形式和实际面积公式；低一阶完整覆盖边数使用T002，不读取目标系数"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第74.1—74.3节定理74.1—74.3、推论74.4及第74.7节；当前正文：文档/定理/零亏量定层图与最长弦.md"
+    code: ["src/typeb/rowmotion/zero_defect_layer_chains.py::zero_vertices", "src/typeb/rowmotion/zero_defect_layer_chains.py::zero_graph", "src/typeb/rowmotion/zero_defect_layer_chains.py::chain_from_tail", "src/typeb/rowmotion/zero_defect_layer_chains.py::longest_chain_certificate", "src/typeb/rowmotion/zero_defect_layer_chains.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/zero-defect-layer-chains.json"
+        sha256: "77ff8c515469937cde8f17e4a340c40b6b5b03047511b35ea6f4987f423cb3cb"
+    depends_on: [T002, T059, T071, T073, T074]
+    boundary: "Z_n是2n+1个单行顶点与满首行区域(2n-1,tau)的无重复并，顶点数2n+binom(2n-2,n-1)-1。保持边由单行主干和低一阶完整覆盖图组成，唯一二阶起桥接(2n-1)->(2n-1,1)已含于后者，边数2n-1+(n-1)/2*binom(2n-2,n-1)。每个低一阶完整饱和尾链唯一给出完整源汇链，逐点(area,s_simple)=(n²-k,k)，含(n-1)²条实际跨首部分链边；每个零亏量顶点都可延拓到某条完整链。分拆增大时路径面积下降，反向面积增加序列才是通常方向的真实覆盖链。一至七阶1324顶点、3628边、147规范路径记录和一至四阶741个全链路径记录只是回归。没有构造完整目标弦分解或全局换接选择，没有撤销simple全局排除，C002、自然partner和原问题未解决。"
+
+  - id: T076
+    title: "零亏量源汇链的移位杨表计数、显式链地位与共享主干障碍"
+    type: theorem
+    status: proved
+    orders: "链—表双射、乘积计数、P_n/H_n成员地位及共享主干结论适用于任意相应阶；显式链—表穷举为m=0,1,2,3,4，命名链对照为n=3,...,7"
+    assumptions:
+      - "使用T075的零亏量源汇链参数化和第62轮P_n,H_n显式坐标"
+      - "奇数楼梯形标准移位杨表数使用Adin—Roichman文献定理5.7记录的Schur shifted product formula；Thrall另有递归、组合证明，本项目不宣称首创该外部公式"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第74.4—74.7节定理74.5—74.6、共享主干障碍和实现说明；文献见文档/文献.md第8节；当前正文：文档/定理/零亏量定层图与最长弦.md"
+    code: ["src/typeb/rowmotion/zero_defect_layer_chains.py::shifted_product_count", "src/typeb/rowmotion/zero_defect_layer_chains.py::chain_to_tableau", "src/typeb/rowmotion/zero_defect_layer_chains.py::tableau_to_chain", "src/typeb/rowmotion/zero_defect_layer_chains.py::tableau_regression", "src/typeb/rowmotion/zero_defect_layer_chains.py::named_chain_control", "src/typeb/rowmotion/zero_defect_layer_chains.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/zero-defect-layer-chains.json"
+        sha256: "77ff8c515469937cde8f17e4a340c40b6b5b03047511b35ea6f4987f423cb3cb"
+    depends_on: [T064, T075]
+    boundary: "对形状(2m-1,2m-3,...,1)，G_m=(m²)!/prod_i(2m-2i+1)!*prod_{i<j}(j-i)/(2m-i-j+1)，G_0=1，完整源汇链数为G_{n-1}。不得与文献另一形状(m,m-1,...,1)的特化混用。P_n反向排列后属于本族，H_n在面积n-1处simple亏量为1而不属于；这不与任意正确partner的最长弦两端刚性矛盾。所有完整链共享单行主干及源汇，三阶起不能全部并行选入顶点不相交链分解，目标最长弦系数唯一不表示路径实现唯一。计数不给出无冲突、无遗漏的递归选择，不修复simple、不证明或否定C002，不构造自然partner或完整目标分解。"
+
+  - id: T077
+    title: "simple 单位亏量定层图与下一弦的全部源汇实际路径实现"
+    type: theorem
+    status: proved
+    orders: "顶点分类、穿孔覆盖图、源汇链参数化及逐点下一弦公式适用于任意 n≥2；图与规范实际路径回归为二至七阶，全部源汇链的实际路径独立复核为二至四阶"
+    assumptions:
+      - "只讨论simple候选的单位亏量层，令r=mu_2+mu_4+...、w=2n-1-mu_1、d=min(r,w)，不恢复simple为全局正确partner"
+      - "低一阶图删除空顶点及其唯一出边；目标弦只使用(qt)^m[L]_{q,t}形式、实际面积公式和T073的一般端点判据"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第75.1—75.3节定理75.1—75.4及第75.5节；当前正文：文档/定理/单位亏量定层图与下一强制弦.md"
+    code: ["src/typeb/rowmotion/unit_defect_layer_chains.py::unit_vertices", "src/typeb/rowmotion/unit_defect_layer_chains.py::unit_graph", "src/typeb/rowmotion/unit_defect_layer_chains.py::chain_from_tail", "src/typeb/rowmotion/unit_defect_layer_chains.py::second_string_certificate", "src/typeb/rowmotion/unit_defect_layer_chains.py::exhaustive_realization_regression", "src/typeb/rowmotion/unit_defect_layer_chains.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/unit-defect-layer-chains.json"
+        sha256: "568a9947b03d018428aa9c7b1fd8f288f1f06307b083b252d626847b3caf9d51"
+    depends_on: [T002, T059, T073, T074, T075, T076]
+    boundary: "U_n=A_n^1并B_n^1，A_n^1={(a,1):2<=a<=2n-2}，B_n^1={(2n-2,tau):空集不等于tau属于D_{n-1}}，交点只有(2n-2,1)，顶点数2n+binom(2n-2,n-1)-5。保持边为二行主干与删空后的低一阶完整覆盖图，边数2n-5+(n-1)/2*binom(2n-2,n-1)，唯一源汇为(2,1)和(2n-2,delta_{n-1})。每个低一阶完整饱和尾链删空后唯一给出一条源汇链，每条有n²-3个顶点，逐点(area,s_simple)=(n²-3-j,1+j)，实现qt[n²-3]_{q,t}并含n(n-2)条实际跨首部分链边；链数仍为G_{n-1}。二阶是单顶点例外。二至七阶1298顶点、3603边、121规范路径记录及二至四阶45链559个全链路径记录只是回归。所有完整链共享二行主干，不能全部并行选取；未构造完整目标分解，未撤销simple全局排除，C002、自然partner和原问题未解决。"
+
+  - id: T078
+    title: "任意阶下一强制弦的顶深三证明及两条强制弦的不相交同时实现"
+    type: theorem
+    status: proved
+    orders: "第二弦强制性与两链不相交联合实现适用于任意 n≥2；强制证书有限回归为二至四十阶，规范两链实际路径回归为二至七阶"
+    assumptions:
+      - "只重放第61节高位组合公式h<=3部分和第62节顶深消元的顶深0至3部分，不外推第56轮更深结论的小阶范围"
+      - "考虑满足目标面积分布和全部高斯对角差分的非负实弦族；实际路径实现仍使用simple候选在选定零层与单位层链上的值"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第75.3节推论75.5和第75.4节定理75.6；当前正文：文档/定理/单位亏量定层图与下一强制弦.md"
+    code: ["src/typeb/rowmotion/unit_defect_layer_chains.py::second_string_forcing_certificate", "src/typeb/rowmotion/unit_defect_layer_chains.py::paired_string_certificate", "src/typeb/rowmotion/unit_defect_layer_chains.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/unit-defect-layer-chains.json"
+        sha256: "568a9947b03d018428aa9c7b1fd8f288f1f06307b083b252d626847b3caf9d51"
+    depends_on: [T055, T056, T075, T077]
+    boundary: "对任意n>=2，高位面积计数在深度0,1,2,3为1,1,1,2，高斯差分d0,d1,d2为1,0,1；最长弦及顶深0,1,2清空后，第二条差分行只剩(u,v)=(1,3)，故恰强制(m,M,L)=(1,n²-3,n²-3)一条。这不把第56轮顶深5或奇偶性结论扩展到小阶，也不使用求解器或保存目标。对同一低一阶尾链选零层和单位层链，因simple亏量分别恒为0和1，两条实际路径链自动顶点不相交，联合实现[n²+1]_{q,t}+qt[n²-3]_{q,t}。这只同时实现两条强制弦，不指定实现选择规则，不分配其余路径，不证明完整目标分解、C002或自然partner，原问题未解决。"
+
+  - id: T079
+    title: "simple 定亏量层的锐利大小上界与唯一极值顶点"
+    type: theorem
+    status: proved
+    orders: "任意 n≥1 与 0≤d<n；正式穷举回归为二至八阶，一阶及额外显式极值由专项测试复核"
+    assumptions:
+      - "只讨论装入delta_n的互异分拆和simple亏量d_sim=min(r,w)，其中r=mu_2+mu_4+...、w=2n-1-mu_1"
+      - "逐行亏空在实际相邻行与补零行分段处理；不把跨补零边界的错误锯齿递推或d≥n的外推作为前提"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第76.1—76.2节引理76.1、定理76.2及推论76.3；当前正文：文档/定理/定亏量顶深阈值与第三弦禁阻.md"
+    code: ["src/typeb/rowmotion/defect_top_depth_threshold.py::extremal_partition", "src/typeb/rowmotion/defect_top_depth_threshold.py::defect_size_certificate", "src/typeb/rowmotion/defect_top_depth_threshold.py::threshold_certificate", "src/typeb/rowmotion/defect_top_depth_threshold.py::threshold_regression", "src/typeb/rowmotion/defect_top_depth_threshold.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/defect-top-depth-threshold.json"
+        sha256: "34e611d4aea142e21483044110e73c0200536a00e484859581d12b719c5dd233"
+    depends_on: [T059]
+    boundary: "若simple亏量为d<n，则|mu|≤n²-T_d，T_d=d(d+1)/2；等号当且仅当mu=E_{n,d}，其中前d行为2n-d-i、后续保持楼梯。w≤r时使用w<n下的全行下界；r<w且ell≥r+1时累加前r+1个实际行；ell≤r时用B(ell)=ell(r+1)-ell(ell-1)/2+(n-ell)²，且B(ell)-T_r=y²+2xy+ell+x(x-1)/2>0。二至八阶17574个装入顶点中17534个在定理范围内、40个d≥n顶点未用于定理，35个唯一极值层及实际路径面积只是回归。该结论不恢复simple，不构造partner或完整目标分解，原问题未解决。"
+
+  - id: T080
+    title: "simple 一般弦的底面积门槛与第三强制弦的任意阶端点禁阻"
+    type: theorem
+    status: proved
+    orders: "一般底面积必要条件适用于任意0≤d<n的相应实际饱和链；第三弦禁阻适用于任意n≥5；有限禁阻回归为五至四十阶，最长弦和第二弦正对照为二至四十阶"
+    assumptions:
+      - "使用T073的任意整数亏量整链判据和T079的定亏量大小上界；弦仍为目标形式(qt)^m[L]_{q,t}"
+      - "第三弦参数(m,M,L)=(1,n²-5,n²-5)来自T056的任意n≥5强制结论；禁阻只针对simple的实际路径实现"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第76.3—76.4节定理76.4及推论76.5；当前正文：文档/定理/定亏量顶深阈值与第三弦禁阻.md"
+    code: ["src/typeb/rowmotion/defect_top_depth_threshold.py::endpoint_necessity", "src/typeb/rowmotion/defect_top_depth_threshold.py::third_string_obstruction", "src/typeb/rowmotion/defect_top_depth_threshold.py::build_analysis", "src/typeb/rowmotion/defect_top_depth_threshold.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/defect-top-depth-threshold.json"
+        sha256: "34e611d4aea142e21483044110e73c0200536a00e484859581d12b719c5dd233"
+    depends_on: [T056, T073, T074, T075, T079]
+    boundary: "若首末大小为v,e且全链simple亏量恒为d<n，则m=n²-e必须满足m≥T_d；满足门槛仍不证明链存在。第三强制弦要求(d,m)=(2,1)、末端大小n²-1，而第二层最大大小只有n²-3，端点短少2，故不存在simple实际饱和链实现。被排除的是已全局失败的simple候选，不是第三弦在真实目标中的存在性或强制性；不排除其他统计量、非simple亏量或其他换接，不构成目标矛盾，不证明或否定C002，不完成目标弦分解，原问题未解决。"
+
+  - id: X008
+    title: "原始全局交错和的任意阶零面积反例与三阶低信息碰撞"
+    type: counterexample
+    status: exact_counterexample
+    orders: "零面积反例适用于任意 n≥2；低信息碰撞为 n=3"
+    assumptions:
+      - "零面积障碍使用目标最长弦顶端与q,t对称性；二至四阶也可由直接保存目标核对"
+      - "低信息碰撞只排除n、area与交错和的函数，三阶目标为直接保存数据"
+    reads_target_coefficients: true
+    conditional_target: false
+    proof: "第65.3节，定理65.2及(65.6)；当前正文：文档/定理/全局互异分拆坐标.md"
+    code: ["src/typeb/rowmotion/global_strict_partition.py::zero_area_record", "src/typeb/rowmotion/global_strict_partition.py::alternating_candidate", "src/typeb/rowmotion/global_strict_partition.py::target_audit"]
+    witnesses:
+      - path: "见证/行运动/global-strict-partition.json"
+        sha256: "634b35c264a4e5e73d09f5e92c7be1294af438d981c0f89975468f3ddc1f7c65"
+      - path: "data/polynomials.json"
+        sha256: "ec4c581946d2b0e686b7f9cc26871c3bfb846c12f7d3709111f99cfbe897cbee"
+    depends_on: [T059, D001]
+    boundary: "零面积路径(NE)^n对应满楼梯delta_n，原始交错和为n，而目标端点第二指数为n²，故任意n≥2均不相等。三阶面积一路径NNEENE、NENENN、NENNEE的交错和为2,2,4，而保存目标第二指数为4,6,8，排除任何仅依赖area和alpha的逐点修正。主构造及主见证不读目标；单独target_audit读取保存目标，差异位置数0,2,11,42,114,251仅属一至六阶有限审计。反例不排除利用完整分拆或其他坐标的新统计量，也不否定高位猜想C002。"
+
+  - id: X007
+    title: "面积—对角特殊化在交错和下一层的七、八阶非强制反例"
+    type: counterexample
+    status: exact_counterexample
+    orders: "n=7 的 h=8；n=8 的 h=6"
+    assumptions:
+      - "使用第56轮已嵌入并重新验证的完整面积—对角可行弦族"
+      - "只比较参数族的高位聚合(q,t)项，不宣称路径级饱和链实现"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第63.5节；当前正文：文档/定理/高位交错和与稳定弦.md"
+    code: ["src/typeb/rowmotion/high_area_alternating.py::high_terms_from_family", "src/typeb/rowmotion/high_area_alternating.py::verify_sharpness"]
+    witnesses:
+      - path: "见证/行运动/high-area-alternating.json"
+        sha256: "188195e006e9098e9a8f7cf8e686f0ad781a9fdda29dcf4fb07a8dfe7086e5fa"
+    depends_on: [T056, T057]
+    boundary: "七阶BASE_N7在h≤7与交错和一致，但h=8的(s,可行族重数,交错和重数)含(2,1,2)、(4,3,2)；八阶BASE_N8+TRADE_N8在h≤5一致，但h=6含(2,1,2)、(58,1,0)。两者都重新满足完整面积和全部高斯对角差分。因此两个特殊化不能在下一层继续强制交错和；这不否定实际目标的交错和猜想，也不是路径级反例。"
+
+  - id: C002
+    title: "完整目标的高位根滤子交错和公式"
+    type: conjecture
+    status: conjectural
+    orders: "猜想适用于任意 n≥5 的全部 0≤h<2n"
+    assumptions: ["使用第63节定义的高位互异分拆交错和候选"]
+    reads_target_coefficients: true
+    conditional_target: true
+    proof: "任意阶目标相等尚无证明；候选与活动弦等价见第63节，实际高位路径链段实现见第64节；当前正文：文档/猜想.md 第6节"
+    code: ["src/typeb/rowmotion/high_area_alternating.py::strict_terms", "src/typeb/rowmotion/high_area_alternating.py::path_regression", "src/typeb/rowmotion/high_area_tail_chains.py::path_regression"]
+    witnesses: []
+    depends_on: [D001, C001, T057, T058, T059]
+    boundary: "五、六阶保存目标的所有高位项吻合；七、八、九阶只与条件性SL2-string补全一致。第62节强制层和X007的锐利边界均不构成任意阶目标证明；第58轮只实现候选P_n^alt的实际路径饱和链段，不证明它等于完整目标。第59轮虽给出全路径互异分拆坐标，却由X008证明原始交错和不能原样全局化；这不否定高位猜想。T060的对称角区与补余障碍明确以本猜想为条件，不提供低位延拓。不把有限吻合、参数可行、条件性补全或候选链实现写成无条件代数真值。"
+
+  - id: X006
+    title: "七、八阶面积—对角参数系统的显式局部双解"
+    type: counterexample
+    status: exact_counterexample
+    orders: "n=7,8"
+    assumptions:
+      - "只讨论完整面积分布和全部高斯对角差分构成的string参数系统"
+      - "保存完整非负整数基解及到替代解的有符号差分；验证以纯整数算术逐方程重放"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第62.6节；当前正文：文档/定理/顶深消元与奇偶性.md"
+    code: ["src/typeb/rowmotion/top_depth_parity.py::family_marginals", "src/typeb/rowmotion/top_depth_parity.py::apply_trade", "src/typeb/rowmotion/top_depth_parity.py::verify_counterexample"]
+    witnesses:
+      - path: "见证/行运动/top-depth-parity.json"
+        sha256: "626a00be21612aa34b25b4eac925bc95e6531f5b777aac26cab02e0693e24173"
+    depends_on: [T005, T056]
+    boundary: "七阶8位置差分使(κ,u,v)=(5,1,9)在2与1间变化，否定奇数阶下一层继续强制；八阶18位置差分使(4,2,6)在1与0间变化，并使合法退出项(32,58,6)从0变1，否定a=1扩张为所有偶数阶必要条件。两组七阶解总重数均169，两组八阶均526；求解器只用于发现和压缩，验证不调用求解器、不读保存目标。仅是参数层非唯一性，不宣称路径级饱和链实现，不表示所有偶数阶都有同一自由，六阶额外有限唯一性不被推翻，也不说明原问题不存在组合定义。"
 
   - id: X005
     title: "四种轨道 comajor 末步闭包的二阶共同平坦图反例"
