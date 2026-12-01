@@ -1,0 +1,1387 @@
+{
+  "metadata": {
+    "witness_kind": "optimal-cover-string-obstruction-round51-v1",
+    "round": 51,
+    "date": "2026-11-30",
+    "construction_reads_target_coefficients": false,
+    "target_file_read": false,
+    "solver_used": false,
+    "old_official_family_modified": false,
+    "general_proof": "文档/定理/最优覆盖的弦参数障碍.md",
+    "arbitrary_order_parity_obstruction": true,
+    "optimal_cover_string_compatible_for_n_at_least_5": false,
+    "r_req_is_only_a_model_forced_parameter": true,
+    "negative_r_req_alone_used_as_obstruction": false,
+    "gaussian_length_capacity_implies_full_target_compatibility": false,
+    "postconstruction_saved_target_audit_in_this_witness": false,
+    "new_official_chains_added": 0,
+    "official_coverage_changed": false,
+    "natural_area_partner_found": false,
+    "complete_path_decomposition": false,
+    "finite_regressions_are_not_general_proofs": true
+  },
+  "generation": {
+    "case_max_n": 10,
+    "formula_max_n": 40
+  },
+  "case_regression": [
+    {
+      "n": 5,
+      "cover_paths": 7,
+      "integral_candidate_paths": 4,
+      "parity_obstruction_paths": 3,
+      "integral_candidate_labels": [
+        "H",
+        "C4",
+        "P-",
+        "Q-"
+      ],
+      "parity_obstruction_labels": [
+        "A*C3",
+        "C5",
+        "C6"
+      ],
+      "whole_cover_string_compatible": false,
+      "residual_diagonal_compatible": false,
+      "zero_length_multiplicity_labels": [],
+      "residual_length_excess": [
+        {
+          "kappa": 11,
+          "labels": [
+            "P-",
+            "Q-"
+          ],
+          "excess": 1
+        }
+      ],
+      "endpoint_records": [
+        {
+          "label": "H",
+          "m": 0,
+          "top_area": 25,
+          "L": 26,
+          "two_kappa": 0,
+          "two_r_req": 0,
+          "integrality": "integral",
+          "kappa": 0,
+          "r_req": 0,
+          "length_multiplicity": 1
+        },
+        {
+          "label": "A*C3",
+          "m": 1,
+          "top_area": 11,
+          "L": 11,
+          "two_kappa": 15,
+          "two_r_req": 13,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C4",
+          "m": 13,
+          "top_area": 14,
+          "L": 2,
+          "two_kappa": 24,
+          "two_r_req": -2,
+          "integrality": "integral",
+          "kappa": 12,
+          "r_req": -1,
+          "length_multiplicity": 1
+        },
+        {
+          "label": "C5",
+          "m": 12,
+          "top_area": 16,
+          "L": 5,
+          "two_kappa": 21,
+          "two_r_req": -3,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C6",
+          "m": 15,
+          "top_area": 19,
+          "L": 5,
+          "two_kappa": 21,
+          "two_r_req": -9,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "P-",
+          "m": 17,
+          "top_area": 20,
+          "L": 4,
+          "two_kappa": 22,
+          "two_r_req": -12,
+          "integrality": "integral",
+          "kappa": 11,
+          "r_req": -6,
+          "length_multiplicity": 1
+        },
+        {
+          "label": "Q-",
+          "m": 19,
+          "top_area": 22,
+          "L": 4,
+          "two_kappa": 22,
+          "two_r_req": -16,
+          "integrality": "integral",
+          "kappa": 11,
+          "r_req": -8,
+          "length_multiplicity": 1
+        }
+      ],
+      "multiplicity_records": [
+        {
+          "kappa": 0,
+          "length": 26,
+          "labels": [
+            "H"
+          ],
+          "demand": 1,
+          "g_previous": 0,
+          "g": 1,
+          "capacity": 1
+        },
+        {
+          "kappa": 11,
+          "length": 4,
+          "labels": [
+            "P-",
+            "Q-"
+          ],
+          "demand": 2,
+          "g_previous": 18,
+          "g": 19,
+          "capacity": 1
+        },
+        {
+          "kappa": 12,
+          "length": 2,
+          "labels": [
+            "C4"
+          ],
+          "demand": 1,
+          "g_previous": 19,
+          "g": 20,
+          "capacity": 1
+        }
+      ],
+      "endpoint_records_sha256": "17c81ec57785463e2be16188ed8401580cd9fcc2dd9f8b24bbf407da173ae775",
+      "finite_checks_are_not_general_proof": true
+    },
+    {
+      "n": 6,
+      "cover_paths": 9,
+      "integral_candidate_paths": 4,
+      "parity_obstruction_paths": 5,
+      "integral_candidate_labels": [
+        "H",
+        "C4",
+        "P-",
+        "Q-"
+      ],
+      "parity_obstruction_labels": [
+        "A*C3",
+        "C5",
+        "C6",
+        "C7",
+        "C8"
+      ],
+      "whole_cover_string_compatible": false,
+      "residual_diagonal_compatible": false,
+      "zero_length_multiplicity_labels": [
+        "C4"
+      ],
+      "residual_length_excess": [
+        {
+          "kappa": 17,
+          "labels": [
+            "C4"
+          ],
+          "excess": 1
+        }
+      ],
+      "endpoint_records": [
+        {
+          "label": "H",
+          "m": 0,
+          "top_area": 36,
+          "L": 37,
+          "two_kappa": 0,
+          "two_r_req": 0,
+          "integrality": "integral",
+          "kappa": 0,
+          "r_req": 0,
+          "length_multiplicity": 1
+        },
+        {
+          "label": "A*C3",
+          "m": 1,
+          "top_area": 14,
+          "L": 14,
+          "two_kappa": 23,
+          "two_r_req": 21,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C4",
+          "m": 16,
+          "top_area": 18,
+          "L": 3,
+          "two_kappa": 34,
+          "two_r_req": 2,
+          "integrality": "integral",
+          "kappa": 17,
+          "r_req": 1,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C5",
+          "m": 20,
+          "top_area": 21,
+          "L": 2,
+          "two_kappa": 35,
+          "two_r_req": -5,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C6",
+          "m": 19,
+          "top_area": 24,
+          "L": 6,
+          "two_kappa": 31,
+          "two_r_req": -7,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C7",
+          "m": 22,
+          "top_area": 27,
+          "L": 6,
+          "two_kappa": 31,
+          "two_r_req": -13,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C8",
+          "m": 25,
+          "top_area": 30,
+          "L": 6,
+          "two_kappa": 31,
+          "two_r_req": -19,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "P-",
+          "m": 27,
+          "top_area": 31,
+          "L": 5,
+          "two_kappa": 32,
+          "two_r_req": -22,
+          "integrality": "integral",
+          "kappa": 16,
+          "r_req": -11,
+          "length_multiplicity": 4
+        },
+        {
+          "label": "Q-",
+          "m": 29,
+          "top_area": 33,
+          "L": 5,
+          "two_kappa": 32,
+          "two_r_req": -26,
+          "integrality": "integral",
+          "kappa": 16,
+          "r_req": -13,
+          "length_multiplicity": 4
+        }
+      ],
+      "multiplicity_records": [
+        {
+          "kappa": 0,
+          "length": 37,
+          "labels": [
+            "H"
+          ],
+          "demand": 1,
+          "g_previous": 0,
+          "g": 1,
+          "capacity": 1
+        },
+        {
+          "kappa": 16,
+          "length": 5,
+          "labels": [
+            "P-",
+            "Q-"
+          ],
+          "demand": 2,
+          "g_previous": 51,
+          "g": 55,
+          "capacity": 4
+        },
+        {
+          "kappa": 17,
+          "length": 3,
+          "labels": [
+            "C4"
+          ],
+          "demand": 1,
+          "g_previous": 55,
+          "g": 55,
+          "capacity": 0
+        }
+      ],
+      "endpoint_records_sha256": "a91a48d8ae5eec6529d83780eaab9626f53ab771fa59940f86b993c9a0fb5686",
+      "finite_checks_are_not_general_proof": true
+    },
+    {
+      "n": 7,
+      "cover_paths": 11,
+      "integral_candidate_paths": 5,
+      "parity_obstruction_paths": 6,
+      "integral_candidate_labels": [
+        "H",
+        "C4",
+        "C6",
+        "P-",
+        "Q-"
+      ],
+      "parity_obstruction_labels": [
+        "A*C3",
+        "C5",
+        "C7",
+        "C8",
+        "C9",
+        "C10"
+      ],
+      "whole_cover_string_compatible": false,
+      "residual_diagonal_compatible": true,
+      "zero_length_multiplicity_labels": [],
+      "residual_length_excess": [],
+      "endpoint_records": [
+        {
+          "label": "H",
+          "m": 0,
+          "top_area": 49,
+          "L": 50,
+          "two_kappa": 0,
+          "two_r_req": 0,
+          "integrality": "integral",
+          "kappa": 0,
+          "r_req": 0,
+          "length_multiplicity": 1
+        },
+        {
+          "label": "A*C3",
+          "m": 1,
+          "top_area": 17,
+          "L": 17,
+          "two_kappa": 33,
+          "two_r_req": 31,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C4",
+          "m": 19,
+          "top_area": 22,
+          "L": 4,
+          "two_kappa": 46,
+          "two_r_req": 8,
+          "integrality": "integral",
+          "kappa": 23,
+          "r_req": 4,
+          "length_multiplicity": 4
+        },
+        {
+          "label": "C5",
+          "m": 24,
+          "top_area": 26,
+          "L": 3,
+          "two_kappa": 47,
+          "two_r_req": -1,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C6",
+          "m": 29,
+          "top_area": 30,
+          "L": 2,
+          "two_kappa": 48,
+          "two_r_req": -10,
+          "integrality": "integral",
+          "kappa": 24,
+          "r_req": -5,
+          "length_multiplicity": 3
+        },
+        {
+          "label": "C7",
+          "m": 27,
+          "top_area": 33,
+          "L": 7,
+          "two_kappa": 43,
+          "two_r_req": -11,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C8",
+          "m": 31,
+          "top_area": 37,
+          "L": 7,
+          "two_kappa": 43,
+          "two_r_req": -19,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C9",
+          "m": 34,
+          "top_area": 40,
+          "L": 7,
+          "two_kappa": 43,
+          "two_r_req": -25,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C10",
+          "m": 37,
+          "top_area": 43,
+          "L": 7,
+          "two_kappa": 43,
+          "two_r_req": -31,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "P-",
+          "m": 39,
+          "top_area": 44,
+          "L": 6,
+          "two_kappa": 44,
+          "two_r_req": -34,
+          "integrality": "integral",
+          "kappa": 22,
+          "r_req": -17,
+          "length_multiplicity": 7
+        },
+        {
+          "label": "Q-",
+          "m": 41,
+          "top_area": 46,
+          "L": 6,
+          "two_kappa": 44,
+          "two_r_req": -38,
+          "integrality": "integral",
+          "kappa": 22,
+          "r_req": -19,
+          "length_multiplicity": 7
+        }
+      ],
+      "multiplicity_records": [
+        {
+          "kappa": 0,
+          "length": 50,
+          "labels": [
+            "H"
+          ],
+          "demand": 1,
+          "g_previous": 0,
+          "g": 1,
+          "capacity": 1
+        },
+        {
+          "kappa": 22,
+          "length": 6,
+          "labels": [
+            "P-",
+            "Q-"
+          ],
+          "demand": 2,
+          "g_previous": 155,
+          "g": 162,
+          "capacity": 7
+        },
+        {
+          "kappa": 23,
+          "length": 4,
+          "labels": [
+            "C4"
+          ],
+          "demand": 1,
+          "g_previous": 162,
+          "g": 166,
+          "capacity": 4
+        },
+        {
+          "kappa": 24,
+          "length": 2,
+          "labels": [
+            "C6"
+          ],
+          "demand": 1,
+          "g_previous": 166,
+          "g": 169,
+          "capacity": 3
+        }
+      ],
+      "endpoint_records_sha256": "51dca849f225cda926bded57ee55c95fc011c7a026f5ef3d63aae3b71e80f23f",
+      "finite_checks_are_not_general_proof": true
+    },
+    {
+      "n": 8,
+      "cover_paths": 13,
+      "integral_candidate_paths": 5,
+      "parity_obstruction_paths": 8,
+      "integral_candidate_labels": [
+        "H",
+        "C4",
+        "C6",
+        "P-",
+        "Q-"
+      ],
+      "parity_obstruction_labels": [
+        "A*C3",
+        "C5",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11",
+        "C12"
+      ],
+      "whole_cover_string_compatible": false,
+      "residual_diagonal_compatible": true,
+      "zero_length_multiplicity_labels": [],
+      "residual_length_excess": [],
+      "endpoint_records": [
+        {
+          "label": "H",
+          "m": 0,
+          "top_area": 64,
+          "L": 65,
+          "two_kappa": 0,
+          "two_r_req": 0,
+          "integrality": "integral",
+          "kappa": 0,
+          "r_req": 0,
+          "length_multiplicity": 1
+        },
+        {
+          "label": "A*C3",
+          "m": 1,
+          "top_area": 20,
+          "L": 20,
+          "two_kappa": 45,
+          "two_r_req": 43,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C4",
+          "m": 22,
+          "top_area": 26,
+          "L": 5,
+          "two_kappa": 60,
+          "two_r_req": 16,
+          "integrality": "integral",
+          "kappa": 30,
+          "r_req": 8,
+          "length_multiplicity": 16
+        },
+        {
+          "label": "C5",
+          "m": 28,
+          "top_area": 31,
+          "L": 4,
+          "two_kappa": 61,
+          "two_r_req": 5,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C6",
+          "m": 34,
+          "top_area": 36,
+          "L": 3,
+          "two_kappa": 62,
+          "two_r_req": -6,
+          "integrality": "integral",
+          "kappa": 31,
+          "r_req": -3,
+          "length_multiplicity": 4
+        },
+        {
+          "label": "C7",
+          "m": 39,
+          "top_area": 40,
+          "L": 2,
+          "two_kappa": 63,
+          "two_r_req": -15,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C8",
+          "m": 37,
+          "top_area": 44,
+          "L": 8,
+          "two_kappa": 57,
+          "two_r_req": -17,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C9",
+          "m": 41,
+          "top_area": 48,
+          "L": 8,
+          "two_kappa": 57,
+          "two_r_req": -25,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C10",
+          "m": 45,
+          "top_area": 52,
+          "L": 8,
+          "two_kappa": 57,
+          "two_r_req": -33,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C11",
+          "m": 48,
+          "top_area": 55,
+          "L": 8,
+          "two_kappa": 57,
+          "two_r_req": -39,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C12",
+          "m": 51,
+          "top_area": 58,
+          "L": 8,
+          "two_kappa": 57,
+          "two_r_req": -45,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "P-",
+          "m": 53,
+          "top_area": 59,
+          "L": 7,
+          "two_kappa": 58,
+          "two_r_req": -48,
+          "integrality": "integral",
+          "kappa": 29,
+          "r_req": -24,
+          "length_multiplicity": 13
+        },
+        {
+          "label": "Q-",
+          "m": 55,
+          "top_area": 61,
+          "L": 7,
+          "two_kappa": 58,
+          "two_r_req": -52,
+          "integrality": "integral",
+          "kappa": 29,
+          "r_req": -26,
+          "length_multiplicity": 13
+        }
+      ],
+      "multiplicity_records": [
+        {
+          "kappa": 0,
+          "length": 65,
+          "labels": [
+            "H"
+          ],
+          "demand": 1,
+          "g_previous": 0,
+          "g": 1,
+          "capacity": 1
+        },
+        {
+          "kappa": 29,
+          "length": 7,
+          "labels": [
+            "P-",
+            "Q-"
+          ],
+          "demand": 2,
+          "g_previous": 486,
+          "g": 499,
+          "capacity": 13
+        },
+        {
+          "kappa": 30,
+          "length": 5,
+          "labels": [
+            "C4"
+          ],
+          "demand": 1,
+          "g_previous": 499,
+          "g": 515,
+          "capacity": 16
+        },
+        {
+          "kappa": 31,
+          "length": 3,
+          "labels": [
+            "C6"
+          ],
+          "demand": 1,
+          "g_previous": 515,
+          "g": 519,
+          "capacity": 4
+        }
+      ],
+      "endpoint_records_sha256": "d2c45987036ffa88a937a9eb1fa6e3609691dfcb41797b8e2fea42f15ee44940",
+      "finite_checks_are_not_general_proof": true
+    },
+    {
+      "n": 9,
+      "cover_paths": 15,
+      "integral_candidate_paths": 6,
+      "parity_obstruction_paths": 9,
+      "integral_candidate_labels": [
+        "H",
+        "C4",
+        "C6",
+        "C8",
+        "P-",
+        "Q-"
+      ],
+      "parity_obstruction_labels": [
+        "A*C3",
+        "C5",
+        "C7",
+        "C9",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14"
+      ],
+      "whole_cover_string_compatible": false,
+      "residual_diagonal_compatible": true,
+      "zero_length_multiplicity_labels": [],
+      "residual_length_excess": [],
+      "endpoint_records": [
+        {
+          "label": "H",
+          "m": 0,
+          "top_area": 81,
+          "L": 82,
+          "two_kappa": 0,
+          "two_r_req": 0,
+          "integrality": "integral",
+          "kappa": 0,
+          "r_req": 0,
+          "length_multiplicity": 1
+        },
+        {
+          "label": "A*C3",
+          "m": 1,
+          "top_area": 23,
+          "L": 23,
+          "two_kappa": 59,
+          "two_r_req": 57,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C4",
+          "m": 25,
+          "top_area": 30,
+          "L": 6,
+          "two_kappa": 76,
+          "two_r_req": 26,
+          "integrality": "integral",
+          "kappa": 38,
+          "r_req": 13,
+          "length_multiplicity": 34
+        },
+        {
+          "label": "C5",
+          "m": 32,
+          "top_area": 36,
+          "L": 5,
+          "two_kappa": 77,
+          "two_r_req": 13,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C6",
+          "m": 39,
+          "top_area": 42,
+          "L": 4,
+          "two_kappa": 78,
+          "two_r_req": 0,
+          "integrality": "integral",
+          "kappa": 39,
+          "r_req": 0,
+          "length_multiplicity": 24
+        },
+        {
+          "label": "C7",
+          "m": 45,
+          "top_area": 47,
+          "L": 3,
+          "two_kappa": 79,
+          "two_r_req": -11,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C8",
+          "m": 51,
+          "top_area": 52,
+          "L": 2,
+          "two_kappa": 80,
+          "two_r_req": -22,
+          "integrality": "integral",
+          "kappa": 40,
+          "r_req": -11,
+          "length_multiplicity": 11
+        },
+        {
+          "label": "C9",
+          "m": 48,
+          "top_area": 56,
+          "L": 9,
+          "two_kappa": 73,
+          "two_r_req": -23,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C10",
+          "m": 53,
+          "top_area": 61,
+          "L": 9,
+          "two_kappa": 73,
+          "two_r_req": -33,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C11",
+          "m": 57,
+          "top_area": 65,
+          "L": 9,
+          "two_kappa": 73,
+          "two_r_req": -41,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C12",
+          "m": 61,
+          "top_area": 69,
+          "L": 9,
+          "two_kappa": 73,
+          "two_r_req": -49,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C13",
+          "m": 64,
+          "top_area": 72,
+          "L": 9,
+          "two_kappa": 73,
+          "two_r_req": -55,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C14",
+          "m": 67,
+          "top_area": 75,
+          "L": 9,
+          "two_kappa": 73,
+          "two_r_req": -61,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "P-",
+          "m": 69,
+          "top_area": 76,
+          "L": 8,
+          "two_kappa": 74,
+          "two_r_req": -64,
+          "integrality": "integral",
+          "kappa": 37,
+          "r_req": -32,
+          "length_multiplicity": 43
+        },
+        {
+          "label": "Q-",
+          "m": 71,
+          "top_area": 78,
+          "L": 8,
+          "two_kappa": 74,
+          "two_r_req": -68,
+          "integrality": "integral",
+          "kappa": 37,
+          "r_req": -34,
+          "length_multiplicity": 43
+        }
+      ],
+      "multiplicity_records": [
+        {
+          "kappa": 0,
+          "length": 82,
+          "labels": [
+            "H"
+          ],
+          "demand": 1,
+          "g_previous": 0,
+          "g": 1,
+          "capacity": 1
+        },
+        {
+          "kappa": 37,
+          "length": 8,
+          "labels": [
+            "P-",
+            "Q-"
+          ],
+          "demand": 2,
+          "g_previous": 1555,
+          "g": 1598,
+          "capacity": 43
+        },
+        {
+          "kappa": 38,
+          "length": 6,
+          "labels": [
+            "C4"
+          ],
+          "demand": 1,
+          "g_previous": 1598,
+          "g": 1632,
+          "capacity": 34
+        },
+        {
+          "kappa": 39,
+          "length": 4,
+          "labels": [
+            "C6"
+          ],
+          "demand": 1,
+          "g_previous": 1632,
+          "g": 1656,
+          "capacity": 24
+        },
+        {
+          "kappa": 40,
+          "length": 2,
+          "labels": [
+            "C8"
+          ],
+          "demand": 1,
+          "g_previous": 1656,
+          "g": 1667,
+          "capacity": 11
+        }
+      ],
+      "endpoint_records_sha256": "285be3d0e7c2efc27e4d0b1e87ec83f793c294deafb30d1a677ee18db81efe57",
+      "finite_checks_are_not_general_proof": true
+    },
+    {
+      "n": 10,
+      "cover_paths": 17,
+      "integral_candidate_paths": 6,
+      "parity_obstruction_paths": 11,
+      "integral_candidate_labels": [
+        "H",
+        "C4",
+        "C6",
+        "C8",
+        "P-",
+        "Q-"
+      ],
+      "parity_obstruction_labels": [
+        "A*C3",
+        "C5",
+        "C7",
+        "C9",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16"
+      ],
+      "whole_cover_string_compatible": false,
+      "residual_diagonal_compatible": true,
+      "zero_length_multiplicity_labels": [],
+      "residual_length_excess": [],
+      "endpoint_records": [
+        {
+          "label": "H",
+          "m": 0,
+          "top_area": 100,
+          "L": 101,
+          "two_kappa": 0,
+          "two_r_req": 0,
+          "integrality": "integral",
+          "kappa": 0,
+          "r_req": 0,
+          "length_multiplicity": 1
+        },
+        {
+          "label": "A*C3",
+          "m": 1,
+          "top_area": 26,
+          "L": 26,
+          "two_kappa": 75,
+          "two_r_req": 73,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C4",
+          "m": 28,
+          "top_area": 34,
+          "L": 7,
+          "two_kappa": 94,
+          "two_r_req": 38,
+          "integrality": "integral",
+          "kappa": 47,
+          "r_req": 19,
+          "length_multiplicity": 85
+        },
+        {
+          "label": "C5",
+          "m": 36,
+          "top_area": 41,
+          "L": 6,
+          "two_kappa": 95,
+          "two_r_req": 23,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C6",
+          "m": 44,
+          "top_area": 48,
+          "L": 5,
+          "two_kappa": 96,
+          "two_r_req": 8,
+          "integrality": "integral",
+          "kappa": 48,
+          "r_req": 4,
+          "length_multiplicity": 81
+        },
+        {
+          "label": "C7",
+          "m": 51,
+          "top_area": 54,
+          "L": 4,
+          "two_kappa": 97,
+          "two_r_req": -5,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C8",
+          "m": 58,
+          "top_area": 60,
+          "L": 3,
+          "two_kappa": 98,
+          "two_r_req": -18,
+          "integrality": "integral",
+          "kappa": 49,
+          "r_req": -9,
+          "length_multiplicity": 32
+        },
+        {
+          "label": "C9",
+          "m": 64,
+          "top_area": 65,
+          "L": 2,
+          "two_kappa": 99,
+          "two_r_req": -29,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C10",
+          "m": 61,
+          "top_area": 70,
+          "L": 10,
+          "two_kappa": 91,
+          "two_r_req": -31,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C11",
+          "m": 66,
+          "top_area": 75,
+          "L": 10,
+          "two_kappa": 91,
+          "two_r_req": -41,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C12",
+          "m": 71,
+          "top_area": 80,
+          "L": 10,
+          "two_kappa": 91,
+          "two_r_req": -51,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C13",
+          "m": 75,
+          "top_area": 84,
+          "L": 10,
+          "two_kappa": 91,
+          "two_r_req": -59,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C14",
+          "m": 79,
+          "top_area": 88,
+          "L": 10,
+          "two_kappa": 91,
+          "two_r_req": -67,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C15",
+          "m": 82,
+          "top_area": 91,
+          "L": 10,
+          "two_kappa": 91,
+          "two_r_req": -73,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "C16",
+          "m": 85,
+          "top_area": 94,
+          "L": 10,
+          "two_kappa": 91,
+          "two_r_req": -79,
+          "integrality": "parity_obstruction",
+          "kappa": null,
+          "r_req": null,
+          "length_multiplicity": 0
+        },
+        {
+          "label": "P-",
+          "m": 87,
+          "top_area": 95,
+          "L": 9,
+          "two_kappa": 92,
+          "two_r_req": -82,
+          "integrality": "integral",
+          "kappa": 46,
+          "r_req": -41,
+          "length_multiplicity": 131
+        },
+        {
+          "label": "Q-",
+          "m": 89,
+          "top_area": 97,
+          "L": 9,
+          "two_kappa": 92,
+          "two_r_req": -86,
+          "integrality": "integral",
+          "kappa": 46,
+          "r_req": -43,
+          "length_multiplicity": 131
+        }
+      ],
+      "multiplicity_records": [
+        {
+          "kappa": 0,
+          "length": 101,
+          "labels": [
+            "H"
+          ],
+          "demand": 1,
+          "g_previous": 0,
+          "g": 1,
+          "capacity": 1
+        },
+        {
+          "kappa": 46,
+          "length": 9,
+          "labels": [
+            "P-",
+            "Q-"
+          ],
+          "demand": 2,
+          "g_previous": 5095,
+          "g": 5226,
+          "capacity": 131
+        },
+        {
+          "kappa": 47,
+          "length": 7,
+          "labels": [
+            "C4"
+          ],
+          "demand": 1,
+          "g_previous": 5226,
+          "g": 5311,
+          "capacity": 85
+        },
+        {
+          "kappa": 48,
+          "length": 5,
+          "labels": [
+            "C6"
+          ],
+          "demand": 1,
+          "g_previous": 5311,
+          "g": 5392,
+          "capacity": 81
+        },
+        {
+          "kappa": 49,
+          "length": 3,
+          "labels": [
+            "C8"
+          ],
+          "demand": 1,
+          "g_previous": 5392,
+          "g": 5424,
+          "capacity": 32
+        }
+      ],
+      "endpoint_records_sha256": "8b42f46e13251796d374ade1ed25c1dd5d90af045810e206109fe1ebe0ee989b",
+      "finite_checks_are_not_general_proof": true
+    }
+  ],
+  "closed_formula_regression": {
+    "orders_checked": [
+      11,
+      40
+    ],
+    "orders_count": 30,
+    "cover_paths_checked": 1440,
+    "parity_obstruction_paths": 1020,
+    "integral_candidate_paths": 420,
+    "all_whole_covers_string_incompatible": true,
+    "residual_diagonal_obstruction_orders": [],
+    "finite_checks_are_not_general_proof": true
+  }
+}

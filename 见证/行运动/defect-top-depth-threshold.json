@@ -1,0 +1,2201 @@
+{
+  "metadata": {
+    "witness_kind": "defect-top-depth-threshold-round70-v1",
+    "round": 70,
+    "date": "2026-12-01",
+    "construction_reads_target_coefficients": false,
+    "target_file_read_by_build_or_verify": false,
+    "solver_used_by_build_or_verify": false,
+    "general_proof": "文档/定理/定亏量顶深阈值与第三弦禁阻.md",
+    "sharp_size_bound_proved_for_every_zero_le_d_less_than_n": true,
+    "unique_equality_partition_proved": true,
+    "third_forced_string_has_no_simple_actual_path_realization_for_n_at_least_five": true,
+    "target_third_string_still_forced": true,
+    "other_statistics_excluded": false,
+    "complete_target_string_decomposition_constructed": false,
+    "simple_candidate_global_exclusion_withdrawn": false,
+    "C002_proved": false,
+    "C002_disproved": false,
+    "natural_area_partner_found": false,
+    "original_problem_solved": false
+  },
+  "generation": {
+    "exhaustive_threshold_orders": [
+      2,
+      8
+    ],
+    "third_string_obstruction_orders": [
+      5,
+      40
+    ],
+    "longest_second_control_orders": [
+      2,
+      40
+    ],
+    "theorem_scope": "0<=d<n; no formula is claimed here for d>=n"
+  },
+  "general_formulas": {
+    "triangular_threshold": "T_d=d(d+1)/2",
+    "size_bound": "if simple_defect(mu)=d<n then |mu|<=n^2-T_d",
+    "area_bound": "area(D(mu))>=T_d",
+    "extremal_partition": "E_i=2n-d-i for 1<=i<=d; E_i=2n+1-2i for d<i<=n",
+    "string_bottom_threshold": "a simple-defect-d actual string requires bottom area m>=T_d",
+    "third_string_obstruction": "(d,m)=(2,1), required end n^2-1, layer maximum n^2-3"
+  },
+  "explicit_extremal_certificates": [
+    {
+      "n": 2,
+      "d": 0,
+      "extremal_partition": [
+        3,
+        1
+      ],
+      "size": 4,
+      "area": 0,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 2,
+      "d": 1,
+      "extremal_partition": [
+        2,
+        1
+      ],
+      "size": 3,
+      "area": 1,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNEE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 3,
+      "d": 0,
+      "extremal_partition": [
+        5,
+        3,
+        1
+      ],
+      "size": 9,
+      "area": 0,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NENENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 3,
+      "d": 1,
+      "extremal_partition": [
+        4,
+        3,
+        1
+      ],
+      "size": 8,
+      "area": 1,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNEENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 3,
+      "d": 2,
+      "extremal_partition": [
+        3,
+        2,
+        1
+      ],
+      "size": 6,
+      "area": 3,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNNEEE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 4,
+      "d": 0,
+      "extremal_partition": [
+        7,
+        5,
+        3,
+        1
+      ],
+      "size": 16,
+      "area": 0,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NENENENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 4,
+      "d": 1,
+      "extremal_partition": [
+        6,
+        5,
+        3,
+        1
+      ],
+      "size": 15,
+      "area": 1,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNEENENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 4,
+      "d": 2,
+      "extremal_partition": [
+        5,
+        4,
+        3,
+        1
+      ],
+      "size": 13,
+      "area": 3,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNNEEENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 4,
+      "d": 3,
+      "extremal_partition": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "size": 10,
+      "area": 6,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNNNEEEE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 5,
+      "d": 0,
+      "extremal_partition": [
+        9,
+        7,
+        5,
+        3,
+        1
+      ],
+      "size": 25,
+      "area": 0,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NENENENENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 5,
+      "d": 1,
+      "extremal_partition": [
+        8,
+        7,
+        5,
+        3,
+        1
+      ],
+      "size": 24,
+      "area": 1,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNEENENENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 5,
+      "d": 2,
+      "extremal_partition": [
+        7,
+        6,
+        5,
+        3,
+        1
+      ],
+      "size": 22,
+      "area": 3,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNNEEENENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 5,
+      "d": 3,
+      "extremal_partition": [
+        6,
+        5,
+        4,
+        3,
+        1
+      ],
+      "size": 19,
+      "area": 6,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNNNEEEENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 5,
+      "d": 4,
+      "extremal_partition": [
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "size": 15,
+      "area": 10,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNNNNEEEEE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 6,
+      "d": 0,
+      "extremal_partition": [
+        11,
+        9,
+        7,
+        5,
+        3,
+        1
+      ],
+      "size": 36,
+      "area": 0,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NENENENENENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 6,
+      "d": 1,
+      "extremal_partition": [
+        10,
+        9,
+        7,
+        5,
+        3,
+        1
+      ],
+      "size": 35,
+      "area": 1,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNEENENENENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 6,
+      "d": 2,
+      "extremal_partition": [
+        9,
+        8,
+        7,
+        5,
+        3,
+        1
+      ],
+      "size": 33,
+      "area": 3,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNNEEENENENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 6,
+      "d": 3,
+      "extremal_partition": [
+        8,
+        7,
+        6,
+        5,
+        3,
+        1
+      ],
+      "size": 30,
+      "area": 6,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNNNEEEENENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 6,
+      "d": 4,
+      "extremal_partition": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        1
+      ],
+      "size": 26,
+      "area": 10,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNNNNEEEEENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 6,
+      "d": 5,
+      "extremal_partition": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "size": 21,
+      "area": 15,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNNNNNEEEEEE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 7,
+      "d": 0,
+      "extremal_partition": [
+        13,
+        11,
+        9,
+        7,
+        5,
+        3,
+        1
+      ],
+      "size": 49,
+      "area": 0,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NENENENENENENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 7,
+      "d": 1,
+      "extremal_partition": [
+        12,
+        11,
+        9,
+        7,
+        5,
+        3,
+        1
+      ],
+      "size": 48,
+      "area": 1,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNEENENENENENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 7,
+      "d": 2,
+      "extremal_partition": [
+        11,
+        10,
+        9,
+        7,
+        5,
+        3,
+        1
+      ],
+      "size": 46,
+      "area": 3,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNNEEENENENENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 7,
+      "d": 3,
+      "extremal_partition": [
+        10,
+        9,
+        8,
+        7,
+        5,
+        3,
+        1
+      ],
+      "size": 43,
+      "area": 6,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNNNEEEENENENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 7,
+      "d": 4,
+      "extremal_partition": [
+        9,
+        8,
+        7,
+        6,
+        5,
+        3,
+        1
+      ],
+      "size": 39,
+      "area": 10,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNNNNEEEEENENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 7,
+      "d": 5,
+      "extremal_partition": [
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        1
+      ],
+      "size": 34,
+      "area": 15,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNNNNNEEEEEENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 7,
+      "d": 6,
+      "extremal_partition": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "size": 28,
+      "area": 21,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNNNNNNEEEEEEE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 8,
+      "d": 0,
+      "extremal_partition": [
+        15,
+        13,
+        11,
+        9,
+        7,
+        5,
+        3,
+        1
+      ],
+      "size": 64,
+      "area": 0,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NENENENENENENENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 8,
+      "d": 1,
+      "extremal_partition": [
+        14,
+        13,
+        11,
+        9,
+        7,
+        5,
+        3,
+        1
+      ],
+      "size": 63,
+      "area": 1,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNEENENENENENENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 8,
+      "d": 2,
+      "extremal_partition": [
+        13,
+        12,
+        11,
+        9,
+        7,
+        5,
+        3,
+        1
+      ],
+      "size": 61,
+      "area": 3,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNNEEENENENENENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 8,
+      "d": 3,
+      "extremal_partition": [
+        12,
+        11,
+        10,
+        9,
+        7,
+        5,
+        3,
+        1
+      ],
+      "size": 58,
+      "area": 6,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNNNEEEENENENENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 8,
+      "d": 4,
+      "extremal_partition": [
+        11,
+        10,
+        9,
+        8,
+        7,
+        5,
+        3,
+        1
+      ],
+      "size": 54,
+      "area": 10,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNNNNEEEEENENENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 8,
+      "d": 5,
+      "extremal_partition": [
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        3,
+        1
+      ],
+      "size": 49,
+      "area": 15,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNNNNNEEEEEENENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 8,
+      "d": 6,
+      "extremal_partition": [
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        1
+      ],
+      "size": 43,
+      "area": 21,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNNNNNNEEEEEEENE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    },
+    {
+      "n": 8,
+      "d": 7,
+      "extremal_partition": [
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "size": 36,
+      "area": 28,
+      "maximum_size_formula": "n^2-d(d+1)/2",
+      "unique_equality_partition": true,
+      "actual_path_word": "NNNNNNNNEEEEEEEE",
+      "actual_path_area_checked": true,
+      "bound_applies_only_for_d_less_than_n": true
+    }
+  ],
+  "exhaustive_threshold_regression": {
+    "orders": [
+      {
+        "n": 2,
+        "fitted_partitions_exhausted": 6,
+        "in_scope_vertices_d_less_than_n": 6,
+        "out_of_scope_vertices_d_at_least_n": 0,
+        "all_in_scope_vertices_satisfy_sharp_size_bound": true,
+        "defect_records": [
+          {
+            "d": 0,
+            "vertices_checked": 5,
+            "maximum_size": 4,
+            "top_depth_at_maximum": 0,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              3,
+              1
+            ]
+          },
+          {
+            "d": 1,
+            "vertices_checked": 1,
+            "maximum_size": 3,
+            "top_depth_at_maximum": 1,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              2,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "fitted_partitions_exhausted": 20,
+        "in_scope_vertices_d_less_than_n": 20,
+        "out_of_scope_vertices_d_at_least_n": 0,
+        "all_in_scope_vertices_satisfy_sharp_size_bound": true,
+        "defect_records": [
+          {
+            "d": 0,
+            "vertices_checked": 11,
+            "maximum_size": 9,
+            "top_depth_at_maximum": 0,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              5,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 1,
+            "vertices_checked": 7,
+            "maximum_size": 8,
+            "top_depth_at_maximum": 1,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              4,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 2,
+            "vertices_checked": 2,
+            "maximum_size": 6,
+            "top_depth_at_maximum": 3,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              3,
+              2,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "fitted_partitions_exhausted": 70,
+        "in_scope_vertices_d_less_than_n": 70,
+        "out_of_scope_vertices_d_at_least_n": 0,
+        "all_in_scope_vertices_satisfy_sharp_size_bound": true,
+        "defect_records": [
+          {
+            "d": 0,
+            "vertices_checked": 27,
+            "maximum_size": 16,
+            "top_depth_at_maximum": 0,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              7,
+              5,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 1,
+            "vertices_checked": 23,
+            "maximum_size": 15,
+            "top_depth_at_maximum": 1,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              6,
+              5,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 2,
+            "vertices_checked": 16,
+            "maximum_size": 13,
+            "top_depth_at_maximum": 3,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              5,
+              4,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 3,
+            "vertices_checked": 4,
+            "maximum_size": 10,
+            "top_depth_at_maximum": 6,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              4,
+              3,
+              2,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "fitted_partitions_exhausted": 252,
+        "in_scope_vertices_d_less_than_n": 252,
+        "out_of_scope_vertices_d_at_least_n": 0,
+        "all_in_scope_vertices_satisfy_sharp_size_bound": true,
+        "defect_records": [
+          {
+            "d": 0,
+            "vertices_checked": 79,
+            "maximum_size": 25,
+            "top_depth_at_maximum": 0,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              9,
+              7,
+              5,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 1,
+            "vertices_checked": 75,
+            "maximum_size": 24,
+            "top_depth_at_maximum": 1,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              8,
+              7,
+              5,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 2,
+            "vertices_checked": 56,
+            "maximum_size": 22,
+            "top_depth_at_maximum": 3,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              7,
+              6,
+              5,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 3,
+            "vertices_checked": 32,
+            "maximum_size": 19,
+            "top_depth_at_maximum": 6,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              6,
+              5,
+              4,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 4,
+            "vertices_checked": 10,
+            "maximum_size": 15,
+            "top_depth_at_maximum": 10,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              5,
+              4,
+              3,
+              2,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "fitted_partitions_exhausted": 924,
+        "in_scope_vertices_d_less_than_n": 922,
+        "out_of_scope_vertices_d_at_least_n": 2,
+        "all_in_scope_vertices_satisfy_sharp_size_bound": true,
+        "defect_records": [
+          {
+            "d": 0,
+            "vertices_checked": 263,
+            "maximum_size": 36,
+            "top_depth_at_maximum": 0,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              11,
+              9,
+              7,
+              5,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 1,
+            "vertices_checked": 259,
+            "maximum_size": 35,
+            "top_depth_at_maximum": 1,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              10,
+              9,
+              7,
+              5,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 2,
+            "vertices_checked": 192,
+            "maximum_size": 33,
+            "top_depth_at_maximum": 3,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              9,
+              8,
+              7,
+              5,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 3,
+            "vertices_checked": 120,
+            "maximum_size": 30,
+            "top_depth_at_maximum": 6,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              8,
+              7,
+              6,
+              5,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 4,
+            "vertices_checked": 66,
+            "maximum_size": 26,
+            "top_depth_at_maximum": 10,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              7,
+              6,
+              5,
+              4,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 5,
+            "vertices_checked": 22,
+            "maximum_size": 21,
+            "top_depth_at_maximum": 15,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              6,
+              5,
+              4,
+              3,
+              2,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "fitted_partitions_exhausted": 3432,
+        "in_scope_vertices_d_less_than_n": 3424,
+        "out_of_scope_vertices_d_at_least_n": 8,
+        "all_in_scope_vertices_satisfy_sharp_size_bound": true,
+        "defect_records": [
+          {
+            "d": 0,
+            "vertices_checked": 937,
+            "maximum_size": 49,
+            "top_depth_at_maximum": 0,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              13,
+              11,
+              9,
+              7,
+              5,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 1,
+            "vertices_checked": 933,
+            "maximum_size": 48,
+            "top_depth_at_maximum": 1,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              12,
+              11,
+              9,
+              7,
+              5,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 2,
+            "vertices_checked": 686,
+            "maximum_size": 46,
+            "top_depth_at_maximum": 3,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              11,
+              10,
+              9,
+              7,
+              5,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 3,
+            "vertices_checked": 434,
+            "maximum_size": 43,
+            "top_depth_at_maximum": 6,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              10,
+              9,
+              8,
+              7,
+              5,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 4,
+            "vertices_checked": 252,
+            "maximum_size": 39,
+            "top_depth_at_maximum": 10,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              9,
+              8,
+              7,
+              6,
+              5,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 5,
+            "vertices_checked": 130,
+            "maximum_size": 34,
+            "top_depth_at_maximum": 15,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              8,
+              7,
+              6,
+              5,
+              4,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 6,
+            "vertices_checked": 52,
+            "maximum_size": 28,
+            "top_depth_at_maximum": 21,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              7,
+              6,
+              5,
+              4,
+              3,
+              2,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "fitted_partitions_exhausted": 12870,
+        "in_scope_vertices_d_less_than_n": 12840,
+        "out_of_scope_vertices_d_at_least_n": 30,
+        "all_in_scope_vertices_satisfy_sharp_size_bound": true,
+        "defect_records": [
+          {
+            "d": 0,
+            "vertices_checked": 3447,
+            "maximum_size": 64,
+            "top_depth_at_maximum": 0,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              15,
+              13,
+              11,
+              9,
+              7,
+              5,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 1,
+            "vertices_checked": 3443,
+            "maximum_size": 63,
+            "top_depth_at_maximum": 1,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              14,
+              13,
+              11,
+              9,
+              7,
+              5,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 2,
+            "vertices_checked": 2526,
+            "maximum_size": 61,
+            "top_depth_at_maximum": 3,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              13,
+              12,
+              11,
+              9,
+              7,
+              5,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 3,
+            "vertices_checked": 1604,
+            "maximum_size": 58,
+            "top_depth_at_maximum": 6,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              12,
+              11,
+              10,
+              9,
+              7,
+              5,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 4,
+            "vertices_checked": 936,
+            "maximum_size": 54,
+            "top_depth_at_maximum": 10,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              11,
+              10,
+              9,
+              8,
+              7,
+              5,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 5,
+            "vertices_checked": 510,
+            "maximum_size": 49,
+            "top_depth_at_maximum": 15,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              10,
+              9,
+              8,
+              7,
+              6,
+              5,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 6,
+            "vertices_checked": 264,
+            "maximum_size": 43,
+            "top_depth_at_maximum": 21,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              9,
+              8,
+              7,
+              6,
+              5,
+              4,
+              3,
+              1
+            ]
+          },
+          {
+            "d": 7,
+            "vertices_checked": 110,
+            "maximum_size": 36,
+            "top_depth_at_maximum": 28,
+            "maximizer_count": 1,
+            "unique_maximizer": [
+              8,
+              7,
+              6,
+              5,
+              4,
+              3,
+              2,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "orders_checked": [
+      2,
+      8
+    ],
+    "all_maximizers_unique_and_match_explicit_formula": true,
+    "vertices_with_d_at_least_n_are_not_claimed_by_the_theorem": true
+  },
+  "third_string_obstructions": [
+    {
+      "n": 5,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        20,
+        20
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 24,
+      "largest_size_with_simple_defect_two": 22,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 6,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        31,
+        31
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 35,
+      "largest_size_with_simple_defect_two": 33,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 7,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        44,
+        44
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 48,
+      "largest_size_with_simple_defect_two": 46,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 8,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        59,
+        59
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 63,
+      "largest_size_with_simple_defect_two": 61,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 9,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        76,
+        76
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 80,
+      "largest_size_with_simple_defect_two": 78,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 10,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        95,
+        95
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 99,
+      "largest_size_with_simple_defect_two": 97,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 11,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        116,
+        116
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 120,
+      "largest_size_with_simple_defect_two": 118,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 12,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        139,
+        139
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 143,
+      "largest_size_with_simple_defect_two": 141,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 13,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        164,
+        164
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 168,
+      "largest_size_with_simple_defect_two": 166,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 14,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        191,
+        191
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 195,
+      "largest_size_with_simple_defect_two": 193,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 15,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        220,
+        220
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 224,
+      "largest_size_with_simple_defect_two": 222,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 16,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        251,
+        251
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 255,
+      "largest_size_with_simple_defect_two": 253,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 17,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        284,
+        284
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 288,
+      "largest_size_with_simple_defect_two": 286,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 18,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        319,
+        319
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 323,
+      "largest_size_with_simple_defect_two": 321,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 19,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        356,
+        356
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 360,
+      "largest_size_with_simple_defect_two": 358,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 20,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        395,
+        395
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 399,
+      "largest_size_with_simple_defect_two": 397,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 21,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        436,
+        436
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 440,
+      "largest_size_with_simple_defect_two": 438,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 22,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        479,
+        479
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 483,
+      "largest_size_with_simple_defect_two": 481,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 23,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        524,
+        524
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 528,
+      "largest_size_with_simple_defect_two": 526,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 24,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        571,
+        571
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 575,
+      "largest_size_with_simple_defect_two": 573,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 25,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        620,
+        620
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 624,
+      "largest_size_with_simple_defect_two": 622,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 26,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        671,
+        671
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 675,
+      "largest_size_with_simple_defect_two": 673,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 27,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        724,
+        724
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 728,
+      "largest_size_with_simple_defect_two": 726,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 28,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        779,
+        779
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 783,
+      "largest_size_with_simple_defect_two": 781,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 29,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        836,
+        836
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 840,
+      "largest_size_with_simple_defect_two": 838,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 30,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        895,
+        895
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 899,
+      "largest_size_with_simple_defect_two": 897,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 31,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        956,
+        956
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 960,
+      "largest_size_with_simple_defect_two": 958,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 32,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        1019,
+        1019
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 1023,
+      "largest_size_with_simple_defect_two": 1021,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 33,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        1084,
+        1084
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 1088,
+      "largest_size_with_simple_defect_two": 1086,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 34,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        1151,
+        1151
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 1155,
+      "largest_size_with_simple_defect_two": 1153,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 35,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        1220,
+        1220
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 1224,
+      "largest_size_with_simple_defect_two": 1222,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 36,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        1291,
+        1291
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 1295,
+      "largest_size_with_simple_defect_two": 1293,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 37,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        1364,
+        1364
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 1368,
+      "largest_size_with_simple_defect_two": 1366,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 38,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        1439,
+        1439
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 1443,
+      "largest_size_with_simple_defect_two": 1441,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 39,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        1516,
+        1516
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 1520,
+      "largest_size_with_simple_defect_two": 1518,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    },
+    {
+      "n": 40,
+      "round56_forced_parameters_m_M_L": [
+        1,
+        1595,
+        1595
+      ],
+      "required_constant_simple_defect": 2,
+      "required_end_size": 1599,
+      "largest_size_with_simple_defect_two": 1597,
+      "end_size_shortfall": 2,
+      "required_bottom_area_at_least": 3,
+      "actual_bottom_area": 1,
+      "simple_actual_path_realization_exists": false,
+      "target_parameter_is_still_forced": true,
+      "this_is_not_a_target_polynomial_contradiction": true,
+      "other_statistics_and_rewirings_are_not_excluded": true
+    }
+  ],
+  "forced_string_endpoint_controls": [
+    {
+      "n": 2,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 3,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 4,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 5,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 6,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 7,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 8,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 9,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 10,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 11,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 12,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 13,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 14,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 15,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 16,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 17,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 18,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 19,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 20,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 21,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 22,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 23,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 24,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 25,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 26,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 27,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 28,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 29,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 30,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 31,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 32,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 33,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 34,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 35,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 36,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 37,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 38,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 39,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    },
+    {
+      "n": 40,
+      "longest_d0_m0_passes": true,
+      "second_d1_m1_passes": true,
+      "second_end_is_E_n_1": true
+    }
+  ],
+  "summary": {
+    "orders_checked": [
+      2,
+      8
+    ],
+    "fitted_partitions_exhausted": 17574,
+    "in_scope_vertices_checked": 17534,
+    "out_of_scope_vertices_not_used": 40,
+    "unique_extremal_layers_checked": 35,
+    "third_string_obstruction_orders_checked": [
+      5,
+      40
+    ],
+    "third_string_simple_realization_constructed": false,
+    "third_string_simple_realization_possible": false,
+    "complete_target_string_decomposition": false,
+    "natural_area_partner_found": false,
+    "original_problem_solved": false
+  }
+}

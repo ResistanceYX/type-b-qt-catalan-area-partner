@@ -1,0 +1,6835 @@
+{
+  "metadata": {
+    "witness_kind": "high-area-tail-saturated-chains-round58-v1",
+    "round": 58,
+    "date": "2026-12-01",
+    "construction_reads_target_coefficients": false,
+    "target_file_read_by_build_or_verify": false,
+    "solver_used_by_build_or_verify": false,
+    "general_proof": "文档/定理/高位尾部饱和链.md",
+    "high_area_range": "0<=h<2n, area=n^2-h",
+    "general_disjoint_saturated_tail_chain_decomposition_proved": true,
+    "general_inverse_high_root_filter_path_construction_proved": true,
+    "realizes_round57_alternating_sum_high_polynomial": true,
+    "general_target_high_area_identity_proved": false,
+    "low_area_extension_constructed": false,
+    "complete_string_chain_extension_proved": false,
+    "natural_area_partner_found": false,
+    "complete_path_decomposition": false,
+    "old_official_family_modified": false,
+    "new_official_target_chains_added": 0,
+    "official_coverage_changed": false,
+    "original_problem_solved": false
+  },
+  "generation": {
+    "max_size": 18,
+    "path_max_n": 9
+  },
+  "tail_recursion": {
+    "maximum_partition_size": 18,
+    "strict_odd_sylvester_pairs_checked": 253,
+    "fixed_active_labels_checked": 46,
+    "largest_part_recursion_steps_checked": 998,
+    "shifted_diagram_saturated_edges_checked": 207,
+    "all_strict_partitions_decomposed_uniquely": true,
+    "all_tail_steps_saturated": true,
+    "adding_one_to_odd_partition_increases_only_largest_image_part": true,
+    "chain_count_at_cutoff": 46,
+    "strict_partition_count_at_cutoff_minus_one": 46,
+    "chain_count_formula_matches": true,
+    "target_file_read": false,
+    "finite_checks_are_not_general_proof": true
+  },
+  "path_regression": {
+    "orders": [
+      {
+        "n": 5,
+        "paths_checked": 252,
+        "high_area_paths_checked": 33,
+        "chain_segments_checked": 8,
+        "expected_chain_segments_p_distinct_2n_minus_1": 8,
+        "saturated_edges_checked": 25,
+        "all_high_paths_covered_exactly_once": true,
+        "partition_path_partition_roundtrip": true,
+        "all_edges_are_actual_one_cell_saturated_covers": true,
+        "terms_equal_alternating_sum": true,
+        "chains": [
+          {
+            "tail": [],
+            "r": 0,
+            "u": 0,
+            "entry_depth_v": 0,
+            "kappa": 0,
+            "members": [
+              {
+                "k": 0,
+                "depth": 0,
+                "alternating_sum": 0,
+                "partition": [],
+                "word": "NNNNNNNNNN"
+              },
+              {
+                "k": 1,
+                "depth": 1,
+                "alternating_sum": 1,
+                "partition": [
+                  1
+                ],
+                "word": "NNNNNNNNNE"
+              },
+              {
+                "k": 2,
+                "depth": 2,
+                "alternating_sum": 2,
+                "partition": [
+                  2
+                ],
+                "word": "NNNNNNNNEN"
+              },
+              {
+                "k": 3,
+                "depth": 3,
+                "alternating_sum": 3,
+                "partition": [
+                  3
+                ],
+                "word": "NNNNNNNENN"
+              },
+              {
+                "k": 4,
+                "depth": 4,
+                "alternating_sum": 4,
+                "partition": [
+                  4
+                ],
+                "word": "NNNNNNENNN"
+              },
+              {
+                "k": 5,
+                "depth": 5,
+                "alternating_sum": 5,
+                "partition": [
+                  5
+                ],
+                "word": "NNNNNENNNN"
+              },
+              {
+                "k": 6,
+                "depth": 6,
+                "alternating_sum": 6,
+                "partition": [
+                  6
+                ],
+                "word": "NNNNENNNNN"
+              },
+              {
+                "k": 7,
+                "depth": 7,
+                "alternating_sum": 7,
+                "partition": [
+                  7
+                ],
+                "word": "NNNENNNNNN"
+              },
+              {
+                "k": 8,
+                "depth": 8,
+                "alternating_sum": 8,
+                "partition": [
+                  8
+                ],
+                "word": "NNENNNNNNN"
+              },
+              {
+                "k": 9,
+                "depth": 9,
+                "alternating_sum": 9,
+                "partition": [
+                  9
+                ],
+                "word": "NENNNNNNNN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              1
+            ],
+            "r": 1,
+            "u": 1,
+            "entry_depth_v": 3,
+            "kappa": 2,
+            "members": [
+              {
+                "k": 0,
+                "depth": 3,
+                "alternating_sum": 1,
+                "partition": [
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNEE"
+              },
+              {
+                "k": 1,
+                "depth": 4,
+                "alternating_sum": 2,
+                "partition": [
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNENE"
+              },
+              {
+                "k": 2,
+                "depth": 5,
+                "alternating_sum": 3,
+                "partition": [
+                  4,
+                  1
+                ],
+                "word": "NNNNNNENNE"
+              },
+              {
+                "k": 3,
+                "depth": 6,
+                "alternating_sum": 4,
+                "partition": [
+                  5,
+                  1
+                ],
+                "word": "NNNNNENNNE"
+              },
+              {
+                "k": 4,
+                "depth": 7,
+                "alternating_sum": 5,
+                "partition": [
+                  6,
+                  1
+                ],
+                "word": "NNNNENNNNE"
+              },
+              {
+                "k": 5,
+                "depth": 8,
+                "alternating_sum": 6,
+                "partition": [
+                  7,
+                  1
+                ],
+                "word": "NNNENNNNNE"
+              },
+              {
+                "k": 6,
+                "depth": 9,
+                "alternating_sum": 7,
+                "partition": [
+                  8,
+                  1
+                ],
+                "word": "NNENNNNNNE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              2
+            ],
+            "r": 2,
+            "u": 1,
+            "entry_depth_v": 5,
+            "kappa": 3,
+            "members": [
+              {
+                "k": 0,
+                "depth": 5,
+                "alternating_sum": 1,
+                "partition": [
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNEEN"
+              },
+              {
+                "k": 1,
+                "depth": 6,
+                "alternating_sum": 2,
+                "partition": [
+                  4,
+                  2
+                ],
+                "word": "NNNNNNENEN"
+              },
+              {
+                "k": 2,
+                "depth": 7,
+                "alternating_sum": 3,
+                "partition": [
+                  5,
+                  2
+                ],
+                "word": "NNNNNENNEN"
+              },
+              {
+                "k": 3,
+                "depth": 8,
+                "alternating_sum": 4,
+                "partition": [
+                  6,
+                  2
+                ],
+                "word": "NNNNENNNEN"
+              },
+              {
+                "k": 4,
+                "depth": 9,
+                "alternating_sum": 5,
+                "partition": [
+                  7,
+                  2
+                ],
+                "word": "NNNENNNNEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              2,
+              1
+            ],
+            "r": 2,
+            "u": 2,
+            "entry_depth_v": 6,
+            "kappa": 4,
+            "members": [
+              {
+                "k": 0,
+                "depth": 6,
+                "alternating_sum": 2,
+                "partition": [
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNEEE"
+              },
+              {
+                "k": 1,
+                "depth": 7,
+                "alternating_sum": 3,
+                "partition": [
+                  4,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNENEE"
+              },
+              {
+                "k": 2,
+                "depth": 8,
+                "alternating_sum": 4,
+                "partition": [
+                  5,
+                  2,
+                  1
+                ],
+                "word": "NNNNNENNEE"
+              },
+              {
+                "k": 3,
+                "depth": 9,
+                "alternating_sum": 5,
+                "partition": [
+                  6,
+                  2,
+                  1
+                ],
+                "word": "NNNNENNNEE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              3
+            ],
+            "r": 3,
+            "u": 1,
+            "entry_depth_v": 7,
+            "kappa": 4,
+            "members": [
+              {
+                "k": 0,
+                "depth": 7,
+                "alternating_sum": 1,
+                "partition": [
+                  4,
+                  3
+                ],
+                "word": "NNNNNNEENN"
+              },
+              {
+                "k": 1,
+                "depth": 8,
+                "alternating_sum": 2,
+                "partition": [
+                  5,
+                  3
+                ],
+                "word": "NNNNNENENN"
+              },
+              {
+                "k": 2,
+                "depth": 9,
+                "alternating_sum": 3,
+                "partition": [
+                  6,
+                  3
+                ],
+                "word": "NNNNENNENN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              3,
+              1
+            ],
+            "r": 3,
+            "u": 2,
+            "entry_depth_v": 8,
+            "kappa": 5,
+            "members": [
+              {
+                "k": 0,
+                "depth": 8,
+                "alternating_sum": 2,
+                "partition": [
+                  4,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNEENE"
+              },
+              {
+                "k": 1,
+                "depth": 9,
+                "alternating_sum": 3,
+                "partition": [
+                  5,
+                  3,
+                  1
+                ],
+                "word": "NNNNNENENE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              3,
+              2
+            ],
+            "r": 3,
+            "u": 3,
+            "entry_depth_v": 9,
+            "kappa": 6,
+            "members": [
+              {
+                "k": 0,
+                "depth": 9,
+                "alternating_sum": 3,
+                "partition": [
+                  4,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNEEEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4
+            ],
+            "r": 4,
+            "u": 1,
+            "entry_depth_v": 9,
+            "kappa": 5,
+            "members": [
+              {
+                "k": 0,
+                "depth": 9,
+                "alternating_sum": 1,
+                "partition": [
+                  5,
+                  4
+                ],
+                "word": "NNNNNEENNN"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "paths_checked": 924,
+        "high_area_paths_checked": 55,
+        "chain_segments_checked": 12,
+        "expected_chain_segments_p_distinct_2n_minus_1": 12,
+        "saturated_edges_checked": 43,
+        "all_high_paths_covered_exactly_once": true,
+        "partition_path_partition_roundtrip": true,
+        "all_edges_are_actual_one_cell_saturated_covers": true,
+        "terms_equal_alternating_sum": true,
+        "chains": [
+          {
+            "tail": [],
+            "r": 0,
+            "u": 0,
+            "entry_depth_v": 0,
+            "kappa": 0,
+            "members": [
+              {
+                "k": 0,
+                "depth": 0,
+                "alternating_sum": 0,
+                "partition": [],
+                "word": "NNNNNNNNNNNN"
+              },
+              {
+                "k": 1,
+                "depth": 1,
+                "alternating_sum": 1,
+                "partition": [
+                  1
+                ],
+                "word": "NNNNNNNNNNNE"
+              },
+              {
+                "k": 2,
+                "depth": 2,
+                "alternating_sum": 2,
+                "partition": [
+                  2
+                ],
+                "word": "NNNNNNNNNNEN"
+              },
+              {
+                "k": 3,
+                "depth": 3,
+                "alternating_sum": 3,
+                "partition": [
+                  3
+                ],
+                "word": "NNNNNNNNNENN"
+              },
+              {
+                "k": 4,
+                "depth": 4,
+                "alternating_sum": 4,
+                "partition": [
+                  4
+                ],
+                "word": "NNNNNNNNENNN"
+              },
+              {
+                "k": 5,
+                "depth": 5,
+                "alternating_sum": 5,
+                "partition": [
+                  5
+                ],
+                "word": "NNNNNNNENNNN"
+              },
+              {
+                "k": 6,
+                "depth": 6,
+                "alternating_sum": 6,
+                "partition": [
+                  6
+                ],
+                "word": "NNNNNNENNNNN"
+              },
+              {
+                "k": 7,
+                "depth": 7,
+                "alternating_sum": 7,
+                "partition": [
+                  7
+                ],
+                "word": "NNNNNENNNNNN"
+              },
+              {
+                "k": 8,
+                "depth": 8,
+                "alternating_sum": 8,
+                "partition": [
+                  8
+                ],
+                "word": "NNNNENNNNNNN"
+              },
+              {
+                "k": 9,
+                "depth": 9,
+                "alternating_sum": 9,
+                "partition": [
+                  9
+                ],
+                "word": "NNNENNNNNNNN"
+              },
+              {
+                "k": 10,
+                "depth": 10,
+                "alternating_sum": 10,
+                "partition": [
+                  10
+                ],
+                "word": "NNENNNNNNNNN"
+              },
+              {
+                "k": 11,
+                "depth": 11,
+                "alternating_sum": 11,
+                "partition": [
+                  11
+                ],
+                "word": "NENNNNNNNNNN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              1
+            ],
+            "r": 1,
+            "u": 1,
+            "entry_depth_v": 3,
+            "kappa": 2,
+            "members": [
+              {
+                "k": 0,
+                "depth": 3,
+                "alternating_sum": 1,
+                "partition": [
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNEE"
+              },
+              {
+                "k": 1,
+                "depth": 4,
+                "alternating_sum": 2,
+                "partition": [
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNENE"
+              },
+              {
+                "k": 2,
+                "depth": 5,
+                "alternating_sum": 3,
+                "partition": [
+                  4,
+                  1
+                ],
+                "word": "NNNNNNNNENNE"
+              },
+              {
+                "k": 3,
+                "depth": 6,
+                "alternating_sum": 4,
+                "partition": [
+                  5,
+                  1
+                ],
+                "word": "NNNNNNNENNNE"
+              },
+              {
+                "k": 4,
+                "depth": 7,
+                "alternating_sum": 5,
+                "partition": [
+                  6,
+                  1
+                ],
+                "word": "NNNNNNENNNNE"
+              },
+              {
+                "k": 5,
+                "depth": 8,
+                "alternating_sum": 6,
+                "partition": [
+                  7,
+                  1
+                ],
+                "word": "NNNNNENNNNNE"
+              },
+              {
+                "k": 6,
+                "depth": 9,
+                "alternating_sum": 7,
+                "partition": [
+                  8,
+                  1
+                ],
+                "word": "NNNNENNNNNNE"
+              },
+              {
+                "k": 7,
+                "depth": 10,
+                "alternating_sum": 8,
+                "partition": [
+                  9,
+                  1
+                ],
+                "word": "NNNENNNNNNNE"
+              },
+              {
+                "k": 8,
+                "depth": 11,
+                "alternating_sum": 9,
+                "partition": [
+                  10,
+                  1
+                ],
+                "word": "NNENNNNNNNNE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              2
+            ],
+            "r": 2,
+            "u": 1,
+            "entry_depth_v": 5,
+            "kappa": 3,
+            "members": [
+              {
+                "k": 0,
+                "depth": 5,
+                "alternating_sum": 1,
+                "partition": [
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNEEN"
+              },
+              {
+                "k": 1,
+                "depth": 6,
+                "alternating_sum": 2,
+                "partition": [
+                  4,
+                  2
+                ],
+                "word": "NNNNNNNNENEN"
+              },
+              {
+                "k": 2,
+                "depth": 7,
+                "alternating_sum": 3,
+                "partition": [
+                  5,
+                  2
+                ],
+                "word": "NNNNNNNENNEN"
+              },
+              {
+                "k": 3,
+                "depth": 8,
+                "alternating_sum": 4,
+                "partition": [
+                  6,
+                  2
+                ],
+                "word": "NNNNNNENNNEN"
+              },
+              {
+                "k": 4,
+                "depth": 9,
+                "alternating_sum": 5,
+                "partition": [
+                  7,
+                  2
+                ],
+                "word": "NNNNNENNNNEN"
+              },
+              {
+                "k": 5,
+                "depth": 10,
+                "alternating_sum": 6,
+                "partition": [
+                  8,
+                  2
+                ],
+                "word": "NNNNENNNNNEN"
+              },
+              {
+                "k": 6,
+                "depth": 11,
+                "alternating_sum": 7,
+                "partition": [
+                  9,
+                  2
+                ],
+                "word": "NNNENNNNNNEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              2,
+              1
+            ],
+            "r": 2,
+            "u": 2,
+            "entry_depth_v": 6,
+            "kappa": 4,
+            "members": [
+              {
+                "k": 0,
+                "depth": 6,
+                "alternating_sum": 2,
+                "partition": [
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNEEE"
+              },
+              {
+                "k": 1,
+                "depth": 7,
+                "alternating_sum": 3,
+                "partition": [
+                  4,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNENEE"
+              },
+              {
+                "k": 2,
+                "depth": 8,
+                "alternating_sum": 4,
+                "partition": [
+                  5,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNENNEE"
+              },
+              {
+                "k": 3,
+                "depth": 9,
+                "alternating_sum": 5,
+                "partition": [
+                  6,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNENNNEE"
+              },
+              {
+                "k": 4,
+                "depth": 10,
+                "alternating_sum": 6,
+                "partition": [
+                  7,
+                  2,
+                  1
+                ],
+                "word": "NNNNNENNNNEE"
+              },
+              {
+                "k": 5,
+                "depth": 11,
+                "alternating_sum": 7,
+                "partition": [
+                  8,
+                  2,
+                  1
+                ],
+                "word": "NNNNENNNNNEE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              3
+            ],
+            "r": 3,
+            "u": 1,
+            "entry_depth_v": 7,
+            "kappa": 4,
+            "members": [
+              {
+                "k": 0,
+                "depth": 7,
+                "alternating_sum": 1,
+                "partition": [
+                  4,
+                  3
+                ],
+                "word": "NNNNNNNNEENN"
+              },
+              {
+                "k": 1,
+                "depth": 8,
+                "alternating_sum": 2,
+                "partition": [
+                  5,
+                  3
+                ],
+                "word": "NNNNNNNENENN"
+              },
+              {
+                "k": 2,
+                "depth": 9,
+                "alternating_sum": 3,
+                "partition": [
+                  6,
+                  3
+                ],
+                "word": "NNNNNNENNENN"
+              },
+              {
+                "k": 3,
+                "depth": 10,
+                "alternating_sum": 4,
+                "partition": [
+                  7,
+                  3
+                ],
+                "word": "NNNNNENNNENN"
+              },
+              {
+                "k": 4,
+                "depth": 11,
+                "alternating_sum": 5,
+                "partition": [
+                  8,
+                  3
+                ],
+                "word": "NNNNENNNNENN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              3,
+              1
+            ],
+            "r": 3,
+            "u": 2,
+            "entry_depth_v": 8,
+            "kappa": 5,
+            "members": [
+              {
+                "k": 0,
+                "depth": 8,
+                "alternating_sum": 2,
+                "partition": [
+                  4,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNEENE"
+              },
+              {
+                "k": 1,
+                "depth": 9,
+                "alternating_sum": 3,
+                "partition": [
+                  5,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNENENE"
+              },
+              {
+                "k": 2,
+                "depth": 10,
+                "alternating_sum": 4,
+                "partition": [
+                  6,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNENNENE"
+              },
+              {
+                "k": 3,
+                "depth": 11,
+                "alternating_sum": 5,
+                "partition": [
+                  7,
+                  3,
+                  1
+                ],
+                "word": "NNNNNENNNENE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              3,
+              2
+            ],
+            "r": 3,
+            "u": 3,
+            "entry_depth_v": 9,
+            "kappa": 6,
+            "members": [
+              {
+                "k": 0,
+                "depth": 9,
+                "alternating_sum": 3,
+                "partition": [
+                  4,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNEEEN"
+              },
+              {
+                "k": 1,
+                "depth": 10,
+                "alternating_sum": 4,
+                "partition": [
+                  5,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNENEEN"
+              },
+              {
+                "k": 2,
+                "depth": 11,
+                "alternating_sum": 5,
+                "partition": [
+                  6,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNENNEEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              3,
+              2,
+              1
+            ],
+            "r": 4,
+            "u": 2,
+            "entry_depth_v": 10,
+            "kappa": 6,
+            "members": [
+              {
+                "k": 0,
+                "depth": 10,
+                "alternating_sum": 2,
+                "partition": [
+                  4,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNEEEE"
+              },
+              {
+                "k": 1,
+                "depth": 11,
+                "alternating_sum": 3,
+                "partition": [
+                  5,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNENEEE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4
+            ],
+            "r": 4,
+            "u": 1,
+            "entry_depth_v": 9,
+            "kappa": 5,
+            "members": [
+              {
+                "k": 0,
+                "depth": 9,
+                "alternating_sum": 1,
+                "partition": [
+                  5,
+                  4
+                ],
+                "word": "NNNNNNNEENNN"
+              },
+              {
+                "k": 1,
+                "depth": 10,
+                "alternating_sum": 2,
+                "partition": [
+                  6,
+                  4
+                ],
+                "word": "NNNNNNENENNN"
+              },
+              {
+                "k": 2,
+                "depth": 11,
+                "alternating_sum": 3,
+                "partition": [
+                  7,
+                  4
+                ],
+                "word": "NNNNNENNENNN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4,
+              1
+            ],
+            "r": 4,
+            "u": 2,
+            "entry_depth_v": 10,
+            "kappa": 6,
+            "members": [
+              {
+                "k": 0,
+                "depth": 10,
+                "alternating_sum": 2,
+                "partition": [
+                  5,
+                  4,
+                  1
+                ],
+                "word": "NNNNNNNEENNE"
+              },
+              {
+                "k": 1,
+                "depth": 11,
+                "alternating_sum": 3,
+                "partition": [
+                  6,
+                  4,
+                  1
+                ],
+                "word": "NNNNNNENENNE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4,
+              2
+            ],
+            "r": 4,
+            "u": 3,
+            "entry_depth_v": 11,
+            "kappa": 7,
+            "members": [
+              {
+                "k": 0,
+                "depth": 11,
+                "alternating_sum": 3,
+                "partition": [
+                  5,
+                  4,
+                  2
+                ],
+                "word": "NNNNNNNEENEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              5
+            ],
+            "r": 5,
+            "u": 1,
+            "entry_depth_v": 11,
+            "kappa": 6,
+            "members": [
+              {
+                "k": 0,
+                "depth": 11,
+                "alternating_sum": 1,
+                "partition": [
+                  6,
+                  5
+                ],
+                "word": "NNNNNNEENNNN"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "paths_checked": 3432,
+        "high_area_paths_checked": 88,
+        "chain_segments_checked": 18,
+        "expected_chain_segments_p_distinct_2n_minus_1": 18,
+        "saturated_edges_checked": 70,
+        "all_high_paths_covered_exactly_once": true,
+        "partition_path_partition_roundtrip": true,
+        "all_edges_are_actual_one_cell_saturated_covers": true,
+        "terms_equal_alternating_sum": true,
+        "chains": [
+          {
+            "tail": [],
+            "r": 0,
+            "u": 0,
+            "entry_depth_v": 0,
+            "kappa": 0,
+            "members": [
+              {
+                "k": 0,
+                "depth": 0,
+                "alternating_sum": 0,
+                "partition": [],
+                "word": "NNNNNNNNNNNNNN"
+              },
+              {
+                "k": 1,
+                "depth": 1,
+                "alternating_sum": 1,
+                "partition": [
+                  1
+                ],
+                "word": "NNNNNNNNNNNNNE"
+              },
+              {
+                "k": 2,
+                "depth": 2,
+                "alternating_sum": 2,
+                "partition": [
+                  2
+                ],
+                "word": "NNNNNNNNNNNNEN"
+              },
+              {
+                "k": 3,
+                "depth": 3,
+                "alternating_sum": 3,
+                "partition": [
+                  3
+                ],
+                "word": "NNNNNNNNNNNENN"
+              },
+              {
+                "k": 4,
+                "depth": 4,
+                "alternating_sum": 4,
+                "partition": [
+                  4
+                ],
+                "word": "NNNNNNNNNNENNN"
+              },
+              {
+                "k": 5,
+                "depth": 5,
+                "alternating_sum": 5,
+                "partition": [
+                  5
+                ],
+                "word": "NNNNNNNNNENNNN"
+              },
+              {
+                "k": 6,
+                "depth": 6,
+                "alternating_sum": 6,
+                "partition": [
+                  6
+                ],
+                "word": "NNNNNNNNENNNNN"
+              },
+              {
+                "k": 7,
+                "depth": 7,
+                "alternating_sum": 7,
+                "partition": [
+                  7
+                ],
+                "word": "NNNNNNNENNNNNN"
+              },
+              {
+                "k": 8,
+                "depth": 8,
+                "alternating_sum": 8,
+                "partition": [
+                  8
+                ],
+                "word": "NNNNNNENNNNNNN"
+              },
+              {
+                "k": 9,
+                "depth": 9,
+                "alternating_sum": 9,
+                "partition": [
+                  9
+                ],
+                "word": "NNNNNENNNNNNNN"
+              },
+              {
+                "k": 10,
+                "depth": 10,
+                "alternating_sum": 10,
+                "partition": [
+                  10
+                ],
+                "word": "NNNNENNNNNNNNN"
+              },
+              {
+                "k": 11,
+                "depth": 11,
+                "alternating_sum": 11,
+                "partition": [
+                  11
+                ],
+                "word": "NNNENNNNNNNNNN"
+              },
+              {
+                "k": 12,
+                "depth": 12,
+                "alternating_sum": 12,
+                "partition": [
+                  12
+                ],
+                "word": "NNENNNNNNNNNNN"
+              },
+              {
+                "k": 13,
+                "depth": 13,
+                "alternating_sum": 13,
+                "partition": [
+                  13
+                ],
+                "word": "NENNNNNNNNNNNN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              1
+            ],
+            "r": 1,
+            "u": 1,
+            "entry_depth_v": 3,
+            "kappa": 2,
+            "members": [
+              {
+                "k": 0,
+                "depth": 3,
+                "alternating_sum": 1,
+                "partition": [
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNEE"
+              },
+              {
+                "k": 1,
+                "depth": 4,
+                "alternating_sum": 2,
+                "partition": [
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNNNENE"
+              },
+              {
+                "k": 2,
+                "depth": 5,
+                "alternating_sum": 3,
+                "partition": [
+                  4,
+                  1
+                ],
+                "word": "NNNNNNNNNNENNE"
+              },
+              {
+                "k": 3,
+                "depth": 6,
+                "alternating_sum": 4,
+                "partition": [
+                  5,
+                  1
+                ],
+                "word": "NNNNNNNNNENNNE"
+              },
+              {
+                "k": 4,
+                "depth": 7,
+                "alternating_sum": 5,
+                "partition": [
+                  6,
+                  1
+                ],
+                "word": "NNNNNNNNENNNNE"
+              },
+              {
+                "k": 5,
+                "depth": 8,
+                "alternating_sum": 6,
+                "partition": [
+                  7,
+                  1
+                ],
+                "word": "NNNNNNNENNNNNE"
+              },
+              {
+                "k": 6,
+                "depth": 9,
+                "alternating_sum": 7,
+                "partition": [
+                  8,
+                  1
+                ],
+                "word": "NNNNNNENNNNNNE"
+              },
+              {
+                "k": 7,
+                "depth": 10,
+                "alternating_sum": 8,
+                "partition": [
+                  9,
+                  1
+                ],
+                "word": "NNNNNENNNNNNNE"
+              },
+              {
+                "k": 8,
+                "depth": 11,
+                "alternating_sum": 9,
+                "partition": [
+                  10,
+                  1
+                ],
+                "word": "NNNNENNNNNNNNE"
+              },
+              {
+                "k": 9,
+                "depth": 12,
+                "alternating_sum": 10,
+                "partition": [
+                  11,
+                  1
+                ],
+                "word": "NNNENNNNNNNNNE"
+              },
+              {
+                "k": 10,
+                "depth": 13,
+                "alternating_sum": 11,
+                "partition": [
+                  12,
+                  1
+                ],
+                "word": "NNENNNNNNNNNNE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              2
+            ],
+            "r": 2,
+            "u": 1,
+            "entry_depth_v": 5,
+            "kappa": 3,
+            "members": [
+              {
+                "k": 0,
+                "depth": 5,
+                "alternating_sum": 1,
+                "partition": [
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNNNEEN"
+              },
+              {
+                "k": 1,
+                "depth": 6,
+                "alternating_sum": 2,
+                "partition": [
+                  4,
+                  2
+                ],
+                "word": "NNNNNNNNNNENEN"
+              },
+              {
+                "k": 2,
+                "depth": 7,
+                "alternating_sum": 3,
+                "partition": [
+                  5,
+                  2
+                ],
+                "word": "NNNNNNNNNENNEN"
+              },
+              {
+                "k": 3,
+                "depth": 8,
+                "alternating_sum": 4,
+                "partition": [
+                  6,
+                  2
+                ],
+                "word": "NNNNNNNNENNNEN"
+              },
+              {
+                "k": 4,
+                "depth": 9,
+                "alternating_sum": 5,
+                "partition": [
+                  7,
+                  2
+                ],
+                "word": "NNNNNNNENNNNEN"
+              },
+              {
+                "k": 5,
+                "depth": 10,
+                "alternating_sum": 6,
+                "partition": [
+                  8,
+                  2
+                ],
+                "word": "NNNNNNENNNNNEN"
+              },
+              {
+                "k": 6,
+                "depth": 11,
+                "alternating_sum": 7,
+                "partition": [
+                  9,
+                  2
+                ],
+                "word": "NNNNNENNNNNNEN"
+              },
+              {
+                "k": 7,
+                "depth": 12,
+                "alternating_sum": 8,
+                "partition": [
+                  10,
+                  2
+                ],
+                "word": "NNNNENNNNNNNEN"
+              },
+              {
+                "k": 8,
+                "depth": 13,
+                "alternating_sum": 9,
+                "partition": [
+                  11,
+                  2
+                ],
+                "word": "NNNENNNNNNNNEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              2,
+              1
+            ],
+            "r": 2,
+            "u": 2,
+            "entry_depth_v": 6,
+            "kappa": 4,
+            "members": [
+              {
+                "k": 0,
+                "depth": 6,
+                "alternating_sum": 2,
+                "partition": [
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNEEE"
+              },
+              {
+                "k": 1,
+                "depth": 7,
+                "alternating_sum": 3,
+                "partition": [
+                  4,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNENEE"
+              },
+              {
+                "k": 2,
+                "depth": 8,
+                "alternating_sum": 4,
+                "partition": [
+                  5,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNENNEE"
+              },
+              {
+                "k": 3,
+                "depth": 9,
+                "alternating_sum": 5,
+                "partition": [
+                  6,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNENNNEE"
+              },
+              {
+                "k": 4,
+                "depth": 10,
+                "alternating_sum": 6,
+                "partition": [
+                  7,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNENNNNEE"
+              },
+              {
+                "k": 5,
+                "depth": 11,
+                "alternating_sum": 7,
+                "partition": [
+                  8,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNENNNNNEE"
+              },
+              {
+                "k": 6,
+                "depth": 12,
+                "alternating_sum": 8,
+                "partition": [
+                  9,
+                  2,
+                  1
+                ],
+                "word": "NNNNNENNNNNNEE"
+              },
+              {
+                "k": 7,
+                "depth": 13,
+                "alternating_sum": 9,
+                "partition": [
+                  10,
+                  2,
+                  1
+                ],
+                "word": "NNNNENNNNNNNEE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              3
+            ],
+            "r": 3,
+            "u": 1,
+            "entry_depth_v": 7,
+            "kappa": 4,
+            "members": [
+              {
+                "k": 0,
+                "depth": 7,
+                "alternating_sum": 1,
+                "partition": [
+                  4,
+                  3
+                ],
+                "word": "NNNNNNNNNNEENN"
+              },
+              {
+                "k": 1,
+                "depth": 8,
+                "alternating_sum": 2,
+                "partition": [
+                  5,
+                  3
+                ],
+                "word": "NNNNNNNNNENENN"
+              },
+              {
+                "k": 2,
+                "depth": 9,
+                "alternating_sum": 3,
+                "partition": [
+                  6,
+                  3
+                ],
+                "word": "NNNNNNNNENNENN"
+              },
+              {
+                "k": 3,
+                "depth": 10,
+                "alternating_sum": 4,
+                "partition": [
+                  7,
+                  3
+                ],
+                "word": "NNNNNNNENNNENN"
+              },
+              {
+                "k": 4,
+                "depth": 11,
+                "alternating_sum": 5,
+                "partition": [
+                  8,
+                  3
+                ],
+                "word": "NNNNNNENNNNENN"
+              },
+              {
+                "k": 5,
+                "depth": 12,
+                "alternating_sum": 6,
+                "partition": [
+                  9,
+                  3
+                ],
+                "word": "NNNNNENNNNNENN"
+              },
+              {
+                "k": 6,
+                "depth": 13,
+                "alternating_sum": 7,
+                "partition": [
+                  10,
+                  3
+                ],
+                "word": "NNNNENNNNNNENN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              3,
+              1
+            ],
+            "r": 3,
+            "u": 2,
+            "entry_depth_v": 8,
+            "kappa": 5,
+            "members": [
+              {
+                "k": 0,
+                "depth": 8,
+                "alternating_sum": 2,
+                "partition": [
+                  4,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNNEENE"
+              },
+              {
+                "k": 1,
+                "depth": 9,
+                "alternating_sum": 3,
+                "partition": [
+                  5,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNENENE"
+              },
+              {
+                "k": 2,
+                "depth": 10,
+                "alternating_sum": 4,
+                "partition": [
+                  6,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNENNENE"
+              },
+              {
+                "k": 3,
+                "depth": 11,
+                "alternating_sum": 5,
+                "partition": [
+                  7,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNENNNENE"
+              },
+              {
+                "k": 4,
+                "depth": 12,
+                "alternating_sum": 6,
+                "partition": [
+                  8,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNENNNNENE"
+              },
+              {
+                "k": 5,
+                "depth": 13,
+                "alternating_sum": 7,
+                "partition": [
+                  9,
+                  3,
+                  1
+                ],
+                "word": "NNNNNENNNNNENE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              3,
+              2
+            ],
+            "r": 3,
+            "u": 3,
+            "entry_depth_v": 9,
+            "kappa": 6,
+            "members": [
+              {
+                "k": 0,
+                "depth": 9,
+                "alternating_sum": 3,
+                "partition": [
+                  4,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNNEEEN"
+              },
+              {
+                "k": 1,
+                "depth": 10,
+                "alternating_sum": 4,
+                "partition": [
+                  5,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNENEEN"
+              },
+              {
+                "k": 2,
+                "depth": 11,
+                "alternating_sum": 5,
+                "partition": [
+                  6,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNENNEEN"
+              },
+              {
+                "k": 3,
+                "depth": 12,
+                "alternating_sum": 6,
+                "partition": [
+                  7,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNENNNEEN"
+              },
+              {
+                "k": 4,
+                "depth": 13,
+                "alternating_sum": 7,
+                "partition": [
+                  8,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNENNNNEEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              3,
+              2,
+              1
+            ],
+            "r": 4,
+            "u": 2,
+            "entry_depth_v": 10,
+            "kappa": 6,
+            "members": [
+              {
+                "k": 0,
+                "depth": 10,
+                "alternating_sum": 2,
+                "partition": [
+                  4,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNEEEE"
+              },
+              {
+                "k": 1,
+                "depth": 11,
+                "alternating_sum": 3,
+                "partition": [
+                  5,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNENEEE"
+              },
+              {
+                "k": 2,
+                "depth": 12,
+                "alternating_sum": 4,
+                "partition": [
+                  6,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNENNEEE"
+              },
+              {
+                "k": 3,
+                "depth": 13,
+                "alternating_sum": 5,
+                "partition": [
+                  7,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNENNNEEE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4
+            ],
+            "r": 4,
+            "u": 1,
+            "entry_depth_v": 9,
+            "kappa": 5,
+            "members": [
+              {
+                "k": 0,
+                "depth": 9,
+                "alternating_sum": 1,
+                "partition": [
+                  5,
+                  4
+                ],
+                "word": "NNNNNNNNNEENNN"
+              },
+              {
+                "k": 1,
+                "depth": 10,
+                "alternating_sum": 2,
+                "partition": [
+                  6,
+                  4
+                ],
+                "word": "NNNNNNNNENENNN"
+              },
+              {
+                "k": 2,
+                "depth": 11,
+                "alternating_sum": 3,
+                "partition": [
+                  7,
+                  4
+                ],
+                "word": "NNNNNNNENNENNN"
+              },
+              {
+                "k": 3,
+                "depth": 12,
+                "alternating_sum": 4,
+                "partition": [
+                  8,
+                  4
+                ],
+                "word": "NNNNNNENNNENNN"
+              },
+              {
+                "k": 4,
+                "depth": 13,
+                "alternating_sum": 5,
+                "partition": [
+                  9,
+                  4
+                ],
+                "word": "NNNNNENNNNENNN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4,
+              1
+            ],
+            "r": 4,
+            "u": 2,
+            "entry_depth_v": 10,
+            "kappa": 6,
+            "members": [
+              {
+                "k": 0,
+                "depth": 10,
+                "alternating_sum": 2,
+                "partition": [
+                  5,
+                  4,
+                  1
+                ],
+                "word": "NNNNNNNNNEENNE"
+              },
+              {
+                "k": 1,
+                "depth": 11,
+                "alternating_sum": 3,
+                "partition": [
+                  6,
+                  4,
+                  1
+                ],
+                "word": "NNNNNNNNENENNE"
+              },
+              {
+                "k": 2,
+                "depth": 12,
+                "alternating_sum": 4,
+                "partition": [
+                  7,
+                  4,
+                  1
+                ],
+                "word": "NNNNNNNENNENNE"
+              },
+              {
+                "k": 3,
+                "depth": 13,
+                "alternating_sum": 5,
+                "partition": [
+                  8,
+                  4,
+                  1
+                ],
+                "word": "NNNNNNENNNENNE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4,
+              2
+            ],
+            "r": 4,
+            "u": 3,
+            "entry_depth_v": 11,
+            "kappa": 7,
+            "members": [
+              {
+                "k": 0,
+                "depth": 11,
+                "alternating_sum": 3,
+                "partition": [
+                  5,
+                  4,
+                  2
+                ],
+                "word": "NNNNNNNNNEENEN"
+              },
+              {
+                "k": 1,
+                "depth": 12,
+                "alternating_sum": 4,
+                "partition": [
+                  6,
+                  4,
+                  2
+                ],
+                "word": "NNNNNNNNENENEN"
+              },
+              {
+                "k": 2,
+                "depth": 13,
+                "alternating_sum": 5,
+                "partition": [
+                  7,
+                  4,
+                  2
+                ],
+                "word": "NNNNNNNENNENEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4,
+              2,
+              1
+            ],
+            "r": 5,
+            "u": 2,
+            "entry_depth_v": 12,
+            "kappa": 7,
+            "members": [
+              {
+                "k": 0,
+                "depth": 12,
+                "alternating_sum": 2,
+                "partition": [
+                  5,
+                  4,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNEENEE"
+              },
+              {
+                "k": 1,
+                "depth": 13,
+                "alternating_sum": 3,
+                "partition": [
+                  6,
+                  4,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNENENEE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4,
+              3
+            ],
+            "r": 4,
+            "u": 4,
+            "entry_depth_v": 12,
+            "kappa": 8,
+            "members": [
+              {
+                "k": 0,
+                "depth": 12,
+                "alternating_sum": 4,
+                "partition": [
+                  5,
+                  4,
+                  3
+                ],
+                "word": "NNNNNNNNNEEENN"
+              },
+              {
+                "k": 1,
+                "depth": 13,
+                "alternating_sum": 5,
+                "partition": [
+                  6,
+                  4,
+                  3
+                ],
+                "word": "NNNNNNNNENEENN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4,
+              3,
+              1
+            ],
+            "r": 5,
+            "u": 3,
+            "entry_depth_v": 13,
+            "kappa": 8,
+            "members": [
+              {
+                "k": 0,
+                "depth": 13,
+                "alternating_sum": 3,
+                "partition": [
+                  5,
+                  4,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNEEENE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              5
+            ],
+            "r": 5,
+            "u": 1,
+            "entry_depth_v": 11,
+            "kappa": 6,
+            "members": [
+              {
+                "k": 0,
+                "depth": 11,
+                "alternating_sum": 1,
+                "partition": [
+                  6,
+                  5
+                ],
+                "word": "NNNNNNNNEENNNN"
+              },
+              {
+                "k": 1,
+                "depth": 12,
+                "alternating_sum": 2,
+                "partition": [
+                  7,
+                  5
+                ],
+                "word": "NNNNNNNENENNNN"
+              },
+              {
+                "k": 2,
+                "depth": 13,
+                "alternating_sum": 3,
+                "partition": [
+                  8,
+                  5
+                ],
+                "word": "NNNNNNENNENNNN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              5,
+              1
+            ],
+            "r": 5,
+            "u": 2,
+            "entry_depth_v": 12,
+            "kappa": 7,
+            "members": [
+              {
+                "k": 0,
+                "depth": 12,
+                "alternating_sum": 2,
+                "partition": [
+                  6,
+                  5,
+                  1
+                ],
+                "word": "NNNNNNNNEENNNE"
+              },
+              {
+                "k": 1,
+                "depth": 13,
+                "alternating_sum": 3,
+                "partition": [
+                  7,
+                  5,
+                  1
+                ],
+                "word": "NNNNNNNENENNNE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              5,
+              2
+            ],
+            "r": 5,
+            "u": 3,
+            "entry_depth_v": 13,
+            "kappa": 8,
+            "members": [
+              {
+                "k": 0,
+                "depth": 13,
+                "alternating_sum": 3,
+                "partition": [
+                  6,
+                  5,
+                  2
+                ],
+                "word": "NNNNNNNNEENNEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              6
+            ],
+            "r": 6,
+            "u": 1,
+            "entry_depth_v": 13,
+            "kappa": 7,
+            "members": [
+              {
+                "k": 0,
+                "depth": 13,
+                "alternating_sum": 1,
+                "partition": [
+                  7,
+                  6
+                ],
+                "word": "NNNNNNNEENNNNN"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "paths_checked": 12870,
+        "high_area_paths_checked": 137,
+        "chain_segments_checked": 27,
+        "expected_chain_segments_p_distinct_2n_minus_1": 27,
+        "saturated_edges_checked": 110,
+        "all_high_paths_covered_exactly_once": true,
+        "partition_path_partition_roundtrip": true,
+        "all_edges_are_actual_one_cell_saturated_covers": true,
+        "terms_equal_alternating_sum": true,
+        "chains": [
+          {
+            "tail": [],
+            "r": 0,
+            "u": 0,
+            "entry_depth_v": 0,
+            "kappa": 0,
+            "members": [
+              {
+                "k": 0,
+                "depth": 0,
+                "alternating_sum": 0,
+                "partition": [],
+                "word": "NNNNNNNNNNNNNNNN"
+              },
+              {
+                "k": 1,
+                "depth": 1,
+                "alternating_sum": 1,
+                "partition": [
+                  1
+                ],
+                "word": "NNNNNNNNNNNNNNNE"
+              },
+              {
+                "k": 2,
+                "depth": 2,
+                "alternating_sum": 2,
+                "partition": [
+                  2
+                ],
+                "word": "NNNNNNNNNNNNNNEN"
+              },
+              {
+                "k": 3,
+                "depth": 3,
+                "alternating_sum": 3,
+                "partition": [
+                  3
+                ],
+                "word": "NNNNNNNNNNNNNENN"
+              },
+              {
+                "k": 4,
+                "depth": 4,
+                "alternating_sum": 4,
+                "partition": [
+                  4
+                ],
+                "word": "NNNNNNNNNNNNENNN"
+              },
+              {
+                "k": 5,
+                "depth": 5,
+                "alternating_sum": 5,
+                "partition": [
+                  5
+                ],
+                "word": "NNNNNNNNNNNENNNN"
+              },
+              {
+                "k": 6,
+                "depth": 6,
+                "alternating_sum": 6,
+                "partition": [
+                  6
+                ],
+                "word": "NNNNNNNNNNENNNNN"
+              },
+              {
+                "k": 7,
+                "depth": 7,
+                "alternating_sum": 7,
+                "partition": [
+                  7
+                ],
+                "word": "NNNNNNNNNENNNNNN"
+              },
+              {
+                "k": 8,
+                "depth": 8,
+                "alternating_sum": 8,
+                "partition": [
+                  8
+                ],
+                "word": "NNNNNNNNENNNNNNN"
+              },
+              {
+                "k": 9,
+                "depth": 9,
+                "alternating_sum": 9,
+                "partition": [
+                  9
+                ],
+                "word": "NNNNNNNENNNNNNNN"
+              },
+              {
+                "k": 10,
+                "depth": 10,
+                "alternating_sum": 10,
+                "partition": [
+                  10
+                ],
+                "word": "NNNNNNENNNNNNNNN"
+              },
+              {
+                "k": 11,
+                "depth": 11,
+                "alternating_sum": 11,
+                "partition": [
+                  11
+                ],
+                "word": "NNNNNENNNNNNNNNN"
+              },
+              {
+                "k": 12,
+                "depth": 12,
+                "alternating_sum": 12,
+                "partition": [
+                  12
+                ],
+                "word": "NNNNENNNNNNNNNNN"
+              },
+              {
+                "k": 13,
+                "depth": 13,
+                "alternating_sum": 13,
+                "partition": [
+                  13
+                ],
+                "word": "NNNENNNNNNNNNNNN"
+              },
+              {
+                "k": 14,
+                "depth": 14,
+                "alternating_sum": 14,
+                "partition": [
+                  14
+                ],
+                "word": "NNENNNNNNNNNNNNN"
+              },
+              {
+                "k": 15,
+                "depth": 15,
+                "alternating_sum": 15,
+                "partition": [
+                  15
+                ],
+                "word": "NENNNNNNNNNNNNNN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              1
+            ],
+            "r": 1,
+            "u": 1,
+            "entry_depth_v": 3,
+            "kappa": 2,
+            "members": [
+              {
+                "k": 0,
+                "depth": 3,
+                "alternating_sum": 1,
+                "partition": [
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNNNEE"
+              },
+              {
+                "k": 1,
+                "depth": 4,
+                "alternating_sum": 2,
+                "partition": [
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNNENE"
+              },
+              {
+                "k": 2,
+                "depth": 5,
+                "alternating_sum": 3,
+                "partition": [
+                  4,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNENNE"
+              },
+              {
+                "k": 3,
+                "depth": 6,
+                "alternating_sum": 4,
+                "partition": [
+                  5,
+                  1
+                ],
+                "word": "NNNNNNNNNNNENNNE"
+              },
+              {
+                "k": 4,
+                "depth": 7,
+                "alternating_sum": 5,
+                "partition": [
+                  6,
+                  1
+                ],
+                "word": "NNNNNNNNNNENNNNE"
+              },
+              {
+                "k": 5,
+                "depth": 8,
+                "alternating_sum": 6,
+                "partition": [
+                  7,
+                  1
+                ],
+                "word": "NNNNNNNNNENNNNNE"
+              },
+              {
+                "k": 6,
+                "depth": 9,
+                "alternating_sum": 7,
+                "partition": [
+                  8,
+                  1
+                ],
+                "word": "NNNNNNNNENNNNNNE"
+              },
+              {
+                "k": 7,
+                "depth": 10,
+                "alternating_sum": 8,
+                "partition": [
+                  9,
+                  1
+                ],
+                "word": "NNNNNNNENNNNNNNE"
+              },
+              {
+                "k": 8,
+                "depth": 11,
+                "alternating_sum": 9,
+                "partition": [
+                  10,
+                  1
+                ],
+                "word": "NNNNNNENNNNNNNNE"
+              },
+              {
+                "k": 9,
+                "depth": 12,
+                "alternating_sum": 10,
+                "partition": [
+                  11,
+                  1
+                ],
+                "word": "NNNNNENNNNNNNNNE"
+              },
+              {
+                "k": 10,
+                "depth": 13,
+                "alternating_sum": 11,
+                "partition": [
+                  12,
+                  1
+                ],
+                "word": "NNNNENNNNNNNNNNE"
+              },
+              {
+                "k": 11,
+                "depth": 14,
+                "alternating_sum": 12,
+                "partition": [
+                  13,
+                  1
+                ],
+                "word": "NNNENNNNNNNNNNNE"
+              },
+              {
+                "k": 12,
+                "depth": 15,
+                "alternating_sum": 13,
+                "partition": [
+                  14,
+                  1
+                ],
+                "word": "NNENNNNNNNNNNNNE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              2
+            ],
+            "r": 2,
+            "u": 1,
+            "entry_depth_v": 5,
+            "kappa": 3,
+            "members": [
+              {
+                "k": 0,
+                "depth": 5,
+                "alternating_sum": 1,
+                "partition": [
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNNNNNEEN"
+              },
+              {
+                "k": 1,
+                "depth": 6,
+                "alternating_sum": 2,
+                "partition": [
+                  4,
+                  2
+                ],
+                "word": "NNNNNNNNNNNNENEN"
+              },
+              {
+                "k": 2,
+                "depth": 7,
+                "alternating_sum": 3,
+                "partition": [
+                  5,
+                  2
+                ],
+                "word": "NNNNNNNNNNNENNEN"
+              },
+              {
+                "k": 3,
+                "depth": 8,
+                "alternating_sum": 4,
+                "partition": [
+                  6,
+                  2
+                ],
+                "word": "NNNNNNNNNNENNNEN"
+              },
+              {
+                "k": 4,
+                "depth": 9,
+                "alternating_sum": 5,
+                "partition": [
+                  7,
+                  2
+                ],
+                "word": "NNNNNNNNNENNNNEN"
+              },
+              {
+                "k": 5,
+                "depth": 10,
+                "alternating_sum": 6,
+                "partition": [
+                  8,
+                  2
+                ],
+                "word": "NNNNNNNNENNNNNEN"
+              },
+              {
+                "k": 6,
+                "depth": 11,
+                "alternating_sum": 7,
+                "partition": [
+                  9,
+                  2
+                ],
+                "word": "NNNNNNNENNNNNNEN"
+              },
+              {
+                "k": 7,
+                "depth": 12,
+                "alternating_sum": 8,
+                "partition": [
+                  10,
+                  2
+                ],
+                "word": "NNNNNNENNNNNNNEN"
+              },
+              {
+                "k": 8,
+                "depth": 13,
+                "alternating_sum": 9,
+                "partition": [
+                  11,
+                  2
+                ],
+                "word": "NNNNNENNNNNNNNEN"
+              },
+              {
+                "k": 9,
+                "depth": 14,
+                "alternating_sum": 10,
+                "partition": [
+                  12,
+                  2
+                ],
+                "word": "NNNNENNNNNNNNNEN"
+              },
+              {
+                "k": 10,
+                "depth": 15,
+                "alternating_sum": 11,
+                "partition": [
+                  13,
+                  2
+                ],
+                "word": "NNNENNNNNNNNNNEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              2,
+              1
+            ],
+            "r": 2,
+            "u": 2,
+            "entry_depth_v": 6,
+            "kappa": 4,
+            "members": [
+              {
+                "k": 0,
+                "depth": 6,
+                "alternating_sum": 2,
+                "partition": [
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNNEEE"
+              },
+              {
+                "k": 1,
+                "depth": 7,
+                "alternating_sum": 3,
+                "partition": [
+                  4,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNENEE"
+              },
+              {
+                "k": 2,
+                "depth": 8,
+                "alternating_sum": 4,
+                "partition": [
+                  5,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNENNEE"
+              },
+              {
+                "k": 3,
+                "depth": 9,
+                "alternating_sum": 5,
+                "partition": [
+                  6,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNENNNEE"
+              },
+              {
+                "k": 4,
+                "depth": 10,
+                "alternating_sum": 6,
+                "partition": [
+                  7,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNENNNNEE"
+              },
+              {
+                "k": 5,
+                "depth": 11,
+                "alternating_sum": 7,
+                "partition": [
+                  8,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNENNNNNEE"
+              },
+              {
+                "k": 6,
+                "depth": 12,
+                "alternating_sum": 8,
+                "partition": [
+                  9,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNENNNNNNEE"
+              },
+              {
+                "k": 7,
+                "depth": 13,
+                "alternating_sum": 9,
+                "partition": [
+                  10,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNENNNNNNNEE"
+              },
+              {
+                "k": 8,
+                "depth": 14,
+                "alternating_sum": 10,
+                "partition": [
+                  11,
+                  2,
+                  1
+                ],
+                "word": "NNNNNENNNNNNNNEE"
+              },
+              {
+                "k": 9,
+                "depth": 15,
+                "alternating_sum": 11,
+                "partition": [
+                  12,
+                  2,
+                  1
+                ],
+                "word": "NNNNENNNNNNNNNEE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              3
+            ],
+            "r": 3,
+            "u": 1,
+            "entry_depth_v": 7,
+            "kappa": 4,
+            "members": [
+              {
+                "k": 0,
+                "depth": 7,
+                "alternating_sum": 1,
+                "partition": [
+                  4,
+                  3
+                ],
+                "word": "NNNNNNNNNNNNEENN"
+              },
+              {
+                "k": 1,
+                "depth": 8,
+                "alternating_sum": 2,
+                "partition": [
+                  5,
+                  3
+                ],
+                "word": "NNNNNNNNNNNENENN"
+              },
+              {
+                "k": 2,
+                "depth": 9,
+                "alternating_sum": 3,
+                "partition": [
+                  6,
+                  3
+                ],
+                "word": "NNNNNNNNNNENNENN"
+              },
+              {
+                "k": 3,
+                "depth": 10,
+                "alternating_sum": 4,
+                "partition": [
+                  7,
+                  3
+                ],
+                "word": "NNNNNNNNNENNNENN"
+              },
+              {
+                "k": 4,
+                "depth": 11,
+                "alternating_sum": 5,
+                "partition": [
+                  8,
+                  3
+                ],
+                "word": "NNNNNNNNENNNNENN"
+              },
+              {
+                "k": 5,
+                "depth": 12,
+                "alternating_sum": 6,
+                "partition": [
+                  9,
+                  3
+                ],
+                "word": "NNNNNNNENNNNNENN"
+              },
+              {
+                "k": 6,
+                "depth": 13,
+                "alternating_sum": 7,
+                "partition": [
+                  10,
+                  3
+                ],
+                "word": "NNNNNNENNNNNNENN"
+              },
+              {
+                "k": 7,
+                "depth": 14,
+                "alternating_sum": 8,
+                "partition": [
+                  11,
+                  3
+                ],
+                "word": "NNNNNENNNNNNNENN"
+              },
+              {
+                "k": 8,
+                "depth": 15,
+                "alternating_sum": 9,
+                "partition": [
+                  12,
+                  3
+                ],
+                "word": "NNNNENNNNNNNNENN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              3,
+              1
+            ],
+            "r": 3,
+            "u": 2,
+            "entry_depth_v": 8,
+            "kappa": 5,
+            "members": [
+              {
+                "k": 0,
+                "depth": 8,
+                "alternating_sum": 2,
+                "partition": [
+                  4,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNEENE"
+              },
+              {
+                "k": 1,
+                "depth": 9,
+                "alternating_sum": 3,
+                "partition": [
+                  5,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNNNENENE"
+              },
+              {
+                "k": 2,
+                "depth": 10,
+                "alternating_sum": 4,
+                "partition": [
+                  6,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNNENNENE"
+              },
+              {
+                "k": 3,
+                "depth": 11,
+                "alternating_sum": 5,
+                "partition": [
+                  7,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNENNNENE"
+              },
+              {
+                "k": 4,
+                "depth": 12,
+                "alternating_sum": 6,
+                "partition": [
+                  8,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNENNNNENE"
+              },
+              {
+                "k": 5,
+                "depth": 13,
+                "alternating_sum": 7,
+                "partition": [
+                  9,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNENNNNNENE"
+              },
+              {
+                "k": 6,
+                "depth": 14,
+                "alternating_sum": 8,
+                "partition": [
+                  10,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNENNNNNNENE"
+              },
+              {
+                "k": 7,
+                "depth": 15,
+                "alternating_sum": 9,
+                "partition": [
+                  11,
+                  3,
+                  1
+                ],
+                "word": "NNNNNENNNNNNNENE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              3,
+              2
+            ],
+            "r": 3,
+            "u": 3,
+            "entry_depth_v": 9,
+            "kappa": 6,
+            "members": [
+              {
+                "k": 0,
+                "depth": 9,
+                "alternating_sum": 3,
+                "partition": [
+                  4,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNNNNEEEN"
+              },
+              {
+                "k": 1,
+                "depth": 10,
+                "alternating_sum": 4,
+                "partition": [
+                  5,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNNNENEEN"
+              },
+              {
+                "k": 2,
+                "depth": 11,
+                "alternating_sum": 5,
+                "partition": [
+                  6,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNNENNEEN"
+              },
+              {
+                "k": 3,
+                "depth": 12,
+                "alternating_sum": 6,
+                "partition": [
+                  7,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNENNNEEN"
+              },
+              {
+                "k": 4,
+                "depth": 13,
+                "alternating_sum": 7,
+                "partition": [
+                  8,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNENNNNEEN"
+              },
+              {
+                "k": 5,
+                "depth": 14,
+                "alternating_sum": 8,
+                "partition": [
+                  9,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNENNNNNEEN"
+              },
+              {
+                "k": 6,
+                "depth": 15,
+                "alternating_sum": 9,
+                "partition": [
+                  10,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNENNNNNNEEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              3,
+              2,
+              1
+            ],
+            "r": 4,
+            "u": 2,
+            "entry_depth_v": 10,
+            "kappa": 6,
+            "members": [
+              {
+                "k": 0,
+                "depth": 10,
+                "alternating_sum": 2,
+                "partition": [
+                  4,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNEEEE"
+              },
+              {
+                "k": 1,
+                "depth": 11,
+                "alternating_sum": 3,
+                "partition": [
+                  5,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNENEEE"
+              },
+              {
+                "k": 2,
+                "depth": 12,
+                "alternating_sum": 4,
+                "partition": [
+                  6,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNENNEEE"
+              },
+              {
+                "k": 3,
+                "depth": 13,
+                "alternating_sum": 5,
+                "partition": [
+                  7,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNENNNEEE"
+              },
+              {
+                "k": 4,
+                "depth": 14,
+                "alternating_sum": 6,
+                "partition": [
+                  8,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNENNNNEEE"
+              },
+              {
+                "k": 5,
+                "depth": 15,
+                "alternating_sum": 7,
+                "partition": [
+                  9,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNENNNNNEEE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4
+            ],
+            "r": 4,
+            "u": 1,
+            "entry_depth_v": 9,
+            "kappa": 5,
+            "members": [
+              {
+                "k": 0,
+                "depth": 9,
+                "alternating_sum": 1,
+                "partition": [
+                  5,
+                  4
+                ],
+                "word": "NNNNNNNNNNNEENNN"
+              },
+              {
+                "k": 1,
+                "depth": 10,
+                "alternating_sum": 2,
+                "partition": [
+                  6,
+                  4
+                ],
+                "word": "NNNNNNNNNNENENNN"
+              },
+              {
+                "k": 2,
+                "depth": 11,
+                "alternating_sum": 3,
+                "partition": [
+                  7,
+                  4
+                ],
+                "word": "NNNNNNNNNENNENNN"
+              },
+              {
+                "k": 3,
+                "depth": 12,
+                "alternating_sum": 4,
+                "partition": [
+                  8,
+                  4
+                ],
+                "word": "NNNNNNNNENNNENNN"
+              },
+              {
+                "k": 4,
+                "depth": 13,
+                "alternating_sum": 5,
+                "partition": [
+                  9,
+                  4
+                ],
+                "word": "NNNNNNNENNNNENNN"
+              },
+              {
+                "k": 5,
+                "depth": 14,
+                "alternating_sum": 6,
+                "partition": [
+                  10,
+                  4
+                ],
+                "word": "NNNNNNENNNNNENNN"
+              },
+              {
+                "k": 6,
+                "depth": 15,
+                "alternating_sum": 7,
+                "partition": [
+                  11,
+                  4
+                ],
+                "word": "NNNNNENNNNNNENNN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4,
+              1
+            ],
+            "r": 4,
+            "u": 2,
+            "entry_depth_v": 10,
+            "kappa": 6,
+            "members": [
+              {
+                "k": 0,
+                "depth": 10,
+                "alternating_sum": 2,
+                "partition": [
+                  5,
+                  4,
+                  1
+                ],
+                "word": "NNNNNNNNNNNEENNE"
+              },
+              {
+                "k": 1,
+                "depth": 11,
+                "alternating_sum": 3,
+                "partition": [
+                  6,
+                  4,
+                  1
+                ],
+                "word": "NNNNNNNNNNENENNE"
+              },
+              {
+                "k": 2,
+                "depth": 12,
+                "alternating_sum": 4,
+                "partition": [
+                  7,
+                  4,
+                  1
+                ],
+                "word": "NNNNNNNNNENNENNE"
+              },
+              {
+                "k": 3,
+                "depth": 13,
+                "alternating_sum": 5,
+                "partition": [
+                  8,
+                  4,
+                  1
+                ],
+                "word": "NNNNNNNNENNNENNE"
+              },
+              {
+                "k": 4,
+                "depth": 14,
+                "alternating_sum": 6,
+                "partition": [
+                  9,
+                  4,
+                  1
+                ],
+                "word": "NNNNNNNENNNNENNE"
+              },
+              {
+                "k": 5,
+                "depth": 15,
+                "alternating_sum": 7,
+                "partition": [
+                  10,
+                  4,
+                  1
+                ],
+                "word": "NNNNNNENNNNNENNE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4,
+              2
+            ],
+            "r": 4,
+            "u": 3,
+            "entry_depth_v": 11,
+            "kappa": 7,
+            "members": [
+              {
+                "k": 0,
+                "depth": 11,
+                "alternating_sum": 3,
+                "partition": [
+                  5,
+                  4,
+                  2
+                ],
+                "word": "NNNNNNNNNNNEENEN"
+              },
+              {
+                "k": 1,
+                "depth": 12,
+                "alternating_sum": 4,
+                "partition": [
+                  6,
+                  4,
+                  2
+                ],
+                "word": "NNNNNNNNNNENENEN"
+              },
+              {
+                "k": 2,
+                "depth": 13,
+                "alternating_sum": 5,
+                "partition": [
+                  7,
+                  4,
+                  2
+                ],
+                "word": "NNNNNNNNNENNENEN"
+              },
+              {
+                "k": 3,
+                "depth": 14,
+                "alternating_sum": 6,
+                "partition": [
+                  8,
+                  4,
+                  2
+                ],
+                "word": "NNNNNNNNENNNENEN"
+              },
+              {
+                "k": 4,
+                "depth": 15,
+                "alternating_sum": 7,
+                "partition": [
+                  9,
+                  4,
+                  2
+                ],
+                "word": "NNNNNNNENNNNENEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4,
+              2,
+              1
+            ],
+            "r": 5,
+            "u": 2,
+            "entry_depth_v": 12,
+            "kappa": 7,
+            "members": [
+              {
+                "k": 0,
+                "depth": 12,
+                "alternating_sum": 2,
+                "partition": [
+                  5,
+                  4,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNEENEE"
+              },
+              {
+                "k": 1,
+                "depth": 13,
+                "alternating_sum": 3,
+                "partition": [
+                  6,
+                  4,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNENENEE"
+              },
+              {
+                "k": 2,
+                "depth": 14,
+                "alternating_sum": 4,
+                "partition": [
+                  7,
+                  4,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNENNENEE"
+              },
+              {
+                "k": 3,
+                "depth": 15,
+                "alternating_sum": 5,
+                "partition": [
+                  8,
+                  4,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNENNNENEE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4,
+              3
+            ],
+            "r": 4,
+            "u": 4,
+            "entry_depth_v": 12,
+            "kappa": 8,
+            "members": [
+              {
+                "k": 0,
+                "depth": 12,
+                "alternating_sum": 4,
+                "partition": [
+                  5,
+                  4,
+                  3
+                ],
+                "word": "NNNNNNNNNNNEEENN"
+              },
+              {
+                "k": 1,
+                "depth": 13,
+                "alternating_sum": 5,
+                "partition": [
+                  6,
+                  4,
+                  3
+                ],
+                "word": "NNNNNNNNNNENEENN"
+              },
+              {
+                "k": 2,
+                "depth": 14,
+                "alternating_sum": 6,
+                "partition": [
+                  7,
+                  4,
+                  3
+                ],
+                "word": "NNNNNNNNNENNEENN"
+              },
+              {
+                "k": 3,
+                "depth": 15,
+                "alternating_sum": 7,
+                "partition": [
+                  8,
+                  4,
+                  3
+                ],
+                "word": "NNNNNNNNENNNEENN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4,
+              3,
+              1
+            ],
+            "r": 5,
+            "u": 3,
+            "entry_depth_v": 13,
+            "kappa": 8,
+            "members": [
+              {
+                "k": 0,
+                "depth": 13,
+                "alternating_sum": 3,
+                "partition": [
+                  5,
+                  4,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNNNEEENE"
+              },
+              {
+                "k": 1,
+                "depth": 14,
+                "alternating_sum": 4,
+                "partition": [
+                  6,
+                  4,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNNENEENE"
+              },
+              {
+                "k": 2,
+                "depth": 15,
+                "alternating_sum": 5,
+                "partition": [
+                  7,
+                  4,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNENNEENE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4,
+              3,
+              2
+            ],
+            "r": 6,
+            "u": 2,
+            "entry_depth_v": 14,
+            "kappa": 8,
+            "members": [
+              {
+                "k": 0,
+                "depth": 14,
+                "alternating_sum": 2,
+                "partition": [
+                  5,
+                  4,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNNNEEEEN"
+              },
+              {
+                "k": 1,
+                "depth": 15,
+                "alternating_sum": 3,
+                "partition": [
+                  6,
+                  4,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNNENEEEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4,
+              3,
+              2,
+              1
+            ],
+            "r": 6,
+            "u": 3,
+            "entry_depth_v": 15,
+            "kappa": 9,
+            "members": [
+              {
+                "k": 0,
+                "depth": 15,
+                "alternating_sum": 3,
+                "partition": [
+                  5,
+                  4,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNEEEEE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              5
+            ],
+            "r": 5,
+            "u": 1,
+            "entry_depth_v": 11,
+            "kappa": 6,
+            "members": [
+              {
+                "k": 0,
+                "depth": 11,
+                "alternating_sum": 1,
+                "partition": [
+                  6,
+                  5
+                ],
+                "word": "NNNNNNNNNNEENNNN"
+              },
+              {
+                "k": 1,
+                "depth": 12,
+                "alternating_sum": 2,
+                "partition": [
+                  7,
+                  5
+                ],
+                "word": "NNNNNNNNNENENNNN"
+              },
+              {
+                "k": 2,
+                "depth": 13,
+                "alternating_sum": 3,
+                "partition": [
+                  8,
+                  5
+                ],
+                "word": "NNNNNNNNENNENNNN"
+              },
+              {
+                "k": 3,
+                "depth": 14,
+                "alternating_sum": 4,
+                "partition": [
+                  9,
+                  5
+                ],
+                "word": "NNNNNNNENNNENNNN"
+              },
+              {
+                "k": 4,
+                "depth": 15,
+                "alternating_sum": 5,
+                "partition": [
+                  10,
+                  5
+                ],
+                "word": "NNNNNNENNNNENNNN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              5,
+              1
+            ],
+            "r": 5,
+            "u": 2,
+            "entry_depth_v": 12,
+            "kappa": 7,
+            "members": [
+              {
+                "k": 0,
+                "depth": 12,
+                "alternating_sum": 2,
+                "partition": [
+                  6,
+                  5,
+                  1
+                ],
+                "word": "NNNNNNNNNNEENNNE"
+              },
+              {
+                "k": 1,
+                "depth": 13,
+                "alternating_sum": 3,
+                "partition": [
+                  7,
+                  5,
+                  1
+                ],
+                "word": "NNNNNNNNNENENNNE"
+              },
+              {
+                "k": 2,
+                "depth": 14,
+                "alternating_sum": 4,
+                "partition": [
+                  8,
+                  5,
+                  1
+                ],
+                "word": "NNNNNNNNENNENNNE"
+              },
+              {
+                "k": 3,
+                "depth": 15,
+                "alternating_sum": 5,
+                "partition": [
+                  9,
+                  5,
+                  1
+                ],
+                "word": "NNNNNNNENNNENNNE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              5,
+              2
+            ],
+            "r": 5,
+            "u": 3,
+            "entry_depth_v": 13,
+            "kappa": 8,
+            "members": [
+              {
+                "k": 0,
+                "depth": 13,
+                "alternating_sum": 3,
+                "partition": [
+                  6,
+                  5,
+                  2
+                ],
+                "word": "NNNNNNNNNNEENNEN"
+              },
+              {
+                "k": 1,
+                "depth": 14,
+                "alternating_sum": 4,
+                "partition": [
+                  7,
+                  5,
+                  2
+                ],
+                "word": "NNNNNNNNNENENNEN"
+              },
+              {
+                "k": 2,
+                "depth": 15,
+                "alternating_sum": 5,
+                "partition": [
+                  8,
+                  5,
+                  2
+                ],
+                "word": "NNNNNNNNENNENNEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              5,
+              2,
+              1
+            ],
+            "r": 6,
+            "u": 2,
+            "entry_depth_v": 14,
+            "kappa": 8,
+            "members": [
+              {
+                "k": 0,
+                "depth": 14,
+                "alternating_sum": 2,
+                "partition": [
+                  6,
+                  5,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNEENNEE"
+              },
+              {
+                "k": 1,
+                "depth": 15,
+                "alternating_sum": 3,
+                "partition": [
+                  7,
+                  5,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNENENNEE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              5,
+              3
+            ],
+            "r": 5,
+            "u": 4,
+            "entry_depth_v": 14,
+            "kappa": 9,
+            "members": [
+              {
+                "k": 0,
+                "depth": 14,
+                "alternating_sum": 4,
+                "partition": [
+                  6,
+                  5,
+                  3
+                ],
+                "word": "NNNNNNNNNNEENENN"
+              },
+              {
+                "k": 1,
+                "depth": 15,
+                "alternating_sum": 5,
+                "partition": [
+                  7,
+                  5,
+                  3
+                ],
+                "word": "NNNNNNNNNENENENN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              5,
+              3,
+              1
+            ],
+            "r": 6,
+            "u": 3,
+            "entry_depth_v": 15,
+            "kappa": 9,
+            "members": [
+              {
+                "k": 0,
+                "depth": 15,
+                "alternating_sum": 3,
+                "partition": [
+                  6,
+                  5,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNNEENENE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              5,
+              4
+            ],
+            "r": 5,
+            "u": 5,
+            "entry_depth_v": 15,
+            "kappa": 10,
+            "members": [
+              {
+                "k": 0,
+                "depth": 15,
+                "alternating_sum": 5,
+                "partition": [
+                  6,
+                  5,
+                  4
+                ],
+                "word": "NNNNNNNNNNEEENNN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              6
+            ],
+            "r": 6,
+            "u": 1,
+            "entry_depth_v": 13,
+            "kappa": 7,
+            "members": [
+              {
+                "k": 0,
+                "depth": 13,
+                "alternating_sum": 1,
+                "partition": [
+                  7,
+                  6
+                ],
+                "word": "NNNNNNNNNEENNNNN"
+              },
+              {
+                "k": 1,
+                "depth": 14,
+                "alternating_sum": 2,
+                "partition": [
+                  8,
+                  6
+                ],
+                "word": "NNNNNNNNENENNNNN"
+              },
+              {
+                "k": 2,
+                "depth": 15,
+                "alternating_sum": 3,
+                "partition": [
+                  9,
+                  6
+                ],
+                "word": "NNNNNNNENNENNNNN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              6,
+              1
+            ],
+            "r": 6,
+            "u": 2,
+            "entry_depth_v": 14,
+            "kappa": 8,
+            "members": [
+              {
+                "k": 0,
+                "depth": 14,
+                "alternating_sum": 2,
+                "partition": [
+                  7,
+                  6,
+                  1
+                ],
+                "word": "NNNNNNNNNEENNNNE"
+              },
+              {
+                "k": 1,
+                "depth": 15,
+                "alternating_sum": 3,
+                "partition": [
+                  8,
+                  6,
+                  1
+                ],
+                "word": "NNNNNNNNENENNNNE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              6,
+              2
+            ],
+            "r": 6,
+            "u": 3,
+            "entry_depth_v": 15,
+            "kappa": 9,
+            "members": [
+              {
+                "k": 0,
+                "depth": 15,
+                "alternating_sum": 3,
+                "partition": [
+                  7,
+                  6,
+                  2
+                ],
+                "word": "NNNNNNNNNEENNNEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              7
+            ],
+            "r": 7,
+            "u": 1,
+            "entry_depth_v": 15,
+            "kappa": 8,
+            "members": [
+              {
+                "k": 0,
+                "depth": 15,
+                "alternating_sum": 1,
+                "partition": [
+                  8,
+                  7
+                ],
+                "word": "NNNNNNNNEENNNNNN"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "n": 9,
+        "paths_checked": 48620,
+        "high_area_paths_checked": 207,
+        "chain_segments_checked": 38,
+        "expected_chain_segments_p_distinct_2n_minus_1": 38,
+        "saturated_edges_checked": 169,
+        "all_high_paths_covered_exactly_once": true,
+        "partition_path_partition_roundtrip": true,
+        "all_edges_are_actual_one_cell_saturated_covers": true,
+        "terms_equal_alternating_sum": true,
+        "chains": [
+          {
+            "tail": [],
+            "r": 0,
+            "u": 0,
+            "entry_depth_v": 0,
+            "kappa": 0,
+            "members": [
+              {
+                "k": 0,
+                "depth": 0,
+                "alternating_sum": 0,
+                "partition": [],
+                "word": "NNNNNNNNNNNNNNNNNN"
+              },
+              {
+                "k": 1,
+                "depth": 1,
+                "alternating_sum": 1,
+                "partition": [
+                  1
+                ],
+                "word": "NNNNNNNNNNNNNNNNNE"
+              },
+              {
+                "k": 2,
+                "depth": 2,
+                "alternating_sum": 2,
+                "partition": [
+                  2
+                ],
+                "word": "NNNNNNNNNNNNNNNNEN"
+              },
+              {
+                "k": 3,
+                "depth": 3,
+                "alternating_sum": 3,
+                "partition": [
+                  3
+                ],
+                "word": "NNNNNNNNNNNNNNNENN"
+              },
+              {
+                "k": 4,
+                "depth": 4,
+                "alternating_sum": 4,
+                "partition": [
+                  4
+                ],
+                "word": "NNNNNNNNNNNNNNENNN"
+              },
+              {
+                "k": 5,
+                "depth": 5,
+                "alternating_sum": 5,
+                "partition": [
+                  5
+                ],
+                "word": "NNNNNNNNNNNNNENNNN"
+              },
+              {
+                "k": 6,
+                "depth": 6,
+                "alternating_sum": 6,
+                "partition": [
+                  6
+                ],
+                "word": "NNNNNNNNNNNNENNNNN"
+              },
+              {
+                "k": 7,
+                "depth": 7,
+                "alternating_sum": 7,
+                "partition": [
+                  7
+                ],
+                "word": "NNNNNNNNNNNENNNNNN"
+              },
+              {
+                "k": 8,
+                "depth": 8,
+                "alternating_sum": 8,
+                "partition": [
+                  8
+                ],
+                "word": "NNNNNNNNNNENNNNNNN"
+              },
+              {
+                "k": 9,
+                "depth": 9,
+                "alternating_sum": 9,
+                "partition": [
+                  9
+                ],
+                "word": "NNNNNNNNNENNNNNNNN"
+              },
+              {
+                "k": 10,
+                "depth": 10,
+                "alternating_sum": 10,
+                "partition": [
+                  10
+                ],
+                "word": "NNNNNNNNENNNNNNNNN"
+              },
+              {
+                "k": 11,
+                "depth": 11,
+                "alternating_sum": 11,
+                "partition": [
+                  11
+                ],
+                "word": "NNNNNNNENNNNNNNNNN"
+              },
+              {
+                "k": 12,
+                "depth": 12,
+                "alternating_sum": 12,
+                "partition": [
+                  12
+                ],
+                "word": "NNNNNNENNNNNNNNNNN"
+              },
+              {
+                "k": 13,
+                "depth": 13,
+                "alternating_sum": 13,
+                "partition": [
+                  13
+                ],
+                "word": "NNNNNENNNNNNNNNNNN"
+              },
+              {
+                "k": 14,
+                "depth": 14,
+                "alternating_sum": 14,
+                "partition": [
+                  14
+                ],
+                "word": "NNNNENNNNNNNNNNNNN"
+              },
+              {
+                "k": 15,
+                "depth": 15,
+                "alternating_sum": 15,
+                "partition": [
+                  15
+                ],
+                "word": "NNNENNNNNNNNNNNNNN"
+              },
+              {
+                "k": 16,
+                "depth": 16,
+                "alternating_sum": 16,
+                "partition": [
+                  16
+                ],
+                "word": "NNENNNNNNNNNNNNNNN"
+              },
+              {
+                "k": 17,
+                "depth": 17,
+                "alternating_sum": 17,
+                "partition": [
+                  17
+                ],
+                "word": "NENNNNNNNNNNNNNNNN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              1
+            ],
+            "r": 1,
+            "u": 1,
+            "entry_depth_v": 3,
+            "kappa": 2,
+            "members": [
+              {
+                "k": 0,
+                "depth": 3,
+                "alternating_sum": 1,
+                "partition": [
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNNNNNEE"
+              },
+              {
+                "k": 1,
+                "depth": 4,
+                "alternating_sum": 2,
+                "partition": [
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNNNNENE"
+              },
+              {
+                "k": 2,
+                "depth": 5,
+                "alternating_sum": 3,
+                "partition": [
+                  4,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNNNENNE"
+              },
+              {
+                "k": 3,
+                "depth": 6,
+                "alternating_sum": 4,
+                "partition": [
+                  5,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNNENNNE"
+              },
+              {
+                "k": 4,
+                "depth": 7,
+                "alternating_sum": 5,
+                "partition": [
+                  6,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNENNNNE"
+              },
+              {
+                "k": 5,
+                "depth": 8,
+                "alternating_sum": 6,
+                "partition": [
+                  7,
+                  1
+                ],
+                "word": "NNNNNNNNNNNENNNNNE"
+              },
+              {
+                "k": 6,
+                "depth": 9,
+                "alternating_sum": 7,
+                "partition": [
+                  8,
+                  1
+                ],
+                "word": "NNNNNNNNNNENNNNNNE"
+              },
+              {
+                "k": 7,
+                "depth": 10,
+                "alternating_sum": 8,
+                "partition": [
+                  9,
+                  1
+                ],
+                "word": "NNNNNNNNNENNNNNNNE"
+              },
+              {
+                "k": 8,
+                "depth": 11,
+                "alternating_sum": 9,
+                "partition": [
+                  10,
+                  1
+                ],
+                "word": "NNNNNNNNENNNNNNNNE"
+              },
+              {
+                "k": 9,
+                "depth": 12,
+                "alternating_sum": 10,
+                "partition": [
+                  11,
+                  1
+                ],
+                "word": "NNNNNNNENNNNNNNNNE"
+              },
+              {
+                "k": 10,
+                "depth": 13,
+                "alternating_sum": 11,
+                "partition": [
+                  12,
+                  1
+                ],
+                "word": "NNNNNNENNNNNNNNNNE"
+              },
+              {
+                "k": 11,
+                "depth": 14,
+                "alternating_sum": 12,
+                "partition": [
+                  13,
+                  1
+                ],
+                "word": "NNNNNENNNNNNNNNNNE"
+              },
+              {
+                "k": 12,
+                "depth": 15,
+                "alternating_sum": 13,
+                "partition": [
+                  14,
+                  1
+                ],
+                "word": "NNNNENNNNNNNNNNNNE"
+              },
+              {
+                "k": 13,
+                "depth": 16,
+                "alternating_sum": 14,
+                "partition": [
+                  15,
+                  1
+                ],
+                "word": "NNNENNNNNNNNNNNNNE"
+              },
+              {
+                "k": 14,
+                "depth": 17,
+                "alternating_sum": 15,
+                "partition": [
+                  16,
+                  1
+                ],
+                "word": "NNENNNNNNNNNNNNNNE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              2
+            ],
+            "r": 2,
+            "u": 1,
+            "entry_depth_v": 5,
+            "kappa": 3,
+            "members": [
+              {
+                "k": 0,
+                "depth": 5,
+                "alternating_sum": 1,
+                "partition": [
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNNNNNNNEEN"
+              },
+              {
+                "k": 1,
+                "depth": 6,
+                "alternating_sum": 2,
+                "partition": [
+                  4,
+                  2
+                ],
+                "word": "NNNNNNNNNNNNNNENEN"
+              },
+              {
+                "k": 2,
+                "depth": 7,
+                "alternating_sum": 3,
+                "partition": [
+                  5,
+                  2
+                ],
+                "word": "NNNNNNNNNNNNNENNEN"
+              },
+              {
+                "k": 3,
+                "depth": 8,
+                "alternating_sum": 4,
+                "partition": [
+                  6,
+                  2
+                ],
+                "word": "NNNNNNNNNNNNENNNEN"
+              },
+              {
+                "k": 4,
+                "depth": 9,
+                "alternating_sum": 5,
+                "partition": [
+                  7,
+                  2
+                ],
+                "word": "NNNNNNNNNNNENNNNEN"
+              },
+              {
+                "k": 5,
+                "depth": 10,
+                "alternating_sum": 6,
+                "partition": [
+                  8,
+                  2
+                ],
+                "word": "NNNNNNNNNNENNNNNEN"
+              },
+              {
+                "k": 6,
+                "depth": 11,
+                "alternating_sum": 7,
+                "partition": [
+                  9,
+                  2
+                ],
+                "word": "NNNNNNNNNENNNNNNEN"
+              },
+              {
+                "k": 7,
+                "depth": 12,
+                "alternating_sum": 8,
+                "partition": [
+                  10,
+                  2
+                ],
+                "word": "NNNNNNNNENNNNNNNEN"
+              },
+              {
+                "k": 8,
+                "depth": 13,
+                "alternating_sum": 9,
+                "partition": [
+                  11,
+                  2
+                ],
+                "word": "NNNNNNNENNNNNNNNEN"
+              },
+              {
+                "k": 9,
+                "depth": 14,
+                "alternating_sum": 10,
+                "partition": [
+                  12,
+                  2
+                ],
+                "word": "NNNNNNENNNNNNNNNEN"
+              },
+              {
+                "k": 10,
+                "depth": 15,
+                "alternating_sum": 11,
+                "partition": [
+                  13,
+                  2
+                ],
+                "word": "NNNNNENNNNNNNNNNEN"
+              },
+              {
+                "k": 11,
+                "depth": 16,
+                "alternating_sum": 12,
+                "partition": [
+                  14,
+                  2
+                ],
+                "word": "NNNNENNNNNNNNNNNEN"
+              },
+              {
+                "k": 12,
+                "depth": 17,
+                "alternating_sum": 13,
+                "partition": [
+                  15,
+                  2
+                ],
+                "word": "NNNENNNNNNNNNNNNEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              2,
+              1
+            ],
+            "r": 2,
+            "u": 2,
+            "entry_depth_v": 6,
+            "kappa": 4,
+            "members": [
+              {
+                "k": 0,
+                "depth": 6,
+                "alternating_sum": 2,
+                "partition": [
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNNNNEEE"
+              },
+              {
+                "k": 1,
+                "depth": 7,
+                "alternating_sum": 3,
+                "partition": [
+                  4,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNNNENEE"
+              },
+              {
+                "k": 2,
+                "depth": 8,
+                "alternating_sum": 4,
+                "partition": [
+                  5,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNNENNEE"
+              },
+              {
+                "k": 3,
+                "depth": 9,
+                "alternating_sum": 5,
+                "partition": [
+                  6,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNENNNEE"
+              },
+              {
+                "k": 4,
+                "depth": 10,
+                "alternating_sum": 6,
+                "partition": [
+                  7,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNENNNNEE"
+              },
+              {
+                "k": 5,
+                "depth": 11,
+                "alternating_sum": 7,
+                "partition": [
+                  8,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNENNNNNEE"
+              },
+              {
+                "k": 6,
+                "depth": 12,
+                "alternating_sum": 8,
+                "partition": [
+                  9,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNENNNNNNEE"
+              },
+              {
+                "k": 7,
+                "depth": 13,
+                "alternating_sum": 9,
+                "partition": [
+                  10,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNENNNNNNNEE"
+              },
+              {
+                "k": 8,
+                "depth": 14,
+                "alternating_sum": 10,
+                "partition": [
+                  11,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNENNNNNNNNEE"
+              },
+              {
+                "k": 9,
+                "depth": 15,
+                "alternating_sum": 11,
+                "partition": [
+                  12,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNENNNNNNNNNEE"
+              },
+              {
+                "k": 10,
+                "depth": 16,
+                "alternating_sum": 12,
+                "partition": [
+                  13,
+                  2,
+                  1
+                ],
+                "word": "NNNNNENNNNNNNNNNEE"
+              },
+              {
+                "k": 11,
+                "depth": 17,
+                "alternating_sum": 13,
+                "partition": [
+                  14,
+                  2,
+                  1
+                ],
+                "word": "NNNNENNNNNNNNNNNEE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              3
+            ],
+            "r": 3,
+            "u": 1,
+            "entry_depth_v": 7,
+            "kappa": 4,
+            "members": [
+              {
+                "k": 0,
+                "depth": 7,
+                "alternating_sum": 1,
+                "partition": [
+                  4,
+                  3
+                ],
+                "word": "NNNNNNNNNNNNNNEENN"
+              },
+              {
+                "k": 1,
+                "depth": 8,
+                "alternating_sum": 2,
+                "partition": [
+                  5,
+                  3
+                ],
+                "word": "NNNNNNNNNNNNNENENN"
+              },
+              {
+                "k": 2,
+                "depth": 9,
+                "alternating_sum": 3,
+                "partition": [
+                  6,
+                  3
+                ],
+                "word": "NNNNNNNNNNNNENNENN"
+              },
+              {
+                "k": 3,
+                "depth": 10,
+                "alternating_sum": 4,
+                "partition": [
+                  7,
+                  3
+                ],
+                "word": "NNNNNNNNNNNENNNENN"
+              },
+              {
+                "k": 4,
+                "depth": 11,
+                "alternating_sum": 5,
+                "partition": [
+                  8,
+                  3
+                ],
+                "word": "NNNNNNNNNNENNNNENN"
+              },
+              {
+                "k": 5,
+                "depth": 12,
+                "alternating_sum": 6,
+                "partition": [
+                  9,
+                  3
+                ],
+                "word": "NNNNNNNNNENNNNNENN"
+              },
+              {
+                "k": 6,
+                "depth": 13,
+                "alternating_sum": 7,
+                "partition": [
+                  10,
+                  3
+                ],
+                "word": "NNNNNNNNENNNNNNENN"
+              },
+              {
+                "k": 7,
+                "depth": 14,
+                "alternating_sum": 8,
+                "partition": [
+                  11,
+                  3
+                ],
+                "word": "NNNNNNNENNNNNNNENN"
+              },
+              {
+                "k": 8,
+                "depth": 15,
+                "alternating_sum": 9,
+                "partition": [
+                  12,
+                  3
+                ],
+                "word": "NNNNNNENNNNNNNNENN"
+              },
+              {
+                "k": 9,
+                "depth": 16,
+                "alternating_sum": 10,
+                "partition": [
+                  13,
+                  3
+                ],
+                "word": "NNNNNENNNNNNNNNENN"
+              },
+              {
+                "k": 10,
+                "depth": 17,
+                "alternating_sum": 11,
+                "partition": [
+                  14,
+                  3
+                ],
+                "word": "NNNNENNNNNNNNNNENN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              3,
+              1
+            ],
+            "r": 3,
+            "u": 2,
+            "entry_depth_v": 8,
+            "kappa": 5,
+            "members": [
+              {
+                "k": 0,
+                "depth": 8,
+                "alternating_sum": 2,
+                "partition": [
+                  4,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNNNEENE"
+              },
+              {
+                "k": 1,
+                "depth": 9,
+                "alternating_sum": 3,
+                "partition": [
+                  5,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNNENENE"
+              },
+              {
+                "k": 2,
+                "depth": 10,
+                "alternating_sum": 4,
+                "partition": [
+                  6,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNENNENE"
+              },
+              {
+                "k": 3,
+                "depth": 11,
+                "alternating_sum": 5,
+                "partition": [
+                  7,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNNNENNNENE"
+              },
+              {
+                "k": 4,
+                "depth": 12,
+                "alternating_sum": 6,
+                "partition": [
+                  8,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNNENNNNENE"
+              },
+              {
+                "k": 5,
+                "depth": 13,
+                "alternating_sum": 7,
+                "partition": [
+                  9,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNENNNNNENE"
+              },
+              {
+                "k": 6,
+                "depth": 14,
+                "alternating_sum": 8,
+                "partition": [
+                  10,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNENNNNNNENE"
+              },
+              {
+                "k": 7,
+                "depth": 15,
+                "alternating_sum": 9,
+                "partition": [
+                  11,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNENNNNNNNENE"
+              },
+              {
+                "k": 8,
+                "depth": 16,
+                "alternating_sum": 10,
+                "partition": [
+                  12,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNENNNNNNNNENE"
+              },
+              {
+                "k": 9,
+                "depth": 17,
+                "alternating_sum": 11,
+                "partition": [
+                  13,
+                  3,
+                  1
+                ],
+                "word": "NNNNNENNNNNNNNNENE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              3,
+              2
+            ],
+            "r": 3,
+            "u": 3,
+            "entry_depth_v": 9,
+            "kappa": 6,
+            "members": [
+              {
+                "k": 0,
+                "depth": 9,
+                "alternating_sum": 3,
+                "partition": [
+                  4,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNNNNNNEEEN"
+              },
+              {
+                "k": 1,
+                "depth": 10,
+                "alternating_sum": 4,
+                "partition": [
+                  5,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNNNNNENEEN"
+              },
+              {
+                "k": 2,
+                "depth": 11,
+                "alternating_sum": 5,
+                "partition": [
+                  6,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNNNNENNEEN"
+              },
+              {
+                "k": 3,
+                "depth": 12,
+                "alternating_sum": 6,
+                "partition": [
+                  7,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNNNENNNEEN"
+              },
+              {
+                "k": 4,
+                "depth": 13,
+                "alternating_sum": 7,
+                "partition": [
+                  8,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNNENNNNEEN"
+              },
+              {
+                "k": 5,
+                "depth": 14,
+                "alternating_sum": 8,
+                "partition": [
+                  9,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNENNNNNEEN"
+              },
+              {
+                "k": 6,
+                "depth": 15,
+                "alternating_sum": 9,
+                "partition": [
+                  10,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNENNNNNNEEN"
+              },
+              {
+                "k": 7,
+                "depth": 16,
+                "alternating_sum": 10,
+                "partition": [
+                  11,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNENNNNNNNEEN"
+              },
+              {
+                "k": 8,
+                "depth": 17,
+                "alternating_sum": 11,
+                "partition": [
+                  12,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNENNNNNNNNEEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              3,
+              2,
+              1
+            ],
+            "r": 4,
+            "u": 2,
+            "entry_depth_v": 10,
+            "kappa": 6,
+            "members": [
+              {
+                "k": 0,
+                "depth": 10,
+                "alternating_sum": 2,
+                "partition": [
+                  4,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNNNEEEE"
+              },
+              {
+                "k": 1,
+                "depth": 11,
+                "alternating_sum": 3,
+                "partition": [
+                  5,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNNENEEE"
+              },
+              {
+                "k": 2,
+                "depth": 12,
+                "alternating_sum": 4,
+                "partition": [
+                  6,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNENNEEE"
+              },
+              {
+                "k": 3,
+                "depth": 13,
+                "alternating_sum": 5,
+                "partition": [
+                  7,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNENNNEEE"
+              },
+              {
+                "k": 4,
+                "depth": 14,
+                "alternating_sum": 6,
+                "partition": [
+                  8,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNENNNNEEE"
+              },
+              {
+                "k": 5,
+                "depth": 15,
+                "alternating_sum": 7,
+                "partition": [
+                  9,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNENNNNNEEE"
+              },
+              {
+                "k": 6,
+                "depth": 16,
+                "alternating_sum": 8,
+                "partition": [
+                  10,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNENNNNNNEEE"
+              },
+              {
+                "k": 7,
+                "depth": 17,
+                "alternating_sum": 9,
+                "partition": [
+                  11,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNENNNNNNNEEE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4
+            ],
+            "r": 4,
+            "u": 1,
+            "entry_depth_v": 9,
+            "kappa": 5,
+            "members": [
+              {
+                "k": 0,
+                "depth": 9,
+                "alternating_sum": 1,
+                "partition": [
+                  5,
+                  4
+                ],
+                "word": "NNNNNNNNNNNNNEENNN"
+              },
+              {
+                "k": 1,
+                "depth": 10,
+                "alternating_sum": 2,
+                "partition": [
+                  6,
+                  4
+                ],
+                "word": "NNNNNNNNNNNNENENNN"
+              },
+              {
+                "k": 2,
+                "depth": 11,
+                "alternating_sum": 3,
+                "partition": [
+                  7,
+                  4
+                ],
+                "word": "NNNNNNNNNNNENNENNN"
+              },
+              {
+                "k": 3,
+                "depth": 12,
+                "alternating_sum": 4,
+                "partition": [
+                  8,
+                  4
+                ],
+                "word": "NNNNNNNNNNENNNENNN"
+              },
+              {
+                "k": 4,
+                "depth": 13,
+                "alternating_sum": 5,
+                "partition": [
+                  9,
+                  4
+                ],
+                "word": "NNNNNNNNNENNNNENNN"
+              },
+              {
+                "k": 5,
+                "depth": 14,
+                "alternating_sum": 6,
+                "partition": [
+                  10,
+                  4
+                ],
+                "word": "NNNNNNNNENNNNNENNN"
+              },
+              {
+                "k": 6,
+                "depth": 15,
+                "alternating_sum": 7,
+                "partition": [
+                  11,
+                  4
+                ],
+                "word": "NNNNNNNENNNNNNENNN"
+              },
+              {
+                "k": 7,
+                "depth": 16,
+                "alternating_sum": 8,
+                "partition": [
+                  12,
+                  4
+                ],
+                "word": "NNNNNNENNNNNNNENNN"
+              },
+              {
+                "k": 8,
+                "depth": 17,
+                "alternating_sum": 9,
+                "partition": [
+                  13,
+                  4
+                ],
+                "word": "NNNNNENNNNNNNNENNN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4,
+              1
+            ],
+            "r": 4,
+            "u": 2,
+            "entry_depth_v": 10,
+            "kappa": 6,
+            "members": [
+              {
+                "k": 0,
+                "depth": 10,
+                "alternating_sum": 2,
+                "partition": [
+                  5,
+                  4,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNNEENNE"
+              },
+              {
+                "k": 1,
+                "depth": 11,
+                "alternating_sum": 3,
+                "partition": [
+                  6,
+                  4,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNENENNE"
+              },
+              {
+                "k": 2,
+                "depth": 12,
+                "alternating_sum": 4,
+                "partition": [
+                  7,
+                  4,
+                  1
+                ],
+                "word": "NNNNNNNNNNNENNENNE"
+              },
+              {
+                "k": 3,
+                "depth": 13,
+                "alternating_sum": 5,
+                "partition": [
+                  8,
+                  4,
+                  1
+                ],
+                "word": "NNNNNNNNNNENNNENNE"
+              },
+              {
+                "k": 4,
+                "depth": 14,
+                "alternating_sum": 6,
+                "partition": [
+                  9,
+                  4,
+                  1
+                ],
+                "word": "NNNNNNNNNENNNNENNE"
+              },
+              {
+                "k": 5,
+                "depth": 15,
+                "alternating_sum": 7,
+                "partition": [
+                  10,
+                  4,
+                  1
+                ],
+                "word": "NNNNNNNNENNNNNENNE"
+              },
+              {
+                "k": 6,
+                "depth": 16,
+                "alternating_sum": 8,
+                "partition": [
+                  11,
+                  4,
+                  1
+                ],
+                "word": "NNNNNNNENNNNNNENNE"
+              },
+              {
+                "k": 7,
+                "depth": 17,
+                "alternating_sum": 9,
+                "partition": [
+                  12,
+                  4,
+                  1
+                ],
+                "word": "NNNNNNENNNNNNNENNE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4,
+              2
+            ],
+            "r": 4,
+            "u": 3,
+            "entry_depth_v": 11,
+            "kappa": 7,
+            "members": [
+              {
+                "k": 0,
+                "depth": 11,
+                "alternating_sum": 3,
+                "partition": [
+                  5,
+                  4,
+                  2
+                ],
+                "word": "NNNNNNNNNNNNNEENEN"
+              },
+              {
+                "k": 1,
+                "depth": 12,
+                "alternating_sum": 4,
+                "partition": [
+                  6,
+                  4,
+                  2
+                ],
+                "word": "NNNNNNNNNNNNENENEN"
+              },
+              {
+                "k": 2,
+                "depth": 13,
+                "alternating_sum": 5,
+                "partition": [
+                  7,
+                  4,
+                  2
+                ],
+                "word": "NNNNNNNNNNNENNENEN"
+              },
+              {
+                "k": 3,
+                "depth": 14,
+                "alternating_sum": 6,
+                "partition": [
+                  8,
+                  4,
+                  2
+                ],
+                "word": "NNNNNNNNNNENNNENEN"
+              },
+              {
+                "k": 4,
+                "depth": 15,
+                "alternating_sum": 7,
+                "partition": [
+                  9,
+                  4,
+                  2
+                ],
+                "word": "NNNNNNNNNENNNNENEN"
+              },
+              {
+                "k": 5,
+                "depth": 16,
+                "alternating_sum": 8,
+                "partition": [
+                  10,
+                  4,
+                  2
+                ],
+                "word": "NNNNNNNNENNNNNENEN"
+              },
+              {
+                "k": 6,
+                "depth": 17,
+                "alternating_sum": 9,
+                "partition": [
+                  11,
+                  4,
+                  2
+                ],
+                "word": "NNNNNNNENNNNNNENEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4,
+              2,
+              1
+            ],
+            "r": 5,
+            "u": 2,
+            "entry_depth_v": 12,
+            "kappa": 7,
+            "members": [
+              {
+                "k": 0,
+                "depth": 12,
+                "alternating_sum": 2,
+                "partition": [
+                  5,
+                  4,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNNEENEE"
+              },
+              {
+                "k": 1,
+                "depth": 13,
+                "alternating_sum": 3,
+                "partition": [
+                  6,
+                  4,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNENENEE"
+              },
+              {
+                "k": 2,
+                "depth": 14,
+                "alternating_sum": 4,
+                "partition": [
+                  7,
+                  4,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNENNENEE"
+              },
+              {
+                "k": 3,
+                "depth": 15,
+                "alternating_sum": 5,
+                "partition": [
+                  8,
+                  4,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNENNNENEE"
+              },
+              {
+                "k": 4,
+                "depth": 16,
+                "alternating_sum": 6,
+                "partition": [
+                  9,
+                  4,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNENNNNENEE"
+              },
+              {
+                "k": 5,
+                "depth": 17,
+                "alternating_sum": 7,
+                "partition": [
+                  10,
+                  4,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNENNNNNENEE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4,
+              3
+            ],
+            "r": 4,
+            "u": 4,
+            "entry_depth_v": 12,
+            "kappa": 8,
+            "members": [
+              {
+                "k": 0,
+                "depth": 12,
+                "alternating_sum": 4,
+                "partition": [
+                  5,
+                  4,
+                  3
+                ],
+                "word": "NNNNNNNNNNNNNEEENN"
+              },
+              {
+                "k": 1,
+                "depth": 13,
+                "alternating_sum": 5,
+                "partition": [
+                  6,
+                  4,
+                  3
+                ],
+                "word": "NNNNNNNNNNNNENEENN"
+              },
+              {
+                "k": 2,
+                "depth": 14,
+                "alternating_sum": 6,
+                "partition": [
+                  7,
+                  4,
+                  3
+                ],
+                "word": "NNNNNNNNNNNENNEENN"
+              },
+              {
+                "k": 3,
+                "depth": 15,
+                "alternating_sum": 7,
+                "partition": [
+                  8,
+                  4,
+                  3
+                ],
+                "word": "NNNNNNNNNNENNNEENN"
+              },
+              {
+                "k": 4,
+                "depth": 16,
+                "alternating_sum": 8,
+                "partition": [
+                  9,
+                  4,
+                  3
+                ],
+                "word": "NNNNNNNNNENNNNEENN"
+              },
+              {
+                "k": 5,
+                "depth": 17,
+                "alternating_sum": 9,
+                "partition": [
+                  10,
+                  4,
+                  3
+                ],
+                "word": "NNNNNNNNENNNNNEENN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4,
+              3,
+              1
+            ],
+            "r": 5,
+            "u": 3,
+            "entry_depth_v": 13,
+            "kappa": 8,
+            "members": [
+              {
+                "k": 0,
+                "depth": 13,
+                "alternating_sum": 3,
+                "partition": [
+                  5,
+                  4,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNNEEENE"
+              },
+              {
+                "k": 1,
+                "depth": 14,
+                "alternating_sum": 4,
+                "partition": [
+                  6,
+                  4,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNENEENE"
+              },
+              {
+                "k": 2,
+                "depth": 15,
+                "alternating_sum": 5,
+                "partition": [
+                  7,
+                  4,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNNNENNEENE"
+              },
+              {
+                "k": 3,
+                "depth": 16,
+                "alternating_sum": 6,
+                "partition": [
+                  8,
+                  4,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNNENNNEENE"
+              },
+              {
+                "k": 4,
+                "depth": 17,
+                "alternating_sum": 7,
+                "partition": [
+                  9,
+                  4,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNENNNNEENE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4,
+              3,
+              2
+            ],
+            "r": 6,
+            "u": 2,
+            "entry_depth_v": 14,
+            "kappa": 8,
+            "members": [
+              {
+                "k": 0,
+                "depth": 14,
+                "alternating_sum": 2,
+                "partition": [
+                  5,
+                  4,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNNNNNEEEEN"
+              },
+              {
+                "k": 1,
+                "depth": 15,
+                "alternating_sum": 3,
+                "partition": [
+                  6,
+                  4,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNNNNENEEEN"
+              },
+              {
+                "k": 2,
+                "depth": 16,
+                "alternating_sum": 4,
+                "partition": [
+                  7,
+                  4,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNNNENNEEEN"
+              },
+              {
+                "k": 3,
+                "depth": 17,
+                "alternating_sum": 5,
+                "partition": [
+                  8,
+                  4,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNNENNNEEEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              4,
+              3,
+              2,
+              1
+            ],
+            "r": 6,
+            "u": 3,
+            "entry_depth_v": 15,
+            "kappa": 9,
+            "members": [
+              {
+                "k": 0,
+                "depth": 15,
+                "alternating_sum": 3,
+                "partition": [
+                  5,
+                  4,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNNEEEEE"
+              },
+              {
+                "k": 1,
+                "depth": 16,
+                "alternating_sum": 4,
+                "partition": [
+                  6,
+                  4,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNENEEEE"
+              },
+              {
+                "k": 2,
+                "depth": 17,
+                "alternating_sum": 5,
+                "partition": [
+                  7,
+                  4,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNENNEEEE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              5
+            ],
+            "r": 5,
+            "u": 1,
+            "entry_depth_v": 11,
+            "kappa": 6,
+            "members": [
+              {
+                "k": 0,
+                "depth": 11,
+                "alternating_sum": 1,
+                "partition": [
+                  6,
+                  5
+                ],
+                "word": "NNNNNNNNNNNNEENNNN"
+              },
+              {
+                "k": 1,
+                "depth": 12,
+                "alternating_sum": 2,
+                "partition": [
+                  7,
+                  5
+                ],
+                "word": "NNNNNNNNNNNENENNNN"
+              },
+              {
+                "k": 2,
+                "depth": 13,
+                "alternating_sum": 3,
+                "partition": [
+                  8,
+                  5
+                ],
+                "word": "NNNNNNNNNNENNENNNN"
+              },
+              {
+                "k": 3,
+                "depth": 14,
+                "alternating_sum": 4,
+                "partition": [
+                  9,
+                  5
+                ],
+                "word": "NNNNNNNNNENNNENNNN"
+              },
+              {
+                "k": 4,
+                "depth": 15,
+                "alternating_sum": 5,
+                "partition": [
+                  10,
+                  5
+                ],
+                "word": "NNNNNNNNENNNNENNNN"
+              },
+              {
+                "k": 5,
+                "depth": 16,
+                "alternating_sum": 6,
+                "partition": [
+                  11,
+                  5
+                ],
+                "word": "NNNNNNNENNNNNENNNN"
+              },
+              {
+                "k": 6,
+                "depth": 17,
+                "alternating_sum": 7,
+                "partition": [
+                  12,
+                  5
+                ],
+                "word": "NNNNNNENNNNNNENNNN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              5,
+              1
+            ],
+            "r": 5,
+            "u": 2,
+            "entry_depth_v": 12,
+            "kappa": 7,
+            "members": [
+              {
+                "k": 0,
+                "depth": 12,
+                "alternating_sum": 2,
+                "partition": [
+                  6,
+                  5,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNEENNNE"
+              },
+              {
+                "k": 1,
+                "depth": 13,
+                "alternating_sum": 3,
+                "partition": [
+                  7,
+                  5,
+                  1
+                ],
+                "word": "NNNNNNNNNNNENENNNE"
+              },
+              {
+                "k": 2,
+                "depth": 14,
+                "alternating_sum": 4,
+                "partition": [
+                  8,
+                  5,
+                  1
+                ],
+                "word": "NNNNNNNNNNENNENNNE"
+              },
+              {
+                "k": 3,
+                "depth": 15,
+                "alternating_sum": 5,
+                "partition": [
+                  9,
+                  5,
+                  1
+                ],
+                "word": "NNNNNNNNNENNNENNNE"
+              },
+              {
+                "k": 4,
+                "depth": 16,
+                "alternating_sum": 6,
+                "partition": [
+                  10,
+                  5,
+                  1
+                ],
+                "word": "NNNNNNNNENNNNENNNE"
+              },
+              {
+                "k": 5,
+                "depth": 17,
+                "alternating_sum": 7,
+                "partition": [
+                  11,
+                  5,
+                  1
+                ],
+                "word": "NNNNNNNENNNNNENNNE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              5,
+              2
+            ],
+            "r": 5,
+            "u": 3,
+            "entry_depth_v": 13,
+            "kappa": 8,
+            "members": [
+              {
+                "k": 0,
+                "depth": 13,
+                "alternating_sum": 3,
+                "partition": [
+                  6,
+                  5,
+                  2
+                ],
+                "word": "NNNNNNNNNNNNEENNEN"
+              },
+              {
+                "k": 1,
+                "depth": 14,
+                "alternating_sum": 4,
+                "partition": [
+                  7,
+                  5,
+                  2
+                ],
+                "word": "NNNNNNNNNNNENENNEN"
+              },
+              {
+                "k": 2,
+                "depth": 15,
+                "alternating_sum": 5,
+                "partition": [
+                  8,
+                  5,
+                  2
+                ],
+                "word": "NNNNNNNNNNENNENNEN"
+              },
+              {
+                "k": 3,
+                "depth": 16,
+                "alternating_sum": 6,
+                "partition": [
+                  9,
+                  5,
+                  2
+                ],
+                "word": "NNNNNNNNNENNNENNEN"
+              },
+              {
+                "k": 4,
+                "depth": 17,
+                "alternating_sum": 7,
+                "partition": [
+                  10,
+                  5,
+                  2
+                ],
+                "word": "NNNNNNNNENNNNENNEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              5,
+              2,
+              1
+            ],
+            "r": 6,
+            "u": 2,
+            "entry_depth_v": 14,
+            "kappa": 8,
+            "members": [
+              {
+                "k": 0,
+                "depth": 14,
+                "alternating_sum": 2,
+                "partition": [
+                  6,
+                  5,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNEENNEE"
+              },
+              {
+                "k": 1,
+                "depth": 15,
+                "alternating_sum": 3,
+                "partition": [
+                  7,
+                  5,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNENENNEE"
+              },
+              {
+                "k": 2,
+                "depth": 16,
+                "alternating_sum": 4,
+                "partition": [
+                  8,
+                  5,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNENNENNEE"
+              },
+              {
+                "k": 3,
+                "depth": 17,
+                "alternating_sum": 5,
+                "partition": [
+                  9,
+                  5,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNENNNENNEE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              5,
+              3
+            ],
+            "r": 5,
+            "u": 4,
+            "entry_depth_v": 14,
+            "kappa": 9,
+            "members": [
+              {
+                "k": 0,
+                "depth": 14,
+                "alternating_sum": 4,
+                "partition": [
+                  6,
+                  5,
+                  3
+                ],
+                "word": "NNNNNNNNNNNNEENENN"
+              },
+              {
+                "k": 1,
+                "depth": 15,
+                "alternating_sum": 5,
+                "partition": [
+                  7,
+                  5,
+                  3
+                ],
+                "word": "NNNNNNNNNNNENENENN"
+              },
+              {
+                "k": 2,
+                "depth": 16,
+                "alternating_sum": 6,
+                "partition": [
+                  8,
+                  5,
+                  3
+                ],
+                "word": "NNNNNNNNNNENNENENN"
+              },
+              {
+                "k": 3,
+                "depth": 17,
+                "alternating_sum": 7,
+                "partition": [
+                  9,
+                  5,
+                  3
+                ],
+                "word": "NNNNNNNNNENNNENENN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              5,
+              3,
+              1
+            ],
+            "r": 6,
+            "u": 3,
+            "entry_depth_v": 15,
+            "kappa": 9,
+            "members": [
+              {
+                "k": 0,
+                "depth": 15,
+                "alternating_sum": 3,
+                "partition": [
+                  6,
+                  5,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNEENENE"
+              },
+              {
+                "k": 1,
+                "depth": 16,
+                "alternating_sum": 4,
+                "partition": [
+                  7,
+                  5,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNNNENENENE"
+              },
+              {
+                "k": 2,
+                "depth": 17,
+                "alternating_sum": 5,
+                "partition": [
+                  8,
+                  5,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNNENNENENE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              5,
+              3,
+              2
+            ],
+            "r": 7,
+            "u": 2,
+            "entry_depth_v": 16,
+            "kappa": 9,
+            "members": [
+              {
+                "k": 0,
+                "depth": 16,
+                "alternating_sum": 2,
+                "partition": [
+                  6,
+                  5,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNNNNEENEEN"
+              },
+              {
+                "k": 1,
+                "depth": 17,
+                "alternating_sum": 3,
+                "partition": [
+                  7,
+                  5,
+                  3,
+                  2
+                ],
+                "word": "NNNNNNNNNNNENENEEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              5,
+              3,
+              2,
+              1
+            ],
+            "r": 7,
+            "u": 3,
+            "entry_depth_v": 17,
+            "kappa": 10,
+            "members": [
+              {
+                "k": 0,
+                "depth": 17,
+                "alternating_sum": 3,
+                "partition": [
+                  6,
+                  5,
+                  3,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNEENEEE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              5,
+              4
+            ],
+            "r": 5,
+            "u": 5,
+            "entry_depth_v": 15,
+            "kappa": 10,
+            "members": [
+              {
+                "k": 0,
+                "depth": 15,
+                "alternating_sum": 5,
+                "partition": [
+                  6,
+                  5,
+                  4
+                ],
+                "word": "NNNNNNNNNNNNEEENNN"
+              },
+              {
+                "k": 1,
+                "depth": 16,
+                "alternating_sum": 6,
+                "partition": [
+                  7,
+                  5,
+                  4
+                ],
+                "word": "NNNNNNNNNNNENEENNN"
+              },
+              {
+                "k": 2,
+                "depth": 17,
+                "alternating_sum": 7,
+                "partition": [
+                  8,
+                  5,
+                  4
+                ],
+                "word": "NNNNNNNNNNENNEENNN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              5,
+              4,
+              1
+            ],
+            "r": 6,
+            "u": 4,
+            "entry_depth_v": 16,
+            "kappa": 10,
+            "members": [
+              {
+                "k": 0,
+                "depth": 16,
+                "alternating_sum": 4,
+                "partition": [
+                  6,
+                  5,
+                  4,
+                  1
+                ],
+                "word": "NNNNNNNNNNNNEEENNE"
+              },
+              {
+                "k": 1,
+                "depth": 17,
+                "alternating_sum": 5,
+                "partition": [
+                  7,
+                  5,
+                  4,
+                  1
+                ],
+                "word": "NNNNNNNNNNNENEENNE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              5,
+              4,
+              2
+            ],
+            "r": 7,
+            "u": 3,
+            "entry_depth_v": 17,
+            "kappa": 10,
+            "members": [
+              {
+                "k": 0,
+                "depth": 17,
+                "alternating_sum": 3,
+                "partition": [
+                  6,
+                  5,
+                  4,
+                  2
+                ],
+                "word": "NNNNNNNNNNNNEEENEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              6
+            ],
+            "r": 6,
+            "u": 1,
+            "entry_depth_v": 13,
+            "kappa": 7,
+            "members": [
+              {
+                "k": 0,
+                "depth": 13,
+                "alternating_sum": 1,
+                "partition": [
+                  7,
+                  6
+                ],
+                "word": "NNNNNNNNNNNEENNNNN"
+              },
+              {
+                "k": 1,
+                "depth": 14,
+                "alternating_sum": 2,
+                "partition": [
+                  8,
+                  6
+                ],
+                "word": "NNNNNNNNNNENENNNNN"
+              },
+              {
+                "k": 2,
+                "depth": 15,
+                "alternating_sum": 3,
+                "partition": [
+                  9,
+                  6
+                ],
+                "word": "NNNNNNNNNENNENNNNN"
+              },
+              {
+                "k": 3,
+                "depth": 16,
+                "alternating_sum": 4,
+                "partition": [
+                  10,
+                  6
+                ],
+                "word": "NNNNNNNNENNNENNNNN"
+              },
+              {
+                "k": 4,
+                "depth": 17,
+                "alternating_sum": 5,
+                "partition": [
+                  11,
+                  6
+                ],
+                "word": "NNNNNNNENNNNENNNNN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              6,
+              1
+            ],
+            "r": 6,
+            "u": 2,
+            "entry_depth_v": 14,
+            "kappa": 8,
+            "members": [
+              {
+                "k": 0,
+                "depth": 14,
+                "alternating_sum": 2,
+                "partition": [
+                  7,
+                  6,
+                  1
+                ],
+                "word": "NNNNNNNNNNNEENNNNE"
+              },
+              {
+                "k": 1,
+                "depth": 15,
+                "alternating_sum": 3,
+                "partition": [
+                  8,
+                  6,
+                  1
+                ],
+                "word": "NNNNNNNNNNENENNNNE"
+              },
+              {
+                "k": 2,
+                "depth": 16,
+                "alternating_sum": 4,
+                "partition": [
+                  9,
+                  6,
+                  1
+                ],
+                "word": "NNNNNNNNNENNENNNNE"
+              },
+              {
+                "k": 3,
+                "depth": 17,
+                "alternating_sum": 5,
+                "partition": [
+                  10,
+                  6,
+                  1
+                ],
+                "word": "NNNNNNNNENNNENNNNE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              6,
+              2
+            ],
+            "r": 6,
+            "u": 3,
+            "entry_depth_v": 15,
+            "kappa": 9,
+            "members": [
+              {
+                "k": 0,
+                "depth": 15,
+                "alternating_sum": 3,
+                "partition": [
+                  7,
+                  6,
+                  2
+                ],
+                "word": "NNNNNNNNNNNEENNNEN"
+              },
+              {
+                "k": 1,
+                "depth": 16,
+                "alternating_sum": 4,
+                "partition": [
+                  8,
+                  6,
+                  2
+                ],
+                "word": "NNNNNNNNNNENENNNEN"
+              },
+              {
+                "k": 2,
+                "depth": 17,
+                "alternating_sum": 5,
+                "partition": [
+                  9,
+                  6,
+                  2
+                ],
+                "word": "NNNNNNNNNENNENNNEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              6,
+              2,
+              1
+            ],
+            "r": 7,
+            "u": 2,
+            "entry_depth_v": 16,
+            "kappa": 9,
+            "members": [
+              {
+                "k": 0,
+                "depth": 16,
+                "alternating_sum": 2,
+                "partition": [
+                  7,
+                  6,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNNEENNNEE"
+              },
+              {
+                "k": 1,
+                "depth": 17,
+                "alternating_sum": 3,
+                "partition": [
+                  8,
+                  6,
+                  2,
+                  1
+                ],
+                "word": "NNNNNNNNNNENENNNEE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              6,
+              3
+            ],
+            "r": 6,
+            "u": 4,
+            "entry_depth_v": 16,
+            "kappa": 10,
+            "members": [
+              {
+                "k": 0,
+                "depth": 16,
+                "alternating_sum": 4,
+                "partition": [
+                  7,
+                  6,
+                  3
+                ],
+                "word": "NNNNNNNNNNNEENNENN"
+              },
+              {
+                "k": 1,
+                "depth": 17,
+                "alternating_sum": 5,
+                "partition": [
+                  8,
+                  6,
+                  3
+                ],
+                "word": "NNNNNNNNNNENENNENN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              6,
+              3,
+              1
+            ],
+            "r": 7,
+            "u": 3,
+            "entry_depth_v": 17,
+            "kappa": 10,
+            "members": [
+              {
+                "k": 0,
+                "depth": 17,
+                "alternating_sum": 3,
+                "partition": [
+                  7,
+                  6,
+                  3,
+                  1
+                ],
+                "word": "NNNNNNNNNNNEENNENE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              6,
+              4
+            ],
+            "r": 6,
+            "u": 5,
+            "entry_depth_v": 17,
+            "kappa": 11,
+            "members": [
+              {
+                "k": 0,
+                "depth": 17,
+                "alternating_sum": 5,
+                "partition": [
+                  7,
+                  6,
+                  4
+                ],
+                "word": "NNNNNNNNNNNEENENNN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              7
+            ],
+            "r": 7,
+            "u": 1,
+            "entry_depth_v": 15,
+            "kappa": 8,
+            "members": [
+              {
+                "k": 0,
+                "depth": 15,
+                "alternating_sum": 1,
+                "partition": [
+                  8,
+                  7
+                ],
+                "word": "NNNNNNNNNNEENNNNNN"
+              },
+              {
+                "k": 1,
+                "depth": 16,
+                "alternating_sum": 2,
+                "partition": [
+                  9,
+                  7
+                ],
+                "word": "NNNNNNNNNENENNNNNN"
+              },
+              {
+                "k": 2,
+                "depth": 17,
+                "alternating_sum": 3,
+                "partition": [
+                  10,
+                  7
+                ],
+                "word": "NNNNNNNNENNENNNNNN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              7,
+              1
+            ],
+            "r": 7,
+            "u": 2,
+            "entry_depth_v": 16,
+            "kappa": 9,
+            "members": [
+              {
+                "k": 0,
+                "depth": 16,
+                "alternating_sum": 2,
+                "partition": [
+                  8,
+                  7,
+                  1
+                ],
+                "word": "NNNNNNNNNNEENNNNNE"
+              },
+              {
+                "k": 1,
+                "depth": 17,
+                "alternating_sum": 3,
+                "partition": [
+                  9,
+                  7,
+                  1
+                ],
+                "word": "NNNNNNNNNENENNNNNE"
+              }
+            ]
+          },
+          {
+            "tail": [
+              7,
+              2
+            ],
+            "r": 7,
+            "u": 3,
+            "entry_depth_v": 17,
+            "kappa": 10,
+            "members": [
+              {
+                "k": 0,
+                "depth": 17,
+                "alternating_sum": 3,
+                "partition": [
+                  8,
+                  7,
+                  2
+                ],
+                "word": "NNNNNNNNNNEENNNNEN"
+              }
+            ]
+          },
+          {
+            "tail": [
+              8
+            ],
+            "r": 8,
+            "u": 1,
+            "entry_depth_v": 17,
+            "kappa": 9,
+            "members": [
+              {
+                "k": 0,
+                "depth": 17,
+                "alternating_sum": 1,
+                "partition": [
+                  9,
+                  8
+                ],
+                "word": "NNNNNNNNNEENNNNNNN"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "paths_checked": 66098,
+    "high_area_paths_checked": 520,
+    "chain_segments_checked": 103,
+    "saturated_edges_checked": 417,
+    "type_b_words_have_length_2n_but_variable_N_count": true,
+    "finite_path_regressions_are_not_general_proof": true,
+    "low_area_extension_constructed": false,
+    "complete_path_decomposition": false,
+    "target_file_read": false
+  },
+  "summary": {
+    "orders_checked": [
+      5,
+      9
+    ],
+    "high_area_paths_by_order": [
+      33,
+      55,
+      88,
+      137,
+      207
+    ],
+    "chain_segments_by_order": [
+      8,
+      12,
+      18,
+      27,
+      38
+    ],
+    "saturated_edges_by_order": [
+      25,
+      43,
+      70,
+      110,
+      169
+    ],
+    "paths_checked": 66098,
+    "high_area_paths_checked": 520,
+    "chain_segments_checked": 103,
+    "saturated_edges_checked": 417,
+    "chain_segment_count_formula": "p_distinct(2n-1)",
+    "realizes_round57_high_polynomial": true,
+    "general_target_high_area_identity_proved": false,
+    "low_area_extension_constructed": false,
+    "original_problem_solved": false
+  }
+}

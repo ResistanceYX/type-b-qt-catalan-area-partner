@@ -1,0 +1,5312 @@
+{
+  "metadata": {
+    "witness_kind": "boundary-correction-obstruction-round60-v2-proof-correction",
+    "round": 60,
+    "proof_corrected_in_round": 61,
+    "date": "2026-12-01",
+    "construction_reads_target_coefficients": false,
+    "target_file_read_by_build_or_verify": false,
+    "solver_used_by_build_or_verify": false,
+    "general_proof": "文档/定理/边界修正与高斯障碍.md",
+    "former_Gaussian_second_exponent_marginal_argument_withdrawn": true,
+    "current_obstruction_uses_unique_longest_string_and_symmetry": true,
+    "exact_penultimate_coefficient_for_named_candidates_proved": true,
+    "named_candidates_rejected_for_every_n_at_least_3": true,
+    "named_candidate_rejection_assumes_C002": false,
+    "conditional_additive_cell_obstruction_proved": true,
+    "conditional_obstruction_assumes_C002_and_symmetry": true,
+    "other_full_partition_statistics_excluded": false,
+    "natural_area_partner_found": false,
+    "complete_path_decomposition": false,
+    "original_problem_solved": false
+  },
+  "generation": {
+    "max_n": 9
+  },
+  "general_formulas": {
+    "statistic": "s=alpha+2c=|mu|-2(r-c)",
+    "part_prefix": "c=sum_j min(mu_(2j),max(0,P_(2j)-(2n-1)))",
+    "simple": "c=max(0,mu_1+r-(2n-1))",
+    "coefficient_at_N": "1 for both named candidates, n>=2",
+    "coefficient_at_N_minus_1": "n-1 for both named candidates, n>=2",
+    "required_target_coefficient_at_area_1_exponent_N_minus_1": "1, from the unique longest SL2-string and q,t symmetry",
+    "Gaussian_binomial_is_not_a_mandatory_second_exponent_marginal": true,
+    "conditional_area_one_exponents": "N-1,N-3,...,N-2n+1",
+    "conditional_additive_corner_weight_deficit": "floor(n/2)"
+  },
+  "longest_string_certificates": [
+    {
+      "n": 1,
+      "unique_longest_string_length": 2,
+      "unique_high_area_partition_sizes": [
+        0,
+        1
+      ],
+      "forced_high_area_terms": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "forced_low_area_terms_after_symmetry": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "uses_Gaussian_diagonal_specialization": true,
+      "uses_Gaussian_second_exponent_marginal": false,
+      "uses_C002": false,
+      "uses_saved_target_coefficients": false
+    },
+    {
+      "n": 2,
+      "unique_longest_string_length": 5,
+      "unique_high_area_partition_sizes": [
+        0,
+        1,
+        2
+      ],
+      "forced_high_area_terms": [
+        [
+          4,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "forced_low_area_terms_after_symmetry": [
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "uses_Gaussian_diagonal_specialization": true,
+      "uses_Gaussian_second_exponent_marginal": false,
+      "uses_C002": false,
+      "uses_saved_target_coefficients": false
+    },
+    {
+      "n": 3,
+      "unique_longest_string_length": 10,
+      "unique_high_area_partition_sizes": [
+        0,
+        1,
+        2
+      ],
+      "forced_high_area_terms": [
+        [
+          9,
+          0,
+          1
+        ],
+        [
+          8,
+          1,
+          1
+        ],
+        [
+          7,
+          2,
+          1
+        ]
+      ],
+      "forced_low_area_terms_after_symmetry": [
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          1,
+          8,
+          1
+        ],
+        [
+          2,
+          7,
+          1
+        ]
+      ],
+      "uses_Gaussian_diagonal_specialization": true,
+      "uses_Gaussian_second_exponent_marginal": false,
+      "uses_C002": false,
+      "uses_saved_target_coefficients": false
+    },
+    {
+      "n": 4,
+      "unique_longest_string_length": 17,
+      "unique_high_area_partition_sizes": [
+        0,
+        1,
+        2
+      ],
+      "forced_high_area_terms": [
+        [
+          16,
+          0,
+          1
+        ],
+        [
+          15,
+          1,
+          1
+        ],
+        [
+          14,
+          2,
+          1
+        ]
+      ],
+      "forced_low_area_terms_after_symmetry": [
+        [
+          0,
+          16,
+          1
+        ],
+        [
+          1,
+          15,
+          1
+        ],
+        [
+          2,
+          14,
+          1
+        ]
+      ],
+      "uses_Gaussian_diagonal_specialization": true,
+      "uses_Gaussian_second_exponent_marginal": false,
+      "uses_C002": false,
+      "uses_saved_target_coefficients": false
+    },
+    {
+      "n": 5,
+      "unique_longest_string_length": 26,
+      "unique_high_area_partition_sizes": [
+        0,
+        1,
+        2
+      ],
+      "forced_high_area_terms": [
+        [
+          25,
+          0,
+          1
+        ],
+        [
+          24,
+          1,
+          1
+        ],
+        [
+          23,
+          2,
+          1
+        ]
+      ],
+      "forced_low_area_terms_after_symmetry": [
+        [
+          0,
+          25,
+          1
+        ],
+        [
+          1,
+          24,
+          1
+        ],
+        [
+          2,
+          23,
+          1
+        ]
+      ],
+      "uses_Gaussian_diagonal_specialization": true,
+      "uses_Gaussian_second_exponent_marginal": false,
+      "uses_C002": false,
+      "uses_saved_target_coefficients": false
+    },
+    {
+      "n": 6,
+      "unique_longest_string_length": 37,
+      "unique_high_area_partition_sizes": [
+        0,
+        1,
+        2
+      ],
+      "forced_high_area_terms": [
+        [
+          36,
+          0,
+          1
+        ],
+        [
+          35,
+          1,
+          1
+        ],
+        [
+          34,
+          2,
+          1
+        ]
+      ],
+      "forced_low_area_terms_after_symmetry": [
+        [
+          0,
+          36,
+          1
+        ],
+        [
+          1,
+          35,
+          1
+        ],
+        [
+          2,
+          34,
+          1
+        ]
+      ],
+      "uses_Gaussian_diagonal_specialization": true,
+      "uses_Gaussian_second_exponent_marginal": false,
+      "uses_C002": false,
+      "uses_saved_target_coefficients": false
+    },
+    {
+      "n": 7,
+      "unique_longest_string_length": 50,
+      "unique_high_area_partition_sizes": [
+        0,
+        1,
+        2
+      ],
+      "forced_high_area_terms": [
+        [
+          49,
+          0,
+          1
+        ],
+        [
+          48,
+          1,
+          1
+        ],
+        [
+          47,
+          2,
+          1
+        ]
+      ],
+      "forced_low_area_terms_after_symmetry": [
+        [
+          0,
+          49,
+          1
+        ],
+        [
+          1,
+          48,
+          1
+        ],
+        [
+          2,
+          47,
+          1
+        ]
+      ],
+      "uses_Gaussian_diagonal_specialization": true,
+      "uses_Gaussian_second_exponent_marginal": false,
+      "uses_C002": false,
+      "uses_saved_target_coefficients": false
+    },
+    {
+      "n": 8,
+      "unique_longest_string_length": 65,
+      "unique_high_area_partition_sizes": [
+        0,
+        1,
+        2
+      ],
+      "forced_high_area_terms": [
+        [
+          64,
+          0,
+          1
+        ],
+        [
+          63,
+          1,
+          1
+        ],
+        [
+          62,
+          2,
+          1
+        ]
+      ],
+      "forced_low_area_terms_after_symmetry": [
+        [
+          0,
+          64,
+          1
+        ],
+        [
+          1,
+          63,
+          1
+        ],
+        [
+          2,
+          62,
+          1
+        ]
+      ],
+      "uses_Gaussian_diagonal_specialization": true,
+      "uses_Gaussian_second_exponent_marginal": false,
+      "uses_C002": false,
+      "uses_saved_target_coefficients": false
+    },
+    {
+      "n": 9,
+      "unique_longest_string_length": 82,
+      "unique_high_area_partition_sizes": [
+        0,
+        1,
+        2
+      ],
+      "forced_high_area_terms": [
+        [
+          81,
+          0,
+          1
+        ],
+        [
+          80,
+          1,
+          1
+        ],
+        [
+          79,
+          2,
+          1
+        ]
+      ],
+      "forced_low_area_terms_after_symmetry": [
+        [
+          0,
+          81,
+          1
+        ],
+        [
+          1,
+          80,
+          1
+        ],
+        [
+          2,
+          79,
+          1
+        ]
+      ],
+      "uses_Gaussian_diagonal_specialization": true,
+      "uses_Gaussian_second_exponent_marginal": false,
+      "uses_C002": false,
+      "uses_saved_target_coefficients": false
+    },
+    {
+      "n": 10,
+      "unique_longest_string_length": 101,
+      "unique_high_area_partition_sizes": [
+        0,
+        1,
+        2
+      ],
+      "forced_high_area_terms": [
+        [
+          100,
+          0,
+          1
+        ],
+        [
+          99,
+          1,
+          1
+        ],
+        [
+          98,
+          2,
+          1
+        ]
+      ],
+      "forced_low_area_terms_after_symmetry": [
+        [
+          0,
+          100,
+          1
+        ],
+        [
+          1,
+          99,
+          1
+        ],
+        [
+          2,
+          98,
+          1
+        ]
+      ],
+      "uses_Gaussian_diagonal_specialization": true,
+      "uses_Gaussian_second_exponent_marginal": false,
+      "uses_C002": false,
+      "uses_saved_target_coefficients": false
+    },
+    {
+      "n": 11,
+      "unique_longest_string_length": 122,
+      "unique_high_area_partition_sizes": [
+        0,
+        1,
+        2
+      ],
+      "forced_high_area_terms": [
+        [
+          121,
+          0,
+          1
+        ],
+        [
+          120,
+          1,
+          1
+        ],
+        [
+          119,
+          2,
+          1
+        ]
+      ],
+      "forced_low_area_terms_after_symmetry": [
+        [
+          0,
+          121,
+          1
+        ],
+        [
+          1,
+          120,
+          1
+        ],
+        [
+          2,
+          119,
+          1
+        ]
+      ],
+      "uses_Gaussian_diagonal_specialization": true,
+      "uses_Gaussian_second_exponent_marginal": false,
+      "uses_C002": false,
+      "uses_saved_target_coefficients": false
+    },
+    {
+      "n": 12,
+      "unique_longest_string_length": 145,
+      "unique_high_area_partition_sizes": [
+        0,
+        1,
+        2
+      ],
+      "forced_high_area_terms": [
+        [
+          144,
+          0,
+          1
+        ],
+        [
+          143,
+          1,
+          1
+        ],
+        [
+          142,
+          2,
+          1
+        ]
+      ],
+      "forced_low_area_terms_after_symmetry": [
+        [
+          0,
+          144,
+          1
+        ],
+        [
+          1,
+          143,
+          1
+        ],
+        [
+          2,
+          142,
+          1
+        ]
+      ],
+      "uses_Gaussian_diagonal_specialization": true,
+      "uses_Gaussian_second_exponent_marginal": false,
+      "uses_C002": false,
+      "uses_saved_target_coefficients": false
+    }
+  ],
+  "marginal_certificates": [
+    {
+      "n": 2,
+      "rule": "part_prefix",
+      "coefficient_at_N": 1,
+      "coefficient_at_N_minus_1": 1,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "near_full_rows": [
+        {
+          "deleted_row_one_based": 1,
+          "deleted_shifted_cell": [
+            0,
+            2
+          ],
+          "partition": [
+            2,
+            1
+          ],
+          "alpha": 1,
+          "even_position_sum": 1,
+          "correction": 0,
+          "statistic": 1,
+          "saturates_to_N_minus_1": false
+        },
+        {
+          "deleted_row_one_based": 2,
+          "deleted_shifted_cell": [
+            1,
+            1
+          ],
+          "partition": [
+            3
+          ],
+          "alpha": 3,
+          "even_position_sum": 0,
+          "correction": 0,
+          "statistic": 3,
+          "saturates_to_N_minus_1": true
+        }
+      ],
+      "is_global_partner_counterexample": false,
+      "obstruction_source": "unique longest SL2-string at high depth 1 and q,t symmetry",
+      "proof_uses_C002": false,
+      "proof_uses_Gaussian_second_exponent_marginal": false,
+      "proof_uses_saved_target_coefficients": false,
+      "exact_finite_pattern_not_used_as_general_proof": true
+    },
+    {
+      "n": 2,
+      "rule": "simple",
+      "coefficient_at_N": 1,
+      "coefficient_at_N_minus_1": 1,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "near_full_rows": [
+        {
+          "deleted_row_one_based": 1,
+          "deleted_shifted_cell": [
+            0,
+            2
+          ],
+          "partition": [
+            2,
+            1
+          ],
+          "alpha": 1,
+          "even_position_sum": 1,
+          "correction": 0,
+          "statistic": 1,
+          "saturates_to_N_minus_1": false
+        },
+        {
+          "deleted_row_one_based": 2,
+          "deleted_shifted_cell": [
+            1,
+            1
+          ],
+          "partition": [
+            3
+          ],
+          "alpha": 3,
+          "even_position_sum": 0,
+          "correction": 0,
+          "statistic": 3,
+          "saturates_to_N_minus_1": true
+        }
+      ],
+      "is_global_partner_counterexample": false,
+      "obstruction_source": "unique longest SL2-string at high depth 1 and q,t symmetry",
+      "proof_uses_C002": false,
+      "proof_uses_Gaussian_second_exponent_marginal": false,
+      "proof_uses_saved_target_coefficients": false,
+      "exact_finite_pattern_not_used_as_general_proof": true
+    },
+    {
+      "n": 3,
+      "rule": "part_prefix",
+      "coefficient_at_N": 1,
+      "coefficient_at_N_minus_1": 2,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "near_full_rows": [
+        {
+          "deleted_row_one_based": 1,
+          "deleted_shifted_cell": [
+            0,
+            4
+          ],
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "alpha": 2,
+          "even_position_sum": 3,
+          "correction": 2,
+          "statistic": 6,
+          "saturates_to_N_minus_1": false
+        },
+        {
+          "deleted_row_one_based": 2,
+          "deleted_shifted_cell": [
+            1,
+            3
+          ],
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "alpha": 4,
+          "even_position_sum": 2,
+          "correction": 2,
+          "statistic": 8,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 3,
+          "deleted_shifted_cell": [
+            2,
+            2
+          ],
+          "partition": [
+            5,
+            3
+          ],
+          "alpha": 2,
+          "even_position_sum": 3,
+          "correction": 3,
+          "statistic": 8,
+          "saturates_to_N_minus_1": true
+        }
+      ],
+      "is_global_partner_counterexample": true,
+      "obstruction_source": "unique longest SL2-string at high depth 1 and q,t symmetry",
+      "proof_uses_C002": false,
+      "proof_uses_Gaussian_second_exponent_marginal": false,
+      "proof_uses_saved_target_coefficients": false,
+      "exact_finite_pattern_not_used_as_general_proof": true
+    },
+    {
+      "n": 3,
+      "rule": "simple",
+      "coefficient_at_N": 1,
+      "coefficient_at_N_minus_1": 2,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "near_full_rows": [
+        {
+          "deleted_row_one_based": 1,
+          "deleted_shifted_cell": [
+            0,
+            4
+          ],
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "alpha": 2,
+          "even_position_sum": 3,
+          "correction": 2,
+          "statistic": 6,
+          "saturates_to_N_minus_1": false
+        },
+        {
+          "deleted_row_one_based": 2,
+          "deleted_shifted_cell": [
+            1,
+            3
+          ],
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "alpha": 4,
+          "even_position_sum": 2,
+          "correction": 2,
+          "statistic": 8,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 3,
+          "deleted_shifted_cell": [
+            2,
+            2
+          ],
+          "partition": [
+            5,
+            3
+          ],
+          "alpha": 2,
+          "even_position_sum": 3,
+          "correction": 3,
+          "statistic": 8,
+          "saturates_to_N_minus_1": true
+        }
+      ],
+      "is_global_partner_counterexample": true,
+      "obstruction_source": "unique longest SL2-string at high depth 1 and q,t symmetry",
+      "proof_uses_C002": false,
+      "proof_uses_Gaussian_second_exponent_marginal": false,
+      "proof_uses_saved_target_coefficients": false,
+      "exact_finite_pattern_not_used_as_general_proof": true
+    },
+    {
+      "n": 4,
+      "rule": "part_prefix",
+      "coefficient_at_N": 1,
+      "coefficient_at_N_minus_1": 3,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "near_full_rows": [
+        {
+          "deleted_row_one_based": 1,
+          "deleted_shifted_cell": [
+            0,
+            6
+          ],
+          "partition": [
+            6,
+            5,
+            3,
+            1
+          ],
+          "alpha": 3,
+          "even_position_sum": 6,
+          "correction": 5,
+          "statistic": 13,
+          "saturates_to_N_minus_1": false
+        },
+        {
+          "deleted_row_one_based": 2,
+          "deleted_shifted_cell": [
+            1,
+            5
+          ],
+          "partition": [
+            7,
+            4,
+            3,
+            1
+          ],
+          "alpha": 5,
+          "even_position_sum": 5,
+          "correction": 5,
+          "statistic": 15,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 3,
+          "deleted_shifted_cell": [
+            2,
+            4
+          ],
+          "partition": [
+            7,
+            5,
+            2,
+            1
+          ],
+          "alpha": 3,
+          "even_position_sum": 6,
+          "correction": 6,
+          "statistic": 15,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 4,
+          "deleted_shifted_cell": [
+            3,
+            3
+          ],
+          "partition": [
+            7,
+            5,
+            3
+          ],
+          "alpha": 5,
+          "even_position_sum": 5,
+          "correction": 5,
+          "statistic": 15,
+          "saturates_to_N_minus_1": true
+        }
+      ],
+      "is_global_partner_counterexample": true,
+      "obstruction_source": "unique longest SL2-string at high depth 1 and q,t symmetry",
+      "proof_uses_C002": false,
+      "proof_uses_Gaussian_second_exponent_marginal": false,
+      "proof_uses_saved_target_coefficients": false,
+      "exact_finite_pattern_not_used_as_general_proof": true
+    },
+    {
+      "n": 4,
+      "rule": "simple",
+      "coefficient_at_N": 1,
+      "coefficient_at_N_minus_1": 3,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "near_full_rows": [
+        {
+          "deleted_row_one_based": 1,
+          "deleted_shifted_cell": [
+            0,
+            6
+          ],
+          "partition": [
+            6,
+            5,
+            3,
+            1
+          ],
+          "alpha": 3,
+          "even_position_sum": 6,
+          "correction": 5,
+          "statistic": 13,
+          "saturates_to_N_minus_1": false
+        },
+        {
+          "deleted_row_one_based": 2,
+          "deleted_shifted_cell": [
+            1,
+            5
+          ],
+          "partition": [
+            7,
+            4,
+            3,
+            1
+          ],
+          "alpha": 5,
+          "even_position_sum": 5,
+          "correction": 5,
+          "statistic": 15,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 3,
+          "deleted_shifted_cell": [
+            2,
+            4
+          ],
+          "partition": [
+            7,
+            5,
+            2,
+            1
+          ],
+          "alpha": 3,
+          "even_position_sum": 6,
+          "correction": 6,
+          "statistic": 15,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 4,
+          "deleted_shifted_cell": [
+            3,
+            3
+          ],
+          "partition": [
+            7,
+            5,
+            3
+          ],
+          "alpha": 5,
+          "even_position_sum": 5,
+          "correction": 5,
+          "statistic": 15,
+          "saturates_to_N_minus_1": true
+        }
+      ],
+      "is_global_partner_counterexample": true,
+      "obstruction_source": "unique longest SL2-string at high depth 1 and q,t symmetry",
+      "proof_uses_C002": false,
+      "proof_uses_Gaussian_second_exponent_marginal": false,
+      "proof_uses_saved_target_coefficients": false,
+      "exact_finite_pattern_not_used_as_general_proof": true
+    },
+    {
+      "n": 5,
+      "rule": "part_prefix",
+      "coefficient_at_N": 1,
+      "coefficient_at_N_minus_1": 4,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "near_full_rows": [
+        {
+          "deleted_row_one_based": 1,
+          "deleted_shifted_cell": [
+            0,
+            8
+          ],
+          "partition": [
+            8,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 4,
+          "even_position_sum": 10,
+          "correction": 9,
+          "statistic": 22,
+          "saturates_to_N_minus_1": false
+        },
+        {
+          "deleted_row_one_based": 2,
+          "deleted_shifted_cell": [
+            1,
+            7
+          ],
+          "partition": [
+            9,
+            6,
+            5,
+            3,
+            1
+          ],
+          "alpha": 6,
+          "even_position_sum": 9,
+          "correction": 9,
+          "statistic": 24,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 3,
+          "deleted_shifted_cell": [
+            2,
+            6
+          ],
+          "partition": [
+            9,
+            7,
+            4,
+            3,
+            1
+          ],
+          "alpha": 4,
+          "even_position_sum": 10,
+          "correction": 10,
+          "statistic": 24,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 4,
+          "deleted_shifted_cell": [
+            3,
+            5
+          ],
+          "partition": [
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "alpha": 6,
+          "even_position_sum": 9,
+          "correction": 9,
+          "statistic": 24,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 5,
+          "deleted_shifted_cell": [
+            4,
+            4
+          ],
+          "partition": [
+            9,
+            7,
+            5,
+            3
+          ],
+          "alpha": 4,
+          "even_position_sum": 10,
+          "correction": 10,
+          "statistic": 24,
+          "saturates_to_N_minus_1": true
+        }
+      ],
+      "is_global_partner_counterexample": true,
+      "obstruction_source": "unique longest SL2-string at high depth 1 and q,t symmetry",
+      "proof_uses_C002": false,
+      "proof_uses_Gaussian_second_exponent_marginal": false,
+      "proof_uses_saved_target_coefficients": false,
+      "exact_finite_pattern_not_used_as_general_proof": true
+    },
+    {
+      "n": 5,
+      "rule": "simple",
+      "coefficient_at_N": 1,
+      "coefficient_at_N_minus_1": 4,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "near_full_rows": [
+        {
+          "deleted_row_one_based": 1,
+          "deleted_shifted_cell": [
+            0,
+            8
+          ],
+          "partition": [
+            8,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 4,
+          "even_position_sum": 10,
+          "correction": 9,
+          "statistic": 22,
+          "saturates_to_N_minus_1": false
+        },
+        {
+          "deleted_row_one_based": 2,
+          "deleted_shifted_cell": [
+            1,
+            7
+          ],
+          "partition": [
+            9,
+            6,
+            5,
+            3,
+            1
+          ],
+          "alpha": 6,
+          "even_position_sum": 9,
+          "correction": 9,
+          "statistic": 24,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 3,
+          "deleted_shifted_cell": [
+            2,
+            6
+          ],
+          "partition": [
+            9,
+            7,
+            4,
+            3,
+            1
+          ],
+          "alpha": 4,
+          "even_position_sum": 10,
+          "correction": 10,
+          "statistic": 24,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 4,
+          "deleted_shifted_cell": [
+            3,
+            5
+          ],
+          "partition": [
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "alpha": 6,
+          "even_position_sum": 9,
+          "correction": 9,
+          "statistic": 24,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 5,
+          "deleted_shifted_cell": [
+            4,
+            4
+          ],
+          "partition": [
+            9,
+            7,
+            5,
+            3
+          ],
+          "alpha": 4,
+          "even_position_sum": 10,
+          "correction": 10,
+          "statistic": 24,
+          "saturates_to_N_minus_1": true
+        }
+      ],
+      "is_global_partner_counterexample": true,
+      "obstruction_source": "unique longest SL2-string at high depth 1 and q,t symmetry",
+      "proof_uses_C002": false,
+      "proof_uses_Gaussian_second_exponent_marginal": false,
+      "proof_uses_saved_target_coefficients": false,
+      "exact_finite_pattern_not_used_as_general_proof": true
+    },
+    {
+      "n": 6,
+      "rule": "part_prefix",
+      "coefficient_at_N": 1,
+      "coefficient_at_N_minus_1": 5,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "near_full_rows": [
+        {
+          "deleted_row_one_based": 1,
+          "deleted_shifted_cell": [
+            0,
+            10
+          ],
+          "partition": [
+            10,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 5,
+          "even_position_sum": 15,
+          "correction": 14,
+          "statistic": 33,
+          "saturates_to_N_minus_1": false
+        },
+        {
+          "deleted_row_one_based": 2,
+          "deleted_shifted_cell": [
+            1,
+            9
+          ],
+          "partition": [
+            11,
+            8,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 7,
+          "even_position_sum": 14,
+          "correction": 14,
+          "statistic": 35,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 3,
+          "deleted_shifted_cell": [
+            2,
+            8
+          ],
+          "partition": [
+            11,
+            9,
+            6,
+            5,
+            3,
+            1
+          ],
+          "alpha": 5,
+          "even_position_sum": 15,
+          "correction": 15,
+          "statistic": 35,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 4,
+          "deleted_shifted_cell": [
+            3,
+            7
+          ],
+          "partition": [
+            11,
+            9,
+            7,
+            4,
+            3,
+            1
+          ],
+          "alpha": 7,
+          "even_position_sum": 14,
+          "correction": 14,
+          "statistic": 35,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 5,
+          "deleted_shifted_cell": [
+            4,
+            6
+          ],
+          "partition": [
+            11,
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "alpha": 5,
+          "even_position_sum": 15,
+          "correction": 15,
+          "statistic": 35,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 6,
+          "deleted_shifted_cell": [
+            5,
+            5
+          ],
+          "partition": [
+            11,
+            9,
+            7,
+            5,
+            3
+          ],
+          "alpha": 7,
+          "even_position_sum": 14,
+          "correction": 14,
+          "statistic": 35,
+          "saturates_to_N_minus_1": true
+        }
+      ],
+      "is_global_partner_counterexample": true,
+      "obstruction_source": "unique longest SL2-string at high depth 1 and q,t symmetry",
+      "proof_uses_C002": false,
+      "proof_uses_Gaussian_second_exponent_marginal": false,
+      "proof_uses_saved_target_coefficients": false,
+      "exact_finite_pattern_not_used_as_general_proof": true
+    },
+    {
+      "n": 6,
+      "rule": "simple",
+      "coefficient_at_N": 1,
+      "coefficient_at_N_minus_1": 5,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "near_full_rows": [
+        {
+          "deleted_row_one_based": 1,
+          "deleted_shifted_cell": [
+            0,
+            10
+          ],
+          "partition": [
+            10,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 5,
+          "even_position_sum": 15,
+          "correction": 14,
+          "statistic": 33,
+          "saturates_to_N_minus_1": false
+        },
+        {
+          "deleted_row_one_based": 2,
+          "deleted_shifted_cell": [
+            1,
+            9
+          ],
+          "partition": [
+            11,
+            8,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 7,
+          "even_position_sum": 14,
+          "correction": 14,
+          "statistic": 35,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 3,
+          "deleted_shifted_cell": [
+            2,
+            8
+          ],
+          "partition": [
+            11,
+            9,
+            6,
+            5,
+            3,
+            1
+          ],
+          "alpha": 5,
+          "even_position_sum": 15,
+          "correction": 15,
+          "statistic": 35,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 4,
+          "deleted_shifted_cell": [
+            3,
+            7
+          ],
+          "partition": [
+            11,
+            9,
+            7,
+            4,
+            3,
+            1
+          ],
+          "alpha": 7,
+          "even_position_sum": 14,
+          "correction": 14,
+          "statistic": 35,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 5,
+          "deleted_shifted_cell": [
+            4,
+            6
+          ],
+          "partition": [
+            11,
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "alpha": 5,
+          "even_position_sum": 15,
+          "correction": 15,
+          "statistic": 35,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 6,
+          "deleted_shifted_cell": [
+            5,
+            5
+          ],
+          "partition": [
+            11,
+            9,
+            7,
+            5,
+            3
+          ],
+          "alpha": 7,
+          "even_position_sum": 14,
+          "correction": 14,
+          "statistic": 35,
+          "saturates_to_N_minus_1": true
+        }
+      ],
+      "is_global_partner_counterexample": true,
+      "obstruction_source": "unique longest SL2-string at high depth 1 and q,t symmetry",
+      "proof_uses_C002": false,
+      "proof_uses_Gaussian_second_exponent_marginal": false,
+      "proof_uses_saved_target_coefficients": false,
+      "exact_finite_pattern_not_used_as_general_proof": true
+    },
+    {
+      "n": 7,
+      "rule": "part_prefix",
+      "coefficient_at_N": 1,
+      "coefficient_at_N_minus_1": 6,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "near_full_rows": [
+        {
+          "deleted_row_one_based": 1,
+          "deleted_shifted_cell": [
+            0,
+            12
+          ],
+          "partition": [
+            12,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 6,
+          "even_position_sum": 21,
+          "correction": 20,
+          "statistic": 46,
+          "saturates_to_N_minus_1": false
+        },
+        {
+          "deleted_row_one_based": 2,
+          "deleted_shifted_cell": [
+            1,
+            11
+          ],
+          "partition": [
+            13,
+            10,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 8,
+          "even_position_sum": 20,
+          "correction": 20,
+          "statistic": 48,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 3,
+          "deleted_shifted_cell": [
+            2,
+            10
+          ],
+          "partition": [
+            13,
+            11,
+            8,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 6,
+          "even_position_sum": 21,
+          "correction": 21,
+          "statistic": 48,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 4,
+          "deleted_shifted_cell": [
+            3,
+            9
+          ],
+          "partition": [
+            13,
+            11,
+            9,
+            6,
+            5,
+            3,
+            1
+          ],
+          "alpha": 8,
+          "even_position_sum": 20,
+          "correction": 20,
+          "statistic": 48,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 5,
+          "deleted_shifted_cell": [
+            4,
+            8
+          ],
+          "partition": [
+            13,
+            11,
+            9,
+            7,
+            4,
+            3,
+            1
+          ],
+          "alpha": 6,
+          "even_position_sum": 21,
+          "correction": 21,
+          "statistic": 48,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 6,
+          "deleted_shifted_cell": [
+            5,
+            7
+          ],
+          "partition": [
+            13,
+            11,
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "alpha": 8,
+          "even_position_sum": 20,
+          "correction": 20,
+          "statistic": 48,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 7,
+          "deleted_shifted_cell": [
+            6,
+            6
+          ],
+          "partition": [
+            13,
+            11,
+            9,
+            7,
+            5,
+            3
+          ],
+          "alpha": 6,
+          "even_position_sum": 21,
+          "correction": 21,
+          "statistic": 48,
+          "saturates_to_N_minus_1": true
+        }
+      ],
+      "is_global_partner_counterexample": true,
+      "obstruction_source": "unique longest SL2-string at high depth 1 and q,t symmetry",
+      "proof_uses_C002": false,
+      "proof_uses_Gaussian_second_exponent_marginal": false,
+      "proof_uses_saved_target_coefficients": false,
+      "exact_finite_pattern_not_used_as_general_proof": true
+    },
+    {
+      "n": 7,
+      "rule": "simple",
+      "coefficient_at_N": 1,
+      "coefficient_at_N_minus_1": 6,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "near_full_rows": [
+        {
+          "deleted_row_one_based": 1,
+          "deleted_shifted_cell": [
+            0,
+            12
+          ],
+          "partition": [
+            12,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 6,
+          "even_position_sum": 21,
+          "correction": 20,
+          "statistic": 46,
+          "saturates_to_N_minus_1": false
+        },
+        {
+          "deleted_row_one_based": 2,
+          "deleted_shifted_cell": [
+            1,
+            11
+          ],
+          "partition": [
+            13,
+            10,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 8,
+          "even_position_sum": 20,
+          "correction": 20,
+          "statistic": 48,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 3,
+          "deleted_shifted_cell": [
+            2,
+            10
+          ],
+          "partition": [
+            13,
+            11,
+            8,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 6,
+          "even_position_sum": 21,
+          "correction": 21,
+          "statistic": 48,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 4,
+          "deleted_shifted_cell": [
+            3,
+            9
+          ],
+          "partition": [
+            13,
+            11,
+            9,
+            6,
+            5,
+            3,
+            1
+          ],
+          "alpha": 8,
+          "even_position_sum": 20,
+          "correction": 20,
+          "statistic": 48,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 5,
+          "deleted_shifted_cell": [
+            4,
+            8
+          ],
+          "partition": [
+            13,
+            11,
+            9,
+            7,
+            4,
+            3,
+            1
+          ],
+          "alpha": 6,
+          "even_position_sum": 21,
+          "correction": 21,
+          "statistic": 48,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 6,
+          "deleted_shifted_cell": [
+            5,
+            7
+          ],
+          "partition": [
+            13,
+            11,
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "alpha": 8,
+          "even_position_sum": 20,
+          "correction": 20,
+          "statistic": 48,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 7,
+          "deleted_shifted_cell": [
+            6,
+            6
+          ],
+          "partition": [
+            13,
+            11,
+            9,
+            7,
+            5,
+            3
+          ],
+          "alpha": 6,
+          "even_position_sum": 21,
+          "correction": 21,
+          "statistic": 48,
+          "saturates_to_N_minus_1": true
+        }
+      ],
+      "is_global_partner_counterexample": true,
+      "obstruction_source": "unique longest SL2-string at high depth 1 and q,t symmetry",
+      "proof_uses_C002": false,
+      "proof_uses_Gaussian_second_exponent_marginal": false,
+      "proof_uses_saved_target_coefficients": false,
+      "exact_finite_pattern_not_used_as_general_proof": true
+    },
+    {
+      "n": 8,
+      "rule": "part_prefix",
+      "coefficient_at_N": 1,
+      "coefficient_at_N_minus_1": 7,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "near_full_rows": [
+        {
+          "deleted_row_one_based": 1,
+          "deleted_shifted_cell": [
+            0,
+            14
+          ],
+          "partition": [
+            14,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 7,
+          "even_position_sum": 28,
+          "correction": 27,
+          "statistic": 61,
+          "saturates_to_N_minus_1": false
+        },
+        {
+          "deleted_row_one_based": 2,
+          "deleted_shifted_cell": [
+            1,
+            13
+          ],
+          "partition": [
+            15,
+            12,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 9,
+          "even_position_sum": 27,
+          "correction": 27,
+          "statistic": 63,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 3,
+          "deleted_shifted_cell": [
+            2,
+            12
+          ],
+          "partition": [
+            15,
+            13,
+            10,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 7,
+          "even_position_sum": 28,
+          "correction": 28,
+          "statistic": 63,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 4,
+          "deleted_shifted_cell": [
+            3,
+            11
+          ],
+          "partition": [
+            15,
+            13,
+            11,
+            8,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 9,
+          "even_position_sum": 27,
+          "correction": 27,
+          "statistic": 63,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 5,
+          "deleted_shifted_cell": [
+            4,
+            10
+          ],
+          "partition": [
+            15,
+            13,
+            11,
+            9,
+            6,
+            5,
+            3,
+            1
+          ],
+          "alpha": 7,
+          "even_position_sum": 28,
+          "correction": 28,
+          "statistic": 63,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 6,
+          "deleted_shifted_cell": [
+            5,
+            9
+          ],
+          "partition": [
+            15,
+            13,
+            11,
+            9,
+            7,
+            4,
+            3,
+            1
+          ],
+          "alpha": 9,
+          "even_position_sum": 27,
+          "correction": 27,
+          "statistic": 63,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 7,
+          "deleted_shifted_cell": [
+            6,
+            8
+          ],
+          "partition": [
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "alpha": 7,
+          "even_position_sum": 28,
+          "correction": 28,
+          "statistic": 63,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 8,
+          "deleted_shifted_cell": [
+            7,
+            7
+          ],
+          "partition": [
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3
+          ],
+          "alpha": 9,
+          "even_position_sum": 27,
+          "correction": 27,
+          "statistic": 63,
+          "saturates_to_N_minus_1": true
+        }
+      ],
+      "is_global_partner_counterexample": true,
+      "obstruction_source": "unique longest SL2-string at high depth 1 and q,t symmetry",
+      "proof_uses_C002": false,
+      "proof_uses_Gaussian_second_exponent_marginal": false,
+      "proof_uses_saved_target_coefficients": false,
+      "exact_finite_pattern_not_used_as_general_proof": true
+    },
+    {
+      "n": 8,
+      "rule": "simple",
+      "coefficient_at_N": 1,
+      "coefficient_at_N_minus_1": 7,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "near_full_rows": [
+        {
+          "deleted_row_one_based": 1,
+          "deleted_shifted_cell": [
+            0,
+            14
+          ],
+          "partition": [
+            14,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 7,
+          "even_position_sum": 28,
+          "correction": 27,
+          "statistic": 61,
+          "saturates_to_N_minus_1": false
+        },
+        {
+          "deleted_row_one_based": 2,
+          "deleted_shifted_cell": [
+            1,
+            13
+          ],
+          "partition": [
+            15,
+            12,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 9,
+          "even_position_sum": 27,
+          "correction": 27,
+          "statistic": 63,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 3,
+          "deleted_shifted_cell": [
+            2,
+            12
+          ],
+          "partition": [
+            15,
+            13,
+            10,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 7,
+          "even_position_sum": 28,
+          "correction": 28,
+          "statistic": 63,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 4,
+          "deleted_shifted_cell": [
+            3,
+            11
+          ],
+          "partition": [
+            15,
+            13,
+            11,
+            8,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 9,
+          "even_position_sum": 27,
+          "correction": 27,
+          "statistic": 63,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 5,
+          "deleted_shifted_cell": [
+            4,
+            10
+          ],
+          "partition": [
+            15,
+            13,
+            11,
+            9,
+            6,
+            5,
+            3,
+            1
+          ],
+          "alpha": 7,
+          "even_position_sum": 28,
+          "correction": 28,
+          "statistic": 63,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 6,
+          "deleted_shifted_cell": [
+            5,
+            9
+          ],
+          "partition": [
+            15,
+            13,
+            11,
+            9,
+            7,
+            4,
+            3,
+            1
+          ],
+          "alpha": 9,
+          "even_position_sum": 27,
+          "correction": 27,
+          "statistic": 63,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 7,
+          "deleted_shifted_cell": [
+            6,
+            8
+          ],
+          "partition": [
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "alpha": 7,
+          "even_position_sum": 28,
+          "correction": 28,
+          "statistic": 63,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 8,
+          "deleted_shifted_cell": [
+            7,
+            7
+          ],
+          "partition": [
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3
+          ],
+          "alpha": 9,
+          "even_position_sum": 27,
+          "correction": 27,
+          "statistic": 63,
+          "saturates_to_N_minus_1": true
+        }
+      ],
+      "is_global_partner_counterexample": true,
+      "obstruction_source": "unique longest SL2-string at high depth 1 and q,t symmetry",
+      "proof_uses_C002": false,
+      "proof_uses_Gaussian_second_exponent_marginal": false,
+      "proof_uses_saved_target_coefficients": false,
+      "exact_finite_pattern_not_used_as_general_proof": true
+    },
+    {
+      "n": 9,
+      "rule": "part_prefix",
+      "coefficient_at_N": 1,
+      "coefficient_at_N_minus_1": 8,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "near_full_rows": [
+        {
+          "deleted_row_one_based": 1,
+          "deleted_shifted_cell": [
+            0,
+            16
+          ],
+          "partition": [
+            16,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 8,
+          "even_position_sum": 36,
+          "correction": 35,
+          "statistic": 78,
+          "saturates_to_N_minus_1": false
+        },
+        {
+          "deleted_row_one_based": 2,
+          "deleted_shifted_cell": [
+            1,
+            15
+          ],
+          "partition": [
+            17,
+            14,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 10,
+          "even_position_sum": 35,
+          "correction": 35,
+          "statistic": 80,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 3,
+          "deleted_shifted_cell": [
+            2,
+            14
+          ],
+          "partition": [
+            17,
+            15,
+            12,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 8,
+          "even_position_sum": 36,
+          "correction": 36,
+          "statistic": 80,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 4,
+          "deleted_shifted_cell": [
+            3,
+            13
+          ],
+          "partition": [
+            17,
+            15,
+            13,
+            10,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 10,
+          "even_position_sum": 35,
+          "correction": 35,
+          "statistic": 80,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 5,
+          "deleted_shifted_cell": [
+            4,
+            12
+          ],
+          "partition": [
+            17,
+            15,
+            13,
+            11,
+            8,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 8,
+          "even_position_sum": 36,
+          "correction": 36,
+          "statistic": 80,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 6,
+          "deleted_shifted_cell": [
+            5,
+            11
+          ],
+          "partition": [
+            17,
+            15,
+            13,
+            11,
+            9,
+            6,
+            5,
+            3,
+            1
+          ],
+          "alpha": 10,
+          "even_position_sum": 35,
+          "correction": 35,
+          "statistic": 80,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 7,
+          "deleted_shifted_cell": [
+            6,
+            10
+          ],
+          "partition": [
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            4,
+            3,
+            1
+          ],
+          "alpha": 8,
+          "even_position_sum": 36,
+          "correction": 36,
+          "statistic": 80,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 8,
+          "deleted_shifted_cell": [
+            7,
+            9
+          ],
+          "partition": [
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "alpha": 10,
+          "even_position_sum": 35,
+          "correction": 35,
+          "statistic": 80,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 9,
+          "deleted_shifted_cell": [
+            8,
+            8
+          ],
+          "partition": [
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3
+          ],
+          "alpha": 8,
+          "even_position_sum": 36,
+          "correction": 36,
+          "statistic": 80,
+          "saturates_to_N_minus_1": true
+        }
+      ],
+      "is_global_partner_counterexample": true,
+      "obstruction_source": "unique longest SL2-string at high depth 1 and q,t symmetry",
+      "proof_uses_C002": false,
+      "proof_uses_Gaussian_second_exponent_marginal": false,
+      "proof_uses_saved_target_coefficients": false,
+      "exact_finite_pattern_not_used_as_general_proof": true
+    },
+    {
+      "n": 9,
+      "rule": "simple",
+      "coefficient_at_N": 1,
+      "coefficient_at_N_minus_1": 8,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "near_full_rows": [
+        {
+          "deleted_row_one_based": 1,
+          "deleted_shifted_cell": [
+            0,
+            16
+          ],
+          "partition": [
+            16,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 8,
+          "even_position_sum": 36,
+          "correction": 35,
+          "statistic": 78,
+          "saturates_to_N_minus_1": false
+        },
+        {
+          "deleted_row_one_based": 2,
+          "deleted_shifted_cell": [
+            1,
+            15
+          ],
+          "partition": [
+            17,
+            14,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 10,
+          "even_position_sum": 35,
+          "correction": 35,
+          "statistic": 80,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 3,
+          "deleted_shifted_cell": [
+            2,
+            14
+          ],
+          "partition": [
+            17,
+            15,
+            12,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 8,
+          "even_position_sum": 36,
+          "correction": 36,
+          "statistic": 80,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 4,
+          "deleted_shifted_cell": [
+            3,
+            13
+          ],
+          "partition": [
+            17,
+            15,
+            13,
+            10,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 10,
+          "even_position_sum": 35,
+          "correction": 35,
+          "statistic": 80,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 5,
+          "deleted_shifted_cell": [
+            4,
+            12
+          ],
+          "partition": [
+            17,
+            15,
+            13,
+            11,
+            8,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 8,
+          "even_position_sum": 36,
+          "correction": 36,
+          "statistic": 80,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 6,
+          "deleted_shifted_cell": [
+            5,
+            11
+          ],
+          "partition": [
+            17,
+            15,
+            13,
+            11,
+            9,
+            6,
+            5,
+            3,
+            1
+          ],
+          "alpha": 10,
+          "even_position_sum": 35,
+          "correction": 35,
+          "statistic": 80,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 7,
+          "deleted_shifted_cell": [
+            6,
+            10
+          ],
+          "partition": [
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            4,
+            3,
+            1
+          ],
+          "alpha": 8,
+          "even_position_sum": 36,
+          "correction": 36,
+          "statistic": 80,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 8,
+          "deleted_shifted_cell": [
+            7,
+            9
+          ],
+          "partition": [
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "alpha": 10,
+          "even_position_sum": 35,
+          "correction": 35,
+          "statistic": 80,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 9,
+          "deleted_shifted_cell": [
+            8,
+            8
+          ],
+          "partition": [
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3
+          ],
+          "alpha": 8,
+          "even_position_sum": 36,
+          "correction": 36,
+          "statistic": 80,
+          "saturates_to_N_minus_1": true
+        }
+      ],
+      "is_global_partner_counterexample": true,
+      "obstruction_source": "unique longest SL2-string at high depth 1 and q,t symmetry",
+      "proof_uses_C002": false,
+      "proof_uses_Gaussian_second_exponent_marginal": false,
+      "proof_uses_saved_target_coefficients": false,
+      "exact_finite_pattern_not_used_as_general_proof": true
+    },
+    {
+      "n": 10,
+      "rule": "part_prefix",
+      "coefficient_at_N": 1,
+      "coefficient_at_N_minus_1": 9,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "near_full_rows": [
+        {
+          "deleted_row_one_based": 1,
+          "deleted_shifted_cell": [
+            0,
+            18
+          ],
+          "partition": [
+            18,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 9,
+          "even_position_sum": 45,
+          "correction": 44,
+          "statistic": 97,
+          "saturates_to_N_minus_1": false
+        },
+        {
+          "deleted_row_one_based": 2,
+          "deleted_shifted_cell": [
+            1,
+            17
+          ],
+          "partition": [
+            19,
+            16,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 11,
+          "even_position_sum": 44,
+          "correction": 44,
+          "statistic": 99,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 3,
+          "deleted_shifted_cell": [
+            2,
+            16
+          ],
+          "partition": [
+            19,
+            17,
+            14,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 9,
+          "even_position_sum": 45,
+          "correction": 45,
+          "statistic": 99,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 4,
+          "deleted_shifted_cell": [
+            3,
+            15
+          ],
+          "partition": [
+            19,
+            17,
+            15,
+            12,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 11,
+          "even_position_sum": 44,
+          "correction": 44,
+          "statistic": 99,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 5,
+          "deleted_shifted_cell": [
+            4,
+            14
+          ],
+          "partition": [
+            19,
+            17,
+            15,
+            13,
+            10,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 9,
+          "even_position_sum": 45,
+          "correction": 45,
+          "statistic": 99,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 6,
+          "deleted_shifted_cell": [
+            5,
+            13
+          ],
+          "partition": [
+            19,
+            17,
+            15,
+            13,
+            11,
+            8,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 11,
+          "even_position_sum": 44,
+          "correction": 44,
+          "statistic": 99,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 7,
+          "deleted_shifted_cell": [
+            6,
+            12
+          ],
+          "partition": [
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            6,
+            5,
+            3,
+            1
+          ],
+          "alpha": 9,
+          "even_position_sum": 45,
+          "correction": 45,
+          "statistic": 99,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 8,
+          "deleted_shifted_cell": [
+            7,
+            11
+          ],
+          "partition": [
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            4,
+            3,
+            1
+          ],
+          "alpha": 11,
+          "even_position_sum": 44,
+          "correction": 44,
+          "statistic": 99,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 9,
+          "deleted_shifted_cell": [
+            8,
+            10
+          ],
+          "partition": [
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "alpha": 9,
+          "even_position_sum": 45,
+          "correction": 45,
+          "statistic": 99,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 10,
+          "deleted_shifted_cell": [
+            9,
+            9
+          ],
+          "partition": [
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3
+          ],
+          "alpha": 11,
+          "even_position_sum": 44,
+          "correction": 44,
+          "statistic": 99,
+          "saturates_to_N_minus_1": true
+        }
+      ],
+      "is_global_partner_counterexample": true,
+      "obstruction_source": "unique longest SL2-string at high depth 1 and q,t symmetry",
+      "proof_uses_C002": false,
+      "proof_uses_Gaussian_second_exponent_marginal": false,
+      "proof_uses_saved_target_coefficients": false,
+      "exact_finite_pattern_not_used_as_general_proof": true
+    },
+    {
+      "n": 10,
+      "rule": "simple",
+      "coefficient_at_N": 1,
+      "coefficient_at_N_minus_1": 9,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "near_full_rows": [
+        {
+          "deleted_row_one_based": 1,
+          "deleted_shifted_cell": [
+            0,
+            18
+          ],
+          "partition": [
+            18,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 9,
+          "even_position_sum": 45,
+          "correction": 44,
+          "statistic": 97,
+          "saturates_to_N_minus_1": false
+        },
+        {
+          "deleted_row_one_based": 2,
+          "deleted_shifted_cell": [
+            1,
+            17
+          ],
+          "partition": [
+            19,
+            16,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 11,
+          "even_position_sum": 44,
+          "correction": 44,
+          "statistic": 99,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 3,
+          "deleted_shifted_cell": [
+            2,
+            16
+          ],
+          "partition": [
+            19,
+            17,
+            14,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 9,
+          "even_position_sum": 45,
+          "correction": 45,
+          "statistic": 99,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 4,
+          "deleted_shifted_cell": [
+            3,
+            15
+          ],
+          "partition": [
+            19,
+            17,
+            15,
+            12,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 11,
+          "even_position_sum": 44,
+          "correction": 44,
+          "statistic": 99,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 5,
+          "deleted_shifted_cell": [
+            4,
+            14
+          ],
+          "partition": [
+            19,
+            17,
+            15,
+            13,
+            10,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 9,
+          "even_position_sum": 45,
+          "correction": 45,
+          "statistic": 99,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 6,
+          "deleted_shifted_cell": [
+            5,
+            13
+          ],
+          "partition": [
+            19,
+            17,
+            15,
+            13,
+            11,
+            8,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 11,
+          "even_position_sum": 44,
+          "correction": 44,
+          "statistic": 99,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 7,
+          "deleted_shifted_cell": [
+            6,
+            12
+          ],
+          "partition": [
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            6,
+            5,
+            3,
+            1
+          ],
+          "alpha": 9,
+          "even_position_sum": 45,
+          "correction": 45,
+          "statistic": 99,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 8,
+          "deleted_shifted_cell": [
+            7,
+            11
+          ],
+          "partition": [
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            4,
+            3,
+            1
+          ],
+          "alpha": 11,
+          "even_position_sum": 44,
+          "correction": 44,
+          "statistic": 99,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 9,
+          "deleted_shifted_cell": [
+            8,
+            10
+          ],
+          "partition": [
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "alpha": 9,
+          "even_position_sum": 45,
+          "correction": 45,
+          "statistic": 99,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 10,
+          "deleted_shifted_cell": [
+            9,
+            9
+          ],
+          "partition": [
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3
+          ],
+          "alpha": 11,
+          "even_position_sum": 44,
+          "correction": 44,
+          "statistic": 99,
+          "saturates_to_N_minus_1": true
+        }
+      ],
+      "is_global_partner_counterexample": true,
+      "obstruction_source": "unique longest SL2-string at high depth 1 and q,t symmetry",
+      "proof_uses_C002": false,
+      "proof_uses_Gaussian_second_exponent_marginal": false,
+      "proof_uses_saved_target_coefficients": false,
+      "exact_finite_pattern_not_used_as_general_proof": true
+    },
+    {
+      "n": 11,
+      "rule": "part_prefix",
+      "coefficient_at_N": 1,
+      "coefficient_at_N_minus_1": 10,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "near_full_rows": [
+        {
+          "deleted_row_one_based": 1,
+          "deleted_shifted_cell": [
+            0,
+            20
+          ],
+          "partition": [
+            20,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 10,
+          "even_position_sum": 55,
+          "correction": 54,
+          "statistic": 118,
+          "saturates_to_N_minus_1": false
+        },
+        {
+          "deleted_row_one_based": 2,
+          "deleted_shifted_cell": [
+            1,
+            19
+          ],
+          "partition": [
+            21,
+            18,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 12,
+          "even_position_sum": 54,
+          "correction": 54,
+          "statistic": 120,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 3,
+          "deleted_shifted_cell": [
+            2,
+            18
+          ],
+          "partition": [
+            21,
+            19,
+            16,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 10,
+          "even_position_sum": 55,
+          "correction": 55,
+          "statistic": 120,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 4,
+          "deleted_shifted_cell": [
+            3,
+            17
+          ],
+          "partition": [
+            21,
+            19,
+            17,
+            14,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 12,
+          "even_position_sum": 54,
+          "correction": 54,
+          "statistic": 120,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 5,
+          "deleted_shifted_cell": [
+            4,
+            16
+          ],
+          "partition": [
+            21,
+            19,
+            17,
+            15,
+            12,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 10,
+          "even_position_sum": 55,
+          "correction": 55,
+          "statistic": 120,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 6,
+          "deleted_shifted_cell": [
+            5,
+            15
+          ],
+          "partition": [
+            21,
+            19,
+            17,
+            15,
+            13,
+            10,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 12,
+          "even_position_sum": 54,
+          "correction": 54,
+          "statistic": 120,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 7,
+          "deleted_shifted_cell": [
+            6,
+            14
+          ],
+          "partition": [
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            8,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 10,
+          "even_position_sum": 55,
+          "correction": 55,
+          "statistic": 120,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 8,
+          "deleted_shifted_cell": [
+            7,
+            13
+          ],
+          "partition": [
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            6,
+            5,
+            3,
+            1
+          ],
+          "alpha": 12,
+          "even_position_sum": 54,
+          "correction": 54,
+          "statistic": 120,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 9,
+          "deleted_shifted_cell": [
+            8,
+            12
+          ],
+          "partition": [
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            4,
+            3,
+            1
+          ],
+          "alpha": 10,
+          "even_position_sum": 55,
+          "correction": 55,
+          "statistic": 120,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 10,
+          "deleted_shifted_cell": [
+            9,
+            11
+          ],
+          "partition": [
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "alpha": 12,
+          "even_position_sum": 54,
+          "correction": 54,
+          "statistic": 120,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 11,
+          "deleted_shifted_cell": [
+            10,
+            10
+          ],
+          "partition": [
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3
+          ],
+          "alpha": 10,
+          "even_position_sum": 55,
+          "correction": 55,
+          "statistic": 120,
+          "saturates_to_N_minus_1": true
+        }
+      ],
+      "is_global_partner_counterexample": true,
+      "obstruction_source": "unique longest SL2-string at high depth 1 and q,t symmetry",
+      "proof_uses_C002": false,
+      "proof_uses_Gaussian_second_exponent_marginal": false,
+      "proof_uses_saved_target_coefficients": false,
+      "exact_finite_pattern_not_used_as_general_proof": true
+    },
+    {
+      "n": 11,
+      "rule": "simple",
+      "coefficient_at_N": 1,
+      "coefficient_at_N_minus_1": 10,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "near_full_rows": [
+        {
+          "deleted_row_one_based": 1,
+          "deleted_shifted_cell": [
+            0,
+            20
+          ],
+          "partition": [
+            20,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 10,
+          "even_position_sum": 55,
+          "correction": 54,
+          "statistic": 118,
+          "saturates_to_N_minus_1": false
+        },
+        {
+          "deleted_row_one_based": 2,
+          "deleted_shifted_cell": [
+            1,
+            19
+          ],
+          "partition": [
+            21,
+            18,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 12,
+          "even_position_sum": 54,
+          "correction": 54,
+          "statistic": 120,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 3,
+          "deleted_shifted_cell": [
+            2,
+            18
+          ],
+          "partition": [
+            21,
+            19,
+            16,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 10,
+          "even_position_sum": 55,
+          "correction": 55,
+          "statistic": 120,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 4,
+          "deleted_shifted_cell": [
+            3,
+            17
+          ],
+          "partition": [
+            21,
+            19,
+            17,
+            14,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 12,
+          "even_position_sum": 54,
+          "correction": 54,
+          "statistic": 120,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 5,
+          "deleted_shifted_cell": [
+            4,
+            16
+          ],
+          "partition": [
+            21,
+            19,
+            17,
+            15,
+            12,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 10,
+          "even_position_sum": 55,
+          "correction": 55,
+          "statistic": 120,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 6,
+          "deleted_shifted_cell": [
+            5,
+            15
+          ],
+          "partition": [
+            21,
+            19,
+            17,
+            15,
+            13,
+            10,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 12,
+          "even_position_sum": 54,
+          "correction": 54,
+          "statistic": 120,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 7,
+          "deleted_shifted_cell": [
+            6,
+            14
+          ],
+          "partition": [
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            8,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 10,
+          "even_position_sum": 55,
+          "correction": 55,
+          "statistic": 120,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 8,
+          "deleted_shifted_cell": [
+            7,
+            13
+          ],
+          "partition": [
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            6,
+            5,
+            3,
+            1
+          ],
+          "alpha": 12,
+          "even_position_sum": 54,
+          "correction": 54,
+          "statistic": 120,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 9,
+          "deleted_shifted_cell": [
+            8,
+            12
+          ],
+          "partition": [
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            4,
+            3,
+            1
+          ],
+          "alpha": 10,
+          "even_position_sum": 55,
+          "correction": 55,
+          "statistic": 120,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 10,
+          "deleted_shifted_cell": [
+            9,
+            11
+          ],
+          "partition": [
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "alpha": 12,
+          "even_position_sum": 54,
+          "correction": 54,
+          "statistic": 120,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 11,
+          "deleted_shifted_cell": [
+            10,
+            10
+          ],
+          "partition": [
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3
+          ],
+          "alpha": 10,
+          "even_position_sum": 55,
+          "correction": 55,
+          "statistic": 120,
+          "saturates_to_N_minus_1": true
+        }
+      ],
+      "is_global_partner_counterexample": true,
+      "obstruction_source": "unique longest SL2-string at high depth 1 and q,t symmetry",
+      "proof_uses_C002": false,
+      "proof_uses_Gaussian_second_exponent_marginal": false,
+      "proof_uses_saved_target_coefficients": false,
+      "exact_finite_pattern_not_used_as_general_proof": true
+    },
+    {
+      "n": 12,
+      "rule": "part_prefix",
+      "coefficient_at_N": 1,
+      "coefficient_at_N_minus_1": 11,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "near_full_rows": [
+        {
+          "deleted_row_one_based": 1,
+          "deleted_shifted_cell": [
+            0,
+            22
+          ],
+          "partition": [
+            22,
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 11,
+          "even_position_sum": 66,
+          "correction": 65,
+          "statistic": 141,
+          "saturates_to_N_minus_1": false
+        },
+        {
+          "deleted_row_one_based": 2,
+          "deleted_shifted_cell": [
+            1,
+            21
+          ],
+          "partition": [
+            23,
+            20,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 13,
+          "even_position_sum": 65,
+          "correction": 65,
+          "statistic": 143,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 3,
+          "deleted_shifted_cell": [
+            2,
+            20
+          ],
+          "partition": [
+            23,
+            21,
+            18,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 11,
+          "even_position_sum": 66,
+          "correction": 66,
+          "statistic": 143,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 4,
+          "deleted_shifted_cell": [
+            3,
+            19
+          ],
+          "partition": [
+            23,
+            21,
+            19,
+            16,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 13,
+          "even_position_sum": 65,
+          "correction": 65,
+          "statistic": 143,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 5,
+          "deleted_shifted_cell": [
+            4,
+            18
+          ],
+          "partition": [
+            23,
+            21,
+            19,
+            17,
+            14,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 11,
+          "even_position_sum": 66,
+          "correction": 66,
+          "statistic": 143,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 6,
+          "deleted_shifted_cell": [
+            5,
+            17
+          ],
+          "partition": [
+            23,
+            21,
+            19,
+            17,
+            15,
+            12,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 13,
+          "even_position_sum": 65,
+          "correction": 65,
+          "statistic": 143,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 7,
+          "deleted_shifted_cell": [
+            6,
+            16
+          ],
+          "partition": [
+            23,
+            21,
+            19,
+            17,
+            15,
+            13,
+            10,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 11,
+          "even_position_sum": 66,
+          "correction": 66,
+          "statistic": 143,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 8,
+          "deleted_shifted_cell": [
+            7,
+            15
+          ],
+          "partition": [
+            23,
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            8,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 13,
+          "even_position_sum": 65,
+          "correction": 65,
+          "statistic": 143,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 9,
+          "deleted_shifted_cell": [
+            8,
+            14
+          ],
+          "partition": [
+            23,
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            6,
+            5,
+            3,
+            1
+          ],
+          "alpha": 11,
+          "even_position_sum": 66,
+          "correction": 66,
+          "statistic": 143,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 10,
+          "deleted_shifted_cell": [
+            9,
+            13
+          ],
+          "partition": [
+            23,
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            4,
+            3,
+            1
+          ],
+          "alpha": 13,
+          "even_position_sum": 65,
+          "correction": 65,
+          "statistic": 143,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 11,
+          "deleted_shifted_cell": [
+            10,
+            12
+          ],
+          "partition": [
+            23,
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "alpha": 11,
+          "even_position_sum": 66,
+          "correction": 66,
+          "statistic": 143,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 12,
+          "deleted_shifted_cell": [
+            11,
+            11
+          ],
+          "partition": [
+            23,
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3
+          ],
+          "alpha": 13,
+          "even_position_sum": 65,
+          "correction": 65,
+          "statistic": 143,
+          "saturates_to_N_minus_1": true
+        }
+      ],
+      "is_global_partner_counterexample": true,
+      "obstruction_source": "unique longest SL2-string at high depth 1 and q,t symmetry",
+      "proof_uses_C002": false,
+      "proof_uses_Gaussian_second_exponent_marginal": false,
+      "proof_uses_saved_target_coefficients": false,
+      "exact_finite_pattern_not_used_as_general_proof": true
+    },
+    {
+      "n": 12,
+      "rule": "simple",
+      "coefficient_at_N": 1,
+      "coefficient_at_N_minus_1": 11,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "near_full_rows": [
+        {
+          "deleted_row_one_based": 1,
+          "deleted_shifted_cell": [
+            0,
+            22
+          ],
+          "partition": [
+            22,
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 11,
+          "even_position_sum": 66,
+          "correction": 65,
+          "statistic": 141,
+          "saturates_to_N_minus_1": false
+        },
+        {
+          "deleted_row_one_based": 2,
+          "deleted_shifted_cell": [
+            1,
+            21
+          ],
+          "partition": [
+            23,
+            20,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 13,
+          "even_position_sum": 65,
+          "correction": 65,
+          "statistic": 143,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 3,
+          "deleted_shifted_cell": [
+            2,
+            20
+          ],
+          "partition": [
+            23,
+            21,
+            18,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 11,
+          "even_position_sum": 66,
+          "correction": 66,
+          "statistic": 143,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 4,
+          "deleted_shifted_cell": [
+            3,
+            19
+          ],
+          "partition": [
+            23,
+            21,
+            19,
+            16,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 13,
+          "even_position_sum": 65,
+          "correction": 65,
+          "statistic": 143,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 5,
+          "deleted_shifted_cell": [
+            4,
+            18
+          ],
+          "partition": [
+            23,
+            21,
+            19,
+            17,
+            14,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 11,
+          "even_position_sum": 66,
+          "correction": 66,
+          "statistic": 143,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 6,
+          "deleted_shifted_cell": [
+            5,
+            17
+          ],
+          "partition": [
+            23,
+            21,
+            19,
+            17,
+            15,
+            12,
+            11,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 13,
+          "even_position_sum": 65,
+          "correction": 65,
+          "statistic": 143,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 7,
+          "deleted_shifted_cell": [
+            6,
+            16
+          ],
+          "partition": [
+            23,
+            21,
+            19,
+            17,
+            15,
+            13,
+            10,
+            9,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 11,
+          "even_position_sum": 66,
+          "correction": 66,
+          "statistic": 143,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 8,
+          "deleted_shifted_cell": [
+            7,
+            15
+          ],
+          "partition": [
+            23,
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            8,
+            7,
+            5,
+            3,
+            1
+          ],
+          "alpha": 13,
+          "even_position_sum": 65,
+          "correction": 65,
+          "statistic": 143,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 9,
+          "deleted_shifted_cell": [
+            8,
+            14
+          ],
+          "partition": [
+            23,
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            6,
+            5,
+            3,
+            1
+          ],
+          "alpha": 11,
+          "even_position_sum": 66,
+          "correction": 66,
+          "statistic": 143,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 10,
+          "deleted_shifted_cell": [
+            9,
+            13
+          ],
+          "partition": [
+            23,
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            4,
+            3,
+            1
+          ],
+          "alpha": 13,
+          "even_position_sum": 65,
+          "correction": 65,
+          "statistic": 143,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 11,
+          "deleted_shifted_cell": [
+            10,
+            12
+          ],
+          "partition": [
+            23,
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "alpha": 11,
+          "even_position_sum": 66,
+          "correction": 66,
+          "statistic": 143,
+          "saturates_to_N_minus_1": true
+        },
+        {
+          "deleted_row_one_based": 12,
+          "deleted_shifted_cell": [
+            11,
+            11
+          ],
+          "partition": [
+            23,
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3
+          ],
+          "alpha": 13,
+          "even_position_sum": 65,
+          "correction": 65,
+          "statistic": 143,
+          "saturates_to_N_minus_1": true
+        }
+      ],
+      "is_global_partner_counterexample": true,
+      "obstruction_source": "unique longest SL2-string at high depth 1 and q,t symmetry",
+      "proof_uses_C002": false,
+      "proof_uses_Gaussian_second_exponent_marginal": false,
+      "proof_uses_saved_target_coefficients": false,
+      "exact_finite_pattern_not_used_as_general_proof": true
+    }
+  ],
+  "explicit_witness_pairs": [
+    {
+      "n": 3,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "required_coefficient_source": "unique longest SL2-string and q,t symmetry",
+      "paths": [
+        {
+          "family": "A",
+          "partition": [
+            5,
+            3
+          ],
+          "word": "NENENN",
+          "area": 1,
+          "part_prefix_statistic": 8,
+          "simple_statistic": 8
+        },
+        {
+          "family": "B",
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "word": "NENNEE",
+          "area": 1,
+          "part_prefix_statistic": 8,
+          "simple_statistic": 8
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "required_coefficient_source": "unique longest SL2-string and q,t symmetry",
+      "paths": [
+        {
+          "family": "A",
+          "partition": [
+            7,
+            5,
+            3
+          ],
+          "word": "NENENENN",
+          "area": 1,
+          "part_prefix_statistic": 15,
+          "simple_statistic": 15
+        },
+        {
+          "family": "B",
+          "partition": [
+            7,
+            5,
+            2,
+            1
+          ],
+          "word": "NENENNEE",
+          "area": 1,
+          "part_prefix_statistic": 15,
+          "simple_statistic": 15
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "required_coefficient_source": "unique longest SL2-string and q,t symmetry",
+      "paths": [
+        {
+          "family": "A",
+          "partition": [
+            9,
+            7,
+            5,
+            3
+          ],
+          "word": "NENENENENN",
+          "area": 1,
+          "part_prefix_statistic": 24,
+          "simple_statistic": 24
+        },
+        {
+          "family": "B",
+          "partition": [
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "word": "NENENENNEE",
+          "area": 1,
+          "part_prefix_statistic": 24,
+          "simple_statistic": 24
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "required_coefficient_source": "unique longest SL2-string and q,t symmetry",
+      "paths": [
+        {
+          "family": "A",
+          "partition": [
+            11,
+            9,
+            7,
+            5,
+            3
+          ],
+          "word": "NENENENENENN",
+          "area": 1,
+          "part_prefix_statistic": 35,
+          "simple_statistic": 35
+        },
+        {
+          "family": "B",
+          "partition": [
+            11,
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "word": "NENENENENNEE",
+          "area": 1,
+          "part_prefix_statistic": 35,
+          "simple_statistic": 35
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "required_coefficient_source": "unique longest SL2-string and q,t symmetry",
+      "paths": [
+        {
+          "family": "A",
+          "partition": [
+            13,
+            11,
+            9,
+            7,
+            5,
+            3
+          ],
+          "word": "NENENENENENENN",
+          "area": 1,
+          "part_prefix_statistic": 48,
+          "simple_statistic": 48
+        },
+        {
+          "family": "B",
+          "partition": [
+            13,
+            11,
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "word": "NENENENENENNEE",
+          "area": 1,
+          "part_prefix_statistic": 48,
+          "simple_statistic": 48
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "required_coefficient_source": "unique longest SL2-string and q,t symmetry",
+      "paths": [
+        {
+          "family": "A",
+          "partition": [
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3
+          ],
+          "word": "NENENENENENENENN",
+          "area": 1,
+          "part_prefix_statistic": 63,
+          "simple_statistic": 63
+        },
+        {
+          "family": "B",
+          "partition": [
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "word": "NENENENENENENNEE",
+          "area": 1,
+          "part_prefix_statistic": 63,
+          "simple_statistic": 63
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "required_coefficient_source": "unique longest SL2-string and q,t symmetry",
+      "paths": [
+        {
+          "family": "A",
+          "partition": [
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3
+          ],
+          "word": "NENENENENENENENENN",
+          "area": 1,
+          "part_prefix_statistic": 80,
+          "simple_statistic": 80
+        },
+        {
+          "family": "B",
+          "partition": [
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "word": "NENENENENENENENNEE",
+          "area": 1,
+          "part_prefix_statistic": 80,
+          "simple_statistic": 80
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "required_coefficient_source": "unique longest SL2-string and q,t symmetry",
+      "paths": [
+        {
+          "family": "A",
+          "partition": [
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3
+          ],
+          "word": "NENENENENENENENENENN",
+          "area": 1,
+          "part_prefix_statistic": 99,
+          "simple_statistic": 99
+        },
+        {
+          "family": "B",
+          "partition": [
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "word": "NENENENENENENENENNEE",
+          "area": 1,
+          "part_prefix_statistic": 99,
+          "simple_statistic": 99
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "required_coefficient_source": "unique longest SL2-string and q,t symmetry",
+      "paths": [
+        {
+          "family": "A",
+          "partition": [
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3
+          ],
+          "word": "NENENENENENENENENENENN",
+          "area": 1,
+          "part_prefix_statistic": 120,
+          "simple_statistic": 120
+        },
+        {
+          "family": "B",
+          "partition": [
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "word": "NENENENENENENENENENNEE",
+          "area": 1,
+          "part_prefix_statistic": 120,
+          "simple_statistic": 120
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "required_target_coefficient_at_area_1_exponent_N_minus_1": 1,
+      "required_coefficient_source": "unique longest SL2-string and q,t symmetry",
+      "paths": [
+        {
+          "family": "A",
+          "partition": [
+            23,
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            3
+          ],
+          "word": "NENENENENENENENENENENENN",
+          "area": 1,
+          "part_prefix_statistic": 143,
+          "simple_statistic": 143
+        },
+        {
+          "family": "B",
+          "partition": [
+            23,
+            21,
+            19,
+            17,
+            15,
+            13,
+            11,
+            9,
+            7,
+            5,
+            2,
+            1
+          ],
+          "word": "NENENENENENENENENENENNEE",
+          "area": 1,
+          "part_prefix_statistic": 143,
+          "simple_statistic": 143
+        }
+      ]
+    }
+  ],
+  "conditional_additive_obstructions": [
+    {
+      "n": 2,
+      "full_staircase_correction_forced_by_zero_area_endpoint": 1,
+      "conditional_area_one_exponents": [
+        3,
+        1
+      ],
+      "conditional_defect_multiset": [
+        0,
+        1
+      ],
+      "number_of_even_indexed_corner_rows": 1,
+      "required_corner_weight_sum": 2,
+      "nonnegative_weights_imply_corner_sum_at_most_full_sum": true,
+      "surplus_over_full_sum": 1,
+      "is_contradiction": true,
+      "assumes_C002_and_qt_symmetry": true,
+      "excludes_only_fixed_nonnegative_additive_cell_weight_corrections": true,
+      "does_not_disprove_C002_or_exclude_nonadditive_statistics": true
+    },
+    {
+      "n": 3,
+      "full_staircase_correction_forced_by_zero_area_endpoint": 3,
+      "conditional_area_one_exponents": [
+        8,
+        6,
+        4
+      ],
+      "conditional_defect_multiset": [
+        0,
+        1,
+        2
+      ],
+      "number_of_even_indexed_corner_rows": 1,
+      "required_corner_weight_sum": 4,
+      "nonnegative_weights_imply_corner_sum_at_most_full_sum": true,
+      "surplus_over_full_sum": 1,
+      "is_contradiction": true,
+      "assumes_C002_and_qt_symmetry": true,
+      "excludes_only_fixed_nonnegative_additive_cell_weight_corrections": true,
+      "does_not_disprove_C002_or_exclude_nonadditive_statistics": true
+    },
+    {
+      "n": 4,
+      "full_staircase_correction_forced_by_zero_area_endpoint": 6,
+      "conditional_area_one_exponents": [
+        15,
+        13,
+        11,
+        9
+      ],
+      "conditional_defect_multiset": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "number_of_even_indexed_corner_rows": 2,
+      "required_corner_weight_sum": 8,
+      "nonnegative_weights_imply_corner_sum_at_most_full_sum": true,
+      "surplus_over_full_sum": 2,
+      "is_contradiction": true,
+      "assumes_C002_and_qt_symmetry": true,
+      "excludes_only_fixed_nonnegative_additive_cell_weight_corrections": true,
+      "does_not_disprove_C002_or_exclude_nonadditive_statistics": true
+    },
+    {
+      "n": 5,
+      "full_staircase_correction_forced_by_zero_area_endpoint": 10,
+      "conditional_area_one_exponents": [
+        24,
+        22,
+        20,
+        18,
+        16
+      ],
+      "conditional_defect_multiset": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "number_of_even_indexed_corner_rows": 2,
+      "required_corner_weight_sum": 12,
+      "nonnegative_weights_imply_corner_sum_at_most_full_sum": true,
+      "surplus_over_full_sum": 2,
+      "is_contradiction": true,
+      "assumes_C002_and_qt_symmetry": true,
+      "excludes_only_fixed_nonnegative_additive_cell_weight_corrections": true,
+      "does_not_disprove_C002_or_exclude_nonadditive_statistics": true
+    },
+    {
+      "n": 6,
+      "full_staircase_correction_forced_by_zero_area_endpoint": 15,
+      "conditional_area_one_exponents": [
+        35,
+        33,
+        31,
+        29,
+        27,
+        25
+      ],
+      "conditional_defect_multiset": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "number_of_even_indexed_corner_rows": 3,
+      "required_corner_weight_sum": 18,
+      "nonnegative_weights_imply_corner_sum_at_most_full_sum": true,
+      "surplus_over_full_sum": 3,
+      "is_contradiction": true,
+      "assumes_C002_and_qt_symmetry": true,
+      "excludes_only_fixed_nonnegative_additive_cell_weight_corrections": true,
+      "does_not_disprove_C002_or_exclude_nonadditive_statistics": true
+    },
+    {
+      "n": 7,
+      "full_staircase_correction_forced_by_zero_area_endpoint": 21,
+      "conditional_area_one_exponents": [
+        48,
+        46,
+        44,
+        42,
+        40,
+        38,
+        36
+      ],
+      "conditional_defect_multiset": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "number_of_even_indexed_corner_rows": 3,
+      "required_corner_weight_sum": 24,
+      "nonnegative_weights_imply_corner_sum_at_most_full_sum": true,
+      "surplus_over_full_sum": 3,
+      "is_contradiction": true,
+      "assumes_C002_and_qt_symmetry": true,
+      "excludes_only_fixed_nonnegative_additive_cell_weight_corrections": true,
+      "does_not_disprove_C002_or_exclude_nonadditive_statistics": true
+    },
+    {
+      "n": 8,
+      "full_staircase_correction_forced_by_zero_area_endpoint": 28,
+      "conditional_area_one_exponents": [
+        63,
+        61,
+        59,
+        57,
+        55,
+        53,
+        51,
+        49
+      ],
+      "conditional_defect_multiset": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "number_of_even_indexed_corner_rows": 4,
+      "required_corner_weight_sum": 32,
+      "nonnegative_weights_imply_corner_sum_at_most_full_sum": true,
+      "surplus_over_full_sum": 4,
+      "is_contradiction": true,
+      "assumes_C002_and_qt_symmetry": true,
+      "excludes_only_fixed_nonnegative_additive_cell_weight_corrections": true,
+      "does_not_disprove_C002_or_exclude_nonadditive_statistics": true
+    },
+    {
+      "n": 9,
+      "full_staircase_correction_forced_by_zero_area_endpoint": 36,
+      "conditional_area_one_exponents": [
+        80,
+        78,
+        76,
+        74,
+        72,
+        70,
+        68,
+        66,
+        64
+      ],
+      "conditional_defect_multiset": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "number_of_even_indexed_corner_rows": 4,
+      "required_corner_weight_sum": 40,
+      "nonnegative_weights_imply_corner_sum_at_most_full_sum": true,
+      "surplus_over_full_sum": 4,
+      "is_contradiction": true,
+      "assumes_C002_and_qt_symmetry": true,
+      "excludes_only_fixed_nonnegative_additive_cell_weight_corrections": true,
+      "does_not_disprove_C002_or_exclude_nonadditive_statistics": true
+    },
+    {
+      "n": 10,
+      "full_staircase_correction_forced_by_zero_area_endpoint": 45,
+      "conditional_area_one_exponents": [
+        99,
+        97,
+        95,
+        93,
+        91,
+        89,
+        87,
+        85,
+        83,
+        81
+      ],
+      "conditional_defect_multiset": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "number_of_even_indexed_corner_rows": 5,
+      "required_corner_weight_sum": 50,
+      "nonnegative_weights_imply_corner_sum_at_most_full_sum": true,
+      "surplus_over_full_sum": 5,
+      "is_contradiction": true,
+      "assumes_C002_and_qt_symmetry": true,
+      "excludes_only_fixed_nonnegative_additive_cell_weight_corrections": true,
+      "does_not_disprove_C002_or_exclude_nonadditive_statistics": true
+    },
+    {
+      "n": 11,
+      "full_staircase_correction_forced_by_zero_area_endpoint": 55,
+      "conditional_area_one_exponents": [
+        120,
+        118,
+        116,
+        114,
+        112,
+        110,
+        108,
+        106,
+        104,
+        102,
+        100
+      ],
+      "conditional_defect_multiset": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "number_of_even_indexed_corner_rows": 5,
+      "required_corner_weight_sum": 60,
+      "nonnegative_weights_imply_corner_sum_at_most_full_sum": true,
+      "surplus_over_full_sum": 5,
+      "is_contradiction": true,
+      "assumes_C002_and_qt_symmetry": true,
+      "excludes_only_fixed_nonnegative_additive_cell_weight_corrections": true,
+      "does_not_disprove_C002_or_exclude_nonadditive_statistics": true
+    },
+    {
+      "n": 12,
+      "full_staircase_correction_forced_by_zero_area_endpoint": 66,
+      "conditional_area_one_exponents": [
+        143,
+        141,
+        139,
+        137,
+        135,
+        133,
+        131,
+        129,
+        127,
+        125,
+        123,
+        121
+      ],
+      "conditional_defect_multiset": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "number_of_even_indexed_corner_rows": 6,
+      "required_corner_weight_sum": 72,
+      "nonnegative_weights_imply_corner_sum_at_most_full_sum": true,
+      "surplus_over_full_sum": 6,
+      "is_contradiction": true,
+      "assumes_C002_and_qt_symmetry": true,
+      "excludes_only_fixed_nonnegative_additive_cell_weight_corrections": true,
+      "does_not_disprove_C002_or_exclude_nonadditive_statistics": true
+    }
+  ],
+  "near_full_regression": {
+    "orders": [
+      {
+        "n": 1,
+        "near_full_partitions_checked": 1,
+        "closed_corner_family_equals_independent_enumeration": true
+      },
+      {
+        "n": 2,
+        "near_full_partitions_checked": 2,
+        "closed_corner_family_equals_independent_enumeration": true
+      },
+      {
+        "n": 3,
+        "near_full_partitions_checked": 3,
+        "closed_corner_family_equals_independent_enumeration": true
+      },
+      {
+        "n": 4,
+        "near_full_partitions_checked": 4,
+        "closed_corner_family_equals_independent_enumeration": true
+      },
+      {
+        "n": 5,
+        "near_full_partitions_checked": 5,
+        "closed_corner_family_equals_independent_enumeration": true
+      },
+      {
+        "n": 6,
+        "near_full_partitions_checked": 6,
+        "closed_corner_family_equals_independent_enumeration": true
+      },
+      {
+        "n": 7,
+        "near_full_partitions_checked": 7,
+        "closed_corner_family_equals_independent_enumeration": true
+      },
+      {
+        "n": 8,
+        "near_full_partitions_checked": 8,
+        "closed_corner_family_equals_independent_enumeration": true
+      },
+      {
+        "n": 9,
+        "near_full_partitions_checked": 9,
+        "closed_corner_family_equals_independent_enumeration": true
+      }
+    ],
+    "finite_checks_are_not_general_proof": true,
+    "target_file_read": false
+  },
+  "marginal_regression": {
+    "orders": [
+      {
+        "n": 2,
+        "fitted_partitions_checked": 6,
+        "required_target_at_area_1_exponent_N_minus_1": 1,
+        "required_target_at_area_2_exponent_N_minus_2": 1,
+        "Gaussian_second_exponent_marginal_used": false,
+        "part_prefix": {
+          "coefficient_at_N": 1,
+          "coefficient_at_N_minus_1": 1,
+          "coefficient_at_N_minus_2": 1,
+          "coefficient_at_N_minus_2_is_finite_observation_only": true
+        },
+        "simple": {
+          "coefficient_at_N": 1,
+          "coefficient_at_N_minus_1": 1,
+          "coefficient_at_N_minus_2": 1,
+          "coefficient_at_N_minus_2_is_finite_observation_only": true
+        }
+      },
+      {
+        "n": 3,
+        "fitted_partitions_checked": 20,
+        "required_target_at_area_1_exponent_N_minus_1": 1,
+        "required_target_at_area_2_exponent_N_minus_2": 1,
+        "Gaussian_second_exponent_marginal_used": false,
+        "part_prefix": {
+          "coefficient_at_N": 1,
+          "coefficient_at_N_minus_1": 2,
+          "coefficient_at_N_minus_2": 1,
+          "coefficient_at_N_minus_2_is_finite_observation_only": true
+        },
+        "simple": {
+          "coefficient_at_N": 1,
+          "coefficient_at_N_minus_1": 2,
+          "coefficient_at_N_minus_2": 1,
+          "coefficient_at_N_minus_2_is_finite_observation_only": true
+        }
+      },
+      {
+        "n": 4,
+        "fitted_partitions_checked": 70,
+        "required_target_at_area_1_exponent_N_minus_1": 1,
+        "required_target_at_area_2_exponent_N_minus_2": 1,
+        "Gaussian_second_exponent_marginal_used": false,
+        "part_prefix": {
+          "coefficient_at_N": 1,
+          "coefficient_at_N_minus_1": 3,
+          "coefficient_at_N_minus_2": 3,
+          "coefficient_at_N_minus_2_is_finite_observation_only": true
+        },
+        "simple": {
+          "coefficient_at_N": 1,
+          "coefficient_at_N_minus_1": 3,
+          "coefficient_at_N_minus_2": 3,
+          "coefficient_at_N_minus_2_is_finite_observation_only": true
+        }
+      },
+      {
+        "n": 5,
+        "fitted_partitions_checked": 252,
+        "required_target_at_area_1_exponent_N_minus_1": 1,
+        "required_target_at_area_2_exponent_N_minus_2": 1,
+        "Gaussian_second_exponent_marginal_used": false,
+        "part_prefix": {
+          "coefficient_at_N": 1,
+          "coefficient_at_N_minus_1": 4,
+          "coefficient_at_N_minus_2": 6,
+          "coefficient_at_N_minus_2_is_finite_observation_only": true
+        },
+        "simple": {
+          "coefficient_at_N": 1,
+          "coefficient_at_N_minus_1": 4,
+          "coefficient_at_N_minus_2": 6,
+          "coefficient_at_N_minus_2_is_finite_observation_only": true
+        }
+      },
+      {
+        "n": 6,
+        "fitted_partitions_checked": 924,
+        "required_target_at_area_1_exponent_N_minus_1": 1,
+        "required_target_at_area_2_exponent_N_minus_2": 1,
+        "Gaussian_second_exponent_marginal_used": false,
+        "part_prefix": {
+          "coefficient_at_N": 1,
+          "coefficient_at_N_minus_1": 5,
+          "coefficient_at_N_minus_2": 10,
+          "coefficient_at_N_minus_2_is_finite_observation_only": true
+        },
+        "simple": {
+          "coefficient_at_N": 1,
+          "coefficient_at_N_minus_1": 5,
+          "coefficient_at_N_minus_2": 10,
+          "coefficient_at_N_minus_2_is_finite_observation_only": true
+        }
+      },
+      {
+        "n": 7,
+        "fitted_partitions_checked": 3432,
+        "required_target_at_area_1_exponent_N_minus_1": 1,
+        "required_target_at_area_2_exponent_N_minus_2": 1,
+        "Gaussian_second_exponent_marginal_used": false,
+        "part_prefix": {
+          "coefficient_at_N": 1,
+          "coefficient_at_N_minus_1": 6,
+          "coefficient_at_N_minus_2": 15,
+          "coefficient_at_N_minus_2_is_finite_observation_only": true
+        },
+        "simple": {
+          "coefficient_at_N": 1,
+          "coefficient_at_N_minus_1": 6,
+          "coefficient_at_N_minus_2": 15,
+          "coefficient_at_N_minus_2_is_finite_observation_only": true
+        }
+      },
+      {
+        "n": 8,
+        "fitted_partitions_checked": 12870,
+        "required_target_at_area_1_exponent_N_minus_1": 1,
+        "required_target_at_area_2_exponent_N_minus_2": 1,
+        "Gaussian_second_exponent_marginal_used": false,
+        "part_prefix": {
+          "coefficient_at_N": 1,
+          "coefficient_at_N_minus_1": 7,
+          "coefficient_at_N_minus_2": 21,
+          "coefficient_at_N_minus_2_is_finite_observation_only": true
+        },
+        "simple": {
+          "coefficient_at_N": 1,
+          "coefficient_at_N_minus_1": 7,
+          "coefficient_at_N_minus_2": 21,
+          "coefficient_at_N_minus_2_is_finite_observation_only": true
+        }
+      },
+      {
+        "n": 9,
+        "fitted_partitions_checked": 48620,
+        "required_target_at_area_1_exponent_N_minus_1": 1,
+        "required_target_at_area_2_exponent_N_minus_2": 1,
+        "Gaussian_second_exponent_marginal_used": false,
+        "part_prefix": {
+          "coefficient_at_N": 1,
+          "coefficient_at_N_minus_1": 8,
+          "coefficient_at_N_minus_2": 28,
+          "coefficient_at_N_minus_2_is_finite_observation_only": true
+        },
+        "simple": {
+          "coefficient_at_N": 1,
+          "coefficient_at_N_minus_1": 8,
+          "coefficient_at_N_minus_2": 28,
+          "coefficient_at_N_minus_2_is_finite_observation_only": true
+        }
+      }
+    ],
+    "target_file_read": false,
+    "N_minus_2_patterns_promoted_to_general_formulas_in_round60": false,
+    "N_minus_2_patterns_promoted_to_general_formulas_in_round61": true,
+    "finite_checks_are_not_general_proof": true
+  },
+  "summary": {
+    "orders_checked": [
+      1,
+      9
+    ],
+    "named_candidates": [
+      "part_prefix",
+      "simple"
+    ],
+    "general_coefficient_at_N_minus_1": "n-1 for every n>=2",
+    "general_obstruction_begins_at_n": 3,
+    "general_obstruction_source": "unique longest SL2-string at high depth 1 and q,t symmetry",
+    "former_Gaussian_t_marginal_proof_valid": false,
+    "conditional_additive_obstruction_begins_at_n": 2,
+    "near_full_partitions_checked": 9,
+    "finite_N_minus_2_pattern_proved_in_round60": false,
+    "N_minus_2_pattern_proved_in_round61": true,
+    "target_audit_in_this_witness": false,
+    "natural_area_partner_found": false,
+    "original_problem_solved": false
+  }
+}

@@ -1,0 +1,2642 @@
+{
+  "metadata": {
+    "witness_kind": "external-integral-augmentation-round53-v1",
+    "round": 53,
+    "date": "2026-12-01",
+    "construction_reads_target_coefficients": false,
+    "target_file_read": false,
+    "solver_used": false,
+    "matching_enumeration_used": false,
+    "old_official_family_modified": false,
+    "general_proof": "文档/定理/图外延拓与长度整性.md",
+    "arbitrary_order_external_augmentation": true,
+    "arbitrary_order_all_paths_length_integral": true,
+    "path_count_remains": "2n-3",
+    "added_vertex_count": "2n-5-floor((n-1)/2)",
+    "minimum_external_additions_proved": false,
+    "minimum_path_cover_on_enlarged_graph_claimed": false,
+    "complete_E_n_cover": false,
+    "arbitrary_order_gaussian_capacity_proved": false,
+    "gaussian_capacity_implies_full_target_compatibility": false,
+    "postconstruction_saved_target_audit_in_this_witness": false,
+    "r_req_is_only_a_model_forced_parameter": true,
+    "negative_r_req_alone_used_as_obstruction": false,
+    "new_official_chains_added": 0,
+    "official_coverage_changed": false,
+    "natural_area_partner_found": false,
+    "complete_path_decomposition": false,
+    "finite_regressions_are_not_general_proofs": true
+  },
+  "generation": {
+    "case_max_n": 10,
+    "formula_max_n": 40
+  },
+  "inverse_rule_regression": {
+    "orders_checked": [
+      1,
+      6
+    ],
+    "paths_checked": 1274,
+    "predecessors_checked": 3579,
+    "block_inverse_equals_independent_string_inverse": true,
+    "positive_area_predecessor_existence_checked": true,
+    "finite_checks_are_not_general_proof": true
+  },
+  "case_regression": [
+    {
+      "n": 5,
+      "old_vertices": 57,
+      "paths": 7,
+      "added_vertices": 3,
+      "total_vertices": 60,
+      "parity_failure_labels_repaired": [
+        "A*C3",
+        "C5",
+        "C6"
+      ],
+      "all_paths_fully_length_integral": true,
+      "bottom_area_certificate": {
+        "middle_paths": 3,
+        "distinct_bottom_areas": 3,
+        "all_bottom_areas_positive": true,
+        "first_segment_strictly_increasing": true,
+        "second_segment_strictly_increasing": true,
+        "second_first_minus_first_previous": 3,
+        "second_next_minus_first_last": 2,
+        "boundary_interlacing": true,
+        "C4_is_the_unique_bottom_area_3n_minus_2": true,
+        "records": [
+          {
+            "label": "C4",
+            "t": 4,
+            "segment": "first",
+            "q": 3,
+            "m": 13
+          },
+          {
+            "label": "C5",
+            "t": 5,
+            "segment": "second",
+            "q": 3,
+            "m": 12
+          },
+          {
+            "label": "C6",
+            "t": 6,
+            "segment": "second",
+            "q": 4,
+            "m": 15
+          }
+        ],
+        "bottom_area_records_sha256": "cfa760aa2c9ab1d712f997cb0bf283bd5ee671939ffe52a37092b5e2b0075bad",
+        "finite_check_is_not_general_proof": true
+      },
+      "external_successor_certificate": {
+        "top": "NNNNENEENE",
+        "top_blocks": [
+          4,
+          1,
+          0,
+          1,
+          0
+        ],
+        "external": "NNNNENEENN",
+        "external_blocks": [
+          4,
+          1,
+          0,
+          2
+        ],
+        "external_area": 12,
+        "old_induced_successors": [
+          "NNNNNEEENE"
+        ],
+        "is_external_for_all_n_at_least_5_by_edge_classification": true
+      },
+      "additions": [
+        {
+          "label": "A*C3",
+          "operation": "append",
+          "word": "NNNNENEENN",
+          "blocks": [
+            4,
+            1,
+            0,
+            2
+          ],
+          "area": 12,
+          "old_path_vertices": 11,
+          "new_path_vertices": 12
+        },
+        {
+          "label": "C5",
+          "operation": "prepend",
+          "word": "NENNNNENNE",
+          "blocks": [
+            1,
+            4,
+            2,
+            0
+          ],
+          "area": 11,
+          "old_path_vertices": 5,
+          "new_path_vertices": 6
+        },
+        {
+          "label": "C6",
+          "operation": "prepend",
+          "word": "NENNNNNNEN",
+          "blocks": [
+            1,
+            6,
+            1
+          ],
+          "area": 14,
+          "old_path_vertices": 5,
+          "new_path_vertices": 6
+        }
+      ],
+      "path_parameters": [
+        {
+          "label": "H",
+          "m": 0,
+          "top_area": 25,
+          "L": 26,
+          "kappa": 0,
+          "r_req": 0
+        },
+        {
+          "label": "A*C3",
+          "m": 1,
+          "top_area": 12,
+          "L": 12,
+          "kappa": 7,
+          "r_req": 6
+        },
+        {
+          "label": "C4",
+          "m": 13,
+          "top_area": 14,
+          "L": 2,
+          "kappa": 12,
+          "r_req": -1
+        },
+        {
+          "label": "C5",
+          "m": 11,
+          "top_area": 16,
+          "L": 6,
+          "kappa": 10,
+          "r_req": -1
+        },
+        {
+          "label": "C6",
+          "m": 14,
+          "top_area": 19,
+          "L": 6,
+          "kappa": 10,
+          "r_req": -4
+        },
+        {
+          "label": "P-",
+          "m": 17,
+          "top_area": 20,
+          "L": 4,
+          "kappa": 11,
+          "r_req": -6
+        },
+        {
+          "label": "Q-",
+          "m": 19,
+          "top_area": 22,
+          "L": 4,
+          "kappa": 11,
+          "r_req": -8
+        }
+      ],
+      "rank_records": [
+        {
+          "kappa": 0,
+          "length": 26,
+          "labels": [
+            "H"
+          ],
+          "demand": 1,
+          "g_previous": 0,
+          "g": 1,
+          "capacity": 1
+        },
+        {
+          "kappa": 7,
+          "length": 12,
+          "labels": [
+            "A*C3"
+          ],
+          "demand": 1,
+          "g_previous": 9,
+          "g": 11,
+          "capacity": 2
+        },
+        {
+          "kappa": 10,
+          "length": 6,
+          "labels": [
+            "C5",
+            "C6"
+          ],
+          "demand": 2,
+          "g_previous": 16,
+          "g": 18,
+          "capacity": 2
+        },
+        {
+          "kappa": 11,
+          "length": 4,
+          "labels": [
+            "P-",
+            "Q-"
+          ],
+          "demand": 2,
+          "g_previous": 18,
+          "g": 19,
+          "capacity": 1
+        },
+        {
+          "kappa": 12,
+          "length": 2,
+          "labels": [
+            "C4"
+          ],
+          "demand": 1,
+          "g_previous": 19,
+          "g": 20,
+          "capacity": 1
+        }
+      ],
+      "residual_diagonal_compatible": false,
+      "residual_length_excess": [
+        {
+          "kappa": 11,
+          "labels": [
+            "P-",
+            "Q-"
+          ],
+          "demand": 2,
+          "capacity": 1,
+          "excess": 1
+        }
+      ],
+      "zero_length_multiplicity_labels": [],
+      "C5_repair": null,
+      "cover_sha256": "e16e58b19d4e90cfc70562679fb6f904ae061186ac4fdf02e56b20ec0606b152",
+      "additions_sha256": "2beb6ae440ddd43b286b7046bef0d1da93ffae92e232c6b19f4d330d10f19601",
+      "direct_full_induced_edge_check": true,
+      "target_file_read": false,
+      "solver_or_matching_used": false,
+      "minimum_path_cover_on_enlarged_graph_claimed": false,
+      "minimum_external_additions_claimed": false,
+      "full_target_compatibility_claimed": false,
+      "complete_E_n_cover": false,
+      "finite_check_is_not_general_proof": true
+    },
+    {
+      "n": 6,
+      "old_vertices": 84,
+      "paths": 9,
+      "added_vertices": 5,
+      "total_vertices": 89,
+      "parity_failure_labels_repaired": [
+        "A*C3",
+        "C5",
+        "C6",
+        "C7",
+        "C8"
+      ],
+      "all_paths_fully_length_integral": true,
+      "bottom_area_certificate": {
+        "middle_paths": 5,
+        "distinct_bottom_areas": 5,
+        "all_bottom_areas_positive": true,
+        "first_segment_strictly_increasing": true,
+        "second_segment_strictly_increasing": true,
+        "second_first_minus_first_previous": 3,
+        "second_next_minus_first_last": 2,
+        "boundary_interlacing": true,
+        "C4_is_the_unique_bottom_area_3n_minus_2": true,
+        "records": [
+          {
+            "label": "C4",
+            "t": 4,
+            "segment": "first",
+            "q": 3,
+            "m": 16
+          },
+          {
+            "label": "C5",
+            "t": 5,
+            "segment": "first",
+            "q": 4,
+            "m": 20
+          },
+          {
+            "label": "C6",
+            "t": 6,
+            "segment": "second",
+            "q": 4,
+            "m": 19
+          },
+          {
+            "label": "C7",
+            "t": 7,
+            "segment": "second",
+            "q": 5,
+            "m": 22
+          },
+          {
+            "label": "C8",
+            "t": 8,
+            "segment": "second",
+            "q": 6,
+            "m": 25
+          }
+        ],
+        "bottom_area_records_sha256": "483cb403a6bebe60b167e1e25ee4e1b52fe237f90f92d816af8ee17c365412a3",
+        "finite_check_is_not_general_proof": true
+      },
+      "external_successor_certificate": {
+        "top": "NNNNENENEENE",
+        "top_blocks": [
+          4,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "external": "NNNNENENEENN",
+        "external_blocks": [
+          4,
+          1,
+          1,
+          0,
+          2
+        ],
+        "external_area": 15,
+        "old_induced_successors": [],
+        "is_external_for_all_n_at_least_5_by_edge_classification": true
+      },
+      "additions": [
+        {
+          "label": "A*C3",
+          "operation": "append",
+          "word": "NNNNENENEENN",
+          "blocks": [
+            4,
+            1,
+            1,
+            0,
+            2
+          ],
+          "area": 15,
+          "old_path_vertices": 14,
+          "new_path_vertices": 15
+        },
+        {
+          "label": "C5",
+          "operation": "prepend",
+          "word": "NNNNENNENENE",
+          "blocks": [
+            4,
+            2,
+            1,
+            1,
+            0
+          ],
+          "area": 19,
+          "old_path_vertices": 2,
+          "new_path_vertices": 3
+        },
+        {
+          "label": "C6",
+          "operation": "prepend",
+          "word": "NENNNNNENNEN",
+          "blocks": [
+            1,
+            5,
+            2,
+            1
+          ],
+          "area": 18,
+          "old_path_vertices": 6,
+          "new_path_vertices": 7
+        },
+        {
+          "label": "C7",
+          "operation": "prepend",
+          "word": "NENNNNNNNENE",
+          "blocks": [
+            1,
+            7,
+            1,
+            0
+          ],
+          "area": 21,
+          "old_path_vertices": 6,
+          "new_path_vertices": 7
+        },
+        {
+          "label": "C8",
+          "operation": "prepend",
+          "word": "NNENNNNNNNEN",
+          "blocks": [
+            2,
+            7,
+            1
+          ],
+          "area": 24,
+          "old_path_vertices": 6,
+          "new_path_vertices": 7
+        }
+      ],
+      "path_parameters": [
+        {
+          "label": "H",
+          "m": 0,
+          "top_area": 36,
+          "L": 37,
+          "kappa": 0,
+          "r_req": 0
+        },
+        {
+          "label": "A*C3",
+          "m": 1,
+          "top_area": 15,
+          "L": 15,
+          "kappa": 11,
+          "r_req": 10
+        },
+        {
+          "label": "C4",
+          "m": 16,
+          "top_area": 18,
+          "L": 3,
+          "kappa": 17,
+          "r_req": 1
+        },
+        {
+          "label": "C5",
+          "m": 19,
+          "top_area": 21,
+          "L": 3,
+          "kappa": 17,
+          "r_req": -2
+        },
+        {
+          "label": "C6",
+          "m": 18,
+          "top_area": 24,
+          "L": 7,
+          "kappa": 15,
+          "r_req": -3
+        },
+        {
+          "label": "C7",
+          "m": 21,
+          "top_area": 27,
+          "L": 7,
+          "kappa": 15,
+          "r_req": -6
+        },
+        {
+          "label": "C8",
+          "m": 24,
+          "top_area": 30,
+          "L": 7,
+          "kappa": 15,
+          "r_req": -9
+        },
+        {
+          "label": "P-",
+          "m": 27,
+          "top_area": 31,
+          "L": 5,
+          "kappa": 16,
+          "r_req": -11
+        },
+        {
+          "label": "Q-",
+          "m": 29,
+          "top_area": 33,
+          "L": 5,
+          "kappa": 16,
+          "r_req": -13
+        }
+      ],
+      "rank_records": [
+        {
+          "kappa": 0,
+          "length": 37,
+          "labels": [
+            "H"
+          ],
+          "demand": 1,
+          "g_previous": 0,
+          "g": 1,
+          "capacity": 1
+        },
+        {
+          "kappa": 11,
+          "length": 15,
+          "labels": [
+            "A*C3"
+          ],
+          "demand": 1,
+          "g_previous": 28,
+          "g": 32,
+          "capacity": 4
+        },
+        {
+          "kappa": 15,
+          "length": 7,
+          "labels": [
+            "C6",
+            "C7",
+            "C8"
+          ],
+          "demand": 3,
+          "g_previous": 48,
+          "g": 51,
+          "capacity": 3
+        },
+        {
+          "kappa": 16,
+          "length": 5,
+          "labels": [
+            "P-",
+            "Q-"
+          ],
+          "demand": 2,
+          "g_previous": 51,
+          "g": 55,
+          "capacity": 4
+        },
+        {
+          "kappa": 17,
+          "length": 3,
+          "labels": [
+            "C4",
+            "C5"
+          ],
+          "demand": 2,
+          "g_previous": 55,
+          "g": 55,
+          "capacity": 0
+        }
+      ],
+      "residual_diagonal_compatible": false,
+      "residual_length_excess": [
+        {
+          "kappa": 17,
+          "labels": [
+            "C4",
+            "C5"
+          ],
+          "demand": 2,
+          "capacity": 0,
+          "excess": 2
+        }
+      ],
+      "zero_length_multiplicity_labels": [
+        "C4",
+        "C5"
+      ],
+      "C5_repair": {
+        "predecessor_blocks": [
+          4,
+          2,
+          1,
+          1,
+          0
+        ],
+        "m": 19,
+        "top_area": 21,
+        "L": 3,
+        "kappa": 17,
+        "r_req": -2
+      },
+      "cover_sha256": "45b8d064cb36a84709824ab8364dc61e915673a62bdb28f8fc7637c68244b3e9",
+      "additions_sha256": "fac994e14e4b7525a3f1700f6d90af3a7d0884e60122de35487d9d164f34a702",
+      "direct_full_induced_edge_check": true,
+      "target_file_read": false,
+      "solver_or_matching_used": false,
+      "minimum_path_cover_on_enlarged_graph_claimed": false,
+      "minimum_external_additions_claimed": false,
+      "full_target_compatibility_claimed": false,
+      "complete_E_n_cover": false,
+      "finite_check_is_not_general_proof": true
+    },
+    {
+      "n": 7,
+      "old_vertices": 116,
+      "paths": 11,
+      "added_vertices": 6,
+      "total_vertices": 122,
+      "parity_failure_labels_repaired": [
+        "A*C3",
+        "C5",
+        "C7",
+        "C8",
+        "C9",
+        "C10"
+      ],
+      "all_paths_fully_length_integral": true,
+      "bottom_area_certificate": {
+        "middle_paths": 7,
+        "distinct_bottom_areas": 7,
+        "all_bottom_areas_positive": true,
+        "first_segment_strictly_increasing": true,
+        "second_segment_strictly_increasing": true,
+        "second_first_minus_first_previous": 3,
+        "second_next_minus_first_last": 2,
+        "boundary_interlacing": true,
+        "C4_is_the_unique_bottom_area_3n_minus_2": true,
+        "records": [
+          {
+            "label": "C4",
+            "t": 4,
+            "segment": "first",
+            "q": 3,
+            "m": 19
+          },
+          {
+            "label": "C5",
+            "t": 5,
+            "segment": "first",
+            "q": 4,
+            "m": 24
+          },
+          {
+            "label": "C6",
+            "t": 6,
+            "segment": "first",
+            "q": 5,
+            "m": 29
+          },
+          {
+            "label": "C7",
+            "t": 7,
+            "segment": "second",
+            "q": 5,
+            "m": 27
+          },
+          {
+            "label": "C8",
+            "t": 8,
+            "segment": "second",
+            "q": 6,
+            "m": 31
+          },
+          {
+            "label": "C9",
+            "t": 9,
+            "segment": "second",
+            "q": 7,
+            "m": 34
+          },
+          {
+            "label": "C10",
+            "t": 10,
+            "segment": "second",
+            "q": 8,
+            "m": 37
+          }
+        ],
+        "bottom_area_records_sha256": "d2d6ab990e85158e54c3f54f98b6876a17a286ad7d80f295b73eddcf3c8e27f3",
+        "finite_check_is_not_general_proof": true
+      },
+      "external_successor_certificate": {
+        "top": "NNNNENENENEENE",
+        "top_blocks": [
+          4,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "external": "NNNNENENENEENN",
+        "external_blocks": [
+          4,
+          1,
+          1,
+          1,
+          0,
+          2
+        ],
+        "external_area": 18,
+        "old_induced_successors": [],
+        "is_external_for_all_n_at_least_5_by_edge_classification": true
+      },
+      "additions": [
+        {
+          "label": "A*C3",
+          "operation": "append",
+          "word": "NNNNENENENEENN",
+          "blocks": [
+            4,
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "area": 18,
+          "old_path_vertices": 17,
+          "new_path_vertices": 18
+        },
+        {
+          "label": "C5",
+          "operation": "prepend",
+          "word": "NNNNENNENENENE",
+          "blocks": [
+            4,
+            2,
+            1,
+            1,
+            1,
+            0
+          ],
+          "area": 23,
+          "old_path_vertices": 3,
+          "new_path_vertices": 4
+        },
+        {
+          "label": "C7",
+          "operation": "prepend",
+          "word": "NENNNNNNENNENE",
+          "blocks": [
+            1,
+            6,
+            2,
+            1,
+            0
+          ],
+          "area": 26,
+          "old_path_vertices": 7,
+          "new_path_vertices": 8
+        },
+        {
+          "label": "C8",
+          "operation": "prepend",
+          "word": "NENNNNNNNNENEN",
+          "blocks": [
+            1,
+            8,
+            1,
+            1
+          ],
+          "area": 30,
+          "old_path_vertices": 7,
+          "new_path_vertices": 8
+        },
+        {
+          "label": "C9",
+          "operation": "prepend",
+          "word": "NNENNNNNNNNENE",
+          "blocks": [
+            2,
+            8,
+            1,
+            0
+          ],
+          "area": 33,
+          "old_path_vertices": 7,
+          "new_path_vertices": 8
+        },
+        {
+          "label": "C10",
+          "operation": "prepend",
+          "word": "NNNENNNNNNNNEN",
+          "blocks": [
+            3,
+            8,
+            1
+          ],
+          "area": 36,
+          "old_path_vertices": 7,
+          "new_path_vertices": 8
+        }
+      ],
+      "path_parameters": [
+        {
+          "label": "H",
+          "m": 0,
+          "top_area": 49,
+          "L": 50,
+          "kappa": 0,
+          "r_req": 0
+        },
+        {
+          "label": "A*C3",
+          "m": 1,
+          "top_area": 18,
+          "L": 18,
+          "kappa": 16,
+          "r_req": 15
+        },
+        {
+          "label": "C4",
+          "m": 19,
+          "top_area": 22,
+          "L": 4,
+          "kappa": 23,
+          "r_req": 4
+        },
+        {
+          "label": "C5",
+          "m": 23,
+          "top_area": 26,
+          "L": 4,
+          "kappa": 23,
+          "r_req": 0
+        },
+        {
+          "label": "C6",
+          "m": 29,
+          "top_area": 30,
+          "L": 2,
+          "kappa": 24,
+          "r_req": -5
+        },
+        {
+          "label": "C7",
+          "m": 26,
+          "top_area": 33,
+          "L": 8,
+          "kappa": 21,
+          "r_req": -5
+        },
+        {
+          "label": "C8",
+          "m": 30,
+          "top_area": 37,
+          "L": 8,
+          "kappa": 21,
+          "r_req": -9
+        },
+        {
+          "label": "C9",
+          "m": 33,
+          "top_area": 40,
+          "L": 8,
+          "kappa": 21,
+          "r_req": -12
+        },
+        {
+          "label": "C10",
+          "m": 36,
+          "top_area": 43,
+          "L": 8,
+          "kappa": 21,
+          "r_req": -15
+        },
+        {
+          "label": "P-",
+          "m": 39,
+          "top_area": 44,
+          "L": 6,
+          "kappa": 22,
+          "r_req": -17
+        },
+        {
+          "label": "Q-",
+          "m": 41,
+          "top_area": 46,
+          "L": 6,
+          "kappa": 22,
+          "r_req": -19
+        }
+      ],
+      "rank_records": [
+        {
+          "kappa": 0,
+          "length": 50,
+          "labels": [
+            "H"
+          ],
+          "demand": 1,
+          "g_previous": 0,
+          "g": 1,
+          "capacity": 1
+        },
+        {
+          "kappa": 16,
+          "length": 18,
+          "labels": [
+            "A*C3"
+          ],
+          "demand": 1,
+          "g_previous": 87,
+          "g": 100,
+          "capacity": 13
+        },
+        {
+          "kappa": 21,
+          "length": 8,
+          "labels": [
+            "C7",
+            "C8",
+            "C9",
+            "C10"
+          ],
+          "demand": 4,
+          "g_previous": 146,
+          "g": 155,
+          "capacity": 9
+        },
+        {
+          "kappa": 22,
+          "length": 6,
+          "labels": [
+            "P-",
+            "Q-"
+          ],
+          "demand": 2,
+          "g_previous": 155,
+          "g": 162,
+          "capacity": 7
+        },
+        {
+          "kappa": 23,
+          "length": 4,
+          "labels": [
+            "C4",
+            "C5"
+          ],
+          "demand": 2,
+          "g_previous": 162,
+          "g": 166,
+          "capacity": 4
+        },
+        {
+          "kappa": 24,
+          "length": 2,
+          "labels": [
+            "C6"
+          ],
+          "demand": 1,
+          "g_previous": 166,
+          "g": 169,
+          "capacity": 3
+        }
+      ],
+      "residual_diagonal_compatible": true,
+      "residual_length_excess": [],
+      "zero_length_multiplicity_labels": [],
+      "C5_repair": {
+        "predecessor_blocks": [
+          4,
+          2,
+          1,
+          1,
+          1,
+          0
+        ],
+        "m": 23,
+        "top_area": 26,
+        "L": 4,
+        "kappa": 23,
+        "r_req": 0
+      },
+      "cover_sha256": "a2ebb52f6d29a4dadbbb1f16c3fa30169753e69a564c4ceef904e51b35df3492",
+      "additions_sha256": "f27a3af3af8bec42ddf2c02a445a64036fe70889dbbb597aa632a38b2209becc",
+      "direct_full_induced_edge_check": true,
+      "target_file_read": false,
+      "solver_or_matching_used": false,
+      "minimum_path_cover_on_enlarged_graph_claimed": false,
+      "minimum_external_additions_claimed": false,
+      "full_target_compatibility_claimed": false,
+      "complete_E_n_cover": false,
+      "finite_check_is_not_general_proof": true
+    },
+    {
+      "n": 8,
+      "old_vertices": 153,
+      "paths": 13,
+      "added_vertices": 8,
+      "total_vertices": 161,
+      "parity_failure_labels_repaired": [
+        "A*C3",
+        "C5",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11",
+        "C12"
+      ],
+      "all_paths_fully_length_integral": true,
+      "bottom_area_certificate": {
+        "middle_paths": 9,
+        "distinct_bottom_areas": 9,
+        "all_bottom_areas_positive": true,
+        "first_segment_strictly_increasing": true,
+        "second_segment_strictly_increasing": true,
+        "second_first_minus_first_previous": 3,
+        "second_next_minus_first_last": 2,
+        "boundary_interlacing": true,
+        "C4_is_the_unique_bottom_area_3n_minus_2": true,
+        "records": [
+          {
+            "label": "C4",
+            "t": 4,
+            "segment": "first",
+            "q": 3,
+            "m": 22
+          },
+          {
+            "label": "C5",
+            "t": 5,
+            "segment": "first",
+            "q": 4,
+            "m": 28
+          },
+          {
+            "label": "C6",
+            "t": 6,
+            "segment": "first",
+            "q": 5,
+            "m": 34
+          },
+          {
+            "label": "C7",
+            "t": 7,
+            "segment": "first",
+            "q": 6,
+            "m": 39
+          },
+          {
+            "label": "C8",
+            "t": 8,
+            "segment": "second",
+            "q": 6,
+            "m": 37
+          },
+          {
+            "label": "C9",
+            "t": 9,
+            "segment": "second",
+            "q": 7,
+            "m": 41
+          },
+          {
+            "label": "C10",
+            "t": 10,
+            "segment": "second",
+            "q": 8,
+            "m": 45
+          },
+          {
+            "label": "C11",
+            "t": 11,
+            "segment": "second",
+            "q": 9,
+            "m": 48
+          },
+          {
+            "label": "C12",
+            "t": 12,
+            "segment": "second",
+            "q": 10,
+            "m": 51
+          }
+        ],
+        "bottom_area_records_sha256": "33b232bc2b6f95eeb10dddafc78f8d3cc6b239ddd81cee6500911f9e03a477fb",
+        "finite_check_is_not_general_proof": true
+      },
+      "external_successor_certificate": {
+        "top": "NNNNENENENENEENE",
+        "top_blocks": [
+          4,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "external": "NNNNENENENENEENN",
+        "external_blocks": [
+          4,
+          1,
+          1,
+          1,
+          1,
+          0,
+          2
+        ],
+        "external_area": 21,
+        "old_induced_successors": [],
+        "is_external_for_all_n_at_least_5_by_edge_classification": true
+      },
+      "additions": [
+        {
+          "label": "A*C3",
+          "operation": "append",
+          "word": "NNNNENENENENEENN",
+          "blocks": [
+            4,
+            1,
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "area": 21,
+          "old_path_vertices": 20,
+          "new_path_vertices": 21
+        },
+        {
+          "label": "C5",
+          "operation": "prepend",
+          "word": "NNNNENNENENENENE",
+          "blocks": [
+            4,
+            2,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "area": 27,
+          "old_path_vertices": 4,
+          "new_path_vertices": 5
+        },
+        {
+          "label": "C7",
+          "operation": "prepend",
+          "word": "NNNNNNENNENENENE",
+          "blocks": [
+            6,
+            2,
+            1,
+            1,
+            1,
+            0
+          ],
+          "area": 38,
+          "old_path_vertices": 2,
+          "new_path_vertices": 3
+        },
+        {
+          "label": "C8",
+          "operation": "prepend",
+          "word": "NENNNNNNNENNENEN",
+          "blocks": [
+            1,
+            7,
+            2,
+            1,
+            1
+          ],
+          "area": 36,
+          "old_path_vertices": 8,
+          "new_path_vertices": 9
+        },
+        {
+          "label": "C9",
+          "operation": "prepend",
+          "word": "NENNNNNNNNNENENE",
+          "blocks": [
+            1,
+            9,
+            1,
+            1,
+            0
+          ],
+          "area": 40,
+          "old_path_vertices": 8,
+          "new_path_vertices": 9
+        },
+        {
+          "label": "C10",
+          "operation": "prepend",
+          "word": "NNENNNNNNNNNENEN",
+          "blocks": [
+            2,
+            9,
+            1,
+            1
+          ],
+          "area": 44,
+          "old_path_vertices": 8,
+          "new_path_vertices": 9
+        },
+        {
+          "label": "C11",
+          "operation": "prepend",
+          "word": "NNNENNNNNNNNNENE",
+          "blocks": [
+            3,
+            9,
+            1,
+            0
+          ],
+          "area": 47,
+          "old_path_vertices": 8,
+          "new_path_vertices": 9
+        },
+        {
+          "label": "C12",
+          "operation": "prepend",
+          "word": "NNNNENNNNNNNNNEN",
+          "blocks": [
+            4,
+            9,
+            1
+          ],
+          "area": 50,
+          "old_path_vertices": 8,
+          "new_path_vertices": 9
+        }
+      ],
+      "path_parameters": [
+        {
+          "label": "H",
+          "m": 0,
+          "top_area": 64,
+          "L": 65,
+          "kappa": 0,
+          "r_req": 0
+        },
+        {
+          "label": "A*C3",
+          "m": 1,
+          "top_area": 21,
+          "L": 21,
+          "kappa": 22,
+          "r_req": 21
+        },
+        {
+          "label": "C4",
+          "m": 22,
+          "top_area": 26,
+          "L": 5,
+          "kappa": 30,
+          "r_req": 8
+        },
+        {
+          "label": "C5",
+          "m": 27,
+          "top_area": 31,
+          "L": 5,
+          "kappa": 30,
+          "r_req": 3
+        },
+        {
+          "label": "C6",
+          "m": 34,
+          "top_area": 36,
+          "L": 3,
+          "kappa": 31,
+          "r_req": -3
+        },
+        {
+          "label": "C7",
+          "m": 38,
+          "top_area": 40,
+          "L": 3,
+          "kappa": 31,
+          "r_req": -7
+        },
+        {
+          "label": "C8",
+          "m": 36,
+          "top_area": 44,
+          "L": 9,
+          "kappa": 28,
+          "r_req": -8
+        },
+        {
+          "label": "C9",
+          "m": 40,
+          "top_area": 48,
+          "L": 9,
+          "kappa": 28,
+          "r_req": -12
+        },
+        {
+          "label": "C10",
+          "m": 44,
+          "top_area": 52,
+          "L": 9,
+          "kappa": 28,
+          "r_req": -16
+        },
+        {
+          "label": "C11",
+          "m": 47,
+          "top_area": 55,
+          "L": 9,
+          "kappa": 28,
+          "r_req": -19
+        },
+        {
+          "label": "C12",
+          "m": 50,
+          "top_area": 58,
+          "L": 9,
+          "kappa": 28,
+          "r_req": -22
+        },
+        {
+          "label": "P-",
+          "m": 53,
+          "top_area": 59,
+          "L": 7,
+          "kappa": 29,
+          "r_req": -24
+        },
+        {
+          "label": "Q-",
+          "m": 55,
+          "top_area": 61,
+          "L": 7,
+          "kappa": 29,
+          "r_req": -26
+        }
+      ],
+      "rank_records": [
+        {
+          "kappa": 0,
+          "length": 65,
+          "labels": [
+            "H"
+          ],
+          "demand": 1,
+          "g_previous": 0,
+          "g": 1,
+          "capacity": 1
+        },
+        {
+          "kappa": 22,
+          "length": 21,
+          "labels": [
+            "A*C3"
+          ],
+          "demand": 1,
+          "g_previous": 284,
+          "g": 319,
+          "capacity": 35
+        },
+        {
+          "kappa": 28,
+          "length": 9,
+          "labels": [
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "demand": 5,
+          "g_previous": 461,
+          "g": 486,
+          "capacity": 25
+        },
+        {
+          "kappa": 29,
+          "length": 7,
+          "labels": [
+            "P-",
+            "Q-"
+          ],
+          "demand": 2,
+          "g_previous": 486,
+          "g": 499,
+          "capacity": 13
+        },
+        {
+          "kappa": 30,
+          "length": 5,
+          "labels": [
+            "C4",
+            "C5"
+          ],
+          "demand": 2,
+          "g_previous": 499,
+          "g": 515,
+          "capacity": 16
+        },
+        {
+          "kappa": 31,
+          "length": 3,
+          "labels": [
+            "C6",
+            "C7"
+          ],
+          "demand": 2,
+          "g_previous": 515,
+          "g": 519,
+          "capacity": 4
+        }
+      ],
+      "residual_diagonal_compatible": true,
+      "residual_length_excess": [],
+      "zero_length_multiplicity_labels": [],
+      "C5_repair": {
+        "predecessor_blocks": [
+          4,
+          2,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "m": 27,
+        "top_area": 31,
+        "L": 5,
+        "kappa": 30,
+        "r_req": 3
+      },
+      "cover_sha256": "da084c4d581feaa9ba6333868b64e5477fe02250f48a43121345aa28396ebc07",
+      "additions_sha256": "233e026e71a3682b35283a1d4101755deeeafa9732dcaed140b6b47aa087d804",
+      "direct_full_induced_edge_check": true,
+      "target_file_read": false,
+      "solver_or_matching_used": false,
+      "minimum_path_cover_on_enlarged_graph_claimed": false,
+      "minimum_external_additions_claimed": false,
+      "full_target_compatibility_claimed": false,
+      "complete_E_n_cover": false,
+      "finite_check_is_not_general_proof": true
+    },
+    {
+      "n": 9,
+      "old_vertices": 195,
+      "paths": 15,
+      "added_vertices": 9,
+      "total_vertices": 204,
+      "parity_failure_labels_repaired": [
+        "A*C3",
+        "C5",
+        "C7",
+        "C9",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14"
+      ],
+      "all_paths_fully_length_integral": true,
+      "bottom_area_certificate": {
+        "middle_paths": 11,
+        "distinct_bottom_areas": 11,
+        "all_bottom_areas_positive": true,
+        "first_segment_strictly_increasing": true,
+        "second_segment_strictly_increasing": true,
+        "second_first_minus_first_previous": 3,
+        "second_next_minus_first_last": 2,
+        "boundary_interlacing": true,
+        "C4_is_the_unique_bottom_area_3n_minus_2": true,
+        "records": [
+          {
+            "label": "C4",
+            "t": 4,
+            "segment": "first",
+            "q": 3,
+            "m": 25
+          },
+          {
+            "label": "C5",
+            "t": 5,
+            "segment": "first",
+            "q": 4,
+            "m": 32
+          },
+          {
+            "label": "C6",
+            "t": 6,
+            "segment": "first",
+            "q": 5,
+            "m": 39
+          },
+          {
+            "label": "C7",
+            "t": 7,
+            "segment": "first",
+            "q": 6,
+            "m": 45
+          },
+          {
+            "label": "C8",
+            "t": 8,
+            "segment": "first",
+            "q": 7,
+            "m": 51
+          },
+          {
+            "label": "C9",
+            "t": 9,
+            "segment": "second",
+            "q": 7,
+            "m": 48
+          },
+          {
+            "label": "C10",
+            "t": 10,
+            "segment": "second",
+            "q": 8,
+            "m": 53
+          },
+          {
+            "label": "C11",
+            "t": 11,
+            "segment": "second",
+            "q": 9,
+            "m": 57
+          },
+          {
+            "label": "C12",
+            "t": 12,
+            "segment": "second",
+            "q": 10,
+            "m": 61
+          },
+          {
+            "label": "C13",
+            "t": 13,
+            "segment": "second",
+            "q": 11,
+            "m": 64
+          },
+          {
+            "label": "C14",
+            "t": 14,
+            "segment": "second",
+            "q": 12,
+            "m": 67
+          }
+        ],
+        "bottom_area_records_sha256": "3a613e297ed8578e5cc9f4f5a0512b5b6b0c124b1917a786c3871e4434b339c7",
+        "finite_check_is_not_general_proof": true
+      },
+      "external_successor_certificate": {
+        "top": "NNNNENENENENENEENE",
+        "top_blocks": [
+          4,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "external": "NNNNENENENENENEENN",
+        "external_blocks": [
+          4,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          2
+        ],
+        "external_area": 24,
+        "old_induced_successors": [],
+        "is_external_for_all_n_at_least_5_by_edge_classification": true
+      },
+      "additions": [
+        {
+          "label": "A*C3",
+          "operation": "append",
+          "word": "NNNNENENENENENEENN",
+          "blocks": [
+            4,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "area": 24,
+          "old_path_vertices": 23,
+          "new_path_vertices": 24
+        },
+        {
+          "label": "C5",
+          "operation": "prepend",
+          "word": "NNNNENNENENENENENE",
+          "blocks": [
+            4,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "area": 31,
+          "old_path_vertices": 5,
+          "new_path_vertices": 6
+        },
+        {
+          "label": "C7",
+          "operation": "prepend",
+          "word": "NNNNNNENNENENENENE",
+          "blocks": [
+            6,
+            2,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "area": 44,
+          "old_path_vertices": 3,
+          "new_path_vertices": 4
+        },
+        {
+          "label": "C9",
+          "operation": "prepend",
+          "word": "NENNNNNNNNENNENENE",
+          "blocks": [
+            1,
+            8,
+            2,
+            1,
+            1,
+            0
+          ],
+          "area": 47,
+          "old_path_vertices": 9,
+          "new_path_vertices": 10
+        },
+        {
+          "label": "C10",
+          "operation": "prepend",
+          "word": "NENNNNNNNNNNENENEN",
+          "blocks": [
+            1,
+            10,
+            1,
+            1,
+            1
+          ],
+          "area": 52,
+          "old_path_vertices": 9,
+          "new_path_vertices": 10
+        },
+        {
+          "label": "C11",
+          "operation": "prepend",
+          "word": "NNENNNNNNNNNNENENE",
+          "blocks": [
+            2,
+            10,
+            1,
+            1,
+            0
+          ],
+          "area": 56,
+          "old_path_vertices": 9,
+          "new_path_vertices": 10
+        },
+        {
+          "label": "C12",
+          "operation": "prepend",
+          "word": "NNNENNNNNNNNNNENEN",
+          "blocks": [
+            3,
+            10,
+            1,
+            1
+          ],
+          "area": 60,
+          "old_path_vertices": 9,
+          "new_path_vertices": 10
+        },
+        {
+          "label": "C13",
+          "operation": "prepend",
+          "word": "NNNNENNNNNNNNNNENE",
+          "blocks": [
+            4,
+            10,
+            1,
+            0
+          ],
+          "area": 63,
+          "old_path_vertices": 9,
+          "new_path_vertices": 10
+        },
+        {
+          "label": "C14",
+          "operation": "prepend",
+          "word": "NNNNNENNNNNNNNNNEN",
+          "blocks": [
+            5,
+            10,
+            1
+          ],
+          "area": 66,
+          "old_path_vertices": 9,
+          "new_path_vertices": 10
+        }
+      ],
+      "path_parameters": [
+        {
+          "label": "H",
+          "m": 0,
+          "top_area": 81,
+          "L": 82,
+          "kappa": 0,
+          "r_req": 0
+        },
+        {
+          "label": "A*C3",
+          "m": 1,
+          "top_area": 24,
+          "L": 24,
+          "kappa": 29,
+          "r_req": 28
+        },
+        {
+          "label": "C4",
+          "m": 25,
+          "top_area": 30,
+          "L": 6,
+          "kappa": 38,
+          "r_req": 13
+        },
+        {
+          "label": "C5",
+          "m": 31,
+          "top_area": 36,
+          "L": 6,
+          "kappa": 38,
+          "r_req": 7
+        },
+        {
+          "label": "C6",
+          "m": 39,
+          "top_area": 42,
+          "L": 4,
+          "kappa": 39,
+          "r_req": 0
+        },
+        {
+          "label": "C7",
+          "m": 44,
+          "top_area": 47,
+          "L": 4,
+          "kappa": 39,
+          "r_req": -5
+        },
+        {
+          "label": "C8",
+          "m": 51,
+          "top_area": 52,
+          "L": 2,
+          "kappa": 40,
+          "r_req": -11
+        },
+        {
+          "label": "C9",
+          "m": 47,
+          "top_area": 56,
+          "L": 10,
+          "kappa": 36,
+          "r_req": -11
+        },
+        {
+          "label": "C10",
+          "m": 52,
+          "top_area": 61,
+          "L": 10,
+          "kappa": 36,
+          "r_req": -16
+        },
+        {
+          "label": "C11",
+          "m": 56,
+          "top_area": 65,
+          "L": 10,
+          "kappa": 36,
+          "r_req": -20
+        },
+        {
+          "label": "C12",
+          "m": 60,
+          "top_area": 69,
+          "L": 10,
+          "kappa": 36,
+          "r_req": -24
+        },
+        {
+          "label": "C13",
+          "m": 63,
+          "top_area": 72,
+          "L": 10,
+          "kappa": 36,
+          "r_req": -27
+        },
+        {
+          "label": "C14",
+          "m": 66,
+          "top_area": 75,
+          "L": 10,
+          "kappa": 36,
+          "r_req": -30
+        },
+        {
+          "label": "P-",
+          "m": 69,
+          "top_area": 76,
+          "L": 8,
+          "kappa": 37,
+          "r_req": -32
+        },
+        {
+          "label": "Q-",
+          "m": 71,
+          "top_area": 78,
+          "L": 8,
+          "kappa": 37,
+          "r_req": -34
+        }
+      ],
+      "rank_records": [
+        {
+          "kappa": 0,
+          "length": 82,
+          "labels": [
+            "H"
+          ],
+          "demand": 1,
+          "g_previous": 0,
+          "g": 1,
+          "capacity": 1
+        },
+        {
+          "kappa": 29,
+          "length": 24,
+          "labels": [
+            "A*C3"
+          ],
+          "demand": 1,
+          "g_previous": 954,
+          "g": 1040,
+          "capacity": 86
+        },
+        {
+          "kappa": 36,
+          "length": 10,
+          "labels": [
+            "C9",
+            "C10",
+            "C11",
+            "C12",
+            "C13",
+            "C14"
+          ],
+          "demand": 6,
+          "g_previous": 1499,
+          "g": 1555,
+          "capacity": 56
+        },
+        {
+          "kappa": 37,
+          "length": 8,
+          "labels": [
+            "P-",
+            "Q-"
+          ],
+          "demand": 2,
+          "g_previous": 1555,
+          "g": 1598,
+          "capacity": 43
+        },
+        {
+          "kappa": 38,
+          "length": 6,
+          "labels": [
+            "C4",
+            "C5"
+          ],
+          "demand": 2,
+          "g_previous": 1598,
+          "g": 1632,
+          "capacity": 34
+        },
+        {
+          "kappa": 39,
+          "length": 4,
+          "labels": [
+            "C6",
+            "C7"
+          ],
+          "demand": 2,
+          "g_previous": 1632,
+          "g": 1656,
+          "capacity": 24
+        },
+        {
+          "kappa": 40,
+          "length": 2,
+          "labels": [
+            "C8"
+          ],
+          "demand": 1,
+          "g_previous": 1656,
+          "g": 1667,
+          "capacity": 11
+        }
+      ],
+      "residual_diagonal_compatible": true,
+      "residual_length_excess": [],
+      "zero_length_multiplicity_labels": [],
+      "C5_repair": {
+        "predecessor_blocks": [
+          4,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "m": 31,
+        "top_area": 36,
+        "L": 6,
+        "kappa": 38,
+        "r_req": 7
+      },
+      "cover_sha256": "b2efad382af67d601a30b044c3c00e586ef93c74d8d9a49c382cf95b5701e00d",
+      "additions_sha256": "a5569a148a6082fb06af7c047e7544424109795b3588ea7122afb586856597a6",
+      "direct_full_induced_edge_check": true,
+      "target_file_read": false,
+      "solver_or_matching_used": false,
+      "minimum_path_cover_on_enlarged_graph_claimed": false,
+      "minimum_external_additions_claimed": false,
+      "full_target_compatibility_claimed": false,
+      "complete_E_n_cover": false,
+      "finite_check_is_not_general_proof": true
+    },
+    {
+      "n": 10,
+      "old_vertices": 242,
+      "paths": 17,
+      "added_vertices": 11,
+      "total_vertices": 253,
+      "parity_failure_labels_repaired": [
+        "A*C3",
+        "C5",
+        "C7",
+        "C9",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16"
+      ],
+      "all_paths_fully_length_integral": true,
+      "bottom_area_certificate": {
+        "middle_paths": 13,
+        "distinct_bottom_areas": 13,
+        "all_bottom_areas_positive": true,
+        "first_segment_strictly_increasing": true,
+        "second_segment_strictly_increasing": true,
+        "second_first_minus_first_previous": 3,
+        "second_next_minus_first_last": 2,
+        "boundary_interlacing": true,
+        "C4_is_the_unique_bottom_area_3n_minus_2": true,
+        "records": [
+          {
+            "label": "C4",
+            "t": 4,
+            "segment": "first",
+            "q": 3,
+            "m": 28
+          },
+          {
+            "label": "C5",
+            "t": 5,
+            "segment": "first",
+            "q": 4,
+            "m": 36
+          },
+          {
+            "label": "C6",
+            "t": 6,
+            "segment": "first",
+            "q": 5,
+            "m": 44
+          },
+          {
+            "label": "C7",
+            "t": 7,
+            "segment": "first",
+            "q": 6,
+            "m": 51
+          },
+          {
+            "label": "C8",
+            "t": 8,
+            "segment": "first",
+            "q": 7,
+            "m": 58
+          },
+          {
+            "label": "C9",
+            "t": 9,
+            "segment": "first",
+            "q": 8,
+            "m": 64
+          },
+          {
+            "label": "C10",
+            "t": 10,
+            "segment": "second",
+            "q": 8,
+            "m": 61
+          },
+          {
+            "label": "C11",
+            "t": 11,
+            "segment": "second",
+            "q": 9,
+            "m": 66
+          },
+          {
+            "label": "C12",
+            "t": 12,
+            "segment": "second",
+            "q": 10,
+            "m": 71
+          },
+          {
+            "label": "C13",
+            "t": 13,
+            "segment": "second",
+            "q": 11,
+            "m": 75
+          },
+          {
+            "label": "C14",
+            "t": 14,
+            "segment": "second",
+            "q": 12,
+            "m": 79
+          },
+          {
+            "label": "C15",
+            "t": 15,
+            "segment": "second",
+            "q": 13,
+            "m": 82
+          },
+          {
+            "label": "C16",
+            "t": 16,
+            "segment": "second",
+            "q": 14,
+            "m": 85
+          }
+        ],
+        "bottom_area_records_sha256": "937158f810c462e8583c16bb408a81e9b398e728a2f5d960e9afc8b482f828f6",
+        "finite_check_is_not_general_proof": true
+      },
+      "external_successor_certificate": {
+        "top": "NNNNENENENENENENEENE",
+        "top_blocks": [
+          4,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "external": "NNNNENENENENENENEENN",
+        "external_blocks": [
+          4,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          2
+        ],
+        "external_area": 27,
+        "old_induced_successors": [],
+        "is_external_for_all_n_at_least_5_by_edge_classification": true
+      },
+      "additions": [
+        {
+          "label": "A*C3",
+          "operation": "append",
+          "word": "NNNNENENENENENENEENN",
+          "blocks": [
+            4,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "area": 27,
+          "old_path_vertices": 26,
+          "new_path_vertices": 27
+        },
+        {
+          "label": "C5",
+          "operation": "prepend",
+          "word": "NNNNENNENENENENENENE",
+          "blocks": [
+            4,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "area": 35,
+          "old_path_vertices": 6,
+          "new_path_vertices": 7
+        },
+        {
+          "label": "C7",
+          "operation": "prepend",
+          "word": "NNNNNNENNENENENENENE",
+          "blocks": [
+            6,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "area": 50,
+          "old_path_vertices": 4,
+          "new_path_vertices": 5
+        },
+        {
+          "label": "C9",
+          "operation": "prepend",
+          "word": "NNNNNNNNENNENENENENE",
+          "blocks": [
+            8,
+            2,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "area": 63,
+          "old_path_vertices": 2,
+          "new_path_vertices": 3
+        },
+        {
+          "label": "C10",
+          "operation": "prepend",
+          "word": "NENNNNNNNNNENNENENEN",
+          "blocks": [
+            1,
+            9,
+            2,
+            1,
+            1,
+            1
+          ],
+          "area": 60,
+          "old_path_vertices": 10,
+          "new_path_vertices": 11
+        },
+        {
+          "label": "C11",
+          "operation": "prepend",
+          "word": "NENNNNNNNNNNNENENENE",
+          "blocks": [
+            1,
+            11,
+            1,
+            1,
+            1,
+            0
+          ],
+          "area": 65,
+          "old_path_vertices": 10,
+          "new_path_vertices": 11
+        },
+        {
+          "label": "C12",
+          "operation": "prepend",
+          "word": "NNENNNNNNNNNNNENENEN",
+          "blocks": [
+            2,
+            11,
+            1,
+            1,
+            1
+          ],
+          "area": 70,
+          "old_path_vertices": 10,
+          "new_path_vertices": 11
+        },
+        {
+          "label": "C13",
+          "operation": "prepend",
+          "word": "NNNENNNNNNNNNNNENENE",
+          "blocks": [
+            3,
+            11,
+            1,
+            1,
+            0
+          ],
+          "area": 74,
+          "old_path_vertices": 10,
+          "new_path_vertices": 11
+        },
+        {
+          "label": "C14",
+          "operation": "prepend",
+          "word": "NNNNENNNNNNNNNNNENEN",
+          "blocks": [
+            4,
+            11,
+            1,
+            1
+          ],
+          "area": 78,
+          "old_path_vertices": 10,
+          "new_path_vertices": 11
+        },
+        {
+          "label": "C15",
+          "operation": "prepend",
+          "word": "NNNNNENNNNNNNNNNNENE",
+          "blocks": [
+            5,
+            11,
+            1,
+            0
+          ],
+          "area": 81,
+          "old_path_vertices": 10,
+          "new_path_vertices": 11
+        },
+        {
+          "label": "C16",
+          "operation": "prepend",
+          "word": "NNNNNNENNNNNNNNNNNEN",
+          "blocks": [
+            6,
+            11,
+            1
+          ],
+          "area": 84,
+          "old_path_vertices": 10,
+          "new_path_vertices": 11
+        }
+      ],
+      "path_parameters": [
+        {
+          "label": "H",
+          "m": 0,
+          "top_area": 100,
+          "L": 101,
+          "kappa": 0,
+          "r_req": 0
+        },
+        {
+          "label": "A*C3",
+          "m": 1,
+          "top_area": 27,
+          "L": 27,
+          "kappa": 37,
+          "r_req": 36
+        },
+        {
+          "label": "C4",
+          "m": 28,
+          "top_area": 34,
+          "L": 7,
+          "kappa": 47,
+          "r_req": 19
+        },
+        {
+          "label": "C5",
+          "m": 35,
+          "top_area": 41,
+          "L": 7,
+          "kappa": 47,
+          "r_req": 12
+        },
+        {
+          "label": "C6",
+          "m": 44,
+          "top_area": 48,
+          "L": 5,
+          "kappa": 48,
+          "r_req": 4
+        },
+        {
+          "label": "C7",
+          "m": 50,
+          "top_area": 54,
+          "L": 5,
+          "kappa": 48,
+          "r_req": -2
+        },
+        {
+          "label": "C8",
+          "m": 58,
+          "top_area": 60,
+          "L": 3,
+          "kappa": 49,
+          "r_req": -9
+        },
+        {
+          "label": "C9",
+          "m": 63,
+          "top_area": 65,
+          "L": 3,
+          "kappa": 49,
+          "r_req": -14
+        },
+        {
+          "label": "C10",
+          "m": 60,
+          "top_area": 70,
+          "L": 11,
+          "kappa": 45,
+          "r_req": -15
+        },
+        {
+          "label": "C11",
+          "m": 65,
+          "top_area": 75,
+          "L": 11,
+          "kappa": 45,
+          "r_req": -20
+        },
+        {
+          "label": "C12",
+          "m": 70,
+          "top_area": 80,
+          "L": 11,
+          "kappa": 45,
+          "r_req": -25
+        },
+        {
+          "label": "C13",
+          "m": 74,
+          "top_area": 84,
+          "L": 11,
+          "kappa": 45,
+          "r_req": -29
+        },
+        {
+          "label": "C14",
+          "m": 78,
+          "top_area": 88,
+          "L": 11,
+          "kappa": 45,
+          "r_req": -33
+        },
+        {
+          "label": "C15",
+          "m": 81,
+          "top_area": 91,
+          "L": 11,
+          "kappa": 45,
+          "r_req": -36
+        },
+        {
+          "label": "C16",
+          "m": 84,
+          "top_area": 94,
+          "L": 11,
+          "kappa": 45,
+          "r_req": -39
+        },
+        {
+          "label": "P-",
+          "m": 87,
+          "top_area": 95,
+          "L": 9,
+          "kappa": 46,
+          "r_req": -41
+        },
+        {
+          "label": "Q-",
+          "m": 89,
+          "top_area": 97,
+          "L": 9,
+          "kappa": 46,
+          "r_req": -43
+        }
+      ],
+      "rank_records": [
+        {
+          "kappa": 0,
+          "length": 101,
+          "labels": [
+            "H"
+          ],
+          "demand": 1,
+          "g_previous": 0,
+          "g": 1,
+          "capacity": 1
+        },
+        {
+          "kappa": 37,
+          "length": 27,
+          "labels": [
+            "A*C3"
+          ],
+          "demand": 1,
+          "g_previous": 3246,
+          "g": 3481,
+          "capacity": 235
+        },
+        {
+          "kappa": 45,
+          "length": 11,
+          "labels": [
+            "C10",
+            "C11",
+            "C12",
+            "C13",
+            "C14",
+            "C15",
+            "C16"
+          ],
+          "demand": 7,
+          "g_previous": 4959,
+          "g": 5095,
+          "capacity": 136
+        },
+        {
+          "kappa": 46,
+          "length": 9,
+          "labels": [
+            "P-",
+            "Q-"
+          ],
+          "demand": 2,
+          "g_previous": 5095,
+          "g": 5226,
+          "capacity": 131
+        },
+        {
+          "kappa": 47,
+          "length": 7,
+          "labels": [
+            "C4",
+            "C5"
+          ],
+          "demand": 2,
+          "g_previous": 5226,
+          "g": 5311,
+          "capacity": 85
+        },
+        {
+          "kappa": 48,
+          "length": 5,
+          "labels": [
+            "C6",
+            "C7"
+          ],
+          "demand": 2,
+          "g_previous": 5311,
+          "g": 5392,
+          "capacity": 81
+        },
+        {
+          "kappa": 49,
+          "length": 3,
+          "labels": [
+            "C8",
+            "C9"
+          ],
+          "demand": 2,
+          "g_previous": 5392,
+          "g": 5424,
+          "capacity": 32
+        }
+      ],
+      "residual_diagonal_compatible": true,
+      "residual_length_excess": [],
+      "zero_length_multiplicity_labels": [],
+      "C5_repair": {
+        "predecessor_blocks": [
+          4,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "m": 35,
+        "top_area": 41,
+        "L": 7,
+        "kappa": 47,
+        "r_req": 12
+      },
+      "cover_sha256": "1a5ae1283938e7aefb4a46cf8969f2fb4d4051d775dff73c533af501e87cd272",
+      "additions_sha256": "9b69c9de4e219939f3e9c1f0a6eb6d1693976396f4af97a21abf64f91f4c9aa4",
+      "direct_full_induced_edge_check": true,
+      "target_file_read": false,
+      "solver_or_matching_used": false,
+      "minimum_path_cover_on_enlarged_graph_claimed": false,
+      "minimum_external_additions_claimed": false,
+      "full_target_compatibility_claimed": false,
+      "complete_E_n_cover": false,
+      "finite_check_is_not_general_proof": true
+    }
+  ],
+  "closed_formula_regression": {
+    "orders_checked": [
+      11,
+      40
+    ],
+    "orders_count": 30,
+    "paths_checked": 1440,
+    "old_vertices_checked": 53915,
+    "external_vertices_added": 1020,
+    "total_vertices_checked": 54935,
+    "middle_bottom_areas_checked": 1320,
+    "rank_groups_checked": 450,
+    "all_orders_fully_length_integral": true,
+    "all_added_vertices_distinct_and_external": true,
+    "residual_diagonal_obstruction_orders": [],
+    "residual_diagonal_passing_orders": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "arbitrary_order_gaussian_capacity_claimed": false,
+    "finite_checks_are_not_general_proof": true
+  }
+}

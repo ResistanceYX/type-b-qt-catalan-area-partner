@@ -1,0 +1,6061 @@
+{
+  "metadata": {
+    "witness_kind": "high-area-alternating-sum-round57-v1",
+    "round": 57,
+    "date": "2026-12-01",
+    "construction_reads_target_coefficients": false,
+    "target_file_read_by_build_or_verify": false,
+    "exploratory_saved_target_comparison_used": true,
+    "exploratory_target_output_is_not_proof_input": true,
+    "saved_target_direct_computation_orders": [
+      5,
+      6
+    ],
+    "saved_target_conditional_completion_orders": [
+      7,
+      8,
+      9
+    ],
+    "saved_target_agreement_is_not_an_arbitrary_order_theorem": true,
+    "solver_used_by_build_or_verify": false,
+    "external_combinatorial_input": "Sylvester odd/distinct bijection preserves length/alternating sum",
+    "general_proof": "文档/定理/高位交错和与稳定弦.md",
+    "candidate_statistic": "alternating sum of the high-area root-filter strict partition",
+    "high_area_range": "0<=h<2n, area=N-h",
+    "general_generating_identity_proved": true,
+    "general_target_high_area_identity_proved": false,
+    "stable_array_target_conjecture_proved": false,
+    "pointwise_values_forced_by_parameter_counts": false,
+    "natural_area_partner_found": false,
+    "complete_path_decomposition": false,
+    "old_official_family_modified": false,
+    "new_official_chains_added": 0,
+    "official_coverage_changed": false,
+    "original_problem_solved": false
+  },
+  "generation": {
+    "max_n": 60,
+    "max_h": 16,
+    "path_max_n": 9
+  },
+  "generating_identity": {
+    "coefficient_range": [
+      0,
+      15
+    ],
+    "strict_partition_counts": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      10,
+      12,
+      15,
+      18,
+      22,
+      27
+    ],
+    "active_string_entry_counts": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4,
+      5
+    ],
+    "entry_count_is_strict_count_difference": true,
+    "sylvester_bijections_checked": 16,
+    "odd_strict_pairs_checked": 137,
+    "high_terms_checked": 137,
+    "three_expansions_equal": true,
+    "finite_checks_are_not_general_proof": true,
+    "target_file_read": false
+  },
+  "orders": [
+    {
+      "n": 5,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 6,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 7,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 8,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 9,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 10,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 11,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 12,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 13,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 14,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 15,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 16,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 17,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 18,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 19,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 20,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 21,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 22,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 23,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 24,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 25,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 26,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 27,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 28,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 29,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 30,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 31,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 32,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 33,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 34,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 35,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 36,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 37,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 38,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 39,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 40,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 41,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 42,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 43,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 44,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 45,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 46,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 47,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 48,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 49,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 50,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 51,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 52,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 53,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 54,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 55,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 56,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 57,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 58,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 59,
+      "forced_through_depth": 7,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T6",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 6,
+          "entry_alternating_sum": 2
+        },
+        {
+          "label": "T7",
+          "even_position_sum_r": 3,
+          "entry_depth_v": 7,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 17,
+      "high_path_terms_with_multiplicity": 19,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    },
+    {
+      "n": 60,
+      "forced_through_depth": 5,
+      "forced_string_sources": [
+        {
+          "label": "H",
+          "even_position_sum_r": 0,
+          "entry_depth_v": 0,
+          "entry_alternating_sum": 0
+        },
+        {
+          "label": "T3",
+          "even_position_sum_r": 1,
+          "entry_depth_v": 3,
+          "entry_alternating_sum": 1
+        },
+        {
+          "label": "T5",
+          "even_position_sum_r": 2,
+          "entry_depth_v": 5,
+          "entry_alternating_sum": 1
+        }
+      ],
+      "forced_high_terms": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "distinct_high_term_positions": 10,
+      "high_path_terms_with_multiplicity": 10,
+      "forced_terms_equal_alternating_sum": true,
+      "pointwise_path_assignment_is_not_forced_by_parameter_counts": true,
+      "target_file_read": false
+    }
+  ],
+  "path_regression": {
+    "orders": [
+      {
+        "n": 5,
+        "paths_checked": 252,
+        "high_area_paths_checked": 33,
+        "maximum_depth": 9,
+        "path_terms_equal_active_string_terms": true
+      },
+      {
+        "n": 6,
+        "paths_checked": 924,
+        "high_area_paths_checked": 55,
+        "maximum_depth": 11,
+        "path_terms_equal_active_string_terms": true
+      },
+      {
+        "n": 7,
+        "paths_checked": 3432,
+        "high_area_paths_checked": 88,
+        "maximum_depth": 13,
+        "path_terms_equal_active_string_terms": true
+      },
+      {
+        "n": 8,
+        "paths_checked": 12870,
+        "high_area_paths_checked": 137,
+        "maximum_depth": 15,
+        "path_terms_equal_active_string_terms": true
+      },
+      {
+        "n": 9,
+        "paths_checked": 48620,
+        "high_area_paths_checked": 207,
+        "maximum_depth": 17,
+        "path_terms_equal_active_string_terms": true
+      }
+    ],
+    "paths_checked": 66098,
+    "high_area_paths_checked": 520,
+    "finite_path_regressions_are_not_general_target_proof": true,
+    "target_file_read": false
+  },
+  "sharpness": [
+    {
+      "n": 7,
+      "feasible_family": "round56_n7_base",
+      "model": "full area marginal and all Gaussian diagonal differences",
+      "full_marginals_reverified": true,
+      "matches_alternating_sum_through_depth": 7,
+      "first_difference_depth": 8,
+      "first_difference_h_s_feasible_candidate": [
+        [
+          8,
+          2,
+          1,
+          2
+        ],
+        [
+          8,
+          4,
+          3,
+          2
+        ]
+      ],
+      "conclusion": "the two specializations do not force alternating sum at the next layer",
+      "path_level_saturated_chain_realization_claimed": false,
+      "target_file_read": false
+    },
+    {
+      "n": 8,
+      "feasible_family": "round56_n8_alternative",
+      "model": "full area marginal and all Gaussian diagonal differences",
+      "full_marginals_reverified": true,
+      "matches_alternating_sum_through_depth": 5,
+      "first_difference_depth": 6,
+      "first_difference_h_s_feasible_candidate": [
+        [
+          6,
+          2,
+          1,
+          2
+        ],
+        [
+          6,
+          58,
+          1,
+          0
+        ]
+      ],
+      "conclusion": "the two specializations do not force alternating sum at the next layer",
+      "path_level_saturated_chain_realization_claimed": false,
+      "target_file_read": false
+    }
+  ],
+  "summary": {
+    "orders_checked": [
+      5,
+      60
+    ],
+    "orders_count": 56,
+    "odd_orders_count": 28,
+    "all_order_forced_depth_range": "0<=h<=5 for all n>=5",
+    "odd_order_forced_depth_range": "0<=h<=7 for odd n>=5",
+    "all_order_forced_path_terms_with_multiplicity": 560,
+    "additional_odd_order_forced_path_terms_with_multiplicity": 252,
+    "generating_identity_coefficients_checked": 16,
+    "sharpness_first_differences": {
+      "7": 8,
+      "8": 6
+    },
+    "entry_row_difference_formula_proved_for_defined_array": true,
+    "entry_row_difference_formula_for_arbitrary_feasible_family": false,
+    "target_coefficients_required": false,
+    "general_target_high_area_identity_proved": false,
+    "original_problem_solved": false
+  }
+}

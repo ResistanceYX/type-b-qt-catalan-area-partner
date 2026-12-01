@@ -1,0 +1,426 @@
+{
+  "metadata": {
+    "witness_kind": "global-strict-partition-round59-v1",
+    "round": 59,
+    "date": "2026-12-01",
+    "construction_reads_target_coefficients": false,
+    "target_file_read_by_build_or_verify": false,
+    "solver_used_by_build_or_verify": false,
+    "general_proof": "文档/定理/全局互异分拆坐标.md",
+    "global_root_filter_strict_partition_bijection_proved": true,
+    "global_area_formula_proved": true,
+    "raw_alternating_sum_is_global_partner": false,
+    "raw_alternating_zero_area_obstruction_for_every_n_at_least_2": true,
+    "conditional_corner_formula_is_unconditional_target_theorem": false,
+    "literal_complement_obstruction_conditional_on_C002": true,
+    "natural_area_partner_found": false,
+    "complete_path_decomposition": false,
+    "original_problem_solved": false
+  },
+  "generation": {
+    "max_n": 9
+  },
+  "general_formulas": {
+    "staircase": "delta_n=(2n-1,2n-3,...,1)",
+    "area": "area(D)=n^2-|mu(D)|",
+    "zero_area_raw_alternating_sum": "alpha(delta_n)=n",
+    "zero_area_required_second_exponent": "n^2",
+    "conditional_symmetric_mate": "|nu|=n^2-alpha(mu), s(nu)=n^2-|mu|",
+    "literal_complement_size": "n^2-|mu|"
+  },
+  "path_regression": {
+    "orders": [
+      {
+        "n": 1,
+        "paths_checked": 2,
+        "fitted_strict_partitions_checked": 2,
+        "expected_central_binomial": 2,
+        "high_area_paths_checked": 2,
+        "all_path_labels_unique": true,
+        "all_fitted_partitions_reached": true,
+        "all_inverse_words_match_independent_path_enumeration": true,
+        "area_equals_n_squared_minus_partition_size": true,
+        "old_high_interfaces_checked": false,
+        "old_high_interfaces_not_applicable_below_order_five": true
+      },
+      {
+        "n": 2,
+        "paths_checked": 6,
+        "fitted_strict_partitions_checked": 6,
+        "expected_central_binomial": 6,
+        "high_area_paths_checked": 5,
+        "all_path_labels_unique": true,
+        "all_fitted_partitions_reached": true,
+        "all_inverse_words_match_independent_path_enumeration": true,
+        "area_equals_n_squared_minus_partition_size": true,
+        "old_high_interfaces_checked": false,
+        "old_high_interfaces_not_applicable_below_order_five": true
+      },
+      {
+        "n": 3,
+        "paths_checked": 20,
+        "fitted_strict_partitions_checked": 20,
+        "expected_central_binomial": 20,
+        "high_area_paths_checked": 10,
+        "all_path_labels_unique": true,
+        "all_fitted_partitions_reached": true,
+        "all_inverse_words_match_independent_path_enumeration": true,
+        "area_equals_n_squared_minus_partition_size": true,
+        "old_high_interfaces_checked": false,
+        "old_high_interfaces_not_applicable_below_order_five": true
+      },
+      {
+        "n": 4,
+        "paths_checked": 70,
+        "fitted_strict_partitions_checked": 70,
+        "expected_central_binomial": 70,
+        "high_area_paths_checked": 19,
+        "all_path_labels_unique": true,
+        "all_fitted_partitions_reached": true,
+        "all_inverse_words_match_independent_path_enumeration": true,
+        "area_equals_n_squared_minus_partition_size": true,
+        "old_high_interfaces_checked": false,
+        "old_high_interfaces_not_applicable_below_order_five": true
+      },
+      {
+        "n": 5,
+        "paths_checked": 252,
+        "fitted_strict_partitions_checked": 252,
+        "expected_central_binomial": 252,
+        "high_area_paths_checked": 33,
+        "all_path_labels_unique": true,
+        "all_fitted_partitions_reached": true,
+        "all_inverse_words_match_independent_path_enumeration": true,
+        "area_equals_n_squared_minus_partition_size": true,
+        "old_high_interfaces_checked": true,
+        "old_high_interfaces_not_applicable_below_order_five": false
+      },
+      {
+        "n": 6,
+        "paths_checked": 924,
+        "fitted_strict_partitions_checked": 924,
+        "expected_central_binomial": 924,
+        "high_area_paths_checked": 55,
+        "all_path_labels_unique": true,
+        "all_fitted_partitions_reached": true,
+        "all_inverse_words_match_independent_path_enumeration": true,
+        "area_equals_n_squared_minus_partition_size": true,
+        "old_high_interfaces_checked": true,
+        "old_high_interfaces_not_applicable_below_order_five": false
+      },
+      {
+        "n": 7,
+        "paths_checked": 3432,
+        "fitted_strict_partitions_checked": 3432,
+        "expected_central_binomial": 3432,
+        "high_area_paths_checked": 88,
+        "all_path_labels_unique": true,
+        "all_fitted_partitions_reached": true,
+        "all_inverse_words_match_independent_path_enumeration": true,
+        "area_equals_n_squared_minus_partition_size": true,
+        "old_high_interfaces_checked": true,
+        "old_high_interfaces_not_applicable_below_order_five": false
+      },
+      {
+        "n": 8,
+        "paths_checked": 12870,
+        "fitted_strict_partitions_checked": 12870,
+        "expected_central_binomial": 12870,
+        "high_area_paths_checked": 137,
+        "all_path_labels_unique": true,
+        "all_fitted_partitions_reached": true,
+        "all_inverse_words_match_independent_path_enumeration": true,
+        "area_equals_n_squared_minus_partition_size": true,
+        "old_high_interfaces_checked": true,
+        "old_high_interfaces_not_applicable_below_order_five": false
+      },
+      {
+        "n": 9,
+        "paths_checked": 48620,
+        "fitted_strict_partitions_checked": 48620,
+        "expected_central_binomial": 48620,
+        "high_area_paths_checked": 207,
+        "all_path_labels_unique": true,
+        "all_fitted_partitions_reached": true,
+        "all_inverse_words_match_independent_path_enumeration": true,
+        "area_equals_n_squared_minus_partition_size": true,
+        "old_high_interfaces_checked": true,
+        "old_high_interfaces_not_applicable_below_order_five": false
+      }
+    ],
+    "paths_checked": 66196,
+    "fitted_strict_partitions_checked": 66196,
+    "high_area_paths_checked": 556,
+    "global_bijection_checked_for_orders": [
+      1,
+      9
+    ],
+    "finite_checks_are_not_general_proof": true,
+    "target_file_read": false
+  },
+  "zero_area_records": [
+    {
+      "n": 1,
+      "word": "NE",
+      "partition": [
+        1
+      ],
+      "area": 0,
+      "alternating_sum": 1,
+      "required_second_exponent_by_longest_string_and_symmetry": 1,
+      "is_counterexample": false
+    },
+    {
+      "n": 2,
+      "word": "NENE",
+      "partition": [
+        3,
+        1
+      ],
+      "area": 0,
+      "alternating_sum": 2,
+      "required_second_exponent_by_longest_string_and_symmetry": 4,
+      "is_counterexample": true
+    },
+    {
+      "n": 3,
+      "word": "NENENE",
+      "partition": [
+        5,
+        3,
+        1
+      ],
+      "area": 0,
+      "alternating_sum": 3,
+      "required_second_exponent_by_longest_string_and_symmetry": 9,
+      "is_counterexample": true
+    },
+    {
+      "n": 4,
+      "word": "NENENENE",
+      "partition": [
+        7,
+        5,
+        3,
+        1
+      ],
+      "area": 0,
+      "alternating_sum": 4,
+      "required_second_exponent_by_longest_string_and_symmetry": 16,
+      "is_counterexample": true
+    },
+    {
+      "n": 5,
+      "word": "NENENENENE",
+      "partition": [
+        9,
+        7,
+        5,
+        3,
+        1
+      ],
+      "area": 0,
+      "alternating_sum": 5,
+      "required_second_exponent_by_longest_string_and_symmetry": 25,
+      "is_counterexample": true
+    },
+    {
+      "n": 6,
+      "word": "NENENENENENE",
+      "partition": [
+        11,
+        9,
+        7,
+        5,
+        3,
+        1
+      ],
+      "area": 0,
+      "alternating_sum": 6,
+      "required_second_exponent_by_longest_string_and_symmetry": 36,
+      "is_counterexample": true
+    },
+    {
+      "n": 7,
+      "word": "NENENENENENENE",
+      "partition": [
+        13,
+        11,
+        9,
+        7,
+        5,
+        3,
+        1
+      ],
+      "area": 0,
+      "alternating_sum": 7,
+      "required_second_exponent_by_longest_string_and_symmetry": 49,
+      "is_counterexample": true
+    },
+    {
+      "n": 8,
+      "word": "NENENENENENENENE",
+      "partition": [
+        15,
+        13,
+        11,
+        9,
+        7,
+        5,
+        3,
+        1
+      ],
+      "area": 0,
+      "alternating_sum": 8,
+      "required_second_exponent_by_longest_string_and_symmetry": 64,
+      "is_counterexample": true
+    },
+    {
+      "n": 9,
+      "word": "NENENENENENENENENE",
+      "partition": [
+        17,
+        15,
+        13,
+        11,
+        9,
+        7,
+        5,
+        3,
+        1
+      ],
+      "area": 0,
+      "alternating_sum": 9,
+      "required_second_exponent_by_longest_string_and_symmetry": 81,
+      "is_counterexample": true
+    }
+  ],
+  "conditional_complement_records": [
+    {
+      "n": 2,
+      "high_partition": [
+        2,
+        1
+      ],
+      "depth": 3,
+      "alternating_sum": 1,
+      "literal_complement_size": 1,
+      "required_global_partition_size_under_C002_and_symmetry": 3,
+      "sizes_differ": true,
+      "conditional_on_C002": true,
+      "excludes_non_size_preserving_or_more_general_involutions": false
+    },
+    {
+      "n": 3,
+      "high_partition": [
+        2,
+        1
+      ],
+      "depth": 3,
+      "alternating_sum": 1,
+      "literal_complement_size": 6,
+      "required_global_partition_size_under_C002_and_symmetry": 8,
+      "sizes_differ": true,
+      "conditional_on_C002": true,
+      "excludes_non_size_preserving_or_more_general_involutions": false
+    },
+    {
+      "n": 4,
+      "high_partition": [
+        2,
+        1
+      ],
+      "depth": 3,
+      "alternating_sum": 1,
+      "literal_complement_size": 13,
+      "required_global_partition_size_under_C002_and_symmetry": 15,
+      "sizes_differ": true,
+      "conditional_on_C002": true,
+      "excludes_non_size_preserving_or_more_general_involutions": false
+    },
+    {
+      "n": 5,
+      "high_partition": [
+        2,
+        1
+      ],
+      "depth": 3,
+      "alternating_sum": 1,
+      "literal_complement_size": 22,
+      "required_global_partition_size_under_C002_and_symmetry": 24,
+      "sizes_differ": true,
+      "conditional_on_C002": true,
+      "excludes_non_size_preserving_or_more_general_involutions": false
+    },
+    {
+      "n": 6,
+      "high_partition": [
+        2,
+        1
+      ],
+      "depth": 3,
+      "alternating_sum": 1,
+      "literal_complement_size": 33,
+      "required_global_partition_size_under_C002_and_symmetry": 35,
+      "sizes_differ": true,
+      "conditional_on_C002": true,
+      "excludes_non_size_preserving_or_more_general_involutions": false
+    },
+    {
+      "n": 7,
+      "high_partition": [
+        2,
+        1
+      ],
+      "depth": 3,
+      "alternating_sum": 1,
+      "literal_complement_size": 46,
+      "required_global_partition_size_under_C002_and_symmetry": 48,
+      "sizes_differ": true,
+      "conditional_on_C002": true,
+      "excludes_non_size_preserving_or_more_general_involutions": false
+    },
+    {
+      "n": 8,
+      "high_partition": [
+        2,
+        1
+      ],
+      "depth": 3,
+      "alternating_sum": 1,
+      "literal_complement_size": 61,
+      "required_global_partition_size_under_C002_and_symmetry": 63,
+      "sizes_differ": true,
+      "conditional_on_C002": true,
+      "excludes_non_size_preserving_or_more_general_involutions": false
+    },
+    {
+      "n": 9,
+      "high_partition": [
+        2,
+        1
+      ],
+      "depth": 3,
+      "alternating_sum": 1,
+      "literal_complement_size": 78,
+      "required_global_partition_size_under_C002_and_symmetry": 80,
+      "sizes_differ": true,
+      "conditional_on_C002": true,
+      "excludes_non_size_preserving_or_more_general_involutions": false
+    }
+  ],
+  "summary": {
+    "orders_checked": [
+      1,
+      9
+    ],
+    "paths_checked": 66196,
+    "fitted_strict_partitions_checked": 66196,
+    "high_area_paths_checked": 556,
+    "global_bijection_finite_regression_only": true,
+    "raw_alternating_sum_rejected_for_every_n_at_least_2_by_general_endpoint_argument": true,
+    "target_audit_in_this_witness": false,
+    "natural_area_partner_found": false,
+    "original_problem_solved": false
+  }
+}
