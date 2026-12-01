@@ -1,6 +1,6 @@
 schema_version: 1
 snapshot:
-  through_round: 70
+  through_round: 80
   segment: null
   updated_on: "2026-12-01"
   original_problem_solved: false
@@ -1579,3 +1579,444 @@ claims:
         sha256: "ec4c581946d2b0e686b7f9cc26871c3bfb846c12f7d3709111f99cfbe897cbee"
     depends_on: []
     boundary: "读取、重发、对称性和边际检查均不是独立重算；不得把七至九阶写成无条件真值。"
+
+  - id: T081
+    title: "两点边界运输达到第三强制弦的最小局部修改数"
+    type: theorem
+    status: proved
+    orders: "逐行填充链、两点下界、第三链和逐点弦公式适用于任意 n≥5；详细实际路径与修改支持穷举为五至八阶，公式证书为五至四十阶"
+    assumptions:
+      - "令N=n²，r=mu_2+mu_4+...，w=2n-1-mu_1，d_sim=min(r,w)；使用T079、T080的第二层锐利阈值和唯一极值"
+      - "Q_n=(2n-2,2n-4,b_3,...,b_n)，R_n=(2n-1,2n-4,b_3,...,b_n)，其中b_i=2n+1-2i；只在Q_n,R_n把d_bt改记为2，其余顶点保持d_sim"
+      - "坐标只由n和分拆定义，不读取保存目标；第三弦的目标形式参数仅用于陈述所实现的强制项"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第77.1—77.6节定义77.1、定理77.2、定义77.3—77.4、定理77.5—77.6；当前正文：文档/定理/三弦联合与两点边界运输.md"
+    code: ["src/typeb/rowmotion/three_string_boundary_transport.py::interior_third_chain", "src/typeb/rowmotion/three_string_boundary_transport.py::boundary_vertices", "src/typeb/rowmotion/three_string_boundary_transport.py::transport_parameters", "src/typeb/rowmotion/three_string_boundary_transport.py::third_string_certificate", "src/typeb/rowmotion/three_string_boundary_transport.py::minimal_modification_certificate", "src/typeb/rowmotion/three_string_boundary_transport.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/three-string-boundary-transport.json"
+        sha256: "b59a7c7098edce43351a27054436f2357e9ddf945bb993c582c71714b14f188a"
+    depends_on: [T059, T073, T074, T079, T080]
+    boundary: "I_n从(3,2)逐格覆盖到E_{n,2}，大小遍历5,...,N-3；接Q_n,R_n后第三链有N-5个顶点、大小遍历5,...,N-1，全链d_bt=2并实现qt[N-5]_{q,t}。任何只在S上修改simple且实现第三弦的坐标都必须修改大小N-2,N-1的两个链顶点，故|S|≥2；所选Q_n,R_n达到下界，但两点支持位置不宣称唯一，第三链也不宣称唯一。首部分边数2n-4，总边数N-6，跨首部分链边数N-2n-2。五至八阶17478个装入顶点及五至四十阶公式记录只是回归。该模型是目标系数无关的显式兼容模型，不恢复simple，不证明自然性，不构造完整目标弦分解，不证明或否定C002，未找到自然partner，原问题未解决。"
+
+  - id: T082
+    title: "最长弦、第二弦与第三弦的顶点不相交联合实现"
+    type: theorem
+    status: proved
+    orders: "主尾链避碰、三链两两顶点不相交及联合项公式适用于任意 n≥5；详细实际路径不相交回归为五至八阶，公式证书为五至四十阶"
+    assumptions:
+      - "最长链和第二链使用T075、T077在同一principal_tail_chain(n-1)上导出的规范链，第三链使用T081"
+      - "使用全局路径—互异分拆双射和实际面积公式；联合只覆盖三条强制弦，不声称覆盖全部目标或全部路径"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第77.7—77.8节引理77.7、定理77.8及联合项无重复论证；当前正文：文档/定理/三弦联合与两点边界运输.md"
+    code: ["src/typeb/rowmotion/three_string_boundary_transport.py::principal_three_chains", "src/typeb/rowmotion/three_string_boundary_transport.py::triple_string_certificate", "src/typeb/rowmotion/three_string_boundary_transport.py::formula_order_certificate", "src/typeb/rowmotion/three_string_boundary_transport.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/three-string-boundary-transport.json"
+        sha256: "b59a7c7098edce43351a27054436f2357e9ddf945bb993c582c71714b14f188a"
+    depends_on: [T059, T075, T077, T081]
+    boundary: "内部链I_n旧亏量恒为2，自动与旧亏量0、1的前两链分离；大小比较和尾部第一部分2n-3与2n-4的差异排除Q_n,R_n与主尾链碰撞。三链长度分别为N+1,N-3,N-5，总顶点数3N-7，联合实现[N+1]_{q,t}+qt[N-3]_{q,t}+qt[N-5]_{q,t}；同面积同大小项的第二指数分别为k,k-2,k-4，故无重复。只实现前三条强制弦，未分配其余路径、未构造完整目标弦分解；不恢复simple，不证明或否定C002，不证明自然性，未找到自然partner，原问题未解决。"
+
+
+  - id: T083
+    title: "两条新增奇数阶强制弦的显式实现与九点边界运输锐利下界"
+    type: theorem
+    status: proved
+    orders: "两条显式新链、九点坐标和九点下界适用于任意 n≥5；两条新弦的强制性仅适用于任意奇数 n≥5；详细实际路径与支持穷举为五至八阶，公式证书为五至四十阶"
+    assumptions:
+      - "令N=n²，沿用T059、T073、T079、T080的全局分拆、端点—定亏量判据、唯一极值和大小阈值；第三链与Q_n,R_n沿用T081"
+      - "第二条亏量2链J_n从(3,2,1)逐行绕行，内部保留第三部分b_3-1，末端经A_n,B_n；亏量3链K_n从(4,3)到E_{n,3}，再接三次首部分和两次第二部分边界步"
+      - "只在Q_n,R_n,A_n,B_n改记亏量2，在五个第三层边界点改记亏量3，其余保持simple；坐标不读取保存目标，奇数阶强制范围来自T056"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第78.1—78.4节定义78.1、定理78.2、定义78.3、定理78.4、定义78.5和定理78.6；当前正文：文档/定理/五弦联合与九点边界运输.md"
+    code: ["src/typeb/rowmotion/five_string_boundary_transport.py::alternate_defect_two_chain", "src/typeb/rowmotion/five_string_boundary_transport.py::defect_three_chain", "src/typeb/rowmotion/five_string_boundary_transport.py::transport_parameters", "src/typeb/rowmotion/five_string_boundary_transport.py::new_string_certificate", "src/typeb/rowmotion/five_string_boundary_transport.py::minimal_nine_point_certificate", "src/typeb/rowmotion/five_string_boundary_transport.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/five-string-boundary-transport.json"
+        sha256: "974f21baac34c3f65fa17dc7410368e78dda79f4cabfaa22537d5cf1e837795f"
+    depends_on: [T056, T059, T073, T079, T080, T081]
+    boundary: "J_n大小遍历6,...,N-2、K_n大小遍历7,...,N-1，均有N-7个顶点，分别实现(qt)^2[N-7]_{q,t}和qt[N-7]_{q,t}；T_7顶面积为N-7而非N-6。九点修正量为[1,2,1,1,1,2,3,3,3]。两条不相交亏量2弦在大小N-3,N-2及原第三弦的大小N-1末端至少需4个修改点，不相交亏量3链在大小N-5,...,N-1另需5点，故统一至少9点，所选支持达到下界。不宣称支持位置、最小支持或链唯一。偶数阶显式链存在，但后两条不由T056证书强制。该模型由已知强制弦需求引导，不恢复simple，不证明自然性，不构造完整目标弦分解，不证明或否定C002，未找到自然partner，原问题未解决。"
+
+  - id: T084
+    title: "奇数阶前五条强制弦的两两顶点不相交联合实现"
+    type: theorem
+    status: proved
+    orders: "五链避碰、实际路径联合和总顶点数公式适用于任意 n≥5；五条均被已知证书强制仅限任意奇数 n≥5；详细实际路径不相交回归为五至八阶，公式证书为五至四十阶"
+    assumptions:
+      - "最长链、第二链和第三链使用T082的规范主尾链与两点运输，后两条新链使用T083"
+      - "使用全局路径—互异分拆双射；联合只覆盖五条指定弦，不声称覆盖全部目标或全部路径"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第78.5—78.6节引理78.7—78.9、定理78.10—78.11及联合指数重数论证；当前正文：文档/定理/五弦联合与九点边界运输.md"
+    code: ["src/typeb/rowmotion/five_string_boundary_transport.py::five_chains", "src/typeb/rowmotion/five_string_boundary_transport.py::five_string_certificate", "src/typeb/rowmotion/five_string_boundary_transport.py::formula_order_certificate", "src/typeb/rowmotion/five_string_boundary_transport.py::build_analysis", "src/typeb/rowmotion/five_string_boundary_transport.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/five-string-boundary-transport.json"
+        sha256: "974f21baac34c3f65fa17dc7410368e78dda79f4cabfaa22537d5cf1e837795f"
+    depends_on: [T059, T075, T077, T081, T082, T083]
+    boundary: "内部顶点先按旧亏量分离，其余潜在碰撞由主尾链末段秩、第三部分b_3-1及边界第二部分的逐项比较排除；全局双射把分拆侧不相交传到实际路径。五链长度为N+1,N-3,N-5,N-7,N-7，总顶点数5N-21，联合实现[N+1]_{q,t}+qt[N-3]_{q,t}+qt[N-5]_{q,t}+(qt)^2[N-7]_{q,t}+qt[N-7]_{q,t}。两条亏量2链在共同指数支持上贡献重数2，这与实际路径顶点不相交并不矛盾；不得沿用前三弦的联合项互异声明。五至八阶17478个装入顶点及五至四十阶记录只是回归。未分配其余路径，未构造完整目标弦分解；不恢复simple，不证明或否定C002，不证明自然性，未找到自然partner，原问题未解决。"
+
+
+  - id: T085
+    title: "任意固定亏量层的规范三角运输、全层不相交联合与锐利修改下界"
+    type: theorem
+    status: proved
+    orders: "规范内部链、三角边界、全层两两不相交和最小修改数适用于任意 n≥2 与 1≤d<n；详细实际路径和支持穷举为二至八阶，闭式证书为二至六十阶"
+    assumptions:
+      - "令N=n²、T_d=d(d+1)/2，沿用T059、T073、T075、T077、T079的全局分拆坐标、端点—定亏量判据、主尾链和唯一极值"
+      - "第d层从(d+1,d)逐行填到E_{n,d}，再在第1,...,d-1行分别增加d,d-1,...,2格；只在T_d-1个边界点把新亏量改记为d，其余保持simple"
+      - "规范族由零亏量最长链与所有1≤d<n规范链组成；构造不读取保存目标，弦形式只用于陈述所实现的项"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第79.1—79.4节引理79.1、定义79.2、定理79.3、引理79.4—79.5、定理79.6—79.8；当前正文：文档/定理/全亏量层三角运输.md"
+    code: ["src/typeb/rowmotion/triangular_layer_transport.py::canonical_chain", "src/typeb/rowmotion/triangular_layer_transport.py::boundary_prefix_length", "src/typeb/rowmotion/triangular_layer_transport.py::canonical_chains", "src/typeb/rowmotion/triangular_layer_transport.py::canonical_family_certificate", "src/typeb/rowmotion/triangular_layer_transport.py::minimal_transport_certificate", "src/typeb/rowmotion/triangular_layer_transport.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/triangular-layer-transport.json"
+        sha256: "910862facb457f376221bc7e9e70d998d70ed60a9036d66900636a839fcc4bf6"
+    depends_on: [T059, T073, T075, T077, T079]
+    boundary: "第d层有N-2d-1个顶点，大小遍历2d+1,...,N-1并实现qt[N-2d-1]_{q,t}，终点为delta_n-e_d。不同内部由旧亏量分离，内部非最终点少于n行，内部极值与高层边界由x>=d及旧亏量0排除，不同层边界由饱和前缀d-kappa(j)分离；全局双射把不相交传到实际路径。规范n链联合实现[N+1]_{q,t}+sum_{d=1}^{n-1}qt[N-2d-1]_{q,t}，联合项互异，总顶点数n³-n²+2。固定亏空j时，每条T_d>j的不相交第d层链在大小N-j必须修改，故支持至少sum(T_d-1)=C(n+1,3)-(n-1)，显式三角支持达到下界；不宣称支持位置或链唯一。二、三阶完整路径覆盖另见T087。该坐标由弦需求引导，不恢复simple，不证明自然性、C002、更深层强制性或任意阶完整目标分解，原问题未解决。"
+
+  - id: T086
+    title: "增广全层族接入第二条亏量二链并达到加二点锐利下界"
+    type: theorem
+    status: proved
+    orders: "增广避碰、联合公式、总顶点数和附加两点下界适用于任意 n≥5；详细实际路径为五至八阶，闭式证书为五至六十阶"
+    assumptions:
+      - "在T085规范全层族外加入T083的第二条亏量二链J_n，沿用其内部绕行和A_n,B_n两点改记"
+      - "只联合显式构造的弦，不声称更深规范层或偶数阶第72轮新弦被现有证书强制"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第79.5节定理79.9—79.10；当前正文：文档/定理/全亏量层三角运输.md"
+    code: ["src/typeb/rowmotion/triangular_layer_transport.py::augmented_chains", "src/typeb/rowmotion/triangular_layer_transport.py::augmented_family_certificate", "src/typeb/rowmotion/triangular_layer_transport.py::minimal_transport_certificate", "src/typeb/rowmotion/triangular_layer_transport.py::formula_order_certificate", "src/typeb/rowmotion/triangular_layer_transport.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/triangular-layer-transport.json"
+        sha256: "910862facb457f376221bc7e9e70d998d70ed60a9036d66900636a839fcc4bf6"
+    depends_on: [T059, T079, T083, T084, T085]
+    boundary: "J_n内部与旧三链的避碰撞用T083；与任意旧亏量2规范边界的亏空比较化为T_{d-1}+2=4，无三角数解。A_n亏空3不可能撞旧亏量1规范边界，B_n亏空2只需与Q_n比较，二者第二部分为2n-3和2n-4。增广族有n+1条两两不相交实际路径链，联合再加(qt)^2[N-7]_{q,t}，总顶点数n³-5，最大联合指数重数2且不是路径碰撞。两条不相交亏量2链在大小N-3至多保留唯一旧顶点E_{n,2}，在大小N-2又都必须修改，故规范下界之外至少增加两点，A_n,B_n达到该下界。不宣称支持或链唯一，不构造完整目标分解，不恢复simple，不证明或否定C002或自然性，原问题未解决。"
+
+  - id: T087
+    title: "规范族二三阶完整目标审计与全局三角运输的四阶精确反例"
+    type: finite_witness
+    status: finite_only
+    orders: "完整路径覆盖为n=2,3，非完整为任意n≥4；保存目标审计为n=2,...,9，其中七至九阶为条件性来源；全局精确反例为n=4"
+    assumptions:
+      - "完整路径覆盖由T085的不相交性和顶点数公式独立得到，不读取保存目标"
+      - "单独target_audit读取data/polynomials.json；n=2,...,6按保存的直接记录，n=7,8,9只按条件性SL2-string补全比较"
+      - "主构造见证与审计见证分开保存；审计不宣称独立重算目标或任意阶目标相等"
+    reads_target_coefficients: true
+    conditional_target: true
+    proof: "第79.6节命题79.11、有限审计及四阶反例；当前正文：文档/定理/全亏量层三角运输.md"
+    code: ["src/typeb/rowmotion/triangular_layer_transport.py::target_audit", "src/typeb/rowmotion/triangular_layer_transport.py::formula_order_certificate"]
+    witnesses:
+      - path: "见证/行运动/triangular-layer-target-audit.json"
+        sha256: "7a197471d41d64f12c6924fecf47254001f8c22174e334d0dad2265baeac40b0"
+    depends_on: [D001, T085, T086]
+    boundary: "规范族顶点数n³-n²+2在n=2,3分别等于6,20，故覆盖全部路径并与保存目标一致；n=4已为50<70，此后中心二项式增长更快，故不再完整。第2—9阶规范族均无目标外项，第5—9阶增广族亦无目标外项；缺失量规范族依次为0,0,20,150,742,3136,12420,47970，增广族在n≥5依次为150,742,3136,12420,47970阶对应132,713,3094,12363,47896。全局三角运输在四阶总超额和总缺失均14，(area,s)=(2,12)的运输／保存目标系数为2／1，(2,6)为0／1；四至九阶均不等于保存目标，但不能把该固定项比较外推为所有后续阶的同一数值反例。七至九阶不宣称独立目标真值。有限吻合不证明自然partner，四阶反例不证明或否定C002，原问题未解决。"
+
+
+  - id: T088
+    title: "任意普通分拆的稳定形式弦参数与完整稳定族的逐层修改下界"
+    type: theorem
+    status: proved
+    orders: "形式参数和条件性修改下界适用于任意 n≥2、lambda⊢r≤n-2；详细装入穷举为二至八阶，纯DP／闭式证书为二至六十阶"
+    assumptions:
+      - "令N=n²、T_r=r(r+1)/2、a=lambda_1，沿用T073端点—定亏量判据和T079旧亏量大小阈值及唯一极值"
+      - "下界假设每个普通分拆形式弦由一条恒定新亏量r的饱和链实现，且同层链两两顶点不相交；不假设这些缺失链已经存在"
+      - "主证明不读取保存目标；C002只用于标记形式参数的猜想应用，不是证明输入"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第80.1—80.3节定义80.1、命题80.2、定理80.3和推论80.4；当前正文：文档/定理/一般稳定分拆弦的修改下界.md"
+    code: ["src/typeb/rowmotion/stable_partition_defect_bound.py::ordinary_partitions", "src/typeb/rowmotion/stable_partition_defect_bound.py::partition_totals", "src/typeb/rowmotion/stable_partition_defect_bound.py::stable_string_parameters", "src/typeb/rowmotion/stable_partition_defect_bound.py::layer_bound", "src/typeb/rowmotion/stable_partition_defect_bound.py::build_analysis", "src/typeb/rowmotion/stable_partition_defect_bound.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/stable-partition-defect-bound.json"
+        sha256: "be3f03e54ede7ab13e412c954f616c305c9321461dac8d1f78dab347c2fb2527"
+    depends_on: [T073, T079]
+    boundary: "形式参数为(m,M,L)=(a,N-a-2r,N+1-2r-2a)，首末大小2r+a,N-a，定亏量r。由a≤r≤n-2得M-T_r≥(r²+r+8)/2>0，故j=a,...,T_r均被覆盖。j<T_r时旧亏量r顶点为空，每条lambda链在j=a,...,T_r-1必须修改T_r-a点；j=T_r时只有唯一旧极值且不相交链至多一条保持simple，故再加p(r)-1点，得B_r=(T_r+1)p(r)-A(r)-1。钩链达到各自单链阈值下界，第二层双链达到B_2=4；一般完整稳定族未构造，一般下界未证明可达到或锐利。不证明或否定C002，不构造自然partner、完整目标分解，原问题未解决。"
+
+  - id: T089
+    title: "当前规范／增广族的稳定弦缺失清单与冻结续接新增下界"
+    type: theorem
+    status: proved
+    orders: "规范族缺失计数适用于任意n≥2；增广族适用于任意n≥5；详细清单为二至八阶，公式重放为二至六十阶"
+    assumptions:
+      - "当前规范标签为空分拆及钩(1^r),0≤r<n；增广族另加(2)，沿用T083、T085、T086的实际链"
+      - "冻结续接模型保持既有钩链及其修改不变，只新增缺失非钩稳定链，并要求新旧链两两顶点不相交"
+      - "集合差、计数和下界均不读取保存目标，不把范围外标签当成目标反例"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第80.4—80.6节命题80.5、定理80.6及低阶汇总；当前正文：文档/定理/一般稳定分拆弦的修改下界.md"
+    code: ["src/typeb/rowmotion/stable_partition_defect_bound.py::current_family_comparison", "src/typeb/rowmotion/stable_partition_defect_bound.py::detailed_order_certificate", "src/typeb/rowmotion/stable_partition_defect_bound.py::formula_order_certificate", "src/typeb/rowmotion/stable_partition_defect_bound.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/stable-partition-defect-bound.json"
+        sha256: "be3f03e54ede7ab13e412c954f616c305c9321461dac8d1f78dab347c2fb2527"
+    depends_on: [T083, T085, T086, T088]
+    boundary: "令G_(n-2)=sum_{r=0}^{n-2}p(r)，规范族恰缺G_(n-2)-(n-1)条稳定形式链，增广族恰缺G_(n-2)-n条；五阶增广族缺(3),(2,1)。冻结钩族后，第r层新增下界Delta_r=sum_{lambda非hook}(T_r-lambda_1)+p(r)-1=(T_r+1)(p(r)-1)+1-A(r)；规范从r=2求和，增广从r=3求和。范围外(1^(n-1))只是范围标记，不是目标反例。冻结下界不排除重排既有链的其他模型，不构造缺失链、不证明全族不相交或一般锐利性，不改变C002和原问题的未决状态。"
+
+
+  - id: T090
+    title: "任意稳定层的极值后一层旧亏量顶点完整 census"
+    type: theorem
+    status: proved
+    orders: "任意 n≥2、1≤r≤n-2；第2—8阶逐装入顶点穷举回归"
+    assumptions:
+      - "沿用T079的装入互异分拆、simple旧亏量、大小阈值和唯一极值E_{n,r}"
+      - "极值后一层按面积亏空T_r+1理解，即分拆大小N-T_r-1"
+      - "主证明不读取保存目标；有限穷举只回归一般证明"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第81.1节定理81.1；当前正文：文档/定理/极值后一层与强化修改下界.md"
+    code: ["src/typeb/rowmotion/post_extremal_census.py::post_extremal_vertices", "src/typeb/rowmotion/post_extremal_census.py::census_certificate", "src/typeb/rowmotion/post_extremal_census.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/post-extremal-census.json"
+        sha256: "01f6479af445373fc63d72aaa0bcbefee4055df7463d8a7e7973c5315acaf4c2"
+    depends_on: [T079]
+    boundary: "w<r直接排除；w>r时长实际前缀面积至少T_(r+1)≥T_r+2，短前缀间隙因y=n-r≥2且ell≥1而至少5，故只剩w=r。逐行亏空相对基准b_i=max(r-i+1,0)恰多一格，严格性迫使删行位置k=r+1,...,n；反向由r(E)≥E_2≥n-1≥r+1保证删偶行后偶位置和仍至少r。因此该大小旧亏量r顶点恰为E_{n,r}-e_k且共n-r个。有限回归不替代任意阶证明，也不构造稳定链或解决原问题。"
+
+  - id: T091
+    title: "极值后一层对完整稳定族与冻结续接修改下界的强化"
+    type: theorem
+    status: proved
+    orders: "任意稳定范围n≥2、1≤r≤n-2；纯公式证书为第2—60阶"
+    assumptions:
+      - "完整第r层形式弦由恒定新亏量r的饱和链实现，同层链两两顶点不相交；联合求和还要求各层不相交"
+      - "冻结续接保持既有钩链及其修改不变，只添加非钩稳定链"
+      - "沿用T088、T089的B_r和Delta_r，不假定缺失链已经由一般公式构造"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第81.2节定理81.2—81.3、推论81.4；当前正文：文档/定理/极值后一层与强化修改下界.md"
+    code: ["src/typeb/rowmotion/post_extremal_census.py::strengthened_layer_bound", "src/typeb/rowmotion/post_extremal_census.py::formula_order_certificate", "src/typeb/rowmotion/post_extremal_census.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/post-extremal-census.json"
+        sha256: "01f6479af445373fc63d72aaa0bcbefee4055df7463d8a7e7973c5315acaf4c2"
+    depends_on: [T085, T088, T089, T090]
+    boundary: "每条第r层弦都覆盖大小N-T_r-1，该大小只有n-r个旧亏量r顶点，故在B_r之外至少增加max(0,p(r)-n+r)个修改点；该大小不在B_r原计数区间，不会重复。冻结钩链占用E_{n,r}-e_n，新增链数和可用旧顶点各减一，所以Delta_r有同一修正。B_r可达到的必要条件为n≥r+p(r)，最低稳定阶n=r+2且r≥3时旧下界必不可达；该条件不充分，一般B_r^+未证明锐利，C002、自然partner和原问题仍未解决。"
+
+  - id: T092
+    title: "五阶冻结增广族第三层十七点与六阶第三层十四点的显式锐利证书"
+    type: finite_witness
+    status: finite_only
+    orders: "五阶冻结增广族续接模型的精确值17；六阶完整第三层及其冻结增广族续接模型的精确值14和新增9"
+    assumptions:
+      - "五阶冻结T086增广族，只加入(3),(2,1)两条恒定新亏量3的饱和链，并要求新旧及新链之间两两不相交"
+      - "五阶下界穷举所有未被旧族占用的入口及大小至多18的完整前缀，入口和每个内部顶点的非旧亏量三费用均计入"
+      - "六阶结论由显式双链达到；两阶验证均不读取保存目标、不调用求解器"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第81.3节引理81.5、定理81.6及第81.4节定理81.7；当前正文：文档/定理/极值后一层与强化修改下界.md"
+    code: ["src/typeb/rowmotion/post_extremal_census.py::explicit_third_layer", "src/typeb/rowmotion/post_extremal_census.py::order_five_sharpness", "src/typeb/rowmotion/post_extremal_census.py::build_analysis", "src/typeb/rowmotion/post_extremal_census.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/post-extremal-census.json"
+        sha256: "01f6479af445373fc63d72aaa0bcbefee4055df7463d8a7e7973c5315acaf4c2"
+    depends_on: [T086, T088, T089, T090, T091]
+    boundary: "五阶14点基准全部位于大小至少19的后缀，所以总数至多16等价于两条前缀额外费用和至多2；预算二完整枚举对两标签各195条路径，费用0/1/2各29/35/131条，没有低费用不相交对，显式双链前缀费用3/0、后缀基准4/5，连同旧钩5点达到17。六阶双链长度25/27、修改4/5，与冻结增广族避碰，连同旧钩5点达到B_3=B_3^+=14。五阶不排除重排旧链；该六阶有限证书自身不作外推，任意n≥6的统一第三层构造由T093—T095另行证明。任意r的一般非钩构造、全族联合、一般锐利性、C002、自然partner和原问题仍未解决。"
+
+
+  - id: T093
+    title: "任意阶第三层非钩双链的闭式动作与形式弦实现"
+    type: theorem
+    status: proved
+    orders: "闭式双链、端点、长度、恒定新亏量和形式弦实现适用于任意 n≥6；详细实际路径记录为第6—12阶，公式重放为第6—80阶"
+    assumptions:
+      - "沿用T059的全局路径—互异分拆双射、T073的端点—定亏量判据、T086的冻结增广族和T088的稳定形式弦参数"
+      - "两条链分别从(4,3,2)、(4,3,1)出发，按第82节显式动作块运输；第二条在六、七阶使用明确写出的有限基例，八阶以上使用统一尾段"
+      - "构造只由n和分拆动作定义，不读取保存目标、不调用求解器或路径搜索"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第82.1节引理82.1及第82.4节定理82.6的构造部分；当前正文：文档/定理/任意阶第三层双链运输.md"
+    code: ["src/typeb/rowmotion/third_layer_double_transport.py::prefix_actions", "src/typeb/rowmotion/third_layer_double_transport.py::third_layer_prefix", "src/typeb/rowmotion/third_layer_double_transport.py::third_layer_chain", "src/typeb/rowmotion/third_layer_double_transport.py::post_extremal_target", "src/typeb/rowmotion/third_layer_double_transport.py::formula_order_certificate", "src/typeb/rowmotion/third_layer_double_transport.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/third-layer-double-transport.json"
+        sha256: "5d40598be4ba80fedbfa3ef4abeed500cbd3b3a01ec97beb294b46451f14fd88"
+    depends_on: [T059, T073, T086, T088]
+    boundary: "两条前缀终点分别为E_{n,3}-e_4和E_{n,3}-e_5，前缀旧亏量恒为3；后缀(1,1,1,2)与(1,1,1,2,2)给出长度N-11、N-9的完整链，分别实现(qt)^3[N-11]_{q,t}和(qt)^2[N-9]_{q,t}。六、七阶基例和第6—80阶重放只核验明确范围，任意阶结论来自闭式动作证明。本主张本身不替代T094的两两避碰证明，不构造其他稳定层、自然partner或完整目标分解。"
+
+  - id: T094
+    title: "第三层闭式双链彼此及与完整旧增广族的任意阶避碰"
+    type: theorem
+    status: proved
+    orders: "任意 n≥6；详细完整旧族交叉验证为第6—12阶，同步差分、高阶边界和行数公式重放为第6—80阶"
+    assumptions:
+      - "新链使用T093的闭式动作，旧族使用T085—T086的规范／增广三角运输链"
+      - "同大小顶点比较均在补零到n行后进行；六、七阶第二条按显式有限基例单独重放"
+      - "主证明和主见证不读取保存目标、不调用求解器"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第82.2节引理82.2、第82.3节引理82.3—82.4及第82.4节引理82.5；当前正文：文档/定理/任意阶第三层双链运输.md"
+    code: ["src/typeb/rowmotion/third_layer_double_transport.py::synchronized_difference_certificate", "src/typeb/rowmotion/third_layer_double_transport.py::old_hook_row_count_certificate", "src/typeb/rowmotion/third_layer_double_transport.py::higher_boundary_certificate", "src/typeb/rowmotion/third_layer_double_transport.py::terminal_deficiency_certificate", "src/typeb/rowmotion/third_layer_double_transport.py::family_certificate", "src/typeb/rowmotion/third_layer_double_transport.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/third-layer-double-transport.json"
+        sha256: "5d40598be4ba80fedbfa3ef4abeed500cbd3b3a01ec97beb294b46451f14fd88"
+    depends_on: [T059, T085, T086, T093]
+    boundary: "首行填满后同大小比较为alpha_t与beta_(t+1)，差始终恰为-e_i+e_j且终点差为-e_4+e_5。旧钩链由首次获得各行的严格大小比较分离，少数同列数例外由第5行缺口或六阶基例排除；高阶唯一旧亏量三边界V_{n,d}满足第一条alpha=V_{n,d}+e_2-e_(d+1)，第二条在相应大小少于n行。后缀再以c_3、c_4+c_5、c_d及行数排除终端碰撞。结论只覆盖两条新第三层链和明确冻结的旧增广族，不证明全部稳定族可联合，也不把有限空交集检查当成任意阶证明来源。"
+
+  - id: T095
+    title: "任意 n≥6 的第三层修改下界以十四点锐利达到"
+    type: theorem
+    status: proved
+    orders: "任意 n≥6；详细链记录为第6—12阶，修改数与下界公式重放为第6—80阶；五阶冻结模型锐利值17保持不变"
+    assumptions:
+      - "使用T091的强化完整层下界以及T093—T094的实际双链和完整避碰"
+      - "冻结旧第三层钩链并保留其5个修改点，两条新链分别使用恒定新亏量3"
+      - "第三层三个普通分拆为旧钩(1,1,1)、(3)、(2,1)，主证明不读取保存目标"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第82.4节引理82.5和定理82.6；当前正文：文档/定理/任意阶第三层双链运输.md"
+    code: ["src/typeb/rowmotion/third_layer_double_transport.py::terminal_deficiency_certificate", "src/typeb/rowmotion/third_layer_double_transport.py::formula_order_certificate", "src/typeb/rowmotion/third_layer_double_transport.py::build_analysis", "src/typeb/rowmotion/third_layer_double_transport.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/third-layer-double-transport.json"
+        sha256: "5d40598be4ba80fedbfa3ef4abeed500cbd3b3a01ec97beb294b46451f14fd88"
+    depends_on: [T091, T093, T094]
+    boundary: "两条新后缀旧亏量分别为2,1,0,0和2,1,0,0,0，故新链恰修改4、5点；连同旧钩5点得5+4+5=14。另一方面p(3)=3、A(3)=1+3+2=6，B_3=(T_3+1)p(3)-A(3)-1=14，且n≥6时max(0,p(3)-n+3)=0，所以B_3^+=14并被达到。五阶冻结增广族仍由T092确定为17，不改写成14；不宣称一般B_r^+锐利、其他稳定层已构造、C002已证明或证伪、自然partner已找到或原问题已解决。"
+
+
+  - id: T096
+    title: "一般单部分稳定链的任意阶闭式运输、修改数与形式弦"
+    type: theorem
+    status: proved
+    orders: "任意 n≥7、4≤r≤n-3；详细实际路径为第7—12阶，闭式公式重放为第7—40阶"
+    assumptions:
+      - "沿用T059路径—互异分拆双射、T073端点—定亏量判据、T079唯一极值和T088稳定形式弦参数"
+      - "入口(r+3,r,r-3)、压缩运输块、出口E_{n,r}-e_{r+2}和三角动作后缀均只由n,r定义"
+      - "主证明和主见证不读取保存目标、不调用求解器或路径搜索"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第83.1—83.2节引理83.1—83.2及第83.5节定理83.8的构造部分；当前正文：文档/定理/一般单部分稳定链运输.md"
+    code: ["src/typeb/rowmotion/one_part_stable_transport.py::prefix_actions", "src/typeb/rowmotion/one_part_stable_transport.py::one_part_prefix", "src/typeb/rowmotion/one_part_stable_transport.py::suffix_actions", "src/typeb/rowmotion/one_part_stable_transport.py::one_part_chain", "src/typeb/rowmotion/one_part_stable_transport.py::block_certificate", "src/typeb/rowmotion/one_part_stable_transport.py::formula_order_certificate", "src/typeb/rowmotion/one_part_stable_transport.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/one-part-stable-transport.json"
+        sha256: "fb0ef0e648f7a2bf321fcd2d028374a457d77ec4a712c7b5106e4e61cfd7a5e2"
+    depends_on: [T059, T073, T079, T088]
+    boundary: "闭式前缀所有顶点旧亏量恒为r，动作数N-T_r-1-3r；后缀取三角边界前T_r-r+1步，完整链长N+1-4r、修改T_r-r+1点并实现(qt)^r[N+1-4r]_{q,t}。详细阶保留通用覆盖和实际路径验证，公式阶只重放已经逐边检查的闭式动作及形式项。结论只覆盖单部分整类，不构造同层其他普通分拆，不证明第四层整层、一般B_r^+锐利、C002、自然partner或完整目标分解。"
+
+  - id: T097
+    title: "全部新增单部分链与冻结旧增广族、第三层双链及彼此之间的任意阶联合避碰"
+    type: theorem
+    status: proved
+    orders: "任意 n≥7、4≤r≤n-3；详细完整联合交叉验证为第7—12阶，行数、边界、终端签名和跨层公式重放为第7—40阶"
+    assumptions:
+      - "新链使用T096闭式动作；旧族为T085—T086规范／增广三角运输链，第三层双链为T093—T094"
+      - "同大小顶点比较均补零到n行；任意阶结论来自显式行数、边界恒等式和亏空签名，而非有限空交集"
+      - "主证明和主见证不读取保存目标、不调用求解器"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第83.3—83.4节引理83.3—83.7及定理83.8的联合部分；当前正文：文档/定理/一般单部分稳定链运输.md"
+    code: ["src/typeb/rowmotion/one_part_stable_transport.py::old_hook_row_count_certificate", "src/typeb/rowmotion/one_part_stable_transport.py::higher_boundary_certificate", "src/typeb/rowmotion/one_part_stable_transport.py::terminal_signature_certificate", "src/typeb/rowmotion/one_part_stable_transport.py::detailed_order_certificate", "src/typeb/rowmotion/one_part_stable_transport.py::formula_order_certificate", "src/typeb/rowmotion/one_part_stable_transport.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/one-part-stable-transport.json"
+        sha256: "fb0ef0e648f7a2bf321fcd2d028374a457d77ec4a712c7b5106e4e61cfd7a5e2"
+    depends_on: [T085, T086, T093, T094, T096]
+    boundary: "同层旧钩链由首次获得各行的严格大小比较分离；更高旧层唯一边界V_{n,d;r}满足alpha=V_{n,d;r}+e_2-e_{d+1}；后缀恒有c_{r+1}=0、c_{r+2}=1、c_j=0(j>r+2)，排除旧低高层及第二层备用链。与第76轮双链由旧亏量、同一大小c_{r+2}及第六行以后签名分离；不同单部分层由前缀旧亏量、满n行时机和c_{r+2}分离。只证明这些明确链族可联合加入，不证明全部稳定族联合、第四层整层完成或一般锐利性。"
+
+  - id: T098
+    title: "六阶第四层零额外前缀冻结模型的五入口完全不可达证书"
+    type: finite_witness
+    status: finite_only
+    orders: "仅 n=6、r=4；冻结T086增广族和T094第三层双链"
+    assumptions:
+      - "要求从大小12至极值后一层大小25的所有前缀顶点旧亏量均为4，再连续走到大小32并避开全部冻结顶点"
+      - "对五个未占用旧亏量4入口及全部可用顶点执行完全逆向可达性枚举"
+      - "有限枚举不读取保存目标、不调用求解器，不外推为任意阶或一般不存在性"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第83.5节命题83.9；当前正文：文档/定理/一般单部分稳定链运输.md"
+    code: ["src/typeb/rowmotion/one_part_stable_transport.py::order_six_zero_extra_prefix_obstruction", "src/typeb/rowmotion/one_part_stable_transport.py::build_analysis", "src/typeb/rowmotion/one_part_stable_transport.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/one-part-stable-transport.json"
+        sha256: "fb0ef0e648f7a2bf321fcd2d028374a457d77ec4a712c7b5106e4e61cfd7a5e2"
+    depends_on: [T086, T090, T094, T096]
+    boundary: "六阶大小12的可用旧亏量4入口恰为(7,5),(7,4,1),(6,4,2),(6,3,2,1),(5,4,3)，五个入口在该模型下均不可达。结论只排除前缀零额外修改的冻结模型(4)链；不排除额外修改、重排旧链或其他构造，不证明第四层不存在，不证明B_4^+不锐利，也不改变C002、自然partner和原问题的未决状态。"
+
+
+  - id: T099
+    title: "第四层剩余三标签的完整入口 census 与零额外通道完全分类"
+    type: theorem
+    status: proved
+    orders: "任意 n≥7；详细冻结族入口交叉检查为第7—12阶，独立入口与通道枚举回归为第7—20阶，公式重放为第7—60阶"
+    assumptions:
+      - "冻结T085—T086完整增广族、T093—T094第三层双链和T096—T097全部单部分链"
+      - "零额外前缀从形式入口至极值后一层大小N-11均保持simple旧亏量4；首行到达X=2n-5前的分类只是该前缀的必要段"
+      - "主证明和主见证不读取保存目标、不调用求解器；固定大小10、11的入口穷举不冒充一般构造"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第84.1节引理84.1和第84.2节引理84.2；当前正文：文档/定理/第四层入口竖墙.md"
+    code: ["src/typeb/rowmotion/fourth_layer_entry_barrier.py::strict_partitions_of_size", "src/typeb/rowmotion/fourth_layer_entry_barrier.py::entry_census", "src/typeb/rowmotion/fourth_layer_entry_barrier.py::detailed_order_certificate", "src/typeb/rowmotion/fourth_layer_entry_barrier.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/fourth-layer-entry-barrier.json"
+        sha256: "32c4fb39c28ffedc1f66fe74fc1436fb73398789be9cd32f022c9a56ee53a22e"
+    depends_on: [T059, T085, T086, T090, T093, T094, T096, T097]
+    boundary: "可用入口恰为(3,1)的(6,4,1),(5,4,2),(5,3,2,1)及后两个标签共同的(5,4,1),(4,3,2,1)；旧钩另占(7,4),(6,4)。当x<X时w>4，旧亏量4等价于偶数行和4，故只有格型(x,4,y),0≤y≤3和B型(x,3,2,1)，分别只能增加首／三行和只能增加首行。该分类不构造从X到N-11的完整链，不排除额外修改，也不证明剩余链存在或原问题已解决。"
+
+  - id: T100
+    title: "第四层任意阶入口竖墙、共享B型通道与至多一条零额外前缀"
+    type: theorem
+    status: proved
+    orders: "任意 n≥7；详细记录第7—12阶，独立竖墙与B型通道回归第7—30阶，公式重放第7—60阶"
+    assumptions:
+      - "采用T099的冻结模型、入口 census 和零额外通道分类；所有新旧链须两两顶点不相交"
+      - "旧钩链占用(7,4)，第77轮(4)链依次占用(7,4,1),(7,4,2),(7,4,3)"
+      - "主证明不读取保存目标、不调用求解器；任意阶结论来自闭式占用和通道包含，不来自有限空交集"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第84.3节引理84.3—84.4及定理84.5；当前正文：文档/定理/第四层入口竖墙.md"
+    code: ["src/typeb/rowmotion/fourth_layer_entry_barrier.py::wall_certificate", "src/typeb/rowmotion/fourth_layer_entry_barrier.py::type_B_channel", "src/typeb/rowmotion/fourth_layer_entry_barrier.py::channel_certificate", "src/typeb/rowmotion/fourth_layer_entry_barrier.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/fourth-layer-entry-barrier.json"
+        sha256: "32c4fb39c28ffedc1f66fe74fc1436fb73398789be9cd32f022c9a56ee53a22e"
+    depends_on: [T085, T096, T097, T099]
+    boundary: "全部可用格型入口首行小于7，而X≥9，穿墙所需的四个x=7交点均被冻结，故格型零额外路径不能到达X。B型通道从(5,3,2,1)出发者恰为从(4,3,2,1)出发者删首项后的子路径，二者从共同大小11起逐点相同，所以三个标签至多一个能具有零额外前缀，至少两个需额外前缀修改。该障碍只允许在明确冻结模型中引用，不排除低亏量绕墙、额外修改或重排旧链，不构造第四层整层。"
+
+  - id: T101
+    title: "冻结模型第四层四十四点修改下界及相对强化下界的逐阶分离"
+    type: theorem
+    status: proved
+    orders: "任意 n≥7；B_4^+与44点账目重放第7—60阶；七、八、九阶以上的数值边界分别陈述"
+    assumptions:
+      - "使用T088—T091的B_4、B_4^+及强制修改区间，使用T096的(4)链七点构造和T100的至少两个额外前缀点"
+      - "冻结既有链并加入剩余三条两两不相交稳定链；42点基线位于大小至少N-10，额外前缀位于大小至多N-11"
+      - "不假定44点可由实际三链达到；主证明不读取保存目标、不调用求解器"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第84.4节定理84.6、公式84.6—84.7及推论84.7；当前正文：文档/定理/第四层入口竖墙.md"
+    code: ["src/typeb/rowmotion/fourth_layer_entry_barrier.py::lower_bound_certificate", "src/typeb/rowmotion/fourth_layer_entry_barrier.py::build_analysis", "src/typeb/rowmotion/fourth_layer_entry_barrier.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/fourth-layer-entry-barrier.json"
+        sha256: "32c4fb39c28ffedc1f66fe74fc1436fb73398789be9cd32f022c9a56ee53a22e"
+    depends_on: [T088, T090, T091, T096, T100]
+    boundary: "基线为旧钩9、第77轮(4)链7、剩余形式后缀8+9+9，共42；至少两条链各增一个不同大小范围的前缀点，故冻结模型至少44。B_4^+=max(42,51-n)，联合下界取max(44,B_4^+)=44而非重复相加；七阶差距0，八阶至少1，九阶起至少2，故n≥8时冻结模型不能达到B_4^+。44不是精确最小值，不证明一般B_4^+或B_r^+非锐利，不构造剩余三链；新增实际稳定链数0，C002、自然partner、完整目标分解和原问题仍未解决。"
+
+  - id: T102
+    title: "第四层费用不超过一的前缀共同汇合与四十六点冻结下界"
+    type: theorem
+    status: proved
+    orders: "任意 n≥7；详细图见证第7—12阶，公式见证第7—60阶"
+    assumptions:
+      - "冻结第73轮完整增广族、第76轮双链及第77轮全部单部分链，只添加第四层剩余三条两两不相交稳定链"
+      - "额外前缀费用按大小至多 N-11 的旧亏量非4顶点数计算，入口自身计费"
+      - "主证明不读取保存目标、不调用求解器；任意阶结论来自入口冻结 census、单次绕行返回窗口与共同顶点"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第85节引理85.1—85.2、定理85.3—85.4及推论85.5；当前正文：文档/定理/第四层低费用汇合.md"
+    code: ["src/typeb/rowmotion/fourth_layer_low_cost_funnel.py::entry_census", "src/typeb/rowmotion/fourth_layer_low_cost_funnel.py::detour_certificate", "src/typeb/rowmotion/fourth_layer_low_cost_funnel.py::lower_bound_certificate", "src/typeb/rowmotion/fourth_layer_low_cost_funnel.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/fourth-layer-low-cost-funnel.json"
+        sha256: "b0ea9d80da2f502da68b82a42db86705fc34d79c5a0dce7c2572b95f16db7aa3"
+    depends_on: [T100, T101]
+    boundary: "大小10、11的全部旧亏量非4入口均已冻结；所有费用至多1的可继续前缀在大小2n+2经过 Q_n=(2n-5,4,2,1)，故三条链至多一条费用不超过1，另外两条至少各付2点，冻结模型总修改数至少46，七、八、九阶起差距分别至少2、3、4。46不是精确最小值，未构造完整三链，新增实际稳定链数为0，不证明一般 B_4^+ 或 B_r^+ 非锐利；C002、自然partner、完整目标分解和原问题仍未解决。"
+
+  - id: T103
+    title: "第四层费用不超过二的前缀共同汇合与四十八点冻结下界"
+    type: theorem
+    status: proved
+    orders: "任意 n≥7；详细图见证第7—12阶，公式见证第7—60阶"
+    assumptions:
+      - "冻结第73轮完整增广族、第76轮双链及第77轮全部单部分链，只添加第四层剩余三条两两不相交稳定链"
+      - "额外前缀费用按大小至多 N-11 的旧亏量非4顶点数计算，入口自身计费"
+      - "主证明不读取保存目标、不调用求解器；任意阶结论来自收费 excursion 返回窗口、格型竖墙、B型完整分类及显式冻结出边"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第86节引理86.1—86.3、定理86.4—86.5及推论86.6；当前正文：文档/定理/第四层二次费用汇合.md"
+    code: ["src/typeb/rowmotion/fourth_layer_two_cost_funnel.py::grid_wall_certificate", "src/typeb/rowmotion/fourth_layer_two_cost_funnel.py::excursion_certificate", "src/typeb/rowmotion/fourth_layer_two_cost_funnel.py::lower_bound_certificate", "src/typeb/rowmotion/fourth_layer_two_cost_funnel.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/fourth-layer-two-cost-funnel.json"
+        sha256: "b8be2bafeb9f51cfa85055758af55f0638785a6cc748e619aa43bda849b5fcbb"
+    depends_on: [T093, T096, T102]
+    boundary: "所有费用至多2的可继续前缀在大小2n+3经过 R_n=(2n-5,5,2,1)，故三条链至多一条费用不超过2，另外两条至少各付3点，冻结模型总修改数至少48，七、八、九阶起差距分别至少4、5、6。48不是精确最小值，未构造完整三链，新增实际稳定链数为0，不证明一般 B_4^+ 或 B_r^+ 非锐利；C002、自然partner、完整目标分解和原问题仍未解决。"
