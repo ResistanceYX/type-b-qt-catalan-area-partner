@@ -1,0 +1,199 @@
+{
+  "audit_reads_saved_target": true,
+  "orders": [
+    {
+      "n": 2,
+      "saved_target_source": "direct_record",
+      "canonical_equals_saved_target": true,
+      "canonical_contained_in_saved_target": true,
+      "canonical_missing_coefficient_mass": 0,
+      "canonical_extra_coefficient_mass": 0,
+      "augmented_contained_in_saved_target": true,
+      "augmented_missing_coefficient_mass": 0,
+      "augmented_extra_coefficient_mass": 0,
+      "global_transport_equals_saved_target": true,
+      "global_transport_missing_coefficient_mass": 0,
+      "global_transport_extra_coefficient_mass": 0
+    },
+    {
+      "n": 3,
+      "saved_target_source": "direct_record",
+      "canonical_equals_saved_target": true,
+      "canonical_contained_in_saved_target": true,
+      "canonical_missing_coefficient_mass": 0,
+      "canonical_extra_coefficient_mass": 0,
+      "augmented_contained_in_saved_target": true,
+      "augmented_missing_coefficient_mass": 0,
+      "augmented_extra_coefficient_mass": 0,
+      "global_transport_equals_saved_target": true,
+      "global_transport_missing_coefficient_mass": 0,
+      "global_transport_extra_coefficient_mass": 0
+    },
+    {
+      "n": 4,
+      "saved_target_source": "direct_record",
+      "canonical_equals_saved_target": false,
+      "canonical_contained_in_saved_target": true,
+      "canonical_missing_coefficient_mass": 20,
+      "canonical_extra_coefficient_mass": 0,
+      "augmented_contained_in_saved_target": true,
+      "augmented_missing_coefficient_mass": 20,
+      "augmented_extra_coefficient_mass": 0,
+      "global_transport_equals_saved_target": false,
+      "global_transport_missing_coefficient_mass": 14,
+      "global_transport_extra_coefficient_mass": 14,
+      "representative_aggregate_term_comparisons": {
+        "term_area_2_s_12": {
+          "transport": 2,
+          "saved_target": 1
+        },
+        "term_area_2_s_6": {
+          "transport": 0,
+          "saved_target": 1
+        }
+      }
+    },
+    {
+      "n": 5,
+      "saved_target_source": "direct_record",
+      "canonical_equals_saved_target": false,
+      "canonical_contained_in_saved_target": true,
+      "canonical_missing_coefficient_mass": 150,
+      "canonical_extra_coefficient_mass": 0,
+      "augmented_contained_in_saved_target": true,
+      "augmented_missing_coefficient_mass": 132,
+      "augmented_extra_coefficient_mass": 0,
+      "global_transport_equals_saved_target": false,
+      "global_transport_missing_coefficient_mass": 113,
+      "global_transport_extra_coefficient_mass": 113,
+      "representative_aggregate_term_comparisons": {
+        "term_area_2_s_12": {
+          "transport": 0,
+          "saved_target": 0
+        },
+        "term_area_2_s_6": {
+          "transport": 0,
+          "saved_target": 0
+        }
+      }
+    },
+    {
+      "n": 6,
+      "saved_target_source": "direct_record",
+      "canonical_equals_saved_target": false,
+      "canonical_contained_in_saved_target": true,
+      "canonical_missing_coefficient_mass": 742,
+      "canonical_extra_coefficient_mass": 0,
+      "augmented_contained_in_saved_target": true,
+      "augmented_missing_coefficient_mass": 713,
+      "augmented_extra_coefficient_mass": 0,
+      "global_transport_equals_saved_target": false,
+      "global_transport_missing_coefficient_mass": 612,
+      "global_transport_extra_coefficient_mass": 612,
+      "representative_aggregate_term_comparisons": {
+        "term_area_2_s_12": {
+          "transport": 0,
+          "saved_target": 0
+        },
+        "term_area_2_s_6": {
+          "transport": 0,
+          "saved_target": 0
+        }
+      }
+    },
+    {
+      "n": 7,
+      "saved_target_source": "conditional_SL2_completion",
+      "canonical_equals_saved_target": false,
+      "canonical_contained_in_saved_target": true,
+      "canonical_missing_coefficient_mass": 3136,
+      "canonical_extra_coefficient_mass": 0,
+      "augmented_contained_in_saved_target": true,
+      "augmented_missing_coefficient_mass": 3094,
+      "augmented_extra_coefficient_mass": 0,
+      "global_transport_equals_saved_target": false,
+      "global_transport_missing_coefficient_mass": 2773,
+      "global_transport_extra_coefficient_mass": 2773,
+      "representative_aggregate_term_comparisons": {
+        "term_area_2_s_12": {
+          "transport": 0,
+          "saved_target": 0
+        },
+        "term_area_2_s_6": {
+          "transport": 0,
+          "saved_target": 0
+        }
+      }
+    },
+    {
+      "n": 8,
+      "saved_target_source": "conditional_SL2_completion",
+      "canonical_equals_saved_target": false,
+      "canonical_contained_in_saved_target": true,
+      "canonical_missing_coefficient_mass": 12420,
+      "canonical_extra_coefficient_mass": 0,
+      "augmented_contained_in_saved_target": true,
+      "augmented_missing_coefficient_mass": 12363,
+      "augmented_extra_coefficient_mass": 0,
+      "global_transport_equals_saved_target": false,
+      "global_transport_missing_coefficient_mass": 11554,
+      "global_transport_extra_coefficient_mass": 11554,
+      "representative_aggregate_term_comparisons": {
+        "term_area_2_s_12": {
+          "transport": 0,
+          "saved_target": 0
+        },
+        "term_area_2_s_6": {
+          "transport": 0,
+          "saved_target": 0
+        }
+      }
+    },
+    {
+      "n": 9,
+      "saved_target_source": "conditional_SL2_completion",
+      "canonical_equals_saved_target": false,
+      "canonical_contained_in_saved_target": true,
+      "canonical_missing_coefficient_mass": 47970,
+      "canonical_extra_coefficient_mass": 0,
+      "augmented_contained_in_saved_target": true,
+      "augmented_missing_coefficient_mass": 47896,
+      "augmented_extra_coefficient_mass": 0,
+      "global_transport_equals_saved_target": false,
+      "global_transport_missing_coefficient_mass": 46099,
+      "global_transport_extra_coefficient_mass": 46099,
+      "representative_aggregate_term_comparisons": {
+        "term_area_2_s_12": {
+          "transport": 0,
+          "saved_target": 0
+        },
+        "term_area_2_s_6": {
+          "transport": 0,
+          "saved_target": 0
+        }
+      }
+    }
+  ],
+  "canonical_complete_saved_target_orders": [
+    2,
+    3
+  ],
+  "global_failure_begins_at_order": 4,
+  "order_four_example": {
+    "(area,s)=(2,12)": {
+      "transport": 2,
+      "saved_target": 1
+    },
+    "(area,s)=(2,6)": {
+      "transport": 0,
+      "saved_target": 1
+    }
+  },
+  "conditional_source_orders": [
+    7,
+    8,
+    9
+  ],
+  "independent_target_recomputation_claimed": false,
+  "arbitrary_order_target_claimed": false
+}
