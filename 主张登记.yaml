@@ -1,8 +1,8 @@
 schema_version: 1
 snapshot:
-  through_round: 80
+  through_round: 92
   segment: null
-  updated_on: "2026-12-01"
+  updated_on: "2026-12-02"
   original_problem_solved: false
   natural_target_independent_partner_found: false
   complete_stable_zone_proved: false
@@ -12,6 +12,8 @@ notes:
   - "有限回归阶数不等于定理适用范围。"
   - "matches_committed_target 不表示目标已被独立代数重算。"
   - "proof 中的原成果节号是稳定历史编号；当前正式正文由 文档/定理/README.md 逐节索引。"
+  - "第91轮区分第31轮旧链族与第73轮以后实际冻结实现；旧主张中的混合覆盖数值保留为历史记录，当前八阶起统计以T114及第97.7节为准。"
+  - "第92轮新增T115及第98节；当前八阶起实际冻结实现统计以T115及第98.7节为准，仍不与第31轮旧族混算。"
 
 claims:
   - id: T001
@@ -2020,3 +2022,250 @@ claims:
         sha256: "b8be2bafeb9f51cfa85055758af55f0638785a6cc748e619aa43bda849b5fcbb"
     depends_on: [T093, T096, T102]
     boundary: "所有费用至多2的可继续前缀在大小2n+3经过 R_n=(2n-5,5,2,1)，故三条链至多一条费用不超过2，另外两条至少各付3点，冻结模型总修改数至少48，七、八、九阶起差距分别至少4、5、6。48不是精确最小值，未构造完整三链，新增实际稳定链数为0，不证明一般 B_4^+ 或 B_r^+ 非锐利；C002、自然partner、完整目标分解和原问题仍未解决。"
+
+  - id: T104
+    title: "第四层统一费用主干、线性冻结下界与入口—返回三路锐利值"
+    type: theorem
+    status: proved
+    orders: "任意 n≥7；详细路径与完整冻结族见证第7—12阶，公式见证第7—60阶"
+    assumptions:
+      - "冻结第73轮完整增广族、第76轮双链及第77轮全部单部分链，只添加第四层剩余三条两两不相交稳定链"
+      - "完整前缀费用按大小至多 N-11 的旧亏量非4顶点数计算，入口自身计费；K=X-7=2n-12，L=K+1=2n-11"
+      - "局部锐利性只针对从可用形式入口到首个首行 X 且旧亏量4顶点的三路顶点不相交返回段，不把该截断等同于完整前缀"
+      - "主证明不读取保存目标、不调用求解器；任意阶结论来自首次返回的首行预算、B_7共同主干、闭式动作和早期冻结链形状分类"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第87节引理87.1、定理87.2、构造87.3、引理87.4、定理87.5—87.6及第87.5节续接障碍；当前正文：文档/定理/第四层统一费用主干.md"
+    code: ["src/typeb/rowmotion/fourth_layer_linear_cost.py::common_trunk_certificate", "src/typeb/rowmotion/fourth_layer_linear_cost.py::transport_paths", "src/typeb/rowmotion/fourth_layer_linear_cost.py::early_frozen_avoidance_certificate", "src/typeb/rowmotion/fourth_layer_linear_cost.py::lower_bound_certificate", "src/typeb/rowmotion/fourth_layer_linear_cost.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/fourth-layer-linear-cost.json"
+        sha256: "7728cdcf8921211c900c902b21dde7c7b1dd80032a5be2dabe268934063274f1"
+    depends_on: [T090, T093, T096, T103]
+    boundary: "所有费用至多K的可继续完整前缀在大小13经过 B_7=(7,3,2,1)，故三条链至多一条费用不超过K，另外两条至少各付L，冻结模型第四层总修改数至少42+2L=4n+20；七、八、九阶起相对 B_4^+ 的差距分别至少4、9、4n-22。B型零费用、第二行格型和第四行格型三条显式路径两两不相交并避开完整冻结族，费用0,L,L，使入口—首行X返回三路网络的精确最小总费用为4n-22。展示的最优三路不能直接共同延拓：B_X的首行出边被第76轮链冻结，另一出边Q_n已被第四行路径使用。因此局部锐利性不是完整前缀或整层最小值的锐利性；未构造完整三链，新增实际稳定链数为0，不证明一般 B_4^+ 或 B_r^+ 非锐利，C002、自然partner、完整目标分解和原问题仍未解决。"
+
+
+  - id: T105
+    title: "第四层五类首返通道、续接修正与分段锐利值"
+    type: theorem
+    status: proved
+    orders: "任意 n≥7；七阶与八阶起分段；详细见证第7—12阶，公式见证第7—60阶"
+    assumptions:
+      - "冻结第73轮完整增广族、第76轮双链及第77轮全部单部分链，只添加第四层剩余三条两两不相交稳定链"
+      - "沿用第81轮完整前缀费用和 L=2n-11；零费用路径为B型通道，两条费用L路径与其顶点不相交"
+      - "锐利性只针对从可用形式入口出发、已经首返并延拓到大小2n+3的三路顶点不相交截断网络，不把该截断等同于完整前缀"
+      - "主证明不读取保存目标、不调用求解器；任意阶结论来自五类首返通道、显式冻结占用者、闭式动作和早期冻结链形状分类"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第88节引理88.1、定理88.2、构造88.3、引理88.4、定理88.5—88.6；当前正文：文档/定理/第四层续接锐利性.md"
+    code: ["src/typeb/rowmotion/fourth_layer_continuation_sharpness.py::first_return_candidates", "src/typeb/rowmotion/fourth_layer_continuation_sharpness.py::continuation_obstruction_certificate", "src/typeb/rowmotion/fourth_layer_continuation_sharpness.py::continuation_paths", "src/typeb/rowmotion/fourth_layer_continuation_sharpness.py::early_frozen_avoidance_certificate", "src/typeb/rowmotion/fourth_layer_continuation_sharpness.py::lower_bound_certificate", "src/typeb/rowmotion/fourth_layer_continuation_sharpness.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/fourth-layer-continuation-sharpness.json"
+        sha256: "ad07cd82d8d48e6b05bf908b42825fcfa6fdc3b3e265b01bdc1af1941a39e117"
+    depends_on: [T093, T096, T104]
+    boundary: "总费用2L时费用分配只能是(0,L,L)。与零费用B型路径不相交的费用L首返通道只有(x,5,y)（y=1,2,3）和(x,4,y,1)（y=2,3）五类。七阶存在总费用2L=6的截断三路；八阶起第77轮冻结链排除三类，剩余第四行类与B型强制续接在Q_n相撞，故截断三路精确最小总费用为2L+1=4n-21。显式三路均延拓到大小2n+3并避开完整冻结族，冻结模型第四层下界为七阶48、八阶起4n+21。该锐利性不覆盖从2n+3到N-11的后缀，不是完整前缀或整层最小值的锐利性；未构造完整三链，新增实际稳定链数为0，不证明一般B_4^+或B_r^+非锐利，C002、自然partner、完整目标分解和原问题仍未解决。"
+
+
+  - id: T106
+    title: "第四层完整前缀的终端修正、分段锐利性与任意阶避碰"
+    type: theorem
+    status: proved
+    orders: "任意 n≥7；构造从八阶开始；详细见证第7—12阶，公式见证第7—60阶"
+    assumptions:
+      - "冻结第73轮完整增广族、第76轮双链及第77轮全部单部分链，只添加第四层剩余三条两两不相交稳定链"
+      - "完整前缀从第82轮三条截断路径继续到大小 N-11；费用按旧亏量非4顶点计数，终端收费不与截断网络重复"
+      - "主证明不读取保存目标、不调用求解器；任意阶结论来自终端普查、闭式动作、旧亏量4候选分类、逐尺寸比较及奇数位置行—末行签名"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第89节引理89.1—89.2、定理89.3、构造89.4、命题89.5、构造89.6—89.8、引理89.9—89.11、定理89.12、引理89.14、定理89.15及命题89.16；当前正文：文档/定理/第四层完整前缀锐利性.md"
+    code: ["src/typeb/rowmotion/fourth_layer_complete_prefix.py::terminal_occupancy_certificate", "src/typeb/rowmotion/fourth_layer_complete_prefix.py::suffix_action_blocks", "src/typeb/rowmotion/fourth_layer_complete_prefix.py::frozen_avoidance_certificate", "src/typeb/rowmotion/fourth_layer_complete_prefix.py::pairwise_disjointness_certificate", "src/typeb/rowmotion/fourth_layer_complete_prefix.py::lower_bound_certificate", "src/typeb/rowmotion/fourth_layer_complete_prefix.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/fourth-layer-complete-prefix.json"
+        sha256: "b1a30607ded92cbc3ea368ceac6a3fea05b7e6204190d3b9e6dae694f82cb9f2"
+    depends_on: [T090, T093, T096, T105]
+    boundary: "完整前缀额外费用总和至少为七阶8、八阶12、九阶起4n-21；八阶和九阶起由显式及闭式三路达到，七阶不宣称锐利。冻结模型第四层下界为50、54、4n+21，仍非整层精确最小值。九阶起三条后缀全为旧亏量4，H_r与H'_r大小相差1，四个显式单格转移及其余行数比较完成高层避碰，完整奇数位置行加末行证明三路不相交。新增完整前缀3条而非完整稳定链，新增实际稳定链数为0；从E_4-e_5立即全收费会撞第76轮(3)链，但不排除其他后缀或旧链重排。不证明一般B_4^+或B_r^+非锐利，C002、自然partner、完整目标分解和原问题仍未解决。"
+
+  - id: T107
+    title: "第四层三条完整稳定链联合与固定冻结模型精确最小值"
+    type: theorem
+    status: proved
+    orders: "任意 n≥10；详细见证第10—12阶，公式见证第10—60阶"
+    assumptions:
+      - "冻结第73轮完整增广族、第76轮双链及第77轮全部单部分链，只添加第四层剩余三条两两不相交稳定链"
+      - "保留第83轮 C、A 完整前缀；Z 仅将第九行填充少一次并在末端补一次第五行，三链接入指定短收费后缀"
+      - "主证明不读取保存目标、不调用求解器；任意阶结论来自闭式动作、亏缺向量、逐尺寸冻结避碰、完整链签名及第83轮下界"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第90节第90.1—90.10节；当前正文：文档/定理/第四层稳定链联合.md"
+    code: ["src/typeb/rowmotion/fourth_layer_stable_completion.py::redirected_z_action_blocks", "src/typeb/rowmotion/fourth_layer_stable_completion.py::charged_suffixes", "src/typeb/rowmotion/fourth_layer_stable_completion.py::frozen_avoidance_certificate", "src/typeb/rowmotion/fourth_layer_stable_completion.py::pairwise_disjointness_certificate", "src/typeb/rowmotion/fourth_layer_stable_completion.py::lower_bound_attainment_certificate", "src/typeb/rowmotion/fourth_layer_stable_completion.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/fourth-layer-stable-completion.json"
+        sha256: "a485173345670dd21bc625403086d5866520c281c63d68e7937b35fdcc5fe849"
+    depends_on: [T090, T093, T096, T106]
+    boundary: "对任意n≥10，三条新链两两不相交并避开完整冻结族，分别实现(qt)^4[N-13]与两份(qt)^4[N-11]，每个阶数新增实际稳定链3条。全链修改数为2n-2、2n-2、9，连同旧钩9点与第77轮(4)链7点，总修改数4n+21并达到第83轮下界，故是固定冻结模型第四层精确最小值，不是一般B_4^+公式。形式链数九阶仍为24，十阶起为2n+9；覆盖顶点数九阶仍为2n^3+3n^2-17n+10，十阶起为2n^3+6n^2-17n-25。九阶重定向终端E_4-e_9与旧钩占用顶点碰撞，七、八、九阶完整联合构造未由本轮解决；一般B_4^+、更高稳定层、C002、自然partner、完整目标分解和原问题仍未解决。"
+
+
+  - id: T108
+    title: "九阶第四层三条完整稳定链、57点等号排除与58点固定模型精确最小值"
+    type: theorem
+    status: proved
+    orders: "仅 n=9、N=81；完整冻结族1052顶点及三条新链208顶点均直接核验"
+    assumptions:
+      - "冻结第73轮完整增广族、第76轮双链及第77轮全部单部分链，只添加第四层剩余三条两两不相交稳定链"
+      - "C、A沿用第84轮九阶路线；Z保留第83轮零费用前缀至大小65，再执行显式十四动作续接"
+      - "主证明和主见证不读取保存目标、不调用求解器；有限分层搜索只用于探索，不作为正式证明来源"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第91节第91.1—91.10节；当前正文：文档/定理/第四层九阶精确补全.md"
+    code: ["src/typeb/rowmotion/fourth_layer_order_nine_completion.py::complete_prefixes", "src/typeb/rowmotion/fourth_layer_order_nine_completion.py::stable_chains", "src/typeb/rowmotion/fourth_layer_order_nine_completion.py::terminal_barrier_certificate", "src/typeb/rowmotion/fourth_layer_order_nine_completion.py::frozen_avoidance_certificate", "src/typeb/rowmotion/fourth_layer_order_nine_completion.py::pairwise_disjointness_certificate", "src/typeb/rowmotion/fourth_layer_order_nine_completion.py::exact_minimum_certificate", "src/typeb/rowmotion/fourth_layer_order_nine_completion.py::transport_certificate", "src/typeb/rowmotion/fourth_layer_order_nine_completion.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/fourth-layer-order-nine-completion.json"
+        sha256: "6adedeeb1d63e09409dc2a297a42cb868ef93de297b2de61c45633df5be04ce6"
+    depends_on: [T090, T093, T096, T106, T107]
+    boundary: "九阶三条新链修改数为16、16、10，连同旧钩9点和第77轮(4)链7点达到58。若总数仍为57，则P=15；由实际加强式P≥T+U≥15+U强制T=15、U=0，三路必须占满E_4-e_5,e_7,e_8，但E_4-e_5的两条合法出边分别进入第76轮(3)链和旧钩，故57不可能，58为固定冻结模型精确最小值。三链联合实现(qt)^4([N-13]+2[N-11])，九阶新增实际稳定链3条；形式链数和覆盖顶点公式自此统一为n≥9的2n+9与2n^3+6n^2-17n-25。该有限精确结论不外推为七、八阶、一般B_4^+、更高稳定层或其他冻结模型；C002、自然partner、完整目标分解和原问题仍未解决。"
+
+
+  - id: T109
+    title: "八阶第四层三条完整稳定链、54点等号排除与55点固定模型精确最小值"
+    type: theorem
+    status: proved
+    orders: "仅 n=8、N=64；完整冻结族709顶点及三条新链157顶点均直接核验"
+    assumptions:
+      - "冻结第73轮完整增广族、第76轮双链及第77轮全部单部分链，只添加第四层剩余三条两两不相交稳定链"
+      - "C、A沿用第83轮八阶完整前缀；C沿用第84轮后缀，A使用九步显式后缀，Z保留旧零费用前缀至大小50再执行十二动作续接"
+      - "主证明和主见证不读取保存目标、不调用求解器；有限分层搜索只用于探索，不作为正式证明来源"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第92节第92.1—92.8节；当前正文：文档/定理/第四层八阶精确补全.md"
+    code: ["src/typeb/rowmotion/fourth_layer_order_eight_completion.py::complete_prefixes", "src/typeb/rowmotion/fourth_layer_order_eight_completion.py::stable_chains", "src/typeb/rowmotion/fourth_layer_order_eight_completion.py::terminal_barrier_certificate", "src/typeb/rowmotion/fourth_layer_order_eight_completion.py::frozen_avoidance_certificate", "src/typeb/rowmotion/fourth_layer_order_eight_completion.py::pairwise_disjointness_certificate", "src/typeb/rowmotion/fourth_layer_order_eight_completion.py::exact_minimum_certificate", "src/typeb/rowmotion/fourth_layer_order_eight_completion.py::transport_certificate", "src/typeb/rowmotion/fourth_layer_order_eight_completion.py::coverage_certificate", "src/typeb/rowmotion/fourth_layer_order_eight_completion.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/fourth-layer-order-eight-completion.json"
+        sha256: "d42a95fdb93bede725cf533ceba36e3712df6a3096d3f5b31ce4f8926d09f3de"
+    depends_on: [T090, T093, T096, T106, T107]
+    boundary: "八阶三条新链修改数为14、15、10，连同旧钩9点和第77轮(4)链7点达到55。三条不相交路径至多使用两个未冻结旧亏量4终端，故U≥1；若总数仍为54，则P=12，由P≥T+U≥11+U强制T=11、U=1，另外两路必须使用E_4-e_5,e_7，但E_4-e_5的两条合法出边分别进入第76轮(3)链和旧钩，故54不可能，55为固定冻结模型精确最小值。三链联合实现(qt)^4([N-13]+2[N-11])，八阶新增实际稳定链3条；形式链数由21变为24。八阶旧覆盖基线按第31轮939点及第77轮49、45点求和为1033，新增157点后为1190；九阶起公式机械代入所得1090、1247均无八阶适用依据，链数与覆盖公式仍保持分段。两两不相交由完整顶点直接比较证明，若干共同尺寸签名相同只作辅助记录。该有限精确结论不外推为七阶、一般B_4^+、更高稳定层或其他冻结模型；C002、自然partner、完整目标分解和原问题仍未解决。"
+
+
+
+  - id: T110
+    title: "七阶第四层三条完整稳定链、39点以下联合排除与55点固定模型精确最小值"
+    type: theorem
+    status: proved
+    orders: "仅 n=7、N=49；完整冻结族450顶点、三条新链112顶点及全部10698个低界状态均直接核验"
+    assumptions:
+      - "冻结第73轮完整增广族、第76轮双链及第77轮全部单部分链，只添加第四层剩余三条两两不相交稳定链"
+      - "开放全部未冻结合法入口；每条边把分拆大小增加1，费用为该链旧亏量非4顶点数"
+      - "单标签反向DP给出可采纳剩余费用界；同步三顶点状态只保留最小已发生费用，并穷举所有完整费用下界小于39的状态"
+      - "主证明、构建和验证不读取保存目标、不调用外部求解器"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第93节第93.1—93.9节；当前正文：文档/定理/第四层七阶精确补全.md"
+    code: ["src/typeb/rowmotion/fourth_layer_order_seven_completion.py::stable_chains", "src/typeb/rowmotion/fourth_layer_order_seven_completion.py::single_path_bound_certificate", "src/typeb/rowmotion/fourth_layer_order_seven_completion.py::joint_optimality_certificate", "src/typeb/rowmotion/fourth_layer_order_seven_completion.py::terminal_barrier_certificate", "src/typeb/rowmotion/fourth_layer_order_seven_completion.py::frozen_avoidance_certificate", "src/typeb/rowmotion/fourth_layer_order_seven_completion.py::pairwise_disjointness_certificate", "src/typeb/rowmotion/fourth_layer_order_seven_completion.py::exact_minimum_certificate", "src/typeb/rowmotion/fourth_layer_order_seven_completion.py::transport_certificate", "src/typeb/rowmotion/fourth_layer_order_seven_completion.py::coverage_certificate", "src/typeb/rowmotion/fourth_layer_order_seven_completion.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/fourth-layer-order-seven-completion.json"
+        sha256: "60932d727f8095ef0591d4095adea027973bcd406fdb079cd746ff0f00d130f0"
+    depends_on: [T090, T093, T096, T105, T106, T107, T108, T109]
+    boundary: "七阶三条新链修改数为14、14、11，全链总费用39；完整前缀费用为6、5、2，后缀收费为8、9、9。旧50点下界及51点的两类剩余账目均被更强结论覆盖：任何全链总费用小于39的联合构造，其全部前缀必进入同步分层状态集；完整穷尽10698个状态后没有此类终点，而显式三链达到39，故联合最小值为39。连同旧钩9点和第77轮(4)链7点，精确固定模型总修改数为16+39=42+(6+5+2)=55，不能重复加入近顶后缀而误写81。三链联合实现(qt)^4([N-13]+2[N-11])，新增实际稳定链3条；形式链数由19变为22，覆盖数按648+34+112=794计算，不倒套九阶起公式。大小28存在A/Z同签名但完整顶点不同，不相交由直接完整顶点比较证明。该有限精确结论只覆盖七阶当前冻结模型，不外推为其他阶、一般B_4^+、更高稳定层或其他冻结配置；C002、自然partner、完整目标分解和原问题仍未解决。"
+
+  - id: T111
+    title: "近钩两部分稳定链的任意阶联合运输、单链锐利性与八九阶完整枚举"
+    type: theorem
+    status: proved
+    orders: "一般构造为 r≥5、n≥r+5；详细见证第10—13阶，公式见证第10—40阶；单链完整枚举仅 n=8,9"
+    assumptions:
+      - "冻结第73轮完整增广族、第76轮双链、第77轮全部单部分链及第84—87轮完成的第四层链，再添加全部适用 (r-1,1) 新链"
+      - "一般任意阶结论来自闭式动作块、同层逐尺寸差分、旧亏量与行数分类、尾三签名和截断三角字，不来自有限回归"
+      - "八九阶开放所有未冻结合法入口，前向生成全部分层合法邻接，反向递推计算指定标签的完整单链最小费用"
+      - "主构造、有限枚举、构建和验证不读取保存目标、不调用外部求解器"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第94节引理94.1—94.2、定理94.3、引理94.4—94.7、定理94.8及第94.6节；当前正文：文档/定理/近钩两部分稳定链运输.md"
+    code: ["src/typeb/rowmotion/two_part_stable_transport.py::two_part_chain", "src/typeb/rowmotion/two_part_stable_transport.py::block_certificate", "src/typeb/rowmotion/two_part_stable_transport.py::prefix_old_avoidance_certificate", "src/typeb/rowmotion/two_part_stable_transport.py::suffix_old_avoidance_certificate", "src/typeb/rowmotion/two_part_stable_transport.py::new_pair_certificate", "src/typeb/rowmotion/two_part_stable_transport.py::low_order_optimality_certificate", "src/typeb/rowmotion/two_part_stable_transport.py::coverage_certificate", "src/typeb/rowmotion/two_part_stable_transport.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/two-part-stable-transport.json"
+        sha256: "eb289f3301777bd5ffc77b92f11464c4a36829a48f8c1e7585dc89e4a28350e1"
+    depends_on: [T090, T093, T096, T106, T107, T108, T109]
+    boundary: "每条一般链实现 (qt)^(r-1)[N-4r+3]，长度 N-4r+3，修改数 T_(r-1)+2，达到该标签在固定冻结模型中的单链下界。新链两两不相交并避开完整旧族。八九阶 (4,1) 完整单链最小值均为13，显式链长分别47、64；这些有限值与一般单链锐利性都不是第五层七链联合最小值。当前形式链数为八阶25、九阶28、十阶起3n；覆盖数为1237、1474及十阶起3n^3-11n^2+10n+24。r=4虽可生成合法同类链但与冻结族碰撞，明确不在范围内。第五层其余非钩标签、一般B_5^+或B_r^+自由配置、C002、自然partner、完整目标分解和原问题均未解决。"
+
+  - id: T112
+    title: "双回补两部分稳定链的任意阶上界构造与八至十一阶完整单链枚举"
+    type: theorem
+    status: proved
+    orders: "一般构造为 r≥5、n≥r+6；详细见证第11—13阶，公式见证第11—30阶；单链完整枚举仅 n=8,9,10,11"
+    assumptions:
+      - "冻结第73轮完整增广族、第76轮双链、第77轮全部单部分链、第84—87轮第四层链及第88轮全部近钩两部分链，再添加全部适用 (r-2,2) 新链"
+      - "一般任意阶结论来自三点收费换位、双重回补闭式动作块、逐尺寸差分、旧亏量与行数分类、后缀签名和截断三角字，不来自有限回归"
+      - "八至十一阶开放所有未冻结合法入口，前向生成全部分层合法邻接，反向递推计算指定标签的完整单链最小费用"
+      - "主构造、有限枚举、构建和验证不读取保存目标、不调用外部求解器"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第95节引理95.1—95.2、定理95.3、引理95.4—95.7、定理95.8及第95.6—95.7节；当前正文：文档/定理/双回补两部分稳定链运输.md"
+    code: ["src/typeb/rowmotion/second_two_part_stable_transport.py::second_two_part_chain", "src/typeb/rowmotion/second_two_part_stable_transport.py::block_certificate", "src/typeb/rowmotion/second_two_part_stable_transport.py::prefix_old_avoidance_certificate", "src/typeb/rowmotion/second_two_part_stable_transport.py::suffix_old_avoidance_certificate", "src/typeb/rowmotion/second_two_part_stable_transport.py::new_pair_certificate", "src/typeb/rowmotion/second_two_part_stable_transport.py::low_order_optimality_certificate", "src/typeb/rowmotion/second_two_part_stable_transport.py::coverage_certificate", "src/typeb/rowmotion/second_two_part_stable_transport.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/second-two-part-stable-transport.json"
+        sha256: "3eaaf9b07ae3738722d25fd33f030cfe826514df65a9a5ef99ba556816e71be3"
+    depends_on: [T090, T093, T096, T106, T107, T108, T109, T111]
+    boundary: "每条一般链实现 (qt)^(r-2)[N-4r+5]，修改数 T_(r-1)+6，比指定标签的冻结单链下界 T_(r-1)+3 多3点，因此只证明上界，不宣称一般单链精确最小值或下界锐利。新链两两不相交并避开完整旧族。八至十一阶 (3,2) 完整单链最小值分别18、17、17、16，显式链长49、66、85、106；这些有限精确值不是第五层七链联合最小值。当前形式链数为八阶26、九阶29、十阶31、十一阶起4n-10；覆盖数为1286、1540、2109及十一阶起4n^3-23n^2+37n-46。详细直接检查只到十三阶，公式重放只到三十阶。第五层其余非钩标签、一般B_5^+或B_r^+自由配置、C002、自然partner、完整目标分解和原问题均未解决。"
+
+
+  - id: T113
+    title: "双一单部第五层稳定链的任意阶上界构造与八至十一阶完整单链枚举"
+    type: theorem
+    status: proved
+    orders: "一般构造仅针对标签 (3,1,1)，适用于任意 n≥11；详细见证第11—13阶，公式见证第11—30阶；单链完整枚举仅 n=8,9,10,11"
+    assumptions:
+      - "冻结第73—89轮完整链族，再添加第五层标签 (3,1,1) 的一条新链；不宣称构造一般 (r-2,1,1) 全层族"
+      - "一般任意阶结论来自三点收费开场、单次回补闭式前缀、前移动作2的截断三角后缀、固定尺寸分类、同层逐尺寸差分、高层行数、后缀签名和三项差分恒等式，不来自有限回归"
+      - "八至十一阶开放所有未冻结合法入口，前向生成全部分层合法邻接，反向递推计算指定标签的完整单链最小费用"
+      - "主构造、有限枚举、构建和验证不读取保存目标、不调用外部求解器"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第96节引理96.1—96.2、定理96.3、引理96.4—96.6、定理96.7—96.8及第96.6—96.7节；当前正文：文档/定理/双一单部第五层稳定链运输.md"
+    code: ["src/typeb/rowmotion/double_one_fifth_stable_transport.py::double_one_chain", "src/typeb/rowmotion/double_one_fifth_stable_transport.py::block_certificate", "src/typeb/rowmotion/double_one_fifth_stable_transport.py::charged_prefix_avoidance_certificate", "src/typeb/rowmotion/double_one_fifth_stable_transport.py::normal_prefix_avoidance_certificate", "src/typeb/rowmotion/double_one_fifth_stable_transport.py::suffix_old_avoidance_certificate", "src/typeb/rowmotion/double_one_fifth_stable_transport.py::low_order_optimality_certificate", "src/typeb/rowmotion/double_one_fifth_stable_transport.py::coverage_certificate", "src/typeb/rowmotion/double_one_fifth_stable_transport.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/double-one-fifth-stable-transport.json"
+        sha256: "3abca97caf69020b6ba1dc20d2b5e32575bc42981fb167b108cf3f17941cd6bc"
+    depends_on: [T090, T093, T096, T106, T107, T108, T109, T111, T112]
+    boundary: "对任意 n≥11，新链从 (8,4,1) 出发，实现 (qt)^3[N-15]，长度 N-15，终点大小 N-3；修改数为3+14=17，比指定标签的冻结单链下界13多4点，因此只证明上界，不宣称一般单链精确最小值或下界锐利。新链避开第73—89轮完整冻结族；每阶只新增一条链，没有新的同阶多链不相交义务。八至十一阶 (3,1,1) 完整单链最小值分别18、17、17、17，显式链长49、66、85、106；十一阶完整递推达到链与闭式链逐顶点相同。这些有限精确值不是第五层七链联合最小值。当前形式链数为八阶27、九阶30、十阶32、十一阶起4n-9；覆盖数为1335、1606、2194及十一阶起4n^3-22n^2+37n-61。机械入口 (2r-2,r-1,1) 在十二阶 r=6 时遇到冻结占用，并存在首行范围障碍；这只否定该入口模式，不证明其他全层构造不存在。十二阶第六层探索性递推超时不构成精确值或不存在性证据。详细直接检查只到十三阶，公式重放只到三十阶。第五层其余标签与七链联合锐利性、一般B_5^+或B_r^+自由配置、C002、自然partner、完整目标分解和原问题均未解决。"
+
+
+  - id: T114
+    title: "双二一单部第五层稳定链的任意阶上界构造、四阶完整枚举与冻结覆盖计数纠错"
+    type: theorem
+    status: proved
+    orders: "一般构造仅针对标签 (2,2,1)，适用于任意 n≥10；详细见证第10—13阶，公式见证第10—30阶；单链完整枚举和纯钩入口普查仅 n=8,9,10,11；实际冻结覆盖直接核算为 n=8—30"
+    assumptions:
+      - "冻结第73—90轮完整链族，再添加第五层标签 (2,2,1) 的一条新链；不把该链同时登记为 (2,1,1,1) 或纯钩构造"
+      - "一般任意阶结论来自三重回补闭式前缀、完整三角后缀、收费点固定坐标、同层仿射差分、高层行数和后缀签名尺寸分离，不来自有限回归"
+      - "八至十一阶开放所有未冻结合法入口，前向生成全部分层合法邻接，反向递推计算指定标签的完整单链最小费用"
+      - "当前覆盖只直接统计实际冻结实现的不同顶点并集；第31轮旧链族及第84—90轮混合数值只保留作历史审计"
+      - "主构造、有限枚举、构建和验证不读取保存目标、不调用外部求解器"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第97节引理97.1—97.2、定理97.3、引理97.4—97.6、定理97.7—97.8、命题97.9及第97.7—97.8节；当前正文：文档/定理/双二一单部第五层稳定链运输.md"
+    code: ["src/typeb/rowmotion/two_two_one_fifth_stable_transport.py::two_two_one_chain", "src/typeb/rowmotion/two_two_one_fifth_stable_transport.py::block_certificate", "src/typeb/rowmotion/two_two_one_fifth_stable_transport.py::charged_prefix_avoidance_certificate", "src/typeb/rowmotion/two_two_one_fifth_stable_transport.py::normal_prefix_avoidance_certificate", "src/typeb/rowmotion/two_two_one_fifth_stable_transport.py::suffix_old_avoidance_certificate", "src/typeb/rowmotion/two_two_one_fifth_stable_transport.py::low_order_optimality_certificate", "src/typeb/rowmotion/two_two_one_fifth_stable_transport.py::pure_hook_low_order_entry_certificate", "src/typeb/rowmotion/two_two_one_fifth_stable_transport.py::coverage_certificate", "src/typeb/rowmotion/two_two_one_fifth_stable_transport.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/two-two-one-fifth-stable-transport.json"
+        sha256: "2eb31183c55ca68d5a0261472237eab511c11240b8bad574cfd78addbf517c01"
+    depends_on: [T090, T093, T096, T106, T107, T108, T109, T111, T112, T113]
+    boundary: "对任意 n≥10，新链从 (5,4,2,1) 出发，实现 (qt)^2[N-13]，长度 N-13，终点大小 N-2；修改数 2n+4，比指定标签的冻结单链下界14多 2n-10，因此只证明上界，不宣称一般单链精确最小值或下界锐利。新链避开第73—90轮完整冻结族；每阶只新增一条链，没有新的同阶多链不相交义务。八至十一阶完整单链最小值分别22、23、24、26，显式链长51、68、87、108；十、十一阶完整递推达到链与闭式链逐顶点相同。纯钩 (1^5) 在这四阶的12个大小11入口全部已冻结，仅是当前固定模型障碍，不是一般不存在性。实际冻结实现当前为八、九、十阶20／22／24链和1062／1524／2096点，n≥11为4n-17链和4n^3-24n^2+59n-179点；八九阶数值由1011+51、1456+68直接得到，不沿用首轮摘要中各少2点的误写。第31轮旧链族与后续冻结族有重叠，旧混合覆盖不再作为当前并集，旧构造和旧见证不改写。详细直接检查只到十三阶，公式重放只到三十阶。第五层其余标签与七链联合锐利性、一般B_5^+或B_r^+自由配置、C002、自然partner、完整目标分解和原问题均未解决。"
+
+
+  - id: T115
+    title: "三一单部第五层稳定链的任意阶上界构造、四阶完整枚举与真实冻结覆盖"
+    type: theorem
+    status: proved
+    orders: "一般构造仅针对标签 (2,1,1,1)，适用于任意 n≥11；详细见证第11—13阶，公式见证第11—30阶；单链完整枚举和纯钩入口复核仅 n=8,9,10,11；实际冻结覆盖直接核算为 n=8—30"
+    assumptions:
+      - "冻结第73—91轮完整链族，再添加第五层标签 (2,1,1,1) 的一条新链；不把该链登记为纯钩 (1^5) 构造"
+      - "一般任意阶结论来自收费开场和多次回补闭式前缀、完整三角后缀、固定尺寸候选、三行坐标、同层仿射差分、高层行数、后缀签名尺寸分离及共同尺寸差分，不来自有限回归"
+      - "八至十一阶开放所有未冻结合法入口，前向生成全部分层合法邻接，反向递推计算指定标签的完整单链最小费用"
+      - "当前覆盖只直接统计实际冻结实现的不同顶点并集；第31轮旧链族及历史混合数值不参与当前覆盖计算"
+      - "主构造、有限枚举、构建和验证不读取保存目标、不调用外部求解器"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第98节引理98.1—98.2、定理98.3、引理98.4—98.6、定理98.7—98.8、命题98.9及第98.5—98.8节；当前正文：文档/定理/三一单部第五层稳定链运输.md"
+    code: ["src/typeb/rowmotion/triple_one_fifth_stable_transport.py::triple_one_chain", "src/typeb/rowmotion/triple_one_fifth_stable_transport.py::block_certificate", "src/typeb/rowmotion/triple_one_fifth_stable_transport.py::charged_prefix_avoidance_certificate", "src/typeb/rowmotion/triple_one_fifth_stable_transport.py::normal_prefix_avoidance_certificate", "src/typeb/rowmotion/triple_one_fifth_stable_transport.py::suffix_old_avoidance_certificate", "src/typeb/rowmotion/triple_one_fifth_stable_transport.py::low_order_optimality_certificate", "src/typeb/rowmotion/triple_one_fifth_stable_transport.py::pure_hook_low_order_entry_certificate", "src/typeb/rowmotion/triple_one_fifth_stable_transport.py::coverage_certificate", "src/typeb/rowmotion/triple_one_fifth_stable_transport.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/triple-one-fifth-stable-transport.json"
+        sha256: "c29c264ae19bae6fc0a11a2deaa6c1a1713b4819b053c025fcfe4b7493194a89"
+    depends_on: [T090, T093, T096, T106, T107, T108, T109, T111, T112, T113, T114]
+    boundary: "对任意 n≥11，新链从 (5,4,3) 出发，实现 (qt)^2[N-13]，长度 N-13，终点大小 N-2；修改数 2n+6，比指定标签的冻结单链下界14多 2n-8，因此只证明上界，不宣称一般单链精确最小值或下界锐利。新链避开第73—91轮完整冻结族；每阶只新增一条链，没有新的同阶多链不相交义务。八至十一阶完整单链最小值分别22、24、25、28，显式链长51、68、87、108；十一阶完整递推达到链与闭式链逐顶点相同。十阶结构直接外推到十一阶会产生非严格分拆，故只保留十阶有限精确值，十一阶起采用新前缀终端 E_{n,5}-e_7-e_n。纯钩 (1^5) 在八至十一阶的12个大小11入口仍全部已冻结，仅是当前固定模型障碍，不是一般不存在性。实际冻结实现当前为八、九、十阶21／23／25链和1113／1592／2183点，n≥11为4n-16链和4n^3-23n^2+59n-192点；八九十阶由1062+51、1524+68、2096+87直接得到，不倒套一般公式。详细直接检查只到十三阶，公式重放只到三十阶。第五层纯钩与七链联合锐利性、一般B_5^+或B_r^+自由配置、C002、自然partner、完整目标分解和原问题均未解决。"
