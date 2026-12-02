@@ -1,0 +1,672 @@
+{
+  "metadata": {
+    "area_formula_is_only_coordinate_transport": true,
+    "construction_reads_target_coefficients": false,
+    "date": "2026-12-02",
+    "general_results": [
+      "Exc inverse, RSK, and Match give an explicit implementation of published AST_B.",
+      "A centrally symmetric noncrossing matching has no diameter.",
+      "Circular opener labels have the form ww with w balanced, and matching rotation is right rotation of w.",
+      "The principal rowmotion orbit sends (NE)^n to 0^n1^n and normalizes all its rotations.",
+      "For pi=Exc^{-1}(lifted antichain), area(D)=sum_{a=1}^n max(0,min(2n-2a+1,M_a(pi)-a)).",
+      "For any 321-avoiding pi in S_N, the Exc-generated Type A ideal area is sum_k max(0,M_k(pi)-k)."
+    ],
+    "general_theorem_reference": "文档/定理/ASTB旋转等变与面积运输.md 第100节",
+    "max_n": 7,
+    "natural_area_partner_constructed": false,
+    "new_chain_constructed": false,
+    "original_problem_solved": false,
+    "project_dependencies": [
+      "research.py",
+      "two_row.py",
+      "central_dynamics.py"
+    ],
+    "published_astb_reproduced_not_claimed_new": true,
+    "published_sources": [
+      "Armstrong--Stump--Thomas, A uniform bijection between nonnesting and noncrossing partitions",
+      "Adenbaum, Rowmotion on 321-avoiding permutations, Theorems 5.2 and 5.6"
+    ],
+    "round": 94,
+    "solver_used": false,
+    "target_file_read": false,
+    "type_a_area_formula_max_n": 7,
+    "witness_kind": "astb-balanced-area-round94-v1"
+  },
+  "order_regression": [
+    {
+      "area_prefix_maximum_checks": 2,
+      "axis_count_checks": 2,
+      "balanced_word_set_exact": true,
+      "centrally_symmetric_matchings_checked": 2,
+      "distinct_balanced_words": 2,
+      "full_balanced_word": "10",
+      "lifted_area_identity_checks": 2,
+      "n": 1,
+      "paths_checked": 2,
+      "principal_orbit_normalized": true,
+      "rotation_equivariance_checks": 2,
+      "rowmotion_rotation_checks": 2,
+      "rows_sha256": "1ae521f79d3aaa0f5da70db2ad39b9b04afbfa8f104a339d13c9058c0454f17a",
+      "rsk_dyck_matchings_checked": 2,
+      "special_permutations_checked": 2,
+      "zero_balanced_word": "01"
+    },
+    {
+      "area_prefix_maximum_checks": 6,
+      "axis_count_checks": 6,
+      "balanced_word_set_exact": true,
+      "centrally_symmetric_matchings_checked": 6,
+      "distinct_balanced_words": 6,
+      "full_balanced_word": "0110",
+      "lifted_area_identity_checks": 6,
+      "n": 2,
+      "paths_checked": 6,
+      "principal_orbit_normalized": true,
+      "rotation_equivariance_checks": 6,
+      "rowmotion_rotation_checks": 6,
+      "rows_sha256": "4dfb5c5004ada7e55d561269573d240166ab5755ac6d567d662c180ac3dc93df",
+      "rsk_dyck_matchings_checked": 6,
+      "special_permutations_checked": 6,
+      "zero_balanced_word": "0011"
+    },
+    {
+      "area_prefix_maximum_checks": 20,
+      "axis_count_checks": 20,
+      "balanced_word_set_exact": true,
+      "centrally_symmetric_matchings_checked": 20,
+      "distinct_balanced_words": 20,
+      "full_balanced_word": "001110",
+      "lifted_area_identity_checks": 20,
+      "n": 3,
+      "paths_checked": 20,
+      "principal_orbit_normalized": true,
+      "rotation_equivariance_checks": 20,
+      "rowmotion_rotation_checks": 20,
+      "rows_sha256": "d4342b7ef001737dd908f8d6d24b8e73626dbaff68c082c77b3e88d532786ef4",
+      "rsk_dyck_matchings_checked": 20,
+      "special_permutations_checked": 20,
+      "zero_balanced_word": "000111"
+    },
+    {
+      "area_prefix_maximum_checks": 70,
+      "axis_count_checks": 70,
+      "balanced_word_set_exact": true,
+      "centrally_symmetric_matchings_checked": 70,
+      "distinct_balanced_words": 70,
+      "full_balanced_word": "00011110",
+      "lifted_area_identity_checks": 70,
+      "n": 4,
+      "paths_checked": 70,
+      "principal_orbit_normalized": true,
+      "rotation_equivariance_checks": 70,
+      "rowmotion_rotation_checks": 70,
+      "rows_sha256": "76dadc20ede1d9d49687c19d6c941f47c4952ba4baecaafc8282fd1d9b43d4f1",
+      "rsk_dyck_matchings_checked": 70,
+      "special_permutations_checked": 70,
+      "zero_balanced_word": "00001111"
+    },
+    {
+      "area_prefix_maximum_checks": 252,
+      "axis_count_checks": 252,
+      "balanced_word_set_exact": true,
+      "centrally_symmetric_matchings_checked": 252,
+      "distinct_balanced_words": 252,
+      "full_balanced_word": "0000111110",
+      "lifted_area_identity_checks": 252,
+      "n": 5,
+      "paths_checked": 252,
+      "principal_orbit_normalized": true,
+      "rotation_equivariance_checks": 252,
+      "rowmotion_rotation_checks": 252,
+      "rows_sha256": "5429506c9c45610c7e9a3de25efd429cc4154d225bc4d68431ef3b80afd5c0fe",
+      "rsk_dyck_matchings_checked": 252,
+      "special_permutations_checked": 252,
+      "zero_balanced_word": "0000011111"
+    },
+    {
+      "area_prefix_maximum_checks": 924,
+      "axis_count_checks": 924,
+      "balanced_word_set_exact": true,
+      "centrally_symmetric_matchings_checked": 924,
+      "distinct_balanced_words": 924,
+      "full_balanced_word": "000001111110",
+      "lifted_area_identity_checks": 924,
+      "n": 6,
+      "paths_checked": 924,
+      "principal_orbit_normalized": true,
+      "rotation_equivariance_checks": 924,
+      "rowmotion_rotation_checks": 924,
+      "rows_sha256": "426e50d7f3ecd22ade79939ea6065ea174bb396a0eebc61f4afc4b4998e54951",
+      "rsk_dyck_matchings_checked": 924,
+      "special_permutations_checked": 924,
+      "zero_balanced_word": "000000111111"
+    },
+    {
+      "area_prefix_maximum_checks": 3432,
+      "axis_count_checks": 3432,
+      "balanced_word_set_exact": true,
+      "centrally_symmetric_matchings_checked": 3432,
+      "distinct_balanced_words": 3432,
+      "full_balanced_word": "00000011111110",
+      "lifted_area_identity_checks": 3432,
+      "n": 7,
+      "paths_checked": 3432,
+      "principal_orbit_normalized": true,
+      "rotation_equivariance_checks": 3432,
+      "rowmotion_rotation_checks": 3432,
+      "rows_sha256": "218d01551ec9b561562a0b282f1b04502b0dafd0f50b424f9ecb543c6d61ec80",
+      "rsk_dyck_matchings_checked": 3432,
+      "special_permutations_checked": 3432,
+      "zero_balanced_word": "00000001111111"
+    }
+  ],
+  "representative_examples": {
+    "order_three_zero_and_full": [
+      {
+        "area": 0,
+        "axis_count": 0,
+        "balanced_word": "000111",
+        "circular_opener_word": "000111000111",
+        "dyck_word": "NNNNNNEEEEEE",
+        "lifted_antichain": [],
+        "matching": [
+          [
+            1,
+            12
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "permutation": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "rsk_P": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        "rsk_Q": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        "word": "NENENE"
+      },
+      {
+        "area": 9,
+        "axis_count": 3,
+        "balanced_word": "001110",
+        "circular_opener_word": "001110001110",
+        "dyck_word": "NNNNNEEEEENE",
+        "lifted_antichain": [
+          [
+            1,
+            5
+          ]
+        ],
+        "matching": [
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            11,
+            12
+          ]
+        ],
+        "permutation": [
+          6,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rsk_P": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            6
+          ]
+        ],
+        "rsk_Q": [
+          [
+            1,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            2
+          ]
+        ],
+        "word": "NNNNNN"
+      }
+    ],
+    "order_two_complete_records": [
+      {
+        "area": 4,
+        "axis_count": 2,
+        "balanced_word": "0110",
+        "circular_opener_word": "01100110",
+        "dyck_word": "NNNEEENE",
+        "lifted_antichain": [
+          [
+            1,
+            3
+          ]
+        ],
+        "matching": [
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "permutation": [
+          4,
+          1,
+          2,
+          3
+        ],
+        "rsk_P": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4
+          ]
+        ],
+        "rsk_Q": [
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            2
+          ]
+        ],
+        "word": "NNNN"
+      },
+      {
+        "area": 3,
+        "axis_count": 1,
+        "balanced_word": "1100",
+        "circular_opener_word": "11001100",
+        "dyck_word": "NNEENNEE",
+        "lifted_antichain": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "matching": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "permutation": [
+          3,
+          4,
+          1,
+          2
+        ],
+        "rsk_P": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "rsk_Q": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "word": "NNNE"
+      },
+      {
+        "area": 2,
+        "axis_count": 1,
+        "balanced_word": "1001",
+        "circular_opener_word": "10011001",
+        "dyck_word": "NENNNEEE",
+        "lifted_antichain": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "matching": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "permutation": [
+          2,
+          3,
+          4,
+          1
+        ],
+        "rsk_P": [
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            2
+          ]
+        ],
+        "rsk_Q": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4
+          ]
+        ],
+        "word": "NNEN"
+      },
+      {
+        "area": 1,
+        "axis_count": 0,
+        "balanced_word": "1010",
+        "circular_opener_word": "10101010",
+        "dyck_word": "NENENENE",
+        "lifted_antichain": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "matching": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "permutation": [
+          2,
+          1,
+          4,
+          3
+        ],
+        "rsk_P": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "rsk_Q": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "word": "NNEE"
+      },
+      {
+        "area": 1,
+        "axis_count": 1,
+        "balanced_word": "0101",
+        "circular_opener_word": "01010101",
+        "dyck_word": "NNENENEE",
+        "lifted_antichain": [
+          [
+            2,
+            2
+          ]
+        ],
+        "matching": [
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "permutation": [
+          1,
+          3,
+          2,
+          4
+        ],
+        "rsk_P": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            3
+          ]
+        ],
+        "rsk_Q": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            3
+          ]
+        ],
+        "word": "NENN"
+      },
+      {
+        "area": 0,
+        "axis_count": 0,
+        "balanced_word": "0011",
+        "circular_opener_word": "00110011",
+        "dyck_word": "NNNNEEEE",
+        "lifted_antichain": [],
+        "matching": [
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "permutation": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rsk_P": [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "rsk_Q": [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "word": "NENE"
+      }
+    ]
+  },
+  "summary": {
+    "area_transport_checks": 4706,
+    "balanced_rotation_checks": 4706,
+    "natural_area_partner_constructed": false,
+    "original_problem_solved": false,
+    "paths_checked": 4706,
+    "type_a_permutations_checked": 625
+  },
+  "type_a_area_formula_regression": {
+    "all_excedance_generated_ideals_checked": true,
+    "max_n": 7,
+    "permutations_checked": 625
+  }
+}

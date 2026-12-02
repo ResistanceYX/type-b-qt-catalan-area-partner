@@ -1,0 +1,397 @@
+{
+  "metadata": {
+    "construction_reads_target_coefficients": false,
+    "date": "2026-12-02",
+    "general_theorem_reference": "文档/定理/Rowvacuation二面体面积复合障碍.md 第103节",
+    "max_n": 7,
+    "natural_area_partner_constructed": false,
+    "new_chain_constructed": false,
+    "new_result_is_only_dihedral_area_composite_obstruction": true,
+    "non_area_global_coordinate_constructed": false,
+    "original_problem_solved": false,
+    "published_folded_narayana_symmetry_reproduced_not_claimed_new": true,
+    "published_rowvacuation_reproduced_not_claimed_new": true,
+    "round": 97,
+    "solver_used": false,
+    "target_file_read": false,
+    "witness_kind": "rowvacuation-dihedral-obstruction-round97-v1"
+  },
+  "order_regression": [
+    {
+      "band_action_checks": 2,
+      "central_symmetry_checks": 2,
+      "dihedral_relation_checks": 2,
+      "distinct_group_elements": 2,
+      "endpoint_audit": {
+        "all_dihedral_area_composites_fail_for_n_at_least_2": false,
+        "candidate_at_high": [
+          {
+            "area_at_H": 1,
+            "exponent": 0,
+            "image_of_H": "NN"
+          }
+        ],
+        "pure_rotation_endpoint_survivors": [
+          1
+        ],
+        "required_area_at_H_for_original_partner": null,
+        "rowvacuation_coset_endpoint_survivors": [
+          0
+        ],
+        "unique_endpoint_swapping_exponent": null
+      },
+      "folded_narayana_symmetry_checks": 2,
+      "group_area_composites_audited": 2,
+      "independent_type_a_toggle_checks": 2,
+      "independent_type_b_toggle_checks": 2,
+      "n": 1,
+      "paths_checked": 2,
+      "rows_sha256": "6ac176b682df87062c024e6d6de0b142c71eb93c4852eff2a812ce18a696b6dc",
+      "rowvacuation_involution_checks": 2
+    },
+    {
+      "band_action_checks": 4,
+      "central_symmetry_checks": 6,
+      "dihedral_relation_checks": 6,
+      "distinct_group_elements": 8,
+      "endpoint_audit": {
+        "all_dihedral_area_composites_fail_for_n_at_least_2": true,
+        "candidate_at_high": [
+          {
+            "area_at_H": 2,
+            "exponent": 2,
+            "image_of_H": "NNEN"
+          }
+        ],
+        "pure_rotation_endpoint_survivors": [],
+        "required_area_at_H_for_original_partner": 1,
+        "rowvacuation_coset_endpoint_survivors": [
+          2
+        ],
+        "unique_endpoint_swapping_exponent": 2
+      },
+      "folded_narayana_symmetry_checks": 6,
+      "group_area_composites_audited": 8,
+      "independent_type_a_toggle_checks": 6,
+      "independent_type_b_toggle_checks": 6,
+      "n": 2,
+      "paths_checked": 6,
+      "rows_sha256": "63e5e568472988e47e5dd54f34a1f852e41f783171a8c51545f8dc97e90a9534",
+      "rowvacuation_involution_checks": 6
+    },
+    {
+      "band_action_checks": 6,
+      "central_symmetry_checks": 20,
+      "dihedral_relation_checks": 20,
+      "distinct_group_elements": 12,
+      "endpoint_audit": {
+        "all_dihedral_area_composites_fail_for_n_at_least_2": true,
+        "candidate_at_high": [
+          {
+            "area_at_H": 3,
+            "exponent": 4,
+            "image_of_H": "NNENEN"
+          }
+        ],
+        "pure_rotation_endpoint_survivors": [],
+        "required_area_at_H_for_original_partner": 1,
+        "rowvacuation_coset_endpoint_survivors": [
+          4
+        ],
+        "unique_endpoint_swapping_exponent": 4
+      },
+      "folded_narayana_symmetry_checks": 20,
+      "group_area_composites_audited": 12,
+      "independent_type_a_toggle_checks": 20,
+      "independent_type_b_toggle_checks": 20,
+      "n": 3,
+      "paths_checked": 20,
+      "rows_sha256": "ea0b603e5b89c221684e60f26cd4fe8d0dc5e87428ce833ffeaf074c3d8db6c5",
+      "rowvacuation_involution_checks": 20
+    },
+    {
+      "band_action_checks": 8,
+      "central_symmetry_checks": 70,
+      "dihedral_relation_checks": 70,
+      "distinct_group_elements": 16,
+      "endpoint_audit": {
+        "all_dihedral_area_composites_fail_for_n_at_least_2": true,
+        "candidate_at_high": [
+          {
+            "area_at_H": 4,
+            "exponent": 6,
+            "image_of_H": "NNENENEN"
+          }
+        ],
+        "pure_rotation_endpoint_survivors": [],
+        "required_area_at_H_for_original_partner": 1,
+        "rowvacuation_coset_endpoint_survivors": [
+          6
+        ],
+        "unique_endpoint_swapping_exponent": 6
+      },
+      "folded_narayana_symmetry_checks": 70,
+      "group_area_composites_audited": 16,
+      "independent_type_a_toggle_checks": 70,
+      "independent_type_b_toggle_checks": 70,
+      "n": 4,
+      "paths_checked": 70,
+      "rows_sha256": "c176bd6a48263d5a994c40e02916e5d2dff42104f85e08774b5f795251a569e2",
+      "rowvacuation_involution_checks": 70
+    },
+    {
+      "band_action_checks": 10,
+      "central_symmetry_checks": 252,
+      "dihedral_relation_checks": 252,
+      "distinct_group_elements": 20,
+      "endpoint_audit": {
+        "all_dihedral_area_composites_fail_for_n_at_least_2": true,
+        "candidate_at_high": [
+          {
+            "area_at_H": 5,
+            "exponent": 8,
+            "image_of_H": "NNENENENEN"
+          }
+        ],
+        "pure_rotation_endpoint_survivors": [],
+        "required_area_at_H_for_original_partner": 1,
+        "rowvacuation_coset_endpoint_survivors": [
+          8
+        ],
+        "unique_endpoint_swapping_exponent": 8
+      },
+      "folded_narayana_symmetry_checks": 252,
+      "group_area_composites_audited": 20,
+      "independent_type_a_toggle_checks": 0,
+      "independent_type_b_toggle_checks": 0,
+      "n": 5,
+      "paths_checked": 252,
+      "rows_sha256": "351cad2bdd0128a47a83b7b4d1d9237deba90c0efed7e926aebcc2070dd0625c",
+      "rowvacuation_involution_checks": 252
+    },
+    {
+      "band_action_checks": 12,
+      "central_symmetry_checks": 924,
+      "dihedral_relation_checks": 924,
+      "distinct_group_elements": 24,
+      "endpoint_audit": {
+        "all_dihedral_area_composites_fail_for_n_at_least_2": true,
+        "candidate_at_high": [
+          {
+            "area_at_H": 6,
+            "exponent": 10,
+            "image_of_H": "NNENENENENEN"
+          }
+        ],
+        "pure_rotation_endpoint_survivors": [],
+        "required_area_at_H_for_original_partner": 1,
+        "rowvacuation_coset_endpoint_survivors": [
+          10
+        ],
+        "unique_endpoint_swapping_exponent": 10
+      },
+      "folded_narayana_symmetry_checks": 924,
+      "group_area_composites_audited": 24,
+      "independent_type_a_toggle_checks": 0,
+      "independent_type_b_toggle_checks": 0,
+      "n": 6,
+      "paths_checked": 924,
+      "rows_sha256": "9677581d213dc4004b29ded3f548983ddb719ab4d81a3c0b0f7e5b3ae2dd420a",
+      "rowvacuation_involution_checks": 924
+    },
+    {
+      "band_action_checks": 14,
+      "central_symmetry_checks": 3432,
+      "dihedral_relation_checks": 3432,
+      "distinct_group_elements": 28,
+      "endpoint_audit": {
+        "all_dihedral_area_composites_fail_for_n_at_least_2": true,
+        "candidate_at_high": [
+          {
+            "area_at_H": 7,
+            "exponent": 12,
+            "image_of_H": "NNENENENENENEN"
+          }
+        ],
+        "pure_rotation_endpoint_survivors": [],
+        "required_area_at_H_for_original_partner": 1,
+        "rowvacuation_coset_endpoint_survivors": [
+          12
+        ],
+        "unique_endpoint_swapping_exponent": 12
+      },
+      "folded_narayana_symmetry_checks": 3432,
+      "group_area_composites_audited": 28,
+      "independent_type_a_toggle_checks": 0,
+      "independent_type_b_toggle_checks": 0,
+      "n": 7,
+      "paths_checked": 3432,
+      "rows_sha256": "60835de80b3f18a4bc1b36022598e20a3e7044050ba2f3c80eec8219618e0d51",
+      "rowvacuation_involution_checks": 3432
+    }
+  ],
+  "second_order_complete_records": [
+    {
+      "area": 4,
+      "endpoint_candidate_R2V_area": 0,
+      "endpoint_candidate_R2V_word": "NENE",
+      "folded_antichain_cardinality": 1,
+      "lifted_antichain": [
+        [
+          1,
+          3
+        ]
+      ],
+      "rowvacuation_antichain": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rowvacuation_area": 3,
+      "rowvacuation_word": "NNNE",
+      "word": "NNNN"
+    },
+    {
+      "area": 3,
+      "endpoint_candidate_R2V_area": 2,
+      "endpoint_candidate_R2V_word": "NNEN",
+      "folded_antichain_cardinality": 1,
+      "lifted_antichain": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rowvacuation_antichain": [
+        [
+          1,
+          3
+        ]
+      ],
+      "rowvacuation_area": 4,
+      "rowvacuation_word": "NNNN",
+      "word": "NNNE"
+    },
+    {
+      "area": 2,
+      "endpoint_candidate_R2V_area": 3,
+      "endpoint_candidate_R2V_word": "NNNE",
+      "folded_antichain_cardinality": 2,
+      "lifted_antichain": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "rowvacuation_antichain": [],
+      "rowvacuation_area": 0,
+      "rowvacuation_word": "NENE",
+      "word": "NNEN"
+    },
+    {
+      "area": 1,
+      "endpoint_candidate_R2V_area": 1,
+      "endpoint_candidate_R2V_word": "NENN",
+      "folded_antichain_cardinality": 1,
+      "lifted_antichain": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "rowvacuation_antichain": [
+        [
+          2,
+          2
+        ]
+      ],
+      "rowvacuation_area": 1,
+      "rowvacuation_word": "NENN",
+      "word": "NNEE"
+    },
+    {
+      "area": 1,
+      "endpoint_candidate_R2V_area": 1,
+      "endpoint_candidate_R2V_word": "NNEE",
+      "folded_antichain_cardinality": 1,
+      "lifted_antichain": [
+        [
+          2,
+          2
+        ]
+      ],
+      "rowvacuation_antichain": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "rowvacuation_area": 1,
+      "rowvacuation_word": "NNEE",
+      "word": "NENN"
+    },
+    {
+      "area": 0,
+      "endpoint_candidate_R2V_area": 4,
+      "endpoint_candidate_R2V_word": "NNNN",
+      "folded_antichain_cardinality": 0,
+      "lifted_antichain": [],
+      "rowvacuation_antichain": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "rowvacuation_area": 2,
+      "rowvacuation_word": "NNEN",
+      "word": "NENE"
+    }
+  ],
+  "summary": {
+    "band_action_checks": 56,
+    "dihedral_relation_checks": 4706,
+    "folded_narayana_symmetry_checks": 4706,
+    "group_area_composites_audited": 110,
+    "independent_type_a_toggle_checks": 98,
+    "independent_type_b_toggle_checks": 98,
+    "natural_area_partner_constructed": false,
+    "non_area_global_coordinate_constructed": false,
+    "original_problem_solved": false,
+    "paths_checked": 4706,
+    "rowvacuation_involution_checks": 4706,
+    "unique_endpoint_survivor_still_fails_at_H_for_every_n_at_least_2": true
+  }
+}

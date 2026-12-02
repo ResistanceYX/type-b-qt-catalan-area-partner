@@ -1,0 +1,465 @@
+{
+  "bumped_rows_certificate": {
+    "P_second_row": [
+      2
+    ],
+    "Q_second_row": [
+      4
+    ],
+    "actual_excedance_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "bottom_excedance_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "bottoms": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "conclusion": "Second rows list bumped data, not all excedances; bottoms retain all sorted Exc data.",
+    "permutation": [
+      2,
+      3,
+      4,
+      1
+    ]
+  },
+  "metadata": {
+    "arc_lengths_used": false,
+    "area_formula_is_only_coordinate_transport": true,
+    "construction_reads_target_coefficients": false,
+    "date": "2026-12-02",
+    "forward_astb_still_required_from_original_path": true,
+    "general_theorem_reference": "文档/定理/匹配Bottom与记录面积直读.md 第102节",
+    "inverse_exc_used_after_matching": false,
+    "inverse_rsk_used_after_matching": false,
+    "max_n": 7,
+    "natural_area_partner_constructed": false,
+    "new_chain_constructed": false,
+    "original_problem_solved": false,
+    "published_astb_reproduced_not_claimed_new": true,
+    "published_bottom_characterization_reproduced_not_claimed_new": true,
+    "round": 96,
+    "solver_used": false,
+    "target_file_read": false,
+    "type_a_max_n": 7,
+    "witness_kind": "astb-bottom-record-transport-round96-v1"
+  },
+  "order_regression": [
+    {
+      "axis_bottom_checks": 2,
+      "balanced_words_checked": 2,
+      "bottom_excedance_pair_checks": 2,
+      "inverse_matching_checks_without_inverse_rsk": 2,
+      "n": 1,
+      "paths_checked": 2,
+      "rows_sha256": "2599cf647f17f29098b2f83464f1172553d8ca720a1f013b119e8eb5bf6fd639",
+      "type_a_identity_checks": 2,
+      "type_b_bottom_area_checks": 2
+    },
+    {
+      "axis_bottom_checks": 6,
+      "balanced_words_checked": 6,
+      "bottom_excedance_pair_checks": 6,
+      "inverse_matching_checks_without_inverse_rsk": 6,
+      "n": 2,
+      "paths_checked": 6,
+      "rows_sha256": "214f5a56db433f56f38b180c8882b8175c1203bde60e14c3d09cf67a80e566fb",
+      "type_a_identity_checks": 6,
+      "type_b_bottom_area_checks": 6
+    },
+    {
+      "axis_bottom_checks": 20,
+      "balanced_words_checked": 20,
+      "bottom_excedance_pair_checks": 20,
+      "inverse_matching_checks_without_inverse_rsk": 20,
+      "n": 3,
+      "paths_checked": 20,
+      "rows_sha256": "a298d8dfb26227f10a145d7101c07dd602b933c6231927ee8ceb4f52ee2df6d1",
+      "type_a_identity_checks": 20,
+      "type_b_bottom_area_checks": 20
+    },
+    {
+      "axis_bottom_checks": 70,
+      "balanced_words_checked": 70,
+      "bottom_excedance_pair_checks": 70,
+      "inverse_matching_checks_without_inverse_rsk": 70,
+      "n": 4,
+      "paths_checked": 70,
+      "rows_sha256": "b377f0a0e219b607dabdfa9328e8953c728d0bbebbb0c6481d9211fc78be0bf3",
+      "type_a_identity_checks": 70,
+      "type_b_bottom_area_checks": 70
+    },
+    {
+      "axis_bottom_checks": 252,
+      "balanced_words_checked": 252,
+      "bottom_excedance_pair_checks": 252,
+      "inverse_matching_checks_without_inverse_rsk": 252,
+      "n": 5,
+      "paths_checked": 252,
+      "rows_sha256": "3cc6450c3fd40545cc435e45c607e38b6ad9ca58156d9f1818b05c3e19dab192",
+      "type_a_identity_checks": 252,
+      "type_b_bottom_area_checks": 252
+    },
+    {
+      "axis_bottom_checks": 924,
+      "balanced_words_checked": 924,
+      "bottom_excedance_pair_checks": 924,
+      "inverse_matching_checks_without_inverse_rsk": 924,
+      "n": 6,
+      "paths_checked": 924,
+      "rows_sha256": "08fa7d12365f75aa02063947e43e173485707722d6b4d36f5239fe398f307cd6",
+      "type_a_identity_checks": 924,
+      "type_b_bottom_area_checks": 924
+    },
+    {
+      "axis_bottom_checks": 3432,
+      "balanced_words_checked": 3432,
+      "bottom_excedance_pair_checks": 3432,
+      "inverse_matching_checks_without_inverse_rsk": 3432,
+      "n": 7,
+      "paths_checked": 3432,
+      "rows_sha256": "009714d5f52f1b0dbf9d27fb09e2519894958176b936c6687e64224d71fa64c7",
+      "type_a_identity_checks": 3432,
+      "type_b_bottom_area_checks": 3432
+    }
+  ],
+  "second_order_complete_records": [
+    {
+      "area": 4,
+      "axis_count": 2,
+      "balanced_word": "0110",
+      "bottoms": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "excedance_pairs": [
+        [
+          1,
+          4
+        ]
+      ],
+      "excedance_positions": [
+        1
+      ],
+      "excedance_values": [
+        4
+      ],
+      "matching": [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "weak_deficiency_positions": [
+        2,
+        3,
+        4
+      ],
+      "word": "NNNN"
+    },
+    {
+      "area": 3,
+      "axis_count": 1,
+      "balanced_word": "1100",
+      "bottoms": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "excedance_pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "excedance_positions": [
+        1,
+        2
+      ],
+      "excedance_values": [
+        3,
+        4
+      ],
+      "matching": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "weak_deficiency_positions": [
+        3,
+        4
+      ],
+      "word": "NNNE"
+    },
+    {
+      "area": 2,
+      "axis_count": 1,
+      "balanced_word": "1001",
+      "bottoms": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "excedance_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "excedance_positions": [
+        1,
+        2,
+        3
+      ],
+      "excedance_values": [
+        2,
+        3,
+        4
+      ],
+      "matching": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "weak_deficiency_positions": [
+        4
+      ],
+      "word": "NNEN"
+    },
+    {
+      "area": 1,
+      "axis_count": 0,
+      "balanced_word": "1010",
+      "bottoms": [
+        2,
+        4,
+        5,
+        7
+      ],
+      "excedance_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "excedance_positions": [
+        1,
+        3
+      ],
+      "excedance_values": [
+        2,
+        4
+      ],
+      "matching": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "weak_deficiency_positions": [
+        2,
+        4
+      ],
+      "word": "NNEE"
+    },
+    {
+      "area": 1,
+      "axis_count": 1,
+      "balanced_word": "0101",
+      "bottoms": [
+        3,
+        5,
+        6,
+        8
+      ],
+      "excedance_pairs": [
+        [
+          2,
+          3
+        ]
+      ],
+      "excedance_positions": [
+        2
+      ],
+      "excedance_values": [
+        3
+      ],
+      "matching": [
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "weak_deficiency_positions": [
+        1,
+        3,
+        4
+      ],
+      "word": "NENN"
+    },
+    {
+      "area": 0,
+      "axis_count": 0,
+      "balanced_word": "0011",
+      "bottoms": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "excedance_pairs": [],
+      "excedance_positions": [],
+      "excedance_values": [],
+      "matching": [
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "weak_deficiency_positions": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "word": "NENE"
+    }
+  ],
+  "summary": {
+    "balanced_words_checked": 4706,
+    "bottom_only_area_transport_constructed": true,
+    "inverse_matching_checks_without_inverse_rsk": 4706,
+    "natural_area_partner_constructed": false,
+    "original_problem_solved": false,
+    "paths_checked": 4706,
+    "type_a_permutations_checked": 625,
+    "type_b_bottom_area_checks": 4706
+  },
+  "type_a_bottom_regression": {
+    "bottom_excedance_pair_checks": 625,
+    "gap_triangle_checks": 625,
+    "max_n": 7,
+    "permutations_checked": 625,
+    "record_area_checks": 625,
+    "rows_sha256": "56a5e4e65a06c0cc6e673b7d959df9ff012e3bb749605babe5478cf6df5be3f9"
+  }
+}
