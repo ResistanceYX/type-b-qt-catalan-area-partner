@@ -1,6 +1,6 @@
 schema_version: 1
 snapshot:
-  through_round: 92
+  through_round: 100
   segment: null
   updated_on: "2026-12-02"
   original_problem_solved: false
@@ -14,6 +14,14 @@ notes:
   - "proof 中的原成果节号是稳定历史编号；当前正式正文由 文档/定理/README.md 逐节索引。"
   - "第91轮区分第31轮旧链族与第73轮以后实际冻结实现；旧主张中的混合覆盖数值保留为历史记录，当前八阶起统计以T114及第97.7节为准。"
   - "第92轮新增T115及第98节；当前八阶起实际冻结实现统计以T115及第98.7节为准，仍不与第31轮旧族混算。"
+  - "第93轮新增T116及第99节；一般排除证明不读目标，保存目标只进入明确分离的一至五阶有限审计。partner第二指数边际由对称性等于area边际，不得误写为高斯二项式。"
+  - "第94轮新增T117及第100节；AST_B及其rowmotion—旋转等变性是已发表构造的独立复现，不宣称首创。无直径平衡字坐标和前缀最大值面积公式只提供精确运输，不给出自然area partner。"
+  - "第95轮新增T118及第101节；excedance记录与截断三角和仍是面积运输。扩展二面体面积复合由两端点和高深一刚性作任意阶排除；双射的area边际与对合的联合对称性均为自动条件，不当作目标证据。"
+  - "第96轮新增T119及第102节；bottom表征与AST_B为已发表输入，新增内容仅是排序配对到记录面积的直读衔接。匹配之后无需逆RSK／逆Exc，但原路径仍需正向AST_B；完整ww逆匹配及面积公式仍不是自然partner。"
+  - "第97轮新增T120及第103节；rowvacuation对合、反交换二面体关系、Type A区间公式和折叠Narayana对称均为已发表输入。本项目仅新增主带精确作用与群内面积复合的任意阶排除，未找到非面积全局坐标或自然partner。"
+  - "第98轮新增T121及第104节；中心闭包与Type A dinv为既有输入，新构造U、I为配对集并集／交集对称化的反转轨道数。主带闭式与统一实系数线性类排除为任意阶结果，不排除非线性折叠或其他非面积统计量，也未构造自然partner。"
+  - "第99轮新增T122及第105节；差值0／1分型给出U0、I0、U1、I1，主带P1为空且继承旧坐标。面积一n条路径的分类、六坐标轨道闭式及非负整数值条件下六坐标实线性类排除均为任意阶结果；严格包含T121线性类，但不排除非线性组合或其他统计量，也未构造自然partner。"
+  - "第100轮新增T123及第106节；初始研究日志关于nu≠mu及NNEE的mu=(1)的判断已纠正。任意阶恒等式为gamma=double(mu)、nu=mu，中心闭包Dyck图与全局互异分拆的自共轭展开是同一对象。四个局部折叠坐标均满足端点和主带公式，并在二阶全部失败；没有构造自然partner，也不排除其他局部图、非线性统计量或其他全局组织原则。"
 
 claims:
   - id: T001
@@ -2269,3 +2277,164 @@ claims:
         sha256: "c29c264ae19bae6fc0a11a2deaa6c1a1713b4819b053c025fcfe4b7493194a89"
     depends_on: [T090, T093, T096, T106, T107, T108, T109, T111, T112, T113, T114]
     boundary: "对任意 n≥11，新链从 (5,4,3) 出发，实现 (qt)^2[N-13]，长度 N-13，终点大小 N-2；修改数 2n+6，比指定标签的冻结单链下界14多 2n-8，因此只证明上界，不宣称一般单链精确最小值或下界锐利。新链避开第73—91轮完整冻结族；每阶只新增一条链，没有新的同阶多链不相交义务。八至十一阶完整单链最小值分别22、24、25、28，显式链长51、68、87、108；十一阶完整递推达到链与闭式链逐顶点相同。十阶结构直接外推到十一阶会产生非严格分拆，故只保留十阶有限精确值，十一阶起采用新前缀终端 E_{n,5}-e_7-e_n。纯钩 (1^5) 在八至十一阶的12个大小11入口仍全部已冻结，仅是当前固定模型障碍，不是一般不存在性。实际冻结实现当前为八、九、十阶21／23／25链和1113／1592／2183点，n≥11为4n-16链和4n^3-23n^2+59n-192点；八九十阶由1062+51、1524+68、2096+87直接得到，不倒套一般公式。详细直接检查只到十三阶，公式重放只到三十阶。第五层纯钩与七链联合锐利性、一般B_5^+或B_r^+自由配置、C002、自然partner、完整目标分解和原问题均未解决。"
+
+  - id: T116
+    title: "既有全局动力学的面积复合端点排除与中心闭合 zeta 非双射障碍"
+    type: theorem
+    status: proved
+    orders: "promotion／evacuation 全部整数纯幂为任意 n；rowmotion 全部整数纯幂为任意 n≥2，一阶为例外；中心闭合 zeta 非闭合与 Type B／C 前半段非双射为任意 n≥2；完整候选与保存目标比较仅为 n=1—5"
+    assumptions:
+      - "候选定义为 s_Phi(D)=area(Phi(D))；任意正确 partner 的两端值由唯一最长弦与 q,t 对称性强制，不读取保存目标，也不假定 C002"
+      - "partner 的第二指数边际由 q,t 对称性等于 area 边际；高斯二项式只控制对角特殊化，不是该单变量边际"
+      - "promotion／evacuation 使用既有二行标准表定义；rowmotion 使用主斜带理想及其 2n 周期和面积公式"
+      - "Type B／C zeta 只作用于相应半长的平衡二元词；中心闭合后不预设像仍中心对称，前半段合法化另行检查双射性"
+      - "构造器不读取保存目标；audit_against_targets 单独读取目标作有限证伪，五阶目标仍保留缺少独立复算代码的来源限制"
+    reads_target_coefficients: true
+    conditional_target: false
+    proof: "第99节式99.1—99.22及第99.1—99.7节；当前正文：文档/定理/全局双射面积复合审计.md"
+    code: ["src/typeb/transport/global_bijection_area_audit.py::build_candidate_records", "src/typeb/transport/global_bijection_area_audit.py::endpoint_obstruction_certificate", "src/typeb/transport/global_bijection_area_audit.py::central_zeta_closed_form", "src/typeb/transport/global_bijection_area_audit.py::folded_zeta_collision_certificate", "src/typeb/transport/global_bijection_area_audit.py::audit_against_targets", "src/typeb/transport/global_bijection_area_audit.py::verify_witness"]
+    witnesses:
+      - path: "见证/运输/global-bijection-area-audit.json"
+        sha256: "6be31de72bac2a4d0c69046db1dfa68a2e089cdebe2ca6ab0fe830ce687303c9"
+    depends_on: [T021, T026, T034, T035, T037, R001]
+    boundary: "正确面积复合双射必须把唯一零面积路径与唯一满面积路径互换。promotion 与 evacuation 固定满路径，故全部整数纯幂失败；rowmotion 若把空理想送到满理想，其指数必须为2n-1模2n，但同一幂把满理想送到面积n^2-1的斜带，故任意n≥2失败。中心闭合 zeta 对 N^(2n-1)E 给出 NNEE(NE)^(2n-2)，任意n≥2非中心对称；直接取前半段在二三阶有显式碰撞，n≥4时 N^(2n) 与 NEN^(2n-2) 都映到 (NE)^n，故任意n≥2非双射。一至五阶50条候选记录中只有一阶rowmotion一次幂与保存目标完全相同。上述结论不排除所有双射、共轭、非纯幂组合、新预处理、新全局坐标或非面积统计量；没有构造新链、自然partner、完整目标分解，也没有解决C002或原问题。"
+
+  - id: T117
+    title: "AST_B rowmotion—平衡字右旋等变双射与前缀最大值面积运输"
+    type: theorem
+    status: proved
+    orders: "双射、右旋等变、主带端点、无直径及两类面积公式为任意 n；路径回归为一至七阶4706条，Type A 排列回归为 N≤7 共625个，零／满闭式回归至四十阶"
+    assumptions:
+      - "AST_B=Match∘hat_RSK∘Exc^(-1) 及其 Type B rowmotion—半转匹配旋转等变性采用 Adenbaum 的已发表构造；rc-poset 背景参考 Striker–Williams，均只登记独立复现而不宣称首创"
+      - "先取中心提升理想 J=I∪theta(I) 的最大元形成反链，再由 Exc 逆得到特殊321-避免排列；不能先取 I 的最大元再补镜像"
+      - "循环开端字在半转对称非交叉匹配上定义；无直径保证每条弧恰有一个开端，C(M)=ww 且 w 含 n 个1，右移匹配对应平衡字右旋"
+      - "前缀最大值 M_k=max{0,pi(1),…,pi(k)}；面积公式按生成理想的区间并集计算，不把 inversion、Dyck面积或匹配弧长当作原面积"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第100节式100.1—100.22及第100.1—100.8节；当前正文：文档/定理/ASTB旋转等变与面积运输.md"
+    code: ["src/typeb/transport/astb_balanced_area.py::permutation_from_word", "src/typeb/transport/astb_balanced_area.py::balanced_word", "src/typeb/transport/astb_balanced_area.py::area_from_prefix_maxima", "src/typeb/transport/astb_balanced_area.py::axis_count_from_prefix_maxima", "src/typeb/transport/astb_balanced_area.py::type_a_area_from_prefix_maxima", "src/typeb/transport/astb_balanced_area.py::verify_order", "src/typeb/transport/astb_balanced_area.py::verify_witness"]
+    witnesses:
+      - path: "见证/运输/astb-balanced-area.json"
+        sha256: "a5c1b531066a5415e76a730bd6a3f057f88e91b0c9de34fa33a0b19167ab4491"
+    depends_on: [T034, T035, T036, T116]
+    boundary: "mathfrak b 是从全部路径到2n位、含n个1的平衡字的双射，并满足 mathfrak b(rho(D))=R(mathfrak b(D))；主带有 b(Z_n)=0^n1^n、b(F_n)=0^(n-1)1^n0，后者不是1^n0^n。Type B 面积公式 sum_{a=1}^n max(0,min{2n-2a+1,M_a-a}) 与轴数公式是精确坐标运输，Type A 公式 sum max(0,M_k-k) 也不是新partner。已发表AST_B等变性不自动给出自然面积统计量，面积仍未化为平衡字上的简洁自然公式，未推出目标q,t联合分布。一至七阶、625个排列和四十阶闭式只是回归；没有构造新链、自然partner、完整目标分解，也没有解决C002或原问题。"
+
+  - id: T118
+    title: "Excedance 记录面积公式与扩展二面体面积复合的任意阶排除"
+    type: theorem
+    status: proved
+    orders: "Type A 记录与截断三角和为任意 N；Type B 记录面积与轴数为任意 n；扩展二面体排除为任意 n≥2；路径回归一至七阶4706条，Type A 排列 N≤7 共625个，高深一闭式回归二至四十阶"
+    assumptions:
+      - "V_k=max{0,pi(i):i≤k,pi(i)>i}；pi 为321-避免排列，Type B 使用第100节特殊排列 pi_D"
+      - "扩展二面体群由平衡字右旋R、反转S和0/1反补K生成，先K^e、再按需S、最后R^k；面积复合候选为 s_Phi=area∘Phi"
+      - "唯一最长弦与q,t对称性强制唯一面积n²-1路径的partner值为1；该必要条件来自T061，不读保存目标也不假定C002"
+      - "AST_B沿用已发表构造的第94轮独立复现，不宣称首创"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第101节式101.1—101.22及第101.1—101.8节；当前正文：文档/定理/Excedance记录与二面体面积复合审计.md"
+    code: ["src/typeb/transport/astb_dihedral_record_audit.py::prefix_maxima_from_excedances", "src/typeb/transport/astb_dihedral_record_audit.py::type_a_area_from_gap_triangles", "src/typeb/transport/astb_dihedral_record_audit.py::type_b_area_from_excedance_records", "src/typeb/transport/astb_dihedral_record_audit.py::reflection_image", "src/typeb/transport/astb_dihedral_record_audit.py::candidate_maps", "src/typeb/transport/astb_dihedral_record_audit.py::high_path_certificate", "src/typeb/transport/astb_dihedral_record_audit.py::verify_witness"]
+    witnesses:
+      - path: "见证/运输/astb-dihedral-record-audit.json"
+        sha256: "8dc31a731816e3e92b8a1654fb568040a397c2bebd532dfaebe68303e7c8ebca"
+    depends_on: [T037, T061, T117]
+    boundary: "任意321-避免排列的excedance都是前缀记录，M_k=max(k,V_k)；Type A面积可写成由excedance位置间隔截断的三角和，Type B面积与轴数也可只用V_a书写。这些仍须先恢复pi_D，不是平衡字上的自然partner。扩展二面体群中，未反射元素不能把满路径送回零路径；只剩R^(n-1)S与R^(-1)SK两个反射，它们在主带上均为r↦-1-r，把唯一面积n²-1路径送到面积n的主带点，而正确值为1，故任意n≥2全部排除。任意双射自动保持area复合的t边际，任意对合自动使联合分布对称，一至七阶这些检查不是接近目标的证据。不排除群外双射、非面积统计量或新坐标；没有构造新链、自然partner、完整目标分解，也没有解决C002或原问题。"
+  - id: T119
+    title: "匹配Bottom排序配对与记录面积的任意阶直读运输"
+    type: theorem
+    status: proved
+    orders: "bottom排序配对、Type A记录面积与截断三角和为任意N；Type B面积、轴数及完整ww逆匹配为任意n；路径与平衡字回归一至七阶各4706个，Type A排列N≤7共625个"
+    assumptions:
+      - "采用Adenbaum–Elizalde已发表的匹配bottom表征：左半bottom给出全部excedance值，右半bottom经2N+1-b反射给出全部弱亏点位置；该表征不宣称本项目首创"
+      - "I=[N]去掉弱亏点位置后按递增顺序列i_j，F=B(M)交[N]按递增顺序列f_j；321-避免保证excedance值随位置严格递增，故(i_j,f_j)逐序配对"
+      - "V_k=max{0,f_j:i_j≤k}；Type B沿用第94—95轮特殊排列、前半截断和面积—轴数恒等式"
+      - "平衡字恢复匹配时旋转完整ww的全部4n个右旋并筛选合法Dyck字；不同合法切点经堆栈匹配和旋回必须给出同一半转对称圆周匹配"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第102节式102.1—102.15及第102.1—102.6节；当前正文：文档/定理/匹配Bottom与记录面积直读.md"
+    code: ["src/typeb/transport/astb_bottom_record_transport.py::bottom_excedance_data", "src/typeb/transport/astb_bottom_record_transport.py::type_a_gap_area_from_bottoms", "src/typeb/transport/astb_bottom_record_transport.py::type_b_area_from_bottoms", "src/typeb/transport/astb_bottom_record_transport.py::matching_from_balanced_word", "src/typeb/transport/astb_bottom_record_transport.py::type_b_area_from_balanced_word", "src/typeb/transport/astb_bottom_record_transport.py::verify_witness"]
+    witnesses:
+      - path: "见证/运输/astb-bottom-record-transport.json"
+        sha256: "8602091f1e3191bbdec5f96defe6ee28b774ed08bde771517c0816e355853cd1"
+    depends_on: [T117, T118]
+    boundary: "bottom对excedance值与弱亏点位置的表征、AST_B及其等变性均为已发表结果的复现，不登记为本项目首创。本项目新增的是bottom排序配对到第95轮记录面积公式的直读衔接、证明、实现与验证。匹配之后不调用逆RSK或逆Exc；从原始路径出发仍需正向AST_B。合法Dyck切点可以不唯一，但恢复同一圆周匹配；必须旋转完整ww而非半字w。一至七阶4706条路径、4706个平衡字及全部N≤7的625个321-避免排列只核验任意阶证明，不替代证明。所得仍是原面积的精确坐标运输，不是第二统计量；没有构造新链、自然partner、完整目标分解，也没有解决C002或原问题。"
+
+  - id: T120
+    title: "Rowmotion—rowvacuation二面体面积复合的任意阶排除"
+    type: theorem
+    status: proved
+    orders: "主带rowvacuation作用与群内面积复合排除为任意n≥2；折叠Narayana对称为已发表任意n结果；路径回归一至七阶4706条，主带作用闭式回归二至三十阶，符号障碍回归二至一百阶"
+    assumptions:
+      - "R为根理想rowmotion，V为根poset反链rowvacuation；已发表关系为V²=1及VR=R^(-1)V，不是VR=RV"
+      - "Type A区间补集公式、V与poset自同构交换、Type B/C中心折叠及kappa(A)+kappa(V(A))=n均采用Hopkins–Joseph–Defant的已发表结果，不宣称本项目首创"
+      - "主带W_{n,r}满足R(W_{n,r})=W_{n,r+1}及area(W_{n,r})=rn-floor(r²/4)；Z_n=W_{n,0}、F_n=W_{n,2n-1}、H_n=W_{n,2n-2}"
+      - "唯一最长弦与q,t对称性强制唯一面积n²-1路径H_n的partner值为1；该必要条件来自T061，构造不读保存目标"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第103节式103.1—103.17及第103.1—103.6节；当前正文：文档/定理/Rowvacuation二面体面积复合障碍.md"
+    code: ["src/typeb/transport/rowvacuation_dihedral_obstruction.py::type_a_rowvacuation", "src/typeb/transport/rowvacuation_dihedral_obstruction.py::type_a_toggle_rowvacuation", "src/typeb/transport/rowvacuation_dihedral_obstruction.py::type_b_toggle_rowvacuation", "src/typeb/transport/rowvacuation_dihedral_obstruction.py::rowvacuation_word", "src/typeb/transport/rowvacuation_dihedral_obstruction.py::dihedral_endpoint_audit", "src/typeb/transport/rowvacuation_dihedral_obstruction.py::verify_witness"]
+    witnesses:
+      - path: "见证/运输/rowvacuation-dihedral-obstruction.json"
+        sha256: "847537412fca2294ccc073fc9038b9cf6fab59fa5320f7924627605b7a524b9a"
+    depends_on: [T034, T035, T037, T061]
+    boundary: "rowvacuation的对合、反交换二面体关系、区间公式和折叠Narayana对称均为已发表结果的复现。本项目新增的是V(Z_n)=W_{n,1}、V(W_{n,r})=W_{n,2n-r+1}的主带衔接，以及群内面积复合的完整排除：纯R^a不交换零满端点；另一陪集仅Phi_*=R^(2n-2)V通过两端点，却把H_n送到面积n的W_{n,1}而非所需的1，故任意n≥2均失败。反链大小的Narayana对称不是面积端点对称，V本身不交换零满理想。一至七阶4706条路径、98次双toggle交叉检查、56个主带位置及110个不同群映射只是回归，不替代任意阶证明。本结论不排除群外双射、rowvacuation坐标上的非面积统计量或其他新结构；本轮没有构造非面积全局坐标、新链、自然partner、完整目标分解，也没有解决C002或原问题。"
+
+
+  - id: T121
+    title: "中心Dinv配对集的反转稳定坐标、主带闭式与统一线性类任意阶排除"
+    type: theorem
+    status: proved
+    orders: "U、I定义与主带闭式为任意n；统一实系数线性组合排除为任意n≥2；路径回归一至七阶4706条，主带配对分解回归二至三十阶，符号障碍回归二至一百阶"
+    assumptions:
+      - "中心闭包Sigma(D)=D rho(D)与Type A dinv配对条件a_i-a_j属于{0,1}沿用既有实现；Type A dinv本身不登记为本项目首创"
+      - "位置反转rho-tilde(i,j)=(2n-1-j,2n-1-i)；一般P不反转稳定，U、I分别只对P并rho-tilde(P)、P交rho-tilde(P)计轨道"
+      - "主带W_{n,r}的中心闭包面积向量为min(i,r)（r≥1），配对集为后缀S_r内全部配对，反射像为前缀T_r内全部配对"
+      - "唯一最长弦与q,t对称性强制唯一面积n²-1路径H_n的partner值为1；该必要条件来自T061，构造不读保存目标"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第104节定理104.1—104.2及第104.1—104.8节；当前正文：文档/定理/折叠Dinv反转轨道障碍.md"
+    code: ["src/typeb/transport/folded_dinv_reversal_obstruction.py::folded_dinv_coordinates", "src/typeb/transport/folded_dinv_reversal_obstruction.py::orbit_data", "src/typeb/transport/folded_dinv_reversal_obstruction.py::band_pair_decomposition", "src/typeb/transport/folded_dinv_reversal_obstruction.py::band_folded_formulas", "src/typeb/transport/folded_dinv_reversal_obstruction.py::linear_endpoint_obstruction", "src/typeb/transport/folded_dinv_reversal_obstruction.py::verify_witness"]
+    witnesses:
+      - path: "见证/运输/folded-dinv-reversal-obstruction.json"
+        sha256: "eb39d1f890cbeb1b2acf1d478227fe47fb7b6a12fe9bdf815bcfda6e2d73f53c"
+    depends_on: [T034, T035, T037, T061]
+    boundary: "原始中心闭包dinv在零面积路径为2n(2n-1)而非n²，直接排除。U、I是目标无关的新非面积组合坐标，但不因此是自然partner。主带上r≤n时U=n²-r(r+1)/2、I=(n-r)²，r≥n时U=C(2n-r,2)、I=0。端点条件迫使alpha+beta=1且alpha=1，唯一线性幸存者U；W_{n,1}给出非抵消的(n,n²-1)项，q,t对称要求(n²-1,n)，但唯一面积n²-1路径H_n只有U=1，故任意n≥2矛盾。本结论只排除统一实系数线性组合，不排除非线性函数、其他dinv折叠、其他中心对称统计量或自然partner。4706条路径、各4706次并／交集闭合、56个主带位置和99个符号回归不替代任意阶证明；没有构造新链、自然partner、完整目标分解，也没有解决C002或原问题。"
+
+
+  - id: T122
+    title: "差值分型Dinv坐标、面积一轨道证书与六坐标线性类任意阶排除"
+    type: theorem
+    status: proved
+    orders: "分型定义与主带消失为任意n；面积一分类和轨道闭式为任意n≥2；六坐标实线性类排除为任意n≥2；路径回归一至七阶4706条，面积一证书回归二至三十阶，符号障碍回归二至一百阶"
+    assumptions:
+      - "中心闭包、Type A dinv配对条件与第104轮U、I沿用既有定义；P_e={(i,j):a_i-a_j=e}，e=0,1，新坐标只对P_e的反转并集与交集计轨道"
+      - "六坐标统计量取任意实系数线性组合，但要求在每条路径上取非负整数值；这是路径生成函数partner的必要条件，用于保证单项式贡献不会负抵消"
+      - "唯一最长弦与q,t对称性强制Z_n、F_n、H_n的必要第二指数分别为n²、0、1；唯一面积n²-1路径为H_n，该必要条件来自T061，构造不读保存目标"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第105节引理105.1、定理105.2—105.3及第105.1—105.8节；当前正文：文档/定理/分型Dinv与面积一纤维障碍.md"
+    code: ["src/typeb/transport/typed_dinv_fiber_obstruction.py::typed_dinv_pairs", "src/typeb/transport/typed_dinv_fiber_obstruction.py::typed_folded_coordinates", "src/typeb/transport/typed_dinv_fiber_obstruction.py::area_one_word", "src/typeb/transport/typed_dinv_fiber_obstruction.py::area_one_orbit_certificate", "src/typeb/transport/typed_dinv_fiber_obstruction.py::six_coordinate_linear_obstruction", "src/typeb/transport/typed_dinv_fiber_obstruction.py::verify_witness"]
+    witnesses:
+      - path: "见证/运输/typed-dinv-fiber-obstruction.json"
+        sha256: "d673ec86130fa7a1f1a159fc758d42c1e934b3b8bd6ff55e340deb4c1faa548f"
+    depends_on: [T034, T035, T037, T061, T121]
+    boundary: "主带P1为空且(U0,I0)=(U,I)，故端点迫使A=alpha+alpha0=1、B=beta+beta0=0；W_{n,1}产生不可抵消的(n,n²-1)项，而唯一H_n只能给转置面积纤维提供第二指数1，任意n≥2矛盾。面积一恰有A_{n,k}与B_n共n条，正则族旧I为(n-1)²+1，不得误写为n²-4。令四个新增系数为零即回到T121，故本定理严格包含旧线性类；但它只排除六坐标实线性组合，不排除非线性函数、其他dinv折叠、其他非面积统计量或自然partner。4706条路径、56个主带位置、464条面积一路径、1392份轨道证书和99个符号回归不替代任意阶证明；没有构造新链、自然partner、完整目标分解，也没有解决C002或原问题。"
+
+
+  - id: T123
+    title: "中心闭包Dyck图与全局互异分拆的任意阶统一及四种局部折叠的二阶障碍"
+    type: theorem
+    status: proved
+    orders: "配对—图格恒等式、gamma=double(mu)、nu=mu及主带公式为任意n；四个局部坐标的联合q,t对称性排除已在二阶成立；路径回归一至七阶4706条，主带扩展回归二至三十阶，端点证书回归二至一百阶"
+    assumptions:
+      - "中心闭包Sigma(D)=D rho(D)、Type A dinv配对条件、Type B主带及面积公式沿用T034、T037、T121和T122；Type A配对—图格翻译不登记为本项目首创"
+      - "gamma_{2n-1-i}=i-a_i并删去尾部零行；mu为T059的全局互异分拆，double(mu)把移位图的每个非对角格连同转置加入，对角格只保留一次"
+      - "四个坐标分别为Q中上格数、下格数、Q并tau(Q)的转置轨道数、Q交tau(Q)的转置轨道数；构造不读取保存目标，不调用求解器"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第106节定理106.1—106.3及第106.1—106.7节；当前正文：文档/定理/中心闭包Dyck图格折叠障碍.md"
+    code: ["src/typeb/transport/central_dyck_cell_fold.py::dyck_partition", "src/typeb/transport/central_dyck_cell_fold.py::double_strict_partition", "src/typeb/transport/central_dyck_cell_fold.py::strict_upper_partition", "src/typeb/transport/central_dyck_cell_fold.py::local_fold_coordinates", "src/typeb/transport/central_dyck_cell_fold.py::band_certificate", "src/typeb/transport/central_dyck_cell_fold.py::second_order_symmetry_obstruction", "src/typeb/transport/central_dyck_cell_fold.py::verify_witness"]
+    witnesses:
+      - path: "见证/运输/central-dyck-cell-fold.json"
+        sha256: "ca4ae6a0baa933e43e02b727097f8fc202161c56a8a2a13dda1c344cdd4f2c0c"
+    depends_on: [T034, T037, T059, T121, T122]
+    boundary: "Psi(i,j)=(2n-1-j,i)把中心反射化为普通图格转置，结合J=I并theta(I)与全局移位图公式，逐格得到Y(gamma)=Y(mu)并tau(Y(mu))，故gamma=double(mu)且nu=mu。初始研究日志的nu≠mu及NNEE的mu=(1)均已纠正；NNEE实际为gamma=(2,2)、nu=mu=(2,1)。四个坐标在主带均为floor((2n-r)^2/4)=n^2-area，并满足Z_n、F_n、H_n端点必要条件；但二阶完整分布分别给出(1,2)对(2,1)、(1,3)对(3,1)及(3,1)对(1,3)的精确系数反例，故四者均不是partner。该结论只排除这四个显式坐标，不排除其他局部图、非线性统计量、其他全局组织原则或自然partner；没有构造新链、自然partner、完整目标分解，也没有解决C002或原问题。"
