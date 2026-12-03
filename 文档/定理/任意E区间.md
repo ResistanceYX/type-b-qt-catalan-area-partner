@@ -77,11 +77,11 @@ $$
 
 $$
 \delta a\in\Lambda_e=
-\left\{
+\left\lbrace 
 \delta a\in\mathbb Z^{e+1}:
 \sum_{i=0}^e\delta a_i=0,\quad
 \sum_{i=1}^e i\,\delta a_i=0
-\right\}.
+\right\rbrace .
 $$
 
 **定理 32.3（换顶格的秩）。** 当 $e\ge1$ 时，换顶格 $\Lambda_e$ 是秩为 $e-1$ 的自由阿贝尔群。两 E 时它由 $(-1,2,-1)$ 生成，对应旧的面积保持滑动
@@ -145,11 +145,11 @@ $$
 记 $A_r=\sum_{i=0}^r a_i$，并定义 $e+1$ 条行链
 
 $$
-R_0=\{(0,j):1\le j<a_0\},
+R_0=\lbrace (0,j):1\le j<a_0\rbrace ,
 $$
 
 $$
-R_r=\{(r,j):A_{r-1}\le j<A_r\},
+R_r=\lbrace (r,j):A_{r-1}\le j<A_r\rbrace ,
 \qquad1\le r\le e.
 $$
 
@@ -255,7 +255,7 @@ $$
 设旧链在阶 $n-1$ 具有整数参数 $(m,L,r)$，旧顶 T 含 $e$ 个 E。用第 32.3 节的任一区间替换 $NE$ 前缀后的旧顶，即得到新链
 
 $$
-NE\thinspace(C_{\mathrm{old}}\setminus\{T\})
+NE\thinspace(C_{\mathrm{old}}\setminus\lbrace T\rbrace )
 \ \sqcup\ 
 [NE\thinspace T,N\thinspace T\thinspace N].
 $$

@@ -24,7 +24,7 @@ $$
 **引理 52.1。** $\tau_k$ 恰好是第 $k$ 个正 N 块前端的山谷覆盖 $EN\to NE$。反之，每个保持 E 数的覆盖都由唯一的 $\tau_k$ 给出。并且
 
 $$
-\operatorname{area}(\tau_k D)=\operatorname{area}(D)+1.
+\mathrm{area}(\tau_k D)=\mathrm{area}(D)+1.
 $$
 
 **证明。** 第 $k$ 个 N 块前的 E 与该块首个 N 构成 EN。交换后，第 $k-1$ 块增加一个 N，第 $k$ 块减少一个 N，正是 $\tau_k$。反向由同一块分解立即得到。面积公式为
@@ -170,14 +170,14 @@ $$
 
 - 第 $0$ 链只可能与第 $2$、$3$ 链同 E 数。
 - 最后一条链只可能与第 $1$ 链同 E 数。
-- 两条内部链若同 E 数，只能是 $\{2k,2k+1\}$ 形式的相邻奇偶对。
+- 两条内部链若同 E 数，只能是 $\lbrace 2k,2k+1\rbrace $ 形式的相邻奇偶对。
 
 对任意偶数 $t\ge2$，首段运输的源块满足 $n-t<e$，故末 N 块不变且保持为正；第二段只移动第 $0,1$ 块，若 $e>1$ 则末块不变，若 $e=1$ 则第 $1$ 块从 $n$ 逐步减到 $1$，也始终为正。因此偶数指标链上的所有字均以 N 结尾。对任意奇数 $t$，两端签名的末块均为零；首段源块不超过 $e-1$，第二段在奇数情形必有 $e\ge2$，故运输不改变末零块，链上所有字均以 E 结尾。第 $0$ 链的所有块也始终为正。于是第 $0$ 与第 $3$ 链、以及全部相邻奇偶对都因末字母不同而不相交。
 
 第 $0$ 链的面积区间是 $[1,n]$；第 $2$ 链的面积区间是
 
 $$
-[\operatorname{area}(W_{n,1}),\operatorname{area}(V_{n,2})]
+[\mathrm{area}(W_{n,1}),\mathrm{area}(V_{n,2})]
 =[n,2n-2].
 $$
 
@@ -206,8 +206,8 @@ $$
 
 $$
 \boxed{
-\mathscr T_n=\{\mathscr C_{n,0}*\mathscr C_{n,2},\ \mathscr C_{n,2n-1}\}
-\cup\{\mathscr C_{n,t}:3\le t\le2n-2\}.}
+\mathscr T_n=\lbrace \mathscr C_{n,0}*\mathscr C_{n,2},\ \mathscr C_{n,2n-1}\rbrace 
+\cup\lbrace \mathscr C_{n,t}:3\le t\le2n-2\rbrace .}
 $$
 
 第 $1$ 链不再单列，因为它已包含于末链。

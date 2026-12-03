@@ -18,9 +18,9 @@ $$
 **定理 33.1（E 盈余双射与面积公式）。** 上述路径与整数向量 $u=(u_1,\ldots,u_e)$ 一一对应，其定义域恰为
 
 $$
-\mathcal U_{n,e}=\left\{u\in\mathbb Z^e:
- u_j\ge0,\quad u_{j+1}\ge u_j-1\quad(1\le j<e),
- \quad u_e\le2(n-e)\right\}.
+\mathcal U_{n,e}=\left\lbrace u\in\mathbb Z^e:
+ u_j\ge0,\quad u_{j+1}\ge u_j-1\quad(1\le j\lt e),
+ \quad u_e\le2(n-e)\right\rbrace .
 $$
 
 签名由盈余唯一重建为
@@ -223,7 +223,7 @@ $$
 
 $$
 (z_{i+1},z_{i+2})\longmapsto(z_{i+1}-1,z_{i+2}+1),
-\qquad z\in\{u,v\}.
+\qquad z\in\lbrace u,v\rbrace .
 $$
 
 所以这些面积格生成元只是在相邻盈余之间运输一个单位；合法性还要求非负、下降至多 1 和末坐标上界。

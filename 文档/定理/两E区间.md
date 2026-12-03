@@ -719,7 +719,8 @@ $$
 
 $$
 \begin{array}{c|c|c}
-\text{字}&c&d\\ \hline
+\text{字}&c&d\\
+\hline
 R_0,R_1&1&n-3\\
 R_2&2&n-4\\
 R_3&3&n-5\\
