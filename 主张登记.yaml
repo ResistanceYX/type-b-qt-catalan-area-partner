@@ -1,6 +1,6 @@
 schema_version: 1
 snapshot:
-  through_round: 111
+  through_round: 115
   segment: null
   updated_on: "2026-12-03"
   original_problem_solved: false
@@ -33,6 +33,10 @@ notes:
   - "第109轮新增T132及第115节；完整目标提升强制p4(n-3)=X_(n-1)+Y_n与X_n=W_n+Z_n，但不强制Y_n=0。两套任意阶形式流分别具有Y_4=0和Y_4=1，且四阶以后完整目标多项式完全相同，故纯残余流是额外饱和规则而非提升的推论。cohort定位、有限基例与移位正多项式证明纯流任意阶形式相容；这不构造实际路径统计量。保存目标三至九阶另支持Z_n=1，十阶次低残余q^4t^78预测17、十一阶最小残余q^4t^99预测18，均保持独立预测状态。"
   - "第110轮新增T133及第116节；任意n≥5时，所有|mu|=2n、alpha(mu)=4的严格分拆在n-1阶也已全部装入，故唯一新最小目标不能由新增路径标签解释。非递归目标分为跨面积j=3类、唯一相邻j=2锚点和分离j=2类，Z_n=1只强制三类恰一类贡献1，聚合频谱不能识别来源。完整跨面积提升在面积二三阶不相容，面积三最小残余直升在五阶与实际Z_5=1不符。条件性三层扇V_(n,k)=p2(k-1)+p2(k-2)+p2(k-5)强制Z_n=1；保存目标三至九阶审计一致，十阶E_10在t^76预测20、U_10在t^66预测10及锚点指数80均为独立预测，不是任意阶实际目标定理。"
   - "第111轮新增T134及第117节；三层扇规范化为V_(n,k)=1+(k-1)+p2(k-5)，并分解为j=2对角线、深层余项和面积三行对扇。行对和k=i+j经i=2+a、j=i+1+b等价于2a+b=k-5，故任意稳定层恰有p2(k-5)个；该双射不依赖保存目标。采用前两条逐目标规则时，完整三层扇当且仅当深层j=1／递归j=3类每层贡献k-1，浅层解释不足是条件性充要障碍。十阶逐目标分配、十一阶U_11在t^83预测12及E_11在t^93预测28均不是实际目标定理；保存目标只作显式聚合审计，不确认类别或逐目标分配。"
+  - "第112轮新增T135及第118节；深层目标唯一写成C_nR_b^r(eta)，eta为非递归j=1基或j=2行对基。深层提升稳定且每层恰有k-1个深层目标时，出生阶分别满足b≤k+1与b≤k；横向行对提升若也保持层号，则与b无界矛盾，故双重稳定分配不存在。最新出生—末行对规则显式选出每层k-1个不同目标、饱和两条出生界并保持深层提升；十阶28个深层坐标与十一阶第九层12个完整条件目标坐标均仍不是实际目标指数定理，未证明Z_n=1、C002或自然area partner。"
+  - "第113轮新增T136及第119节；深层提升稳定的全覆盖分配实现条件深层扇，当且仅当kappa(eta)≥m(eta)且每层恰有k-1个基。前k层后被迫积压R_k=k+binom(k,3)-binom(k,2)>0；最老优先规则给出全覆盖构造，交换J_2/J_3给出第二个全覆盖分配，四阶第2层分别选择(6,5,1)与(6,3,2,1)，故三项结构条件仍不唯一。第112轮部分规则永久遗漏J_2及全部j<b行对，遗漏族无限且不能有限修补为全覆盖；实际目标选择、个体第二指数、实际三层扇、Z_n=1、C002、自然area partner和原问题仍未解决。"
+  - "第114轮新增T137及第120节；任意全覆盖分配的cohort完成层M_kappa(x)均不低于L(x)=min{K:binom(K,2)≥x+binom(x,3)}，最老优先在每个x上达到该下界。由L(x)²/x³→1/3，任何全覆盖分配都不可能有统一有界延迟或关于最早资格层的统一线性上界。截止最优排除跨cohort J_2/J_3交换并在四阶条件性选择(6,5,1)，但同cohort J_4/P_(3;2,3)交换保持全部截止层，五阶仍有两种最优目标模式；实际目标选择、个体第二指数、实际三层扇、Z_n=1、C002、自然area partner和原问题仍未解决。"
+  - "第115轮新增T138及第121节；新增J-简单类型条件，类型分别最老优先给出全覆盖构造并在每个cohort达到U(x)=max{x+1,B(x)}。精确二分律给出U(x)∈{L(x),L(x)+1}及H(x)≥D(x)判据；第8个cohort的55<56证明不存在既J-简单又全部cohort截止最优的分配。行对子族仍强制超线性加速，而全部J基可只有单位延迟。J-简单不是实际路径几何推论，类型最老优先和低阶条件指数不识别实际目标，原问题仍未解决。"
 
 claims:
   - id: T001
@@ -2671,3 +2675,84 @@ claims:
         sha256: "95d67462be41f61fc3bbe81f5d6531b2df215922920113624c01d9ebda2fe1cc"
     depends_on: [T057, T059, T129, T131, T132, T133, C002]
     boundary: "p2(k-1)+p2(k-2)=k，故条件三层扇等价于1+(k-1)+p2(k-5)。nu_(n,r)=delta_n-2e1-e2-er遍历n-2个j=2目标；条件k=r-2预测s=n²-2n-2(r-3)、d=n+r-5。面积三j=2行对2≤i<j经k=i+j和i=2+a、j=i+1+b与2a+b=k-5双射，稳定层计数p2(k-5)与n无关。采用对角线和行对和规则时，完整三层扇当且仅当低一阶面积三j=1或递归j=3尾部所在深层类每层贡献k-1；浅层值1+p2(k-5)缺口恒为k-1。该障碍不排除其他规则，也未识别深层个体。完整规则条件性强制r=3锚点唯一承担k=1，但不证明实际Z_n=1。十阶逐目标分配、十一阶q^4t^83的U_11系数12及q^4t^93的E_11系数28均为条件预测；三至九阶保存目标只确认聚合系数。未构造自然area partner、完整目标分解或逐路径统计量，C002和原问题仍未解决。"
+
+
+  - id: T135
+    title: "面积四深层唯一基坐标、出生阶障碍、双重稳定不存在与显式条件逐目标规则"
+    type: theorem
+    status: proved_conditional_structure_and_obstruction_with_explicit_rule_and_predictions
+    orders: "唯一基分解和深层提升公式适用于相应任意阶；两条出生界适用于任意满足深层提升稳定与条件深层扇的规则；双重稳定不存在为任意阶结论；深层证书三至一百阶、直接目标解码三至十二阶、深层提升三至九十九阶、横向障碍轨道三至四十阶；十阶28个深层坐标与十一阶第九层12个完整目标为独立未审计条件预测"
+    assumptions:
+      - "使用T129的面积三非递归目标分类、T131—T132的面积四目标与递归接口、T133的非递归来源分类及T134的三层扇与深层充要障碍；有界分拆和直接枚举不登记为本项目首创"
+      - "唯一基坐标只分解深层目标集合，不指定实际目标指数；出生界以深层提升保持层号且稳定第k层恰有k-1个深层目标为条件；双重稳定不存在另加横向行对提升保持层号"
+      - "最新出生—末行对规则是显式条件结构规则，不是从保存目标反推的实际分配；其目标第二指数和亏量使用T134的条件层号公式"
+      - "默认主构建不读取保存目标、不调用求解器；保存目标只在显式--target-audit中作聚合事后审计，十一阶E_11的28不由本轮主构建重新证明"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第118节定理118.1—118.5及定义118.4；当前正文：文档/定理/面积四深层出生障碍.md"
+    code: ["src/typeb/rowmotion/area_four_deep_birth_barrier.py::decode_deep_record", "src/typeb/rowmotion/area_four_deep_birth_barrier.py::deep_lift", "src/typeb/rowmotion/area_four_deep_birth_barrier.py::horizontal_pair_lift", "src/typeb/rowmotion/area_four_deep_birth_barrier.py::birth_barrier_certificate", "src/typeb/rowmotion/area_four_deep_birth_barrier.py::selected_layer_records", "src/typeb/rowmotion/area_four_deep_birth_barrier.py::prediction_certificate", "src/typeb/rowmotion/area_four_deep_birth_barrier.py::verify_witness", "测试/只读面积四深层出生障碍验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四深层出生障碍.json"
+        sha256: "1c6241d81ebde2ccbe2a66211b0be840d981906ffab0d1a67a9902b0885e87d4"
+    depends_on: [T129, T131, T132, T133, T134, C002]
+    boundary: "每个深层目标唯一表示为C_nR_b^r(eta)，其中eta是唯一j=1基或j=2行对基，行对基要求r≥1。若层号在深层提升下不变且实现条件深层扇，则j=1基出生阶b≤k+1、行对基出生阶b≤k；更晚出生会先由旧目标填满该层。固定(i,j)的横向行对轨道中b无界，故深层提升与横向行对提升不能同时保持层号。最新出生—末行对规则选取b=k+1的j=1目标和b=k、j=b的行对(i,b)，每层得到1+(k-2)=k-1个目标，饱和出生界并深层提升稳定，但故意不横向稳定。十阶28个深层坐标、十一阶q^4t^83的12个完整条件目标坐标及个体s=n²-2n-2(k-1)、d=n+k-3均未由实际保存目标确认；条件系数相容不等于实际目标指数定理。未证明实际三层扇、Z_n=1、C002、自然area partner、完整目标分解或原问题。"
+
+
+  - id: T136
+    title: "面积四深层全覆盖分配的资格—配额判别、被迫积压、交换非唯一性与无限遗漏障碍"
+    type: theorem
+    status: proved_conditional_structure_with_explicit_full_assignments_and_nonuniqueness_obstruction
+    orders: "资格—配额充要判别、被迫积压公式、最老优先全覆盖、J_2/J_3交换非唯一性及第112轮规则无限遗漏均为任意阶结论；四阶为最小逐目标反例；两个分配的显式证书一至六十层、稳定census三至六十二阶、直接深层成员关系三至十二阶、全覆盖有限复核至最早资格二十层"
+    assumptions:
+      - "使用T135的深层唯一基坐标、深层提升与出生阶界，以及T134的条件深层扇和条件指数；全覆盖只表示每条非递归基轨道最终有唯一稳定层号，不表示实际目标已被识别"
+      - "资格—配额判别和积压公式以深层提升稳定及条件深层扇为前提；最老优先和交换分配是显式条件结构构造，不是从保存目标反推的规则"
+      - "主构建与独立重放均不读取保存目标、不调用求解器；有限全覆盖检查只复核实现，任意阶覆盖由排队论证证明"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第119节定理119.1—119.5及定义119.1；当前正文：文档/定理/面积四全覆盖分配积压.md"
+    code: ["src/typeb/rowmotion/area_four_full_assignment_backlog.py::minimum_layer", "src/typeb/rowmotion/area_four_full_assignment_backlog.py::backlog_count", "src/typeb/rowmotion/area_four_full_assignment_backlog.py::oldest_first_assignment", "src/typeb/rowmotion/area_four_full_assignment_backlog.py::swapped_assignment", "src/typeb/rowmotion/area_four_full_assignment_backlog.py::coverage_certificate", "src/typeb/rowmotion/area_four_full_assignment_backlog.py::round112_partial_rule_certificate", "src/typeb/rowmotion/area_four_full_assignment_backlog.py::nonuniqueness_certificate", "src/typeb/rowmotion/area_four_full_assignment_backlog.py::verify_witness", "测试/只读面积四全覆盖分配积压验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四全覆盖分配积压.json"
+        sha256: "c28fa4e6947c38fae897b057885720c02d2c6c9f5ee1cadcac42a6d5ca34fdc7"
+    depends_on: [T129, T131, T132, T133, T134, T135, C002]
+    boundary: "全覆盖分配实现条件深层扇当且仅当kappa(eta)≥m(eta)且|kappa^(-1)(k)|=k-1。前k层具备资格基有E_k=k+binom(k,3)个，总配额为binom(k,2)，故R_k=k(k²-6k+11)/6>0个合格基被迫推迟。最老优先规则最终覆盖每个基；仅交换J_2和J_3的层号仍保持资格、配额、全覆盖和深层提升稳定，但四阶第2层分别给出(6,5,1)与(6,3,2,1)，恰穷尽该阶两个深层目标，且二者条件s=6、d=3。第112轮规则只选b≥3的J_b及j=b的既约行对，永久遗漏J_2和所有j<b行对；每层配额已满而遗漏族无限，故不能经有限修补得到全覆盖。上述非唯一性只说明现有结构条件不足，不否定实际目标另有自然规则。未识别实际目标选择，未证明个体真实第二指数、实际三层扇、Z_n=1、C002、自然area partner、完整目标分解或原问题。"
+
+
+  - id: T137
+    title: "面积四全覆盖分配的cohort通用截止、最老优先逐点最优、强制超线性加速与同cohort置换非唯一性"
+    type: theorem
+    status: proved_conditional_structure_with_optimal_deadlines_growth_obstruction_and_residual_nonuniqueness
+    orders: "通用截止、被迫等待数量、最老优先逐点最优、加速渐近、有界延迟与线性上界排除、同cohort置换保持完成层均为任意阶结论；四阶筛选和五阶非唯一性为最小低阶证书；有限证书覆盖一至五十cohort、一至一百九十九层、三至二十四阶稳定census、三至十二阶直接深层成员关系及一至十cohort置换公式"
+    assumptions:
+      - "使用T135的深层唯一基坐标与深层提升、T136的资格—配额判别和最老优先全覆盖分配，以及T134的条件深层扇与条件指数；cohort截止最优是新增结构条件，不假定实际目标满足它"
+      - "通用下界适用于所有深层提升稳定且实现条件深层扇的全覆盖分配；同cohort置换只保持层号多重集与全部完成层，不证明实际路径几何或实际目标选择"
+      - "主构建与独立重放均不读取保存目标、不调用求解器；有限样本不参与渐近证明，W_m只计数指定cohort内部置换生成的变体，不是全部最优分配总数"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第120节定理120.1—120.3、命题120.4、定理120.5及第120.4节；当前正文：文档/定理/面积四资格截止加速.md"
+    code: ["src/typeb/rowmotion/area_four_cohort_deadline.py::deadline_layer", "src/typeb/rowmotion/area_four_cohort_deadline.py::radical_deadline_layer", "src/typeb/rowmotion/area_four_cohort_deadline.py::forced_waiting_count", "src/typeb/rowmotion/area_four_cohort_deadline.py::cohort_certificate", "src/typeb/rowmotion/area_four_cohort_deadline.py::within_cohort_swap_assignment", "src/typeb/rowmotion/area_four_cohort_deadline.py::target_alternatives", "src/typeb/rowmotion/area_four_cohort_deadline.py::permutation_certificate", "src/typeb/rowmotion/area_four_cohort_deadline.py::growth_certificate", "src/typeb/rowmotion/area_four_cohort_deadline.py::verify_witness", "测试/只读面积四资格截止加速验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四资格截止加速.json"
+        sha256: "0f90196329e4d989e2cf8a6e3343c0b1f63376ed217820b166c94c4593848c27"
+    depends_on: [T129, T131, T132, T133, T134, T135, T136, C002]
+    boundary: "令E_x=x+binom(x,3)、Q_K=binom(K,2)，任意全覆盖分配的前x资格cohort完成层均满足M_kappa(x)≥L(x)=min{K:Q_K≥E_x}，且至少E_x-Q_(L(x)-1)>0个基须等到L(x)或更晚。最老优先在每个x达到L(x)。由Q_(L-1)<E_x≤Q_L和E_x=x³/6+O(x²)得L(x)²/x³→1/3，故不存在统一加性延迟界kappa≤m+C或统一线性界kappa≤Cm。截止最优排除第113轮跨cohort J_2/J_3交换，并强制四阶第2层条件性选择(6,5,1)；但J_4与P_(3;2,3)同属第三资格cohort，交换其第3、4层层号保持全部完成层，五阶第3层分别给出(8,5,4,3,1)与(8,7,4,2)等两种模式，共同条件s=11、d=5。W_m=N_m!/prod_k a_(m,k)!只计数同cohort置换变体。上述结果不识别实际目标，未证明个体真实第二指数、实际三层扇、Z_n=1、C002、自然area partner、完整目标分解或原问题。"
+
+
+  - id: T138
+    title: "面积四J-简单分配的类型分层截止、精确二分律、截止最优不相容与行对强制加速"
+    type: theorem
+    status: proved_conditional_structure_with_optimal_type_deadlines_and_incompatibility_obstruction
+    orders: "类型最老优先全覆盖、J-简单逐点最优、精确二分律、第8 cohort不相容及行对加速均为任意阶结论；有限证书覆盖一至五十cohort、一至二百层、三至二十四阶稳定census、三至十二阶直接深层成员关系及四至六阶条件目标"
+    assumptions:
+      - "使用T135的深层唯一基坐标、T136的资格—配额判别、T137的cohort通用截止与条件指数；J-简单要求第k≥2层恰含一个J基，是新增结构条件，不是实际路径几何的推论"
+      - "类型分别最老优先只按J与行对两类排队，是显式条件构造；其完成层最优不识别实际目标分配，也不证明个体真实第二指数"
+      - "主构建与独立重放均不读取保存目标、不调用求解器；前五十cohort的27个单层惩罚及低阶目标只作实现复核，不参与任意阶不相容或渐近证明"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第121节定义121.1—121.2、定理121.1—121.5及第121.6节；当前正文：文档/定理/面积四类型分层截止障碍.md"
+    code: ["src/typeb/rowmotion/area_four_type_deadline_barrier.py::pair_deadline", "src/typeb/rowmotion/area_four_type_deadline_barrier.py::j_simple_deadline", "src/typeb/rowmotion/area_four_type_deadline_barrier.py::j_simple_oldest_assignment", "src/typeb/rowmotion/area_four_type_deadline_barrier.py::completion_layers", "src/typeb/rowmotion/area_four_type_deadline_barrier.py::cohort_certificate", "src/typeb/rowmotion/area_four_type_deadline_barrier.py::growth_certificate", "src/typeb/rowmotion/area_four_type_deadline_barrier.py::verify_witness", "测试/只读面积四类型分层截止障碍验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四类型分层截止障碍.json"
+        sha256: "5830b4156356400d9e84bdf48b7428509add734bd1c2d009eafdd124623bf87c"
+    depends_on: [T129, T131, T132, T133, T134, T135, T136, T137, C002]
+    boundary: "前x个cohort含x个J基和binom(x,3)个行对基，任意J-简单分配的完成层至少为U(x)=max{x+1,B(x)}，其中B(x)=min{K:binom(K-1,2)≥binom(x,3)}；类型最老优先逐点达到U(x)。令H(x)=binom(L(x),2)-E_x、D(x)=L(x)-x-1，则U(x)∈{L(x),L(x)+1}且U(x)=L(x)当且仅当H(x)≥D(x)。第8 cohort有L=12而行对容量55<56=binom(8,3)，故不存在既J-简单又全部cohort截止最优的分配。B(x)²/x³与U(x)²/x³均趋于1/3，行对不可能有统一有界延迟或线性层号上界；同时所有J基可只有单位延迟。上述结论不识别实际目标，未证明实际三层扇、Z_n=1、C002、自然area partner、完整目标分解或原问题。"
