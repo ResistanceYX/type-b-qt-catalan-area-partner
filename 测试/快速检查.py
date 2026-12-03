@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""快速验收：独立见证、篡改反例、主张登记和基础覆盖回归（含第110—111轮）。"""
+"""快速验收：独立见证、篡改反例、主张登记和基础覆盖回归（含第110、111、112、113、114、115轮）。"""
 
 from __future__ import annotations
 
@@ -56,6 +56,10 @@ def main() -> None:
     run("测试/只读面积四残余流自由度验证.py")
     run("测试/只读面积四残余来源障碍验证.py")
     run("测试/只读面积四结构三层扇验证.py")
+    run("测试/只读面积四深层出生障碍验证.py")
+    run("测试/只读面积四全覆盖分配积压验证.py")
+    run("测试/只读面积四资格截止加速验证.py")
+    run("测试/只读面积四类型分层截止障碍验证.py")
     run("测试/只读共轭运输验证.py", "见证/运输/conjugated-transport.json")
     run("测试/只读单位覆盖冲突验证.py", "见证/运输/unit-cover-conflicts.json")
     run("测试/只读增广覆盖障碍验证.py", "见证/运输/augmented-cover-obstruction.json")
@@ -97,6 +101,10 @@ def main() -> None:
     run("src/typeb/rowmotion/area_four_residual_flow_freedom.py", "--verify")
     run("src/typeb/rowmotion/area_four_residual_origin.py", "--verify")
     run("src/typeb/rowmotion/area_four_structural_fan.py", "--verify")
+    run("src/typeb/rowmotion/area_four_deep_birth_barrier.py", "--verify")
+    run("src/typeb/rowmotion/area_four_full_assignment_backlog.py", "--verify")
+    run("src/typeb/rowmotion/area_four_cohort_deadline.py", "--verify")
+    run("src/typeb/rowmotion/area_four_type_deadline_barrier.py", "--verify")
     run("src/typeb/transport/conjugated_transport.py", "--verify", "见证/运输/conjugated-transport.json")
     run("src/typeb/transport/unit_cover_conflicts.py", "--verify", "见证/运输/unit-cover-conflicts.json")
     run("src/typeb/transport/augmented_cover_obstruction.py", "--verify", "见证/运输/augmented-cover-obstruction.json")
