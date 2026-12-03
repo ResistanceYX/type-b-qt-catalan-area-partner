@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""快速验收：独立见证、篡改反例、主张登记和基础覆盖回归。"""
+"""快速验收：独立见证、篡改反例、主张登记和基础覆盖回归（含第110—111轮）。"""
 
 from __future__ import annotations
 
@@ -45,6 +45,17 @@ def main() -> None:
     run("测试/只读折叠Dinv反转验证.py")
     run("测试/只读分型Dinv面积一验证.py")
     run("测试/只读中心Dyck图格折叠验证.py")
+    run("测试/只读Sylvester活动弦对合验证.py")
+    run("测试/只读活动弦楼梯亏量验证.py")
+    run("测试/只读活动弦共轭运输验证.py")
+    run("测试/只读活动弦楼梯次运输验证.py")
+    run("测试/只读目标尾部亏量纤维验证.py")
+    run("测试/只读面积三亏量容量验证.py")
+    run("测试/只读面积四递归容量验证.py")
+    run("测试/只读面积四源递归提升验证.py")
+    run("测试/只读面积四残余流自由度验证.py")
+    run("测试/只读面积四残余来源障碍验证.py")
+    run("测试/只读面积四结构三层扇验证.py")
     run("测试/只读共轭运输验证.py", "见证/运输/conjugated-transport.json")
     run("测试/只读单位覆盖冲突验证.py", "见证/运输/unit-cover-conflicts.json")
     run("测试/只读增广覆盖障碍验证.py", "见证/运输/augmented-cover-obstruction.json")
@@ -75,6 +86,17 @@ def main() -> None:
     run("src/typeb/transport/folded_dinv_reversal_obstruction.py", "--verify")
     run("src/typeb/transport/typed_dinv_fiber_obstruction.py", "--verify")
     run("src/typeb/transport/central_dyck_cell_fold.py", "--verify")
+    run("src/typeb/rowmotion/sylvester_active_mate_obstruction.py", "--verify")
+    run("src/typeb/rowmotion/active_staircase_deficit_obstruction.py", "--verify")
+    run("src/typeb/rowmotion/active_conjugate_transport_obstruction.py", "--verify")
+    run("src/typeb/rowmotion/active_staircase_degree_obstruction.py", "--verify")
+    run("src/typeb/rowmotion/target_tail_deficit_fibers.py", "--verify")
+    run("src/typeb/rowmotion/area_three_deficit_capacity.py", "--verify")
+    run("src/typeb/rowmotion/area_four_recursive_cliff.py", "--verify")
+    run("src/typeb/rowmotion/area_four_recursive_lift.py", "--verify")
+    run("src/typeb/rowmotion/area_four_residual_flow_freedom.py", "--verify")
+    run("src/typeb/rowmotion/area_four_residual_origin.py", "--verify")
+    run("src/typeb/rowmotion/area_four_structural_fan.py", "--verify")
     run("src/typeb/transport/conjugated_transport.py", "--verify", "见证/运输/conjugated-transport.json")
     run("src/typeb/transport/unit_cover_conflicts.py", "--verify", "见证/运输/unit-cover-conflicts.json")
     run("src/typeb/transport/augmented_cover_obstruction.py", "--verify", "见证/运输/augmented-cover-obstruction.json")
