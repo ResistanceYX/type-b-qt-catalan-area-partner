@@ -1,8 +1,8 @@
 schema_version: 1
 snapshot:
-  through_round: 100
+  through_round: 111
   segment: null
-  updated_on: "2026-12-02"
+  updated_on: "2026-12-03"
   original_problem_solved: false
   natural_target_independent_partner_found: false
   complete_stable_zone_proved: false
@@ -22,6 +22,17 @@ notes:
   - "第98轮新增T121及第104节；中心闭包与Type A dinv为既有输入，新构造U、I为配对集并集／交集对称化的反转轨道数。主带闭式与统一实系数线性类排除为任意阶结果，不排除非线性折叠或其他非面积统计量，也未构造自然partner。"
   - "第99轮新增T122及第105节；差值0／1分型给出U0、I0、U1、I1，主带P1为空且继承旧坐标。面积一n条路径的分类、六坐标轨道闭式及非负整数值条件下六坐标实线性类排除均为任意阶结果；严格包含T121线性类，但不排除非线性组合或其他统计量，也未构造自然partner。"
   - "第100轮新增T123及第106节；初始研究日志关于nu≠mu及NNEE的mu=(1)的判断已纠正。任意阶恒等式为gamma=double(mu)、nu=mu，中心闭包Dyck图与全局互异分拆的自共轭展开是同一对象。四个局部折叠坐标均满足端点和主带公式，并在二阶全部失败；没有构造自然partner，也不排除其他局部图、非线性统计量或其他全局组织原则。"
+  - "第101轮新增T124及第107节；Sylvester活动弦保lambda配对的被迫公式只改变部分1重数与Sylvester像首部分。空分拆和大小一分拆给出不依赖C002的最长弦边界障碍，四阶起全部高位项失败则明确以C002为条件。低阶9个可行保型像被保留；结论只排除保持活动lambda的配对，不排除同时重分配lambda与k、其他坐标或其他全局机制，也未构造自然partner。"
+  - "第102轮新增T125及第108节；高位活动lambda必装入普通楼梯，但旋转亏量重排自三阶起恒非单射。单部分族被迫k_circ=1-a，其中mu=(2)在任意n≥2由唯一最长弦无条件排除；a≥3及二部分族k_circ=5-a的排除以C002为条件。非负k_circ不是目标装入的充分条件，结论不排除其他联合重分配或全局机制，也未构造自然partner。"
+  - "第103轮新增T126及第109节；任意保大小活动重分配统一满足k_circ=N-h-L与alpha(nu)=N-h，共轭只是实例。四阶起全高位障碍以C002为条件，单部分a=0,1,2的最长弦反例不依赖C002；必要条件不是充分条件，结论不排除变大小重分配或额外坐标。"
+  - "第104轮新增T127及第110节；允许活动分拆变大小并引入可依赖完整源的楼梯次d。普通楼梯输出具有闭式目标和充要装入窗口，四阶起高位只有三条带。mu=(2)在n≥3无条件排除全部源依赖楼梯次，C002下n个alpha=1源发生n重碰撞。两部分族新预测为连续源共同碰撞及(2n-2,1)的闭式例外；结论不排除非楼梯输出形状，也未构造自然partner。"
+  - "第105轮新增T128及第111节；目标尾部亏量j=(n-1)²-|tau|给出nu_1=2n-1-alpha+j，并在保留严格性条件后完整分类面积零、一、二目标。深度一显式删角行双射分离n个源与n个目标；深度二四族源到双删角行对的显式单射具有floor(n²/4)个像和floor((n-1)²/4)个剩余目标，(2,n)总剩余。逐对象分配不是被迫的，也不是全局对合或自然partner；指数解释以C002为条件。"
+  - "第106轮新增T129及第112节；面积三目标按尾部亏量j=1,2,3递归分类，c_n=n-1+binom(n,3)。高位alpha=3源按活动lambda中部分3的重数分解，至多一个3的源恰等于非递归容量Q_n，至少两个3的源为D_n=F3(n-8)，故八阶起任意完整源纤维单射至少把D_n个源送入j=3。八阶唯一类别代表(3,3)对应严格源(5,4,3,2,1)，但不是任意单射的被迫特定源；残余指数上界N-2n-1以C002与对称性为条件。"
+  - "第107轮新增T130及第113节；固定面积递归主导、n≥3非递归分类、源容量分解和七十九阶首次容量不足仍成立。第108轮发现其行损失枚举漏掉二阶空目标和短前缀族，旧总面积四目标数与残余数均少1；T130标记为带纠错证明，旧见证保留，当前公式以T131为准。"
+  - "第108轮新增T131及第114节；修正c_(n,4)=1+(n-1)(n-2)+binom(n,4)（n≥2），七十九阶残余改为1432089而容量阈值不变。内部源提升与边界p4(n-3)层非递归分配构造任意n≥2的完整面积四源纤维单射；B_n=A_n-p4(n-3)>0且R_n=R_(n-1)+B_n，故残余严格递增。完整目标提升另有p4(n-3)=X_(n-1)+Y_n，纯残余流预测X_n=p4(n-2)；二至九阶事后审计一致，十阶q^4t^80残余重数预测15，均不冒充自然partner或原问题解答。"
+  - "第109轮新增T132及第115节；完整目标提升强制p4(n-3)=X_(n-1)+Y_n与X_n=W_n+Z_n，但不强制Y_n=0。两套任意阶形式流分别具有Y_4=0和Y_4=1，且四阶以后完整目标多项式完全相同，故纯残余流是额外饱和规则而非提升的推论。cohort定位、有限基例与移位正多项式证明纯流任意阶形式相容；这不构造实际路径统计量。保存目标三至九阶另支持Z_n=1，十阶次低残余q^4t^78预测17、十一阶最小残余q^4t^99预测18，均保持独立预测状态。"
+  - "第110轮新增T133及第116节；任意n≥5时，所有|mu|=2n、alpha(mu)=4的严格分拆在n-1阶也已全部装入，故唯一新最小目标不能由新增路径标签解释。非递归目标分为跨面积j=3类、唯一相邻j=2锚点和分离j=2类，Z_n=1只强制三类恰一类贡献1，聚合频谱不能识别来源。完整跨面积提升在面积二三阶不相容，面积三最小残余直升在五阶与实际Z_5=1不符。条件性三层扇V_(n,k)=p2(k-1)+p2(k-2)+p2(k-5)强制Z_n=1；保存目标三至九阶审计一致，十阶E_10在t^76预测20、U_10在t^66预测10及锚点指数80均为独立预测，不是任意阶实际目标定理。"
+  - "第111轮新增T134及第117节；三层扇规范化为V_(n,k)=1+(k-1)+p2(k-5)，并分解为j=2对角线、深层余项和面积三行对扇。行对和k=i+j经i=2+a、j=i+1+b等价于2a+b=k-5，故任意稳定层恰有p2(k-5)个；该双射不依赖保存目标。采用前两条逐目标规则时，完整三层扇当且仅当深层j=1／递归j=3类每层贡献k-1，浅层解释不足是条件性充要障碍。十阶逐目标分配、十一阶U_11在t^83预测12及E_11在t^93预测28均不是实际目标定理；保存目标只作显式聚合审计，不确认类别或逐目标分配。"
 
 claims:
   - id: T001
@@ -2438,3 +2449,225 @@ claims:
         sha256: "ca4ae6a0baa933e43e02b727097f8fc202161c56a8a2a13dda1c344cdd4f2c0c"
     depends_on: [T034, T037, T059, T121, T122]
     boundary: "Psi(i,j)=(2n-1-j,i)把中心反射化为普通图格转置，结合J=I并theta(I)与全局移位图公式，逐格得到Y(gamma)=Y(mu)并tau(Y(mu))，故gamma=double(mu)且nu=mu。初始研究日志的nu≠mu及NNEE的mu=(1)均已纠正；NNEE实际为gamma=(2,2)、nu=mu=(2,1)。四个坐标在主带均为floor((2n-r)^2/4)=n^2-area，并满足Z_n、F_n、H_n端点必要条件；但二阶完整分布分别给出(1,2)对(2,1)、(1,3)对(3,1)及(3,1)对(1,3)的精确系数反例，故四者均不是partner。该结论只排除这四个显式坐标，不排除其他局部图、非线性统计量、其他全局组织原则或自然partner；没有构造新链、自然partner、完整目标分解，也没有解决C002或原问题。"
+
+  - id: T124
+    title: "Sylvester活动弦保lambda配对的被迫公式、最长弦无条件障碍与条件性全高位排除"
+    type: theorem
+    status: proved
+    orders: "保lambda配对公式与稳定边界适用于任意n；空分拆无条件障碍为n≥2，大小一分拆无条件障碍为n≥3；C002条件下全部高位项障碍为n≥4；逐对象枚举一至七阶212项，统一公式证书四至一百阶"
+    assumptions:
+      - "使用T059的全路径楼梯互异分拆坐标、T057的Sylvester活动弦恒等式及T058的添加部分1只增加像首部分的引理；经典Sylvester双射不登记为本项目首创"
+      - "保lambda配对要求对称像保持同一个活动普通分拆lambda，只允许改变部分1重数k；令N=n²、Delta=N-|mu|-alpha(mu)，则k*=k+Delta且像首部分为mu_1+Delta，尾部不变"
+      - "两条无条件反例使用T061的唯一最长弦与q,t对称性，分别强制空分拆对应高面积端第二指数0、大小一分拆对应唯一面积N-1路径第二指数1"
+      - "四阶起全部高位项失败的结论明确假定C002的高位交错和公式；该假定不被本主张证明或否定"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第107节定理107.1—107.4及第107.1—107.8节；当前正文：文档/定理/Sylvester活动弦保型对合障碍.md"
+    code: ["src/typeb/rowmotion/sylvester_active_mate_obstruction.py::active_pair_from_strict", "src/typeb/rowmotion/sylvester_active_mate_obstruction.py::active_preserving_mate", "src/typeb/rowmotion/sylvester_active_mate_obstruction.py::forced_longest_string_certificate", "src/typeb/rowmotion/sylvester_active_mate_obstruction.py::universal_high_certificate", "src/typeb/rowmotion/sylvester_active_mate_obstruction.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/sylvester-active-mate-obstruction.json"
+        sha256: "206193035e6c19aed5c9e8cf15e37feb702066152ddf87e7d096f3965f921f39"
+    depends_on: [T057, T058, T059, T060, T061]
+    boundary: "保lambda像若仍装入楼梯，必须满足(n-1)²≤A(mu)=|mu|+alpha(mu)-mu_1；这只是必要条件，不是充分条件。空分拆的像被迫为(N)，对n≥2越界；大小一分拆的像被迫为(N-1)，对n≥3越界，二者均不依赖C002。因0≤alpha(mu)≤mu_1，高位A(mu)≤|mu|≤2n-1，而n≥4时(n-1)²>2n-1，故在C002条件下所有高位保lambda像均越界。一至七阶装入记录数为2,5,10,19,33,55,88，保型像仍装入者仅2,4,3,0,0,0,0共9项；负Delta可以合法，边界不得误写为充要条件。结论只排除保持活动lambda的配对，不排除同时重分配lambda与k、其他坐标或其他全局机制；没有构造自然area partner，没有证明或否定C002，也没有解决原问题。"
+
+  - id: T125
+    title: "活动弦高位楼梯装入、旋转亏量非单射与两个显式族的联合运输障碍"
+    type: theorem
+    status: proved
+    orders: "高位活动lambda装入与被迫k_circ公式适用于任意n；亏量碰撞为任意n≥3；mu=(2)无条件障碍为任意n≥2；单部分a≥3及二部分族障碍以C002为条件；逐对象枚举一至七阶212项，公式证书至一百阶，新二部分族预测至三十阶"
+    assumptions:
+      - "使用T059全路径互异分拆坐标、T057活动弦恒等式、T058部分1运输引理与T061唯一最长弦；经典Sylvester双射不登记为本项目首创"
+      - "旋转亏量重排定义为排序(i-lambda_{n-i})并删零，不宣称它是一般补余对合；对称像的活动普通分拆被指定为该重排，k_circ再由所需目标大小唯一反推"
+      - "mu=(2)的第二指数2由唯一最长弦和唯一大小二互异分拆无条件强制；单部分a≥3及mu=(a,1)的高位源值使用C002，相应排除均保留条件性"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第108节引理108.1、定理108.2—108.5、推论108.4及第108.1—108.8节；当前正文：文档/定理/活动弦楼梯亏量障碍.md"
+    code: ["src/typeb/rowmotion/active_staircase_deficit_obstruction.py::rotated_deficit_rearrangement", "src/typeb/rowmotion/active_staircase_deficit_obstruction.py::active_deficit_mate", "src/typeb/rowmotion/active_staircase_deficit_obstruction.py::one_part_certificate", "src/typeb/rowmotion/active_staircase_deficit_obstruction.py::two_part_certificate", "src/typeb/rowmotion/active_staircase_deficit_obstruction.py::deficit_collision_certificate", "src/typeb/rowmotion/active_staircase_deficit_obstruction.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/活动弦楼梯亏量.json"
+        sha256: "e3740ca0e33c779adaeceb19a6e8cf711bd409c9ce5dd0103922c9f2b914965c"
+    depends_on: [T057, T058, T059, T061, T124]
+    boundary: "高位r=|lambda|<n保证源lambda装入普通楼梯，但lambda=(2)与(1,1)在任意n≥3具有相同旋转亏量像，故运输非单射。一般被迫公式为k_circ=n+2r-alpha-lambda_circ_1；mu=(a)给出1-a，a=0,1端点可行而a=2在任意n≥2无条件失败，a≥3以C002为条件。新族mu=(a,1)给出5-a，故a≥6在C002条件下失败。一至七阶212项中66项k_circ<0，146项非负者只有51项目标装入，另95项越界，故非负不是充分条件。结论只排除该旋转亏量运输，不排除其他lambda,k联合重分配、其他补余、其他坐标或其他全局机制；没有构造自然area partner，没有证明或否定C002，也没有解决原问题。"
+
+  - id: T126
+    title: "保大小活动重分配的统一公式、共轭运输及单部分与两部分族精确障碍"
+    type: theorem
+    status: proved
+    orders: "任意保大小活动重分配的公式、非负下界与楼梯必要条件适用于任意n≥2；C002条件下四阶起全高位障碍适用于任意n≥4；单部分与两部分族闭式适用于各自全部合法高位参数；无条件最长弦障碍分别覆盖a=0,n≥2及a=1,2,n≥3；逐对象枚举一至七阶212项，公式证书至一百阶，两部分预测二至二十阶2470项"
+    assumptions:
+      - "使用T059全路径互异分拆坐标、T057活动弦恒等式、T058部分1运输引理与T061唯一最长弦；经典Sylvester双射与普通分拆共轭不登记为本项目首创"
+      - "令N=n²、h=|mu|、活动坐标为(lambda,k)、r=|lambda|；保大小重分配只要求|lambda_circ|=r并记L=(lambda_circ)_1，共轭实例中L=ell(lambda)，不假定其他保大小映射是对合"
+      - "对称像大小按C002取N-alpha(mu)，故k_circ=N-h-L且alpha(nu)=N-h；四阶起全高位障碍保留C002条件，a=0,1,2的单部分最长弦反例不依赖C002"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第109节定理109.1—109.7、推论109.8及第109.1—109.8节；当前正文：文档/定理/活动弦共轭运输障碍.md"
+    code: ["src/typeb/rowmotion/active_conjugate_transport_obstruction.py::conjugate", "src/typeb/rowmotion/active_conjugate_transport_obstruction.py::active_conjugate_mate", "src/typeb/rowmotion/active_conjugate_transport_obstruction.py::nonnegative_high_certificate", "src/typeb/rowmotion/active_conjugate_transport_obstruction.py::universal_high_certificate", "src/typeb/rowmotion/active_conjugate_transport_obstruction.py::one_part_certificate", "src/typeb/rowmotion/active_conjugate_transport_obstruction.py::two_part_certificate", "src/typeb/rowmotion/active_conjugate_transport_obstruction.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/活动弦共轭运输.json"
+        sha256: "0332886ce29ae849d71c701ef828e1df88c026621ee588f1bcc3aeb72ca12507"
+    depends_on: [T057, T058, T059, T061, T124, T125]
+    boundary: "任意保大小重分配均有k_circ=N-h-L与alpha(nu)=N-h，高位下界k_circ≥(n-1)(n-2)≥0；若目标装入楼梯则必要h≥(n-1)²，但三阶(3,1)->(6,1)证明其不充分。四阶起高位h<2n与该必要条件冲突，故在C002条件下整个保大小类均失败；a=0,n≥2及a=1,2,n≥3另由唯一最长弦无条件排除。单部分目标为(N-a)，装入当且仅当a≥(n-1)²；两部分(mu=(a,m))目标为(N-a-m+1,m,m-1)，装入当且仅当a≥(n-1)²-m+1。二至二十阶2470条两部分记录只有(2,1)->(2,1)、(4,1)->(5,1)、(3,2)->(5,2,1)装入，一至七阶十个装入目标及212个非负参数只是回归。结论不排除改变|lambda|的重分配、额外坐标、非Sylvester坐标或其他全局机制；没有构造自然area partner，没有证明或否定C002，也没有解决原问题。"
+
+  - id: T127
+    title: "变大小活动位势、楼梯次三条带与源纤维碰撞障碍"
+    type: theorem
+    status: proved
+    orders: "变大小位势公式、楼梯次Sylvester闭式与充要装入窗口适用于任意n；三条带适用于任意n≥4；mu=(2)无条件障碍适用于任意n≥3；C002条件下alpha=1的n重碰撞适用于任意n≥3；两部分族闭式适用于任意n≥4；逐对象枚举一至七阶212源、1229个源—楼梯次指派，公式证书至一百阶，两部分预测二至二十阶2470项"
+    assumptions:
+      - "使用T059全路径互异分拆坐标、T057活动弦恒等式、T058部分1运输引理与T061唯一最长弦；经典Sylvester双射不登记为本项目首创"
+      - "输出活动普通分拆限定为普通楼梯(d,d-1,...,1)，但楼梯次d可任意依赖完整源对象；输出大小不必等于源活动大小，C002只用于高位源第二指数及所需目标大小N-alpha"
+      - "mu=(2)的第二指数2由唯一最长弦无条件确定；alpha=1纤维除单部分(1)外的源值及全局单射障碍均以C002为条件，不把条件碰撞写成C002反证"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第110节定理110.1—110.2及第110.1—110.9节；当前正文：文档/定理/活动弦楼梯次运输障碍.md"
+    code: ["src/typeb/rowmotion/active_staircase_degree_obstruction.py::staircase_degree_transport", "src/typeb/rowmotion/active_staircase_degree_obstruction.py::fitting_window", "src/typeb/rowmotion/active_staircase_degree_obstruction.py::closed_band_degrees", "src/typeb/rowmotion/active_staircase_degree_obstruction.py::depth_two_certificate", "src/typeb/rowmotion/active_staircase_degree_obstruction.py::alpha_one_collision_certificate", "src/typeb/rowmotion/active_staircase_degree_obstruction.py::two_part_certificate", "src/typeb/rowmotion/active_staircase_degree_obstruction.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/活动弦楼梯次运输.json"
+        sha256: "ba27dd1e0719d2d5395b97519ae169aeeef890ef458ad26a8c796800e9abd451"
+    depends_on: [T057, T058, T059, T061, T124, T125, T126]
+    boundary: "任意变大小重分配满足k_circ=N-h-2Delta-A与alpha(nu)=N-h-2Delta；普通楼梯输出进一步给出k_circ=N-alpha-d(d+2)和nu=(N-alpha-d²,2d-1,2d-3,...,1)。装入充要窗口为(n-1)²-d²≤alpha≤N-d(d+2)且0≤d≤n-1；四阶起alpha=0,1只用d=n-1，2≤alpha≤2n-4不可行，alpha≥2n-3只用d=n-2。n+5只是可行源—楼梯次对数，不是全局构造计数。mu=(2)在n≥3无条件失败；C002下(1),(2,1),...,(n,n-1)共同撞到delta_n-e1。两部分预测只余连续源的共同目标和(2n-2,1)->(2n-1,2n-5,...,1)，一至三阶例外单列。结论不排除非楼梯输出形状、其他坐标或非Sylvester机制；没有构造自然area partner，没有证明或否定C002，也没有解决原问题。"
+
+
+  - id: T128
+    title: "目标尾部亏量、浅层完整分类与深度一／二源纤维分离"
+    type: theorem
+    status: proved
+    orders: "尾部亏量公式与面积零、一分类适用于任意n≥1；面积二分类与深度二单射适用于任意n≥2；普遍剩余行对(2,n)适用于任意n≥3；逐目标枚举一至七阶91项，深度一逐源记录一至二十阶210项，深度二逐源记录二至二十阶715项，行对公式证书二至一百阶"
+    assumptions:
+      - "使用T059的全路径楼梯互异分拆坐标、T063的双删角分类、T067的alpha=2四族分类和T127的源纤维碰撞背景；经典删角分类不登记为本轮首创"
+      - "尾部亏量、局部纤维双射与容量单射本身不依赖C002；只有源的第二指数及相应逐对象条件预测假定C002与目标q,t对称性"
+      - "C002只强制聚合频谱，不强制采用本节的具体删角行配对；主构建不读取保存目标，不调用求解器"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第111节定理111.1—111.3、推论111.4及第111.1—111.7节；当前正文：文档/定理/目标尾部亏量与浅纤维分离.md"
+    code: ["src/typeb/rowmotion/target_tail_deficit_fibers.py::tail_deficit_record", "src/typeb/rowmotion/target_tail_deficit_fibers.py::closed_shallow_targets", "src/typeb/rowmotion/target_tail_deficit_fibers.py::depth_one_certificate", "src/typeb/rowmotion/target_tail_deficit_fibers.py::depth_two_row_pair", "src/typeb/rowmotion/target_tail_deficit_fibers.py::depth_two_certificate", "src/typeb/rowmotion/target_tail_deficit_fibers.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/目标尾部亏量纤维.json"
+        sha256: "7f0e6f38d31c190e766f8d7b912974648d2bcfc22473cb67bde1c86b3d288fbf"
+    depends_on: [T059, T063, T067, T068, T127, C002]
+    boundary: "令tau=(nu_2,nu_3,...)，j=(n-1)²-|tau|，则nu_1=2n-1-alpha+j；0<=j<=alpha只是必要窗口，必须另保留nu_1>tau_1。面积0,1,2目标数为1,n,binom(n,2)，一阶面积一含空分拆。深度一以(1)->delta_n-e1及(b+1,b)->delta_n-e_{b+1}给出n源到n目标的局部双射；深度二以(2)->(1,2)、(k+1,k-1)->(1,k+1)、(k,k-1,1)->(2,k)、(a+1,a,b+1,b)->(b+2,a+2)给出显式单射，剩余容量为floor((n-1)²/4)，且(2,n)在n≥3总剩余。尾部亏量不是自然partner，两个分配都不是被迫目标配对或全局对合；剩余面积二指数、深层延拓、完整目标分解和C002仍未解决。结论不排除其他逐纤维机制、其他全局坐标或非Sylvester运输。"
+
+
+  - id: T129
+    title: "面积三亏量递推、活动源容量分解与八阶容量断崖"
+    type: theorem
+    status: proved
+    orders: "面积三目标分类、源参数化、容量恒等式与残余计数适用于任意n≥2；非递归容量不足适用于任意n≥8；唯一类别代表属于八阶；逐对象目标与源记录二至二十阶，闭式证书二至一百阶"
+    assumptions:
+      - "使用T057的Sylvester活动坐标、T059的全局楼梯互异分拆、T068的固定交错和条件角区及T128的尾部亏量；经典Sylvester双射不登记为本项目首创"
+      - "目标递归分类、源类别分解和容量断崖不依赖C002；只有聚合残余项的亏量下界与第二指数上界假定C002和目标q,t对称性"
+      - "二至七阶只证明容量相容，不宣称已构造非递归双射；主构建不读取保存目标，不调用求解器"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第112节定理112.1、引理112.2—112.3、定理112.4及第112.1—112.7节；当前正文：文档/定理/面积三亏量递推与容量断崖.md"
+    code: ["src/typeb/rowmotion/area_three_deficit_capacity.py::area_three_target_records", "src/typeb/rowmotion/area_three_deficit_capacity.py::alpha_three_source_records", "src/typeb/rowmotion/area_three_deficit_capacity.py::capacity_certificate", "src/typeb/rowmotion/area_three_deficit_capacity.py::recursive_tail_certificate", "src/typeb/rowmotion/area_three_deficit_capacity.py::order_eight_excess_certificate", "src/typeb/rowmotion/area_three_deficit_capacity.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/面积三亏量容量断崖.json"
+        sha256: "54be4748f8d919aae829162453cbfbe4dc6079717b582195482bfcf3a6051653"
+    depends_on: [T057, T059, T068, T128, C002]
+    boundary: "面积三目标的亏量重数为1,binom(n-1,2),c_(n-1,3)，故c_(n,3)=n-1+binom(n,3)。高位alpha=3源由parts(lambda)<=3、r<=n-2参数化；无3和恰一个3的源数之和F2(n-2)+F2(n-5)=Q_n=1+binom(n-1,2)，至少两个3的源为(3,3,rho)，共D_n=F3(n-8)个。任意完整源纤维单射至少把D_n个源送入j=3；二至七阶D_n=0只是容量相容，八阶起非递归类不足。八阶唯一类别代表(3,3)对应(5,4,3,2,1)，不是任意单射被迫选择的特定源。R_n=binom(n-1,3)+n-2-F3(n-8)，条件残余指数至多N-2n-1但个体指数未确定。结论不排除递归亏量机制、其他坐标或非Sylvester运输；没有构造完整面积三单射、自然area partner、完整目标分解，也没有解决C002或原问题。"
+
+
+  - id: T130
+    title: "面积四双尾部递归、七十九阶容量断崖与固定面积递归主导"
+    type: theorem
+    status: proved_with_erratum_corrected_by_T131
+    orders: "固定面积递归主导适用于任意固定a及足够大阶数；非递归目标分类适用于任意n≥3，源参数化和非递归容量不足阈值适用于任意n≥2及n≥79；旧二阶基例、总目标和残余公式由T131纠正；旧逐对象记录与闭式证书保留历史原貌"
+    assumptions:
+      - "使用T057的Sylvester活动坐标、T059的全局楼梯互异分拆、T068的固定交错和条件角区及T129的面积三递归；经典Sylvester双射和有界部分分拆渐近不登记为本项目首创"
+      - "n≥3目标递归、双尾部双射、容量断崖和固定面积渐近不依赖C002；旧二阶空目标及短前缀遗漏由T131纠正，旧总目标与残余计数不再作为当前公式；聚合残余指数界假定C002和目标q,t对称性"
+      - "七十八阶以前只证明非递归容量相容，不宣称已构造双射；七十九阶容量下界不指定被迫源；主构建不读取保存目标，不调用求解器"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第113节定理113.1—113.4及第113.1—113.6节；当前正文：文档/定理/面积四递归与容量断崖.md"
+    code: ["src/typeb/rowmotion/area_four_recursive_cliff.py::area_four_target_records", "src/typeb/rowmotion/area_four_recursive_cliff.py::alpha_four_source_records", "src/typeb/rowmotion/area_four_recursive_cliff.py::tail_bijection_certificate", "src/typeb/rowmotion/area_four_recursive_cliff.py::capacity_certificate", "src/typeb/rowmotion/area_four_recursive_cliff.py::tail_growth_certificate", "src/typeb/rowmotion/area_four_recursive_cliff.py::order_79_cliff_certificate", "src/typeb/rowmotion/area_four_recursive_cliff.py::fixed_area_framework", "src/typeb/rowmotion/area_four_recursive_cliff.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/面积四递归容量断崖.json"
+        sha256: "93f288df5f9c373d731668007764d32fa86116f0ee90fcd7b2407d7331e26bf3"
+    depends_on: [T057, T059, T068, T129, C002]
+    boundary: "本主张保留固定面积递归主导、n≥3非递归目标分类和七十九阶非递归容量断崖；旧枚举漏掉二阶空目标及短前缀族，旧c_(n,4)和R_(n,4)均少1，D_2应为-1而非0，七十九阶残余应为1432089。上述纠错及当前完整公式以T131为准，旧见证哈希不变。七十九阶189只限制非递归-only机制，不指定具体源；T131已另行构造递归完整纤维单射，但仍没有自然area partner、完整目标分解、C002证明或原问题解答。"
+
+
+  - id: T131
+    title: "面积四基例纠错、完整递归源纤维单射与最小残余流预测"
+    type: theorem
+    status: proved_with_separate_conditional_prediction
+    orders: "修正目标公式与完整递归单射适用于任意n≥2；边界容量B_n>0和残余严格递增适用于任意n≥3；七十九阶非递归-only断崖保持不变；逐对象记录二至二十阶、公式证书二至一百阶；保存目标事后审计仅二至九阶，十阶最小残余重数15为未审计条件预测"
+    assumptions:
+      - "使用T057活动坐标、T059全局互异分拆、T068条件角区、T129面积三递归及T130非递归容量分解；经典Sylvester双射和有界分拆渐近不登记为本项目首创"
+      - "修正目标计数、边界容量、递归单射和残余严格递增不依赖C002；源第二指数提升以C002与q,t对称性为条件，最小残余流公式还额外假定完整目标和残余按t^(2n-1)提升"
+      - "默认主构建不读取保存目标、不调用求解器，也不调用T130错误目标枚举；保存目标只在显式--target-audit中事后读取，不用于任意阶证明或十阶预测生成"
+      - "边界目标采用固定目标无关字典序，完整单射不宣称自然性、被迫性、全局对合或完整目标分解"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第114节定理114.1—114.3、引理114.2及第114.1—114.6节；当前正文：文档/定理/面积四源递归提升与纠错.md"
+    code: ["src/typeb/rowmotion/area_four_recursive_lift.py::area_four_target_records", "src/typeb/rowmotion/area_four_recursive_lift.py::boundary_capacity_certificate", "src/typeb/rowmotion/area_four_recursive_lift.py::injection_certificate", "src/typeb/rowmotion/area_four_recursive_lift.py::conditional_corner_certificate", "src/typeb/rowmotion/area_four_recursive_lift.py::order_79_corrected_certificate", "src/typeb/rowmotion/area_four_recursive_lift.py::saved_target_audit", "src/typeb/rowmotion/area_four_recursive_lift.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/面积四源递归提升.json"
+        sha256: "ded207ed02e6d4c59347c4a52de487341f9ae24663b06692031d19e3664283af"
+    depends_on: [T057, T059, T068, T129, T130, C002]
+    boundary: "二阶空目标使c_2,4=1，短前缀(2n-1,...,5)修复旧零截尾；c_(n,4)=1+(n-1)(n-2)+binom(n,4)，七十九阶残余1432089而189阈值不变。内部源提升与边界非递归分配构成任意阶完整面积四源纤维单射，B_n=A_n-p4(n-3)>0且R_n=R_(n-1)+B_n。该单射不是自然partner；七十九阶障碍只针对非递归-only机制，不指定被迫源。完整目标提升时有p4(n-3)=X_(n-1)+Y_n，纯残余流进一步预测X_n=p4(n-2)，二至九阶审计一致、十阶预测15，但有限审计不证明任意阶公式。其他残余指数、C002、完整目标分解和原问题均未解决。"
+
+
+  - id: T132
+    title: "面积四残余流补偿、任意阶形式非唯一性与第二层独立预测"
+    type: theorem
+    status: proved_formal_freedom_with_separate_conditional_predictions
+    orders: "补偿恒等式、饱和等价和纯流形式相容适用于任意n≥3；两套形式流从任意n≥4起完全相同，Y_4差异为精确形式障碍；详细系数二至二十阶，补偿证书三至一百阶，cohort直接基例五至一百三十九阶及一百四十阶以后任意阶多项式尾部；保存目标审计仅二至九阶，十阶17与十一阶18为独立未审计预测"
+    assumptions:
+      - "使用T131修正后的面积四目标计数、角区递推和完整目标提升接口；C002与目标q,t对称性只用于高位源第二指数及角区频谱，不被本主张证明或否定"
+      - "完整目标提升指P_n=t^(2n-1)P_(n-1)+U_n，U_n为当前非递归目标多项式；X_n、W_n、Z_n、Y_n分别记录最小残余、继承次低残余、新非递归最小贡献和非递归边界贡献"
+      - "纯流与重定向流都是形式多项式模型，不是实际路径统计量；它们证明现有系数假设的逻辑非唯一性，不给出两个实际目标频谱"
+      - "默认主构建不读取保存目标、不调用求解器；保存目标只在显式--target-audit中事后读取。每层一个新目标规则及十阶、十一阶预测不参与形式自由度构造"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第115节定理115.1、引理115.2—115.3、定理115.4—115.5及第115.1—115.7节；当前正文：文档/定理/面积四残余流自由度.md"
+    code: ["src/typeb/rowmotion/area_four_residual_flow_freedom.py::flow_history", "src/typeb/rowmotion/area_four_residual_flow_freedom.py::cohort_bound_certificate", "src/typeb/rowmotion/area_four_residual_flow_freedom.py::analytic_tail_certificate", "src/typeb/rowmotion/area_four_residual_flow_freedom.py::capacity_headroom_certificate", "src/typeb/rowmotion/area_four_residual_flow_freedom.py::prediction_certificate", "src/typeb/rowmotion/area_four_residual_flow_freedom.py::saved_target_audit", "src/typeb/rowmotion/area_four_residual_flow_freedom.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/面积四残余流自由度.json"
+        sha256: "bb3c5e7503832fd9e68be937502362d4d2a3b77f336dc780cbfcf76d912fee5a"
+    depends_on: [T068, T129, T130, T131, C002]
+    boundary: "p4(n-3)=X_(n-1)+Y_n、X_n=W_n+Z_n及Y_(n+1)=p4(n-2)-X_n是完整目标提升下的系数定理；Y_n=0等价于额外逐层饱和X_n=p4(n-2)，不是提升单独的推论。纯流由Z_n=p4(n-2)-W_n和底部cohort规则任意阶形式相容；重定向流有X_3=0、Y_4=1，但四阶起与纯流完整目标多项式相同。故非唯一性不排除加入路径几何或更深自然性后证明纯流，也不否定实际最小残余流。保存目标三至九阶的Z_n=1只支持独立预测；十阶次低残余q^4t^78预测17、十一阶最小残余q^4t^99预测18不是任意阶定理。逐路径指数、自然area partner、C002、完整目标分解和原问题均未解决。"
+
+
+
+  - id: T133
+    title: "面积四最小残余的新增装入障碍、目标来源三分类与条件三层扇"
+    type: theorem
+    status: proved_obstructions_with_separate_conditional_predictions
+    orders: "高位装入饱和与目标来源三分类适用于任意n≥3，新增装入为零适用于任意n≥5；三至二十阶直接装入复核、八至一百阶解析证书、三至十二阶逐目标重放；保存目标审计仅二至九阶；十阶20、非递归10及锚点指数80为独立未审计预测"
+    assumptions:
+      - "使用T059全局严格分拆与装入坐标、T057的Sylvester活动参数、T129面积三目标递归和T131—T132的面积四非递归分类及完整目标提升接口；经典Sylvester双射不登记为本项目首创"
+      - "装入定理和目标三分类不依赖C002或保存目标；把最小残余解释为高位|mu|=2n、alpha=4及讨论第二指数时仍明确使用C002、q,t对称性和相应提升假设"
+      - "目标来源三分解不指定逐路径第二指数；唯一相邻锚点的指数预测、稳定三层扇规则及深层系数预测都不是主定理前提"
+      - "默认主构建不读取保存目标、不调用求解器；只有显式--target-audit读取二至九阶保存目标，七至九阶保留条件性来源限制"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第116节定理116.1—116.3、推论116.1A及第116.1—116.6节；当前正文：文档/定理/面积四残余来源障碍.md"
+    code: ["src/typeb/rowmotion/area_four_residual_origin.py::analytic_fitting_certificate", "src/typeb/rowmotion/area_four_residual_origin.py::fitting_certificate", "src/typeb/rowmotion/area_four_residual_origin.py::adjacent_anchor", "src/typeb/rowmotion/area_four_residual_origin.py::target_origin_certificate", "src/typeb/rowmotion/area_four_residual_origin.py::fan_certificate", "src/typeb/rowmotion/area_four_residual_origin.py::prediction_certificate", "src/typeb/rowmotion/area_four_residual_origin.py::saved_target_audit", "src/typeb/rowmotion/area_four_residual_origin.py::verify_witness"]
+    witnesses:
+      - path: "见证/行运动/面积四残余来源障碍.json"
+        sha256: "29234ce18296cbc65b3246d2a7f99b1ecbc347f3af8fe44aa80592a2f586e046"
+    depends_on: [T057, T059, T129, T131, T132, C002]
+    boundary: "五阶起所有大小2n、交错和4的严格分拆在低一阶也已装入，所以新增路径标签数为零，Z_n=1若成立只能来自既有标签的指数重分配或不同机制。非递归目标分成c_(n-1,3)个跨面积目标、一个行损失(2,1,1)锚点和n-3个分离目标；Z_n=Z_cross+z_anchor+Z_separated，唯一系数不能识别三类来源。完整跨面积提升在面积二三阶与条件角区不相容；面积三最小残余为p3(n-1)-1，故残余直升在五阶预测2而保存目标Z_5=1。三层扇V_(n,k)=p2(k-1)+p2(k-2)+p2(k-5)及锚点s=m_n仍是猜想；其条件后果包括C_(n,k)=C_(n-1,k+1)+V_(n,k)。三至九阶有限审计不证明任意阶规则；十阶E_10的q^4t^76系数20、U_10的q^4t^66系数10及显式锚点第二指数80均为新预测。未构造逐路径统计量、自然area partner或完整目标分解，C002和原问题仍未解决。"
+
+
+
+  - id: T134
+    title: "面积四三层扇的对角线—行对—深层分解、行对和双射与浅层解释障碍"
+    type: theorem
+    status: proved_counting_and_conditional_obstruction_with_separate_predictions
+    orders: "三层扇代数规范化与行对和计数适用于任意k≥1；稳定范围适用于任意n≥3、1≤k≤n-2；j=2对角目标族适用于任意n≥3；深层余项充要条件以采用两条条件结构规则为前提；结构证书三至一百阶，逐目标直接复核三至十二阶；保存目标聚合审计仅三至九阶；十一阶12与28为独立未审计预测"
+    assumptions:
+      - "使用T129的面积三目标递归、T131—T132的面积四目标与完整提升接口及T133的非递归来源三分类和条件三层扇；经典有界分拆生成函数不登记为本项目首创"
+      - "j=2目标的k=r-2、面积三行对目标的k=i+j及深层类每层k-1均是结构规则或条件后果，不假定它们已经是实际路径目标事实；聚合系数不能识别类别或个体"
+      - "默认主构建不读取保存目标、不调用求解器；只有显式--target-audit读取三至九阶保存目标。C9,6=18来自独立事后审计，十一阶残余28同时依赖该审计值和条件递推"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第117节定理117.1—117.3及第117.1—117.6节；当前正文：文档/定理/面积四结构三层扇.md"
+    code: ["src/typeb/rowmotion/area_four_structural_fan.py::fan_value", "src/typeb/rowmotion/area_four_structural_fan.py::j2_target", "src/typeb/rowmotion/area_four_structural_fan.py::cross_pair_target", "src/typeb/rowmotion/area_four_structural_fan.py::pair_count_by_enumeration", "src/typeb/rowmotion/area_four_structural_fan.py::structural_certificate", "src/typeb/rowmotion/area_four_structural_fan.py::prediction_certificate", "src/typeb/rowmotion/area_four_structural_fan.py::saved_target_audit", "src/typeb/rowmotion/area_four_structural_fan.py::verify_witness", "测试/只读面积四结构三层扇验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四结构三层扇.json"
+        sha256: "95d67462be41f61fc3bbe81f5d6531b2df215922920113624c01d9ebda2fe1cc"
+    depends_on: [T057, T059, T129, T131, T132, T133, C002]
+    boundary: "p2(k-1)+p2(k-2)=k，故条件三层扇等价于1+(k-1)+p2(k-5)。nu_(n,r)=delta_n-2e1-e2-er遍历n-2个j=2目标；条件k=r-2预测s=n²-2n-2(r-3)、d=n+r-5。面积三j=2行对2≤i<j经k=i+j和i=2+a、j=i+1+b与2a+b=k-5双射，稳定层计数p2(k-5)与n无关。采用对角线和行对和规则时，完整三层扇当且仅当低一阶面积三j=1或递归j=3尾部所在深层类每层贡献k-1；浅层值1+p2(k-5)缺口恒为k-1。该障碍不排除其他规则，也未识别深层个体。完整规则条件性强制r=3锚点唯一承担k=1，但不证明实际Z_n=1。十阶逐目标分配、十一阶q^4t^83的U_11系数12及q^4t^93的E_11系数28均为条件预测；三至九阶保存目标只确认聚合系数。未构造自然area partner、完整目标分解或逐路径统计量，C002和原问题仍未解决。"
