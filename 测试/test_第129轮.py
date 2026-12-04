@@ -537,9 +537,9 @@ class Round129Tests(unittest.TestCase):
                        "原问题仍未解决", "不排除非均匀", "40fc3b763d9de7c93c52f7c2a2c4c0469fdb8f332072038362b8bc9c8e36b971",
                        "1d11d84d59e1f798d4dc8a85ce0b6e40d69bdbfbb071935e7ca8ec7d307f1900"):
             self.assertIn(phrase, theorem)
-        self.assertIn("当前正式成果到第130轮", readme)
-        self.assertIn("第 57—136 节分别记录第 51—130 轮", outcomes)
-        self.assertIn("through_round: 130", registry)
+        self.assertIn("当前正式成果到第141轮", readme)
+        self.assertIn("第 57—147 节分别记录第 51—141 轮", outcomes)
+        self.assertIn("through_round: 141", registry)
         self.assertIn("id: T152", registry)
         self.assertIn("第129轮聚焦验收记录", reproduction)
         self.assertIn("只读面积四越区均匀轨道输运验证.py", (ROOT / "测试" / "README.md").read_text())

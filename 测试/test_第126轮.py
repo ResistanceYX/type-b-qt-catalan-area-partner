@@ -463,7 +463,7 @@ class Round126Tests(unittest.TestCase):
                        "scratch", "-20", "27.000000000000163", "联合寄存器不等于不可分离"):
             self.assertIn(phrase, log)
         registry = (ROOT / "主张登记.yaml").read_text(encoding="utf-8")
-        self.assertIn("through_round: 130", registry)
+        self.assertIn("through_round: 141", registry)
         self.assertIn("id: T149", registry)
         self.assertIn(HASH, registry)
         for relative in ("README.md", "成果.md", "文档/复现.md", "测试/README.md",

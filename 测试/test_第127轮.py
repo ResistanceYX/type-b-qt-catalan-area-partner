@@ -433,7 +433,7 @@ class Round127Tests(unittest.TestCase):
             self.assertIn(phrase, log)
         self.assertNotIn(r"\(M_H=0)", log)
         registry = (ROOT / "主张登记.yaml").read_text(encoding="utf-8")
-        for phrase in ("through_round: 130", "id: T150", HASH,
+        for phrase in ("through_round: 141", "id: T150", HASH,
                        "original_problem_solved: false"):
             self.assertIn(phrase, registry)
         for name, expected in OLD_WITNESSES.items():
@@ -444,10 +444,10 @@ class Round127Tests(unittest.TestCase):
                          "文档/定理/README.md", "文档/路线图.md", "测试/快速检查.py"):
             self.assertIn("127", (ROOT / relative).read_text(encoding="utf-8"), relative)
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
-        self.assertIn("当前正式成果到第130轮", readme)
+        self.assertIn("当前正式成果到第141轮", readme)
         self.assertIn("面积四越区三角域积分.md", readme)
         outcomes = (ROOT / "成果.md").read_text(encoding="utf-8")
-        self.assertIn("第 57—136 节分别记录第 51—130 轮", outcomes)
+        self.assertIn("第 57—147 节分别记录第 51—141 轮", outcomes)
         self.assertIn("第127轮进一步在实际三角域上证明零混合缺陷与可加可分性的等价", outcomes)
         theorem_index = (ROOT / "文档" / "定理" / "README.md").read_text(encoding="utf-8")
         self.assertIn("| 133 | [面积四越区三角域积分]", theorem_index)
@@ -470,9 +470,9 @@ class Round127Tests(unittest.TestCase):
                                  stdout=subprocess.PIPE, stderr=subprocess.PIPE)
         self.assertEqual(checked.returncode, 0, checked.stderr)
         registry = json.loads(checked.stdout)
-        self.assertEqual(registry["claims_checked"], 167)
-        self.assertEqual(registry["witness_hash_records_checked"], 166)
-        self.assertEqual(registry["through_round"], 130)
+        self.assertEqual(registry["claims_checked"], 180)
+        self.assertEqual(registry["witness_hash_records_checked"], 176)
+        self.assertEqual(registry["through_round"], 138)
         self.assertFalse(registry["original_problem_solved"])
         self.assertEqual(digest(WITNESS), HASH)
         for name, expected in OLD_WITNESSES.items():
