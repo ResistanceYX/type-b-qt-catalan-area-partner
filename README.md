@@ -1,6 +1,6 @@
 # Type B q,t-Catalan 面积伴随统计量研究
 
-> **总问题尚未解决。** 本仓库记录目标无关的结构研究、可复现代码、JSON 见证、反例与失败路线；局部覆盖、有限分解、形式链族和必要容量条件均不等于找到了自然面积伴随统计量。当前正式成果到第130轮；第130轮已建立第136节、T153、正式模块、双JSON见证、独立只读验证和专项测试。若 \(T_i\) 的增量可依赖其保持的 \(i\) 而不依赖改变的 \(j\)，且 \(T_j\) 的增量可依赖其保持的 \(j\) 而不依赖改变的 \(i\)，则在 \(x=i-r,z=j-r-1\) 下，任意修正恰为双仿射函数 \(H=\omega(a)+\alpha(a)x+\beta(a)z+\gamma(a)xz\)。三条轨道增量满足 \(\Delta k_{T_g}=\Delta k_{T_i}+\Delta k_{T_j}-\gamma\)，规范混合项为 \(\gamma(i-r)(j-i-1)\)；每个定龄定阶 cohort 仍为等差多重集，但公差 \(u-\gamma(L-1)\) 可随阶数变化。严格隔离的保存目标审计保留一条 \(\gamma=-1\) 的非均匀、非可分四至六阶完成，并以五个年龄0分支和年龄1首项的奇偶性穷尽证明七阶失败，故该类在此目标下的最小失败阶严格为7。这不排除一般非均匀规则，不识别实际个体分配；自然面积伴随统计量、完整目标分解与原问题仍未解决。
+> **总问题尚未解决。** 本仓库记录目标无关的结构研究、可复现代码、JSON见证、反例与失败路线；局部覆盖、有限分解、形式链族和必要容量条件均不等于找到了自然面积伴随统计量。当前正式成果到第141轮；第141轮已建立第147节、T175—T176、正式模块、双JSON见证、独立只读验证和专项测试。一般可加可分三角域规则 \(H=A(x,a)+B(z,a)\) 现已有任意阶规范签名、反演、整体前缀输运、曲率出生即冻结、层号总和及无参数界有限支撑延拓。隔离保存残差审计给出四至八阶可达当前层列表状态数 \(1,3,48,1382,84025\)，并构造四至九阶49条实际越区路径的显式零混合缺陷完成；这纠正了把第140轮双阈值六阶障碍外推到一般可分类的可能误读。固定该历史的八阶父状态，九阶51000个笛卡尔候选经两种算法均得到90个完成，且年龄3存在 \([13,14]\) 与 \([14,13]\) 两种方向；90不是九阶全类完成数，九阶全类未穷尽，十阶保存残差也未构造。七至九阶使用条件保存目标；有限完成不等于任意阶实际目标完成，实际个体第二指数、自然面积伴随统计量、完整目标分解与原问题仍未解决。
 
 ## 原问题
 
@@ -155,7 +155,18 @@
 63. [面积四越区常单位缺陷](文档/定理/面积四越区常单位缺陷.md)：常单位缺陷类的完整参数化、一般矩形与三条轨道公式，以及四至九阶非可分有限完成和33条个体分配分歧；附[研究日志](思维过程/第128轮-2026-12-04.md)。
 64. [面积四越区均匀轨道输运](文档/定理/面积四越区均匀轨道输运.md)：定龄均匀输运的锚定仿射分类、全域正层号判据、等差 cohort 公式，以及保存目标下四至六阶完成与七阶最小失败证书；附[研究日志](思维过程/第129轮-2026-12-04.md)。
 65. [面积四越区纤维均匀轨道输运](文档/定理/面积四越区纤维均匀轨道输运.md)：逐保持坐标均匀的双仿射充要分类、三条轨道与规范混合项、变公差等差 cohort，以及非均匀六阶完成和七阶奇偶障碍；附[研究日志](思维过程/第130轮-2026-12-04.md)。
-66. [失败路线与 zeta 复现](文档/定理/失败路线与zeta复现.md)及[反例](文档/反例.md)：保留不成立的候选和证据边界。
+66. [面积四越区纵向曲率输运](文档/定理/面积四越区纵向曲率输运.md)：纵向单位缺陷的 \(A+B+xD\) 充要分类、规范恢复、矩形与三轨道公式、cohort 二阶差分前缀定理，以及四至七阶19条路径的非等差、非零曲率有限完成；附[研究日志](思维过程/第131轮-2026-12-04.md)。
+67. [面积四越区cohort曲率冻结](文档/定理/面积四越区cohort曲率冻结.md)：cohort 二阶差分出生即冻结、首项与首步差双边界重建、\((u,w,c)\) 的充要签名表示与规范恢复，以及四至八阶32条路径的显式非常曲率有限延拓；附[研究日志](思维过程/第132轮-2026-12-04.md)。
+68. [面积四越区联合cohort延拓](文档/定理/面积四越区联合cohort延拓.md)：多cohort仿射剪切—尾出生充要递推、表值更新、出生容量递推，以及九阶848232候选、940完成、417组曲率三元组和49条路径的隔离审计；附[研究日志](思维过程/第133轮-2026-12-04.md)。
+69. [面积四越区新生cohort支撑延拓](文档/定理/面积四越区新生cohort支撑延拓.md)：任意阶有限支撑完备枚举、新生单点统一处理与精确递归合并，以及目标无关十阶例907200候选、2170完成和五值新生层号非识别；附[研究日志](思维过程/第134轮-2026-12-04.md)。
+70. [面积四越区曲率反转与端点识别](文档/定理/面积四越区曲率反转与端点识别.md)：回文曲率的任意阶单cohort反转对合、首尾非平凡判据、端点—总和—曲率显式恢复，以及目标无关十阶例1295类、875个反转二点类；附[研究日志](思维过程/第135轮-2026-12-04.md)。
+71. [面积四越区对角尾输运](文档/定理/面积四越区对角尾输运.md)：旧前缀 \(T_i\) 像、旧尾 \(T_g\) 像与新生对角单点的完备分解，对角边界面、有方向恢复和全部非平凡回文反转的增量分离；附[研究日志](思维过程/第136轮-2026-12-04.md)。
+72. [面积四越区有界后缀刚性](文档/定理/面积四越区有界后缀刚性.md)：实际路径后缀的精确饱和年龄、稳定相容规则的高龄 \(H=0\)、对角增量与层号总和闭式，以及可分纵向曲率类内逐年龄锐性；附[研究日志](思维过程/第137轮-2026-12-04.md)。
+73. [面积四越区自适应末端解码](文档/定理/面积四越区自适应末端解码.md)：自适应末端与完整长度的精确年龄解码、全部稳定相容年龄表表示、统一全年龄纵向曲率族及任意固定窗口逃逸；附[研究日志](思维过程/第138轮-2026-12-04.md)。
+74. [面积四越区对角阈值残差障碍](文档/定理/面积四越区对角阈值残差障碍.md)：任意整数对角阈值族的任意阶cohort闭式、新生上界与负二年龄0平台，以及保存残差对 \(H^\ast\) 的四阶排除和对任意整数阈值全类的六阶新生支撑障碍；附[研究日志](思维过程/第139轮-2026-12-04.md)。
+75. [面积四越区双对角阈值残差障碍](文档/定理/面积四越区双对角阈值残差障碍.md)：任意整数双阈值族的任意阶cohort闭式、前缀冻结与零／一／二对角尾增量、年龄0平台，以及保存残差对整个双阈值类的六阶排除；附[研究日志](思维过程/第140轮-2026-12-04.md)。
+76. [面积四越区一般可分cohort与残差非识别](文档/定理/面积四越区一般可分cohort与残差非识别.md)：一般可加可分三角域规则的任意阶规范签名、反演、整体前缀输运、曲率冻结与无参数界支撑延拓，以及四至九阶显式零混合缺陷完成、四至八阶当前状态census和固定八阶父状态的九阶90个非唯一完成；附[研究日志](思维过程/第141轮-2026-12-04.md)。
+77. [失败路线与 zeta 复现](文档/定理/失败路线与zeta复现.md)及[反例](文档/反例.md)：保留不成立的候选和证据边界。
 
 完整定理、证明、公式与有限见证已经按数学主题拆分；原 `成果.md` 第 1—55 节编号均可在[定理正文索引](文档/定理/README.md)中追踪，不再维护第二份重复全文。
 
@@ -191,6 +202,115 @@ python3 测试/检查登记.py
 ```bash
 python3 -m typeb.core.research covers --polynomials data/polynomials.json --n 4
 python3 -m typeb.rowmotion.induced_path_cover --help
+```
+
+第140轮最小聚焦复现（不运行全仓集中测试；保存目标只进入隔离审计）：
+
+```bash
+PYTHONPATH=src python3 -m typeb.rowmotion.area_four_overflow_double_thresholds --verify
+PYTHONPATH=src python3 -m typeb.rowmotion.area_four_overflow_double_thresholds --verify-audit
+python3 测试/只读面积四越区双对角阈值验证.py
+python3 -O 测试/只读面积四越区双对角阈值验证.py
+PYTHONPATH=src python3 -u '测试/test_第140轮.py'
+PYTHONPATH=src python3 -u -m unittest '测试/test_第137轮.py' '测试/test_第138轮.py' '测试/test_第139轮.py'
+python3 测试/检查登记.py
+```
+
+第139轮最小聚焦复现（不运行全仓集中测试；保存目标只进入隔离审计）：
+
+```bash
+PYTHONPATH=src python3 -m typeb.rowmotion.area_four_overflow_diagonal_thresholds --verify
+PYTHONPATH=src python3 -m typeb.rowmotion.area_four_overflow_diagonal_thresholds --verify-audit
+python3 测试/只读面积四越区对角阈值验证.py
+python3 -O 测试/只读面积四越区对角阈值验证.py
+PYTHONPATH=src python3 -u '测试/test_第139轮.py'
+PYTHONPATH=src python3 -u -m unittest '测试/test_第136轮.py' '测试/test_第137轮.py' '测试/test_第138轮.py'
+python3 测试/检查登记.py
+```
+
+第138轮最小聚焦复现（不运行全仓集中测试；本轮没有保存目标审计入口）：
+
+```bash
+PYTHONPATH=src python3 -m typeb.rowmotion.area_four_overflow_adaptive_terminal_decoding --verify
+python3 测试/只读面积四越区自适应末端解码验证.py
+python3 -O 测试/只读面积四越区自适应末端解码验证.py
+PYTHONPATH=src python3 -u '测试/test_第138轮.py'
+PYTHONPATH=src python3 -u -m unittest '测试/test_第135轮.py' '测试/test_第136轮.py' '测试/test_第137轮.py'
+python3 测试/检查登记.py
+```
+
+第137轮最小聚焦复现（不运行全仓集中测试；本轮没有保存目标审计入口）：
+
+```bash
+PYTHONPATH=src python3 -m typeb.rowmotion.area_four_overflow_bounded_suffix_rigidity --verify
+python3 测试/只读面积四越区有界后缀刚性验证.py
+python3 -O 测试/只读面积四越区有界后缀刚性验证.py
+PYTHONPATH=src python3 -m unittest 测试/test_第137轮.py -v
+python3 测试/检查登记.py
+```
+
+第136轮最小聚焦复现（不运行全仓集中测试；本轮没有保存目标审计入口）：
+
+```bash
+PYTHONPATH=src python3 -m typeb.rowmotion.area_four_overflow_diagonal_tail_transport --verify
+python3 测试/只读面积四越区对角尾输运验证.py
+python3 -O 测试/只读面积四越区对角尾输运验证.py
+PYTHONPATH=src python3 -m unittest 测试/test_第136轮.py -v
+python3 测试/检查登记.py
+```
+
+第135轮最小聚焦复现（不运行全仓集中测试；本轮没有保存目标审计入口）：
+
+```bash
+PYTHONPATH=src python3 -m typeb.rowmotion.area_four_overflow_curvature_reversal --verify
+python3 测试/只读面积四越区曲率反转与端点识别验证.py
+python3 -O 测试/只读面积四越区曲率反转与端点识别验证.py
+PYTHONPATH=src python3 -m unittest 测试/test_第135轮.py -v
+python3 测试/检查登记.py
+```
+
+第134轮最小聚焦复现（不运行全仓集中测试；`--verify-audit` 是显式隔离的保存目标审计，不参与主构建）：
+
+```bash
+PYTHONPATH=src python3 -m typeb.rowmotion.area_four_overflow_newborn_support_extension --verify
+PYTHONPATH=src python3 -m typeb.rowmotion.area_four_overflow_newborn_support_extension --verify-audit
+python3 测试/只读面积四越区新生cohort支撑延拓验证.py
+python3 -O 测试/只读面积四越区新生cohort支撑延拓验证.py
+PYTHONPATH=src python3 -m unittest 测试/test_第134轮.py -v
+python3 测试/检查登记.py
+```
+
+第133轮最小聚焦复现（不运行全仓集中测试；`--verify-audit` 是显式隔离的保存目标审计，不参与主构建）：
+
+```bash
+PYTHONPATH=src python3 -m typeb.rowmotion.area_four_overflow_joint_cohort_extension --verify
+PYTHONPATH=src python3 -m typeb.rowmotion.area_four_overflow_joint_cohort_extension --verify-audit
+python3 测试/只读面积四越区联合cohort延拓验证.py
+python3 -O 测试/只读面积四越区联合cohort延拓验证.py
+PYTHONPATH=src python3 -m unittest 测试/test_第133轮.py -v
+python3 测试/检查登记.py
+```
+
+第132轮最小聚焦复现（不运行全仓集中测试；`--verify-audit` 是显式隔离的保存目标审计，不参与主构建）：
+
+```bash
+PYTHONPATH=src python3 -m typeb.rowmotion.area_four_overflow_frozen_cohort_curvature --verify
+PYTHONPATH=src python3 -m typeb.rowmotion.area_four_overflow_frozen_cohort_curvature --verify-audit
+python3 测试/只读面积四越区cohort曲率冻结验证.py
+python3 -O 测试/只读面积四越区cohort曲率冻结验证.py
+PYTHONPATH=src python3 -m unittest 测试/test_第132轮.py -v
+python3 测试/检查登记.py
+```
+
+第131轮最小聚焦复现（不运行全仓集中测试；`--verify-audit` 是显式隔离的保存目标审计，不参与主构建）：
+
+```bash
+PYTHONPATH=src python3 -m typeb.rowmotion.area_four_overflow_vertical_curvature --verify
+PYTHONPATH=src python3 -m typeb.rowmotion.area_four_overflow_vertical_curvature --verify-audit
+python3 测试/只读面积四越区纵向曲率输运验证.py
+python3 -O 测试/只读面积四越区纵向曲率输运验证.py
+PYTHONPATH=src python3 -m unittest 测试/test_第131轮.py -v
+python3 测试/检查登记.py
 ```
 
 第130轮最小聚焦复现（不运行全仓集中测试；`--verify-audit` 是显式隔离的保存目标审计，不参与主构建）：
@@ -401,6 +521,8 @@ python3 测试/检查登记.py
 - 第128轮已建立第134节、T151、正式模块、双JSON见证、专项测试和只读重建器。常单位缺陷类 \(H=A_H+B_H+c(a)M_0\) 的充要刻画、规范自由度、矩形缺陷公式及三条轨道增量均为任意阶代数结论；18271个公式位置、240个分类位置、840个矩形和51255次公式轨道只是有限复核。隔离保存目标审计以显式整数表完成四至九阶49条路径，六阶内已有缺陷为1的矩形；第126轮可分完成同时存在，两表在33条路径上给出不同个体层号，故非零缺陷不被强制，聚合分布不识别实际分配。该有限完成没有任意阶延拓或自然性证明，实际个体第二指数、实际深层分配、实际三层扇、\(Z_n=1\)、C002、自然 area partner 和原问题仍未解决。
 - 第129轮已建立第135节、T152、正式模块、双JSON见证、专项测试和只读重建器。定龄均匀输运的锚定仿射充要分类、参数唯一恢复、全域正层号判据和等差 cohort 公式均为任意阶代数结论；897个 cohort、18271个位置、240个分类位置、840个矩形和51255次公式轨道只是有限复核。隔离保存目标审计以两份显式表完成四至六阶，并穷尽重复与连续分支的七阶障碍，故最小失败阶为7。该结论不排除非均匀或非可分规则，不否定第128轮完成，也不识别实际个体第二指数、实际深层分配、实际三层扇、\(Z_n=1\)、C002、自然 area partner 或原问题。
 - 第130轮已建立第136节、T153、正式模块、双JSON见证、专项测试和只读重建器。逐保持坐标均匀的双仿射充要分类、四点参数恢复、三条轨道增量、规范混合项及变公差等差 cohort 均为任意阶代数结论；897个 cohort、18271个位置、240个分类位置、840个矩形和51255次公式轨道只是有限复核。隔离保存目标审计穷尽五个年龄0候选：七阶年龄0合法的两支均为 \(\gamma=0\)，它们迫使年龄1首项为偶数8，随后被支撑外第6层或第8层容量2排除。显式 \(\gamma(0)=-1\) 参数表完成四至六阶10条路径，故该类在此目标下的最小失败阶严格为7。该结论不排除一般非均匀规则，也不识别实际个体第二指数、实际深层分配、实际三层扇、\(Z_n=1\)、C002、自然 area partner 或原问题。
+- 第136轮已建立第142节、T165—T166、正式模块、JSON见证、专项测试和只读重建器。旧前缀 \(T_i\) 像、旧尾 \(T_g\) 像与新生对角单点的完备分解、对角边界面、对角增量恢复和反转分离均为任意阶结论；实际坐标来源不等于 \(H\)、对角边界面或逐年龄总和已有独立自然数值规则。18270、131、45075、1412、2170、1295与875均为有限复核，不是实际保存目标分类；实际个体第二指数、实际三层扇、\(Z_n=1\)、C002、自然 area partner 和原问题仍未解决。
+- 第137轮已建立第143节、T167—T168、正式模块、JSON见证、专项测试和只读重建器。有界后缀饱和、稳定相容规则的高龄归零、对角增量和总和闭式，以及允许低龄的可分纵向曲率锐性构造均为任意阶结论；32509、348355、165、699、585、520、48与2127均为有限复核。高龄公式以规则类和稳定相容为条件，最小窗口不是实际目标的被迫下界；低龄自然选择、实际个体第二指数、实际三层扇、\(Z_n=1\)、C002、自然 area partner 和原问题仍未解决。
 - 本仓库不存放第三方版权 PDF／全文，也不保存 GitHub 凭证。`evidence/gaokao-2026-table.xlsx` 属于知情保留的私人数据，不纳入公开维护包。
 
 ## 许可
