@@ -1,8 +1,8 @@
 schema_version: 1
 snapshot:
-  through_round: 115
+  through_round: 130
   segment: null
-  updated_on: "2026-12-03"
+  updated_on: "2026-12-04"
   original_problem_solved: false
   natural_target_independent_partner_found: false
   complete_stable_zone_proved: false
@@ -37,6 +37,11 @@ notes:
   - "第113轮新增T136及第119节；深层提升稳定的全覆盖分配实现条件深层扇，当且仅当kappa(eta)≥m(eta)且每层恰有k-1个基。前k层后被迫积压R_k=k+binom(k,3)-binom(k,2)>0；最老优先规则给出全覆盖构造，交换J_2/J_3给出第二个全覆盖分配，四阶第2层分别选择(6,5,1)与(6,3,2,1)，故三项结构条件仍不唯一。第112轮部分规则永久遗漏J_2及全部j<b行对，遗漏族无限且不能有限修补为全覆盖；实际目标选择、个体第二指数、实际三层扇、Z_n=1、C002、自然area partner和原问题仍未解决。"
   - "第114轮新增T137及第120节；任意全覆盖分配的cohort完成层M_kappa(x)均不低于L(x)=min{K:binom(K,2)≥x+binom(x,3)}，最老优先在每个x上达到该下界。由L(x)²/x³→1/3，任何全覆盖分配都不可能有统一有界延迟或关于最早资格层的统一线性上界。截止最优排除跨cohort J_2/J_3交换并在四阶条件性选择(6,5,1)，但同cohort J_4/P_(3;2,3)交换保持全部截止层，五阶仍有两种最优目标模式；实际目标选择、个体第二指数、实际三层扇、Z_n=1、C002、自然area partner和原问题仍未解决。"
   - "第115轮新增T138及第121节；新增J-简单类型条件，类型分别最老优先给出全覆盖构造并在每个cohort达到U(x)=max{x+1,B(x)}。精确二分律给出U(x)∈{L(x),L(x)+1}及H(x)≥D(x)判据；第8个cohort的55<56证明不存在既J-简单又全部cohort截止最优的分配。行对子族仍强制超线性加速，而全部J基可只有单位延迟。J-简单不是实际路径几何推论，类型最老优先和低阶条件指数不识别实际目标，原问题仍未解决。"
+  - "第116轮新增T139及第122节；固定r的j=2目标先补零再逐项加2并追加1，实际路径由三组任意阶闭式给出，面积理想固定为四格且末端按r=n／r<n分别追加EE／NE，从三阶起无例外。每层恰有一个目标与固定r层号稳定共同且各自不可缺一地强制ell_n(r)=r-2；两条前提均未由实际目标证明，条件指数与亏量仍不是个体真实第二指数，实际三层扇、Z_n=1、C002、自然partner和原问题仍未解决。"
+  - "第117轮新增T140及第123节；任意层号双射只重排同一层号集合，故保持完整三层扇、面积四目标多项式、C002条件高位多项式、残余多项式及其聚合后果，并沿递归j=4后代保持逐目标提升。S_(n-2)轨道大小为(n-2)!，固定相邻锚点后为(n-3)!；四阶与五阶给出最小反例，两个持久替代模型各恰有一次纵向失稳而实际路径追加律不变。主构建不读保存目标，三至九阶分离审计只重放聚合相容；实际逐路径分配、个体第二指数、C002、实际三层扇、Z_n=1、自然partner和原问题仍未解决。"
+  - "第118轮新增T141及第124节；面积四对角族上偶数位置和为binom(n,2)-1-epsilon_r、交错和为n-2+2epsilon_r。两个旧修正均精确等于R-2，故part_prefix与simple候选在每条对角路径上都坍缩为n²-8，尺寸亏量恒为2；其限制多项式(n-2)t^(n²-8)与任意层号双射所需的D_n均不同。该结果不恢复两个旧候选、不排除其他自然统计量，也不识别实际逐路径分配或个体第二指数；实际三层扇、Z_n=1、C002、自然partner和原问题仍未解决。"
+  - "第119轮新增T142及第125节；行损失经全局双射的补图公式直接给出各面积行前缀。最深行在实际对角路径上恢复r，两行联合读数K=y1+y2-2eta在对角类与跨面积行对类分别给出r-2与i+j，固定r提升保持K，故实现浅层系数1+p2(k-5)。最深行在行对类丢失i且差异为2(i+1)；显式深层无限族N²E²(NE)^(n-4)N³E满足K=2n-1>n-2，排除联合读数原样实现完整非递归三层扇。主构建不读保存目标，三至九阶完整面积四比较仅作分离的有限证伪；实际目标分配、个体第二指数、实际三层扇、Z_n=1、C002、自然partner和原问题仍未解决。"
+  - "第120轮新增T143及第126节；最老优先分配化为全局秩rho与三角数层号C(k-1,2)<rho≤C(k,2)，J/P基均有显式秩公式，资格、配额与全覆盖为任意阶结论。深层面积四格以h=r+1=n-b唯一恢复J_b或P_(b;i,j)，并结合对角与浅层行对读数实现完整条件稳定三层扇k+p2(k-5)。固定基提升使h增1而b,i,j,rho,k不变，条件指数增加2n-1，面积格本身不固定。原样延拓到全部非递归路径时，四阶浅层行对NNENENEN被外推为k=5,s=0，而保存目标U_4在0处系数为0；该有限反例只证伪越稳定区浅层行对外推及组合全延拓，不证伪或确认深层最老优先。实际目标分配、个体第二指数、实际三层扇、Z_n=1、C002、自然partner和原问题仍未解决。"
 
 claims:
   - id: T001
@@ -2756,3 +2761,311 @@ claims:
         sha256: "5830b4156356400d9e84bdf48b7428509add734bd1c2d009eafdd124623bf87c"
     depends_on: [T129, T131, T132, T133, T134, T135, T136, T137, C002]
     boundary: "前x个cohort含x个J基和binom(x,3)个行对基，任意J-简单分配的完成层至少为U(x)=max{x+1,B(x)}，其中B(x)=min{K:binom(K-1,2)≥binom(x,3)}；类型最老优先逐点达到U(x)。令H(x)=binom(L(x),2)-E_x、D(x)=L(x)-x-1，则U(x)∈{L(x),L(x)+1}且U(x)=L(x)当且仅当H(x)≥D(x)。第8 cohort有L=12而行对容量55<56=binom(8,3)，故不存在既J-简单又全部cohort截止最优的分配。B(x)²/x³与U(x)²/x³均趋于1/3，行对不可能有统一有界延迟或线性层号上界；同时所有J基可只有单位延迟。上述结论不识别实际目标，未证明实际三层扇、Z_n=1、C002、自然area partner、完整目标分解或原问题。"
+
+
+
+  - id: T139
+    title: "面积四固定行对角目标的实际路径提升与层号两前提强制性"
+    type: theorem
+    status: proved_unconditional_path_construction_and_conditional_layer_forcing_with_sharpness_models
+    orders: "补零分拆提升、三组实际路径闭式、固定四格面积理想、面积4、末端追加律及两前提层号强制均为任意阶结论；有限重放覆盖三至一百阶4851个几何恒等式位置，其中三至二十阶171个目标另含逆路径交叉检查，另有三至八十阶77个层号归纳步和两个形式备选模型"
+    assumptions:
+      - "路径构造使用T059的全路径根滤子—楼梯互异分拆双射及T134的j=2对角目标；这些无条件构造不读取保存目标"
+      - "层号强制仅以每阶ell_n:{3,...,n}到{1,...,n-2}为双射、固定r满足ell_(n+1)(r)=ell_n(r)为显式前提；不假定实际目标已经满足这两条"
+      - "条件指数与亏量沿用T134的目标参数公式，不解释为个体真实第二指数；主构建与独立重放均不读取保存目标、不调用求解器"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第122节引理122.1、定理122.2—122.4、命题122.5及第122.6—122.8节；当前正文：文档/定理/面积四对角提升强制性.md"
+    code: ["src/typeb/rowmotion/area_four_diagonal_lift.py::padded_target", "src/typeb/rowmotion/area_four_diagonal_lift.py::vertical_partition", "src/typeb/rowmotion/area_four_diagonal_lift.py::word_formula", "src/typeb/rowmotion/area_four_diagonal_lift.py::closed_word", "src/typeb/rowmotion/area_four_diagonal_lift.py::path_lift_suffix", "src/typeb/rowmotion/area_four_diagonal_lift.py::forcing_certificate", "src/typeb/rowmotion/area_four_diagonal_lift.py::verify_witness", "测试/只读面积四对角提升强制性验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四对角提升强制性.json"
+        sha256: "5f52f50dbd2e1c1bc0d36a778d24ae5254f923cec0809211b902f3e6f7a47770"
+    depends_on: [T059, T134]
+    boundary: "补齐目标保留r=n时末位0，再逐项加2并追加1得到nu_(n+1,r)。W_(3,3)=NNNEEN，三组任意阶闭式对应实际Type B路径，面积理想恒为{(0,1),(0,2),(1,2),(r-1,r)}；固定r提升时r=n追加EE、r<n追加NE，三阶起无基病例外。每层一个和固定行层号稳定共同强制ell_n(r)=r-2；常数1模型只满足纵向稳定，n-r+1模型只满足每层一个，故在该两前提框架内删去任一条均不能推出规则。尚未证明实际目标分配满足两条前提；条件s=n²-2n-2(r-3)、d=n+r-5不是个体真实第二指数。实际三层扇、Z_n=1、C002、自然area partner、完整目标分解及原问题均未解决。"
+
+  - id: T140
+    title: "面积四对角行号分配的聚合置换非识别性、递归传播与持久替代障碍"
+    type: theorem
+    status: proved_aggregate_nonidentifiability_with_recursive_descendant_lift_and_persistent_alternatives
+    orders: "任意阶层号置换不变性、对称群轨道、固定锚点子轨道、递归j=4后代逐目标提升及两个持久模型各一次失稳均为任意阶结论；有限重放含三至一百阶4851个公式位置、三至二十阶171条详细记录、三至九阶5913个置换和874个锚点置换、两个模型各4753个旧行过渡及770次递归后代检查"
+    assumptions:
+      - "使用T059的全路径双射、T128的尾部亏量、T131的递归源提升、T133的保存目标多项式接口、T134的三层扇与T139的实际对角路径；非识别性定理不读取保存目标"
+      - "每层恰有一个对角目标被保留为显式结构前提，但不要求固定行层号稳定；所有替代赋值只是保持现有聚合证据的形式模型，不是实际目标分配"
+      - "C002只用于解释原条件高位多项式H_n及其支撑；对角项对称侧大小至少2n，不把C002扩大为对角第二指数识别工具"
+      - "保存目标只在分离的三至九阶聚合审计中读取，不进入主构建、正式见证或独立重放；不调用求解器"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第123节定理123.1—123.3、命题123.4—123.5及第123.6—123.9节；当前正文：文档/定理/面积四对角识别障碍.md"
+    code: ["src/typeb/rowmotion/area_four_diagonal_identifiability.py::diagonal_polynomial", "src/typeb/rowmotion/area_four_diagonal_identifiability.py::fan_polynomial", "src/typeb/rowmotion/area_four_diagonal_identifiability.py::persistent_certificate", "src/typeb/rowmotion/area_four_diagonal_identifiability.py::recursive_descendant_certificate", "src/typeb/rowmotion/area_four_diagonal_identifiability.py::verify_witness", "测试/只读面积四对角识别障碍验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四对角识别障碍.json"
+        sha256: "83fa44c33ef2bf57b53c0f73b98b4f81f17e6e5c3e0363f674bd79ea3b5e6fb3"
+    depends_on: [T059, T128, T131, T133, T134, T139, C002]
+    boundary: "任意层号双射给出同一D_n和同一U_n、P_n、H_n、E_n，保持全部面积四聚合系数、q,t对称化、SL2-string分解和特化，并沿C_n(tau)=(2n-1,)+tau保持递归j=4后代的逐目标提升。固定n时S_(n-2)自由且传递地作用于全部层号双射，轨道大小(n-2)!；固定r=3在第1层后为(n-3)!。无锚点和固定锚点模型分别在四阶、五阶首次非规范，两个持久模型各恰有一个旧行过渡不满足指数增量2n-1，而路径提升、面积4和全部聚合证据不变。形式选择数125411328000与24883200不是自然统计量数量。尚未识别实际逐路径分配或个体第二指数，未证明或否定每层一个、固定行稳定、实际三层扇、Z_n=1或C002；自然area partner、完整目标分解和原问题仍未解决。未来的逐源对合、实际弦实现或路径局部不变量仍可能区分替代赋值。"
+
+  - id: T141
+    title: "面积四对角族上两个旧修正的完全坍缩、常数尺寸亏量与全层号双射失配"
+    type: theorem
+    status: proved_arbitrary_order_candidate_collapse_and_restricted_polynomial_obstruction
+    orders: "偶数位置和、交错和、逐偶数行截断、两种修正相等、候选值n²-8、常数亏量2及对全部层号双射的多项式失配均适用于任意n≥3和3≤r≤n；有限重放覆盖三至一百阶4851个公式位置、三至二十阶171条实际路径和342次旧候选现有实现核对"
+    assumptions:
+      - "使用T059的全路径根滤子—楼梯互异分拆双射、T061显式定义的part_prefix与simple候选、T134的j=2对角目标、T139的实际路径闭式及T140的任意层号双射置换不变性"
+      - "所需对角多项式D_n只作为第123节形式层号框架中的比较对象；不假定实际目标采用规范或任何替代层号分配，也不使用C002识别对角第二指数"
+      - "主构建、正式见证与独立重放均不读取保存目标、不调用求解器；所有层号双射的一般失配由定理123.1的任意阶置换不变性和本节闭式证明，不由有限置换穷举推出"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第124节定理124.1、引理124.2、定理124.3—124.4及第124.4—124.5节；当前正文：文档/定理/面积四对角修正坍缩.md"
+    code: ["src/typeb/rowmotion/area_four_diagonal_correction_collapse.py::prefix_rows", "src/typeb/rowmotion/area_four_diagonal_correction_collapse.py::calculate_row", "src/typeb/rowmotion/area_four_diagonal_correction_collapse.py::order_certificate", "src/typeb/rowmotion/area_four_diagonal_correction_collapse.py::separation_certificate", "src/typeb/rowmotion/area_four_diagonal_correction_collapse.py::build_analysis", "src/typeb/rowmotion/area_four_diagonal_correction_collapse.py::verify_witness", "测试/只读面积四对角修正坍缩验证.py::build_analysis", "测试/只读面积四对角修正坍缩验证.py::replay"]
+    witnesses:
+      - path: "见证/行运动/面积四对角修正坍缩.json"
+        sha256: "80c61cd93fc11f255cd993e3c445e1d3456d504c1d48d84ad7ec9a36df70bc08"
+    depends_on: [T059, T061, T134, T139, T140]
+    boundary: "令R为偶数位置部分和、epsilon_r为r为偶数的指示函数，则R(nu_(n,r))=binom(n,2)-1-epsilon_r且alpha=n-2+2epsilon_r。part_prefix第2行贡献mu_2-2，其余保留偶数行的截断均取整个部分，故c_prefix=c_simple=R-2；两个候选均为s=n²-8，尺寸亏量恒为2，限制多项式均为C_n=(n-2)t^(n²-8)。任意层号双射所需D_n在三、四阶分别与C_n支撑或重数不同，五阶起C_n唯一支撑严格高于D_n全部支撑，故所有赋值均失配。这是两个旧候选在面积四对角子族上的新障碍，不恢复其全局候选地位，不排除其他自然统计量或修正机制，也不确定实际目标分配或个体真实第二指数。实际每层一个、固定行层号稳定、实际三层扇、Z_n=1、C002、自然area partner、完整目标分解和原问题均未解决。"
+
+
+  - id: T142
+    title: "面积四行损失补图、路径局部两行读数的浅层统一实现与无限深层越界障碍"
+    type: theorem
+    status: proved_arbitrary_order_path_local_shallow_realization_and_deep_obstruction
+    orders: "行损失—面积格公式适用于任意装入楼梯的互异分拆；对角H=r、K=r-2、固定r提升、行对K=i+j、最深行差异2(i+1)、浅层系数1+p2(k-5)及深层族K=2n-1>n-2均为任意阶结论；有限重放覆盖三至一百阶4851个对角位置、156849个行对位置和97个深层位置，三至十四阶含78条对角与286条行对详细实际路径"
+    assumptions:
+      - "使用T059的全路径根滤子—楼梯互异分拆双射、T128的尾部亏量、T131的面积四目标枚举、T134的三层扇与行对计数、T139的实际对角路径及T140的形式层号赋值"
+      - "条件指数和浅层扇只采用第117、123节明确写出的形式层号框架；路径几何公式本身不假定实际目标采用规范或任何替代赋值"
+      - "主构建、正式见证与独立重放均不读取保存目标、不调用求解器；三至九阶完整面积四保存目标比较是显式分离的有限证伪，不进入证明链"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第125节定理125.1—125.4及第125.5节；当前正文：文档/定理/面积四局部行几何.md"
+    code: ["src/typeb/rowmotion/area_four_local_row_geometry.py::area_cells_from_losses", "src/typeb/rowmotion/area_four_local_row_geometry.py::coordinates_from_cells", "src/typeb/rowmotion/area_four_local_row_geometry.py::diagonal_record", "src/typeb/rowmotion/area_four_local_row_geometry.py::pair_record", "src/typeb/rowmotion/area_four_local_row_geometry.py::deep_record", "src/typeb/rowmotion/area_four_local_row_geometry.py::order_certificate", "src/typeb/rowmotion/area_four_local_row_geometry.py::build_analysis", "src/typeb/rowmotion/area_four_local_row_geometry.py::saved_target_audit", "src/typeb/rowmotion/area_four_local_row_geometry.py::verify_witness", "测试/只读面积四局部行几何验证.py::build_analysis", "测试/只读面积四局部行几何验证.py::replay"]
+    witnesses:
+      - path: "见证/行运动/面积四局部行几何.json"
+        sha256: "c2e00289e9c6385c97cb02766b9d2bbe873406c067d55ed37bf405afb119900c"
+    depends_on: [T059, T128, T131, T134, T139, T140]
+    boundary: "若ell_a为补零楼梯行损失，则实际路径面积格恰为(a,a+b),1≤b≤ell_a。对角类两个最深行为r,2且eta=2，跨面积行对类四格为(0,1),(1,2),(i,i+1),(j,j+1)，故联合读数K=y1+y2-2eta分别恢复r-2与i+j；固定r提升保持K而条件指数增加2n-1，浅层第k层系数为1+p2(k-5)。只看最深行在行对类有S_H-s_pair=2(i+1)，丢失i。深层损失族(1,0,...,0,2,1)对应N²E²(NE)^(n-4)N³E，K=2n-1>n-2对所有n≥4成立，故该具体读数不能原样实现完整非递归三层扇。上述结果不识别实际目标分配或个体真实第二指数，不证明实际三层扇、Z_n=1、C002、自然area partner、完整目标分解或原问题，也不排除加入其他自然坐标后的扩展。"
+
+
+
+  - id: T143
+    title: "面积四深层面积格的基—秩闭式解码、完整条件稳定扇实现与全延拓四阶反例"
+    type: theorem
+    status: proved_arbitrary_order_rank_geometry_and_conditional_stable_realization_with_finite_extension_falsification
+    orders: "全局秩公式、三角数层号反函数、资格与全覆盖、J/P深层面积格、唯一解码、固定基秩不变量及完整条件稳定三层扇均为任意阶结论；有限重放覆盖前60层1770个分配位置、34280个合格基秩、三至一百阶156849个深层稳定轨道位置、三至十二阶605条实际非递归路径和385次固定基提升；保存目标比较仅覆盖三至九阶"
+    assumptions:
+      - "使用T059的全路径双射、T131的面积四目标枚举、T134的三层扇、T135的唯一深层基坐标与深层提升、T136的最老优先全覆盖分配及T142的行损失—面积格和浅层读数"
+      - "条件指数与完整稳定三层扇采用第117、123节的形式层号框架；最老优先只是显式全覆盖分配，不假定实际目标采用它，也不把全局秩的目标无关性等同于自然性"
+      - "主构建、正式见证与独立重放均不读取保存目标、不调用求解器；三至九阶U_n比较是显式分离的有限证伪，不进入任意阶证明链"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第126节定理126.1—126.5、有限证伪126.6及第126.6节；当前正文：文档/定理/面积四深层秩解码.md"
+    code: ["src/typeb/rowmotion/area_four_deep_rank_geometry.py::layer_from_rank", "src/typeb/rowmotion/area_four_deep_rank_geometry.py::base_rank", "src/typeb/rowmotion/area_four_deep_rank_geometry.py::decode_area_cells", "src/typeb/rowmotion/area_four_deep_rank_geometry.py::rank_certificate", "src/typeb/rowmotion/area_four_deep_rank_geometry.py::stable_order_certificate", "src/typeb/rowmotion/area_four_deep_rank_geometry.py::deep_lift_certificate", "src/typeb/rowmotion/area_four_deep_rank_geometry.py::build_analysis", "src/typeb/rowmotion/area_four_deep_rank_geometry.py::saved_target_audit", "src/typeb/rowmotion/area_four_deep_rank_geometry.py::verify_witness", "测试/只读面积四深层秩解码验证.py::build_analysis", "测试/只读面积四深层秩解码验证.py::replay"]
+    witnesses:
+      - path: "见证/行运动/面积四深层秩解码.json"
+        sha256: "d8ba2fdfa3d6ea6843e64fec1d8bd9dc7c3238bc01ba4632cde7b24b355e5996"
+    depends_on: [T059, T131, T134, T135, T136, T142]
+    boundary: "令h=r+1=n-b，则J轨道面积为{(0,1),(h,h+1),(h,h+2),(h+1,h+2)}，P轨道为{(0,1),(h,h+1),(h+i-1,h+i),(h+j-1,h+j)}；由非空行直接读出h,b,i,j，再由rho(J_b)=b-1+binom(b-2,3)及rho(P_(b;i,j))=b+1+binom(b-1,3)+q得到唯一最老优先层。结合对角k=r-2和稳定浅层行对k=i+j，第k层条件系数为1+(k-1)+p2(k-5)。固定基提升保持基、秩和层号，h增加1，条件指数增加2n-1，但面积格不保持。把k=i+j向稳定区外全部浅层行对原样延拓时，四阶NNENENEN、目标(6,4,2)得到k=5,s=0，而保存目标U_4在0处系数为0；候选U_4为t^8+2t^6+t^4+1，保存目标为t^8+2t^6+2t^4。此有限反例证伪组合全延拓及越区浅层行对和规则，不证伪也不确认深层最老优先分配，不是任意阶实际目标定理。实际目标分配、个体真实第二指数、实际三层扇、完整非递归分布、Z_n=1、C002、自然area partner、完整目标分解及原问题均未解决。"
+
+  - id: T144
+    title: "面积四浅层越区行对的全年龄闭式、有限窗口、稳定刚性与两类一维修补的有限证伪"
+    type: theorem
+    status: proved_arbitrary_order_shallow_path_geometry_with_isolated_finite_repair_falsifications
+    orders: "EE/NE面积格保持、全年龄实际路径闭式、年龄—幅度对偶、有限越区窗口、稳定／越区计数及固定坐标跨阶刚性均为任意阶结论；有限重放覆盖三至一百阶98个公式阶、156849个行对位置、三至十二阶165条实际路径、1429次EE与625次NE追加；保存目标审计仅覆盖三至九阶"
+    assumptions:
+      - "使用T059的全路径双射、T131的面积四目标枚举、T134的浅层行对目标、T142的局部面积格读数及T143的唯一面积格解码与稳定区条件"
+      - "主构建、正式见证与独立重放均不读取保存目标、不调用求解器；稳定区读数k=i+j只作为既有条件框架，不据此识别实际目标分配"
+      - "三至九阶U_n剩余容量只在显式--target-audit入口计算，用于幅度-only与年龄-only的有限类别证伪，不进入任意阶主证明链"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第127节引理127.1、定理127.2—127.5、有限证伪127.6—127.7及第127.7节；当前正文：文档/定理/面积四浅层越区窗口.md"
+    code: ["src/typeb/rowmotion/area_four_shallow_overflow_window.py::birth_word", "src/typeb/rowmotion/area_four_shallow_overflow_window.py::shallow_pair_word", "src/typeb/rowmotion/area_four_shallow_overflow_window.py::pair_coordinates", "src/typeb/rowmotion/area_four_shallow_overflow_window.py::stable_pair_count", "src/typeb/rowmotion/area_four_shallow_overflow_window.py::overflow_pair_count", "src/typeb/rowmotion/area_four_shallow_overflow_window.py::suffix_certificate", "src/typeb/rowmotion/area_four_shallow_overflow_window.py::pair_census", "src/typeb/rowmotion/area_four_shallow_overflow_window.py::rigidity_certificate", "src/typeb/rowmotion/area_four_shallow_overflow_window.py::build_analysis", "src/typeb/rowmotion/area_four_shallow_overflow_window.py::saved_target_audit", "src/typeb/rowmotion/area_four_shallow_overflow_window.py::verify_witness", "测试/只读面积四浅层越区窗口验证.py::build_analysis", "测试/只读面积四浅层越区窗口验证.py::replay"]
+    witnesses:
+      - path: "见证/行运动/面积四浅层越区窗口.json"
+        sha256: "e099f00838c61e5346c3832a25b6a4e0991d833771fc82b04ead20c79d9712a7"
+    depends_on: [T059, T131, T134, T142, T143]
+    boundary: "固定(i,j)的浅层行对在n=j+1+a由闭式字W_(i,j)(a)唯一实现，出生阶后先追加EE、以后逐阶追加NE；面积格始终为{(0,1),(1,2),(i,i+1),(j,j+1)}。越区当且仅当0≤a≤i，窗口长度i+1，首个稳定阶i+j+2，且m=i+1-a。稳定数floor(max(n-5,0)^2/4)和越区数公式均不读取目标。只依赖固定坐标或固定面积格且稳定区取i+j的规则被迫在一切年龄取同一读数，故被四阶反例排除。隔离审计中三至九阶剩余容量均非负且总数等于越区行对数；四／七阶排除幅度-only，七阶排除年龄-only，但一般依赖(i,j,n)的浅层修补未被这些有限容量排除。非负容量不是逐路径分配或任意阶实际目标定理；实际越区个体第二指数、自然多坐标修补、实际三层扇、Z_n=1、C002、自然area partner、完整目标分解及原问题均未解决。"
+
+  - id: T145
+    title: "面积四越区内部寄存器—年龄可加规则的规范化、矩形恒等式与三类有限容量证伪"
+    type: theorem
+    status: proved_arbitrary_order_register_age_algebra_with_isolated_finite_class_falsifications
+    orders: "规范化自由度和H(x,a)+H(y,b)=H(x,b)+H(y,a)为任意阶代数结论；有限重放覆盖四至一百阶97个公式阶84281个越区位置、四至十二阶131条实际路径、三类矩形代表57823/37145/61795个及四至七阶19条穷举交叉核对；保存目标证伪仅使用四至七阶"
+    assumptions:
+      - "使用T059的全路径双射、T142的实际面积格读数、T143的浅层解码及T144的全年龄闭式字、有限越区窗口和隔离剩余容量"
+      - "内部寄存器只取实际路径坐标i、j、j-i，年龄为a=n-j-1；规则类k=i+j-f(x)-g(a)只是待检验定义，不假定实际目标属于该类"
+      - "主构建、正式见证与独立重放均不读取保存目标、不调用求解器；四至七阶剩余容量只在显式--target-audit中用于有限类别证伪，不进入任意阶代数证明"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第128节定理128.2、有限证伪128.3—128.5及第128.6节；当前正文：文档/定理/面积四越区寄存器可分性.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_register_separability.py::overflow_coordinates", "src/typeb/rowmotion/area_four_overflow_register_separability.py::overflow_records", "src/typeb/rowmotion/area_four_overflow_register_separability.py::separable_layer", "src/typeb/rowmotion/area_four_overflow_register_separability.py::formula_order_certificate", "src/typeb/rowmotion/area_four_overflow_register_separability.py::direct_order_certificate", "src/typeb/rowmotion/area_four_overflow_register_separability.py::rectangle_certificate", "src/typeb/rowmotion/area_four_overflow_register_separability.py::build_analysis", "src/typeb/rowmotion/area_four_overflow_register_separability.py::class_certificate", "src/typeb/rowmotion/area_four_overflow_register_separability.py::saved_target_audit", "src/typeb/rowmotion/area_four_overflow_register_separability.py::verify_witness", "测试/只读面积四越区寄存器可分性验证.py::build_analysis", "测试/只读面积四越区寄存器可分性验证.py::exhaustive_shallow_overflow_check", "测试/只读面积四越区寄存器可分性验证.py::replay"]
+    witnesses:
+      - path: "见证/行运动/面积四越区寄存器可分性.json"
+        sha256: "edb0730f8b1ebb4b65286397ad039e58301a30888455a1db336dc108ce7ed8fb"
+    depends_on: [T059, T142, T143, T144]
+    boundary: "对x∈{i,j,j-i}和a=n-j-1，H=f(x)+g(a)具有(f,g)->(f+C,g-C)规范化自由度，并满足全部矩形恒等式；这是可加规则类的代数结构，不是实际目标分配。隔离保存目标审计中，f(i)+g(a)在四、五阶留下且只留下两个规范化分支，分别在七阶把(2,5),(2,6)或(3,6),(2,6)同时强制到容量1的第6层；f(j)+g(a)与f(j-i)+g(a)各自由四至六阶唯一强制低阶参数，七阶均把(2,4),(2,5)同时送入第6层。这些只是保存目标下的有限类别证伪，不排除不可分离h(i,j,a)、其他坐标、改变稳定区或深层分配的一般修补，也不识别实际个体第二指数。实际目标分配、自然越区修补、实际三层扇、Z_n=1、C002、自然area partner、完整目标分解及原问题均未解决。"
+
+
+  - id: T146
+    title: "面积四越区寄存器控制年龄斜率的恒定增量、矩形缺陷因子分解与三类有限容量证伪"
+    type: theorem
+    status: proved_arbitrary_order_age_slope_algebra_with_isolated_finite_class_falsifications
+    orders: "固定行对相邻年龄转移、恒定候选层号增量、零二阶年龄差分及矩形缺陷因子分解均为任意阶结论；有限重放覆盖四至一百阶84281个越区位置、四至九十九阶79528次公式转移、四至十二阶131条实际路径、四至十一阶到十二阶86次直接转移及四至七阶19条穷举交叉核对；保存目标证伪仅使用四至八阶"
+    assumptions:
+      - "使用T059的全路径双射、T142的实际面积格读数、T143的浅层解码、T144的全年龄闭式字与隔离剩余容量及T145的内部寄存器—年龄框架"
+      - "规则类H(x,a)=f(x)+a*g(x)、k=i+j-f(x)-a*g(x)只取实际路径坐标x∈{i,j,j-i}，只是待检验定义，不假定实际目标属于该类"
+      - "主构建、正式见证与独立重放均不读取保存目标、不调用求解器；四至八阶剩余容量只在显式--target-audit中用于有限类别证伪，不进入任意阶代数证明"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第129节定理129.2、有限证伪129.3—129.5及第129.6节；当前正文：文档/定理/面积四越区年龄斜率.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_age_slope.py::age_slope_layer", "src/typeb/rowmotion/area_four_overflow_age_slope.py::transition_coordinates", "src/typeb/rowmotion/area_four_overflow_age_slope.py::transition_records", "src/typeb/rowmotion/area_four_overflow_age_slope.py::transition_order_certificate", "src/typeb/rowmotion/area_four_overflow_age_slope.py::build_analysis", "src/typeb/rowmotion/area_four_overflow_age_slope.py::normalized_values", "src/typeb/rowmotion/area_four_overflow_age_slope.py::assignment_rows", "src/typeb/rowmotion/area_four_overflow_age_slope.py::class_certificate", "src/typeb/rowmotion/area_four_overflow_age_slope.py::saved_target_audit", "src/typeb/rowmotion/area_four_overflow_age_slope.py::verify_witness", "测试/只读面积四越区年龄斜率验证.py::build_analysis", "测试/只读面积四越区年龄斜率验证.py::exhaustive_shallow_overflow_check", "测试/只读面积四越区年龄斜率验证.py::replay"]
+    witnesses:
+      - path: "见证/行运动/面积四越区年龄斜率.json"
+        sha256: "70090a3776904c8f9a8891872e22c86393eff897fee647dec783b3e2a44b3530"
+    depends_on: [T059, T142, T143, T144, T145]
+    boundary: "固定(i,j)的越区年龄为0,...,i，恰有i次相邻转移；实际路径先追加EE、以后追加NE且面积格不变。对H=f(x)+a*g(x)，候选层号每阶增加-g(x)，二阶年龄差分为零，矩形缺陷为(a-b)(g(x)-g(y))；各寄存器斜率相等时只回到T145的线性年龄子类，而非其完整任意g(a)可加类。隔离保存目标审计中，i类在五阶有两个分支，各给出一条六阶精确完成，七阶分别把(2,4),(2,5),(2,6)或(2,6),(3,6)强制到容量1的第6层；j类四至六阶唯一强制低阶参数，七阶四个j=6年龄0行对迫使f(6)=2，进而(2,4),(2,6)碰撞于第6层；j-i类在七阶恰有两个分支，八阶(3,4),(3,5)均被迫到容量1的第8层。最小失败阶7、7、8只是这份保存目标下的有限类别结论，不排除非线性年龄依赖、一般不可分离多坐标规则或其他自然坐标，也不识别实际个体第二指数。实际目标分配、自然越区修补、实际三层扇、Z_n=1、C002、自然area partner、完整目标分解及原问题均未解决。"
+
+
+  - id: T147
+    title: "面积四越区寄存器控制年龄曲率的恒定二阶差分、斜率—曲率矩形缺陷与三类全分支有限容量证伪"
+    type: theorem
+    status: proved_arbitrary_order_age_curvature_algebra_with_isolated_exhaustive_finite_class_falsifications
+    orders: "固定行对相邻与两步年龄窗口、候选层号增量、恒定二阶年龄差分、零三阶差分及矩形缺陷因子分解均为任意阶结论；有限重放覆盖四至一百阶84281个越区位置、四至九十九阶79528次公式转移、四至九十八阶74872个公式两步窗口、四至十二阶131条实际路径、86次直接转移、50次直接两步窗口及四至七阶19条穷举交叉核对；保存目标证伪仅使用四至八阶"
+    assumptions:
+      - "使用T059的全路径双射、T142的实际面积格读数、T143的浅层解码、T144的全年龄闭式字与隔离剩余容量、T145的内部寄存器—年龄框架及T146的年龄斜率规则"
+      - "规则类H(x,a)=f(x)+a*g(x)+binom(a,2)*h(x)、k=i+j-f(x)-a*g(x)-binom(a,2)*h(x)只取实际路径坐标x∈{i,j,j-i}，只是待检验定义，不假定实际目标属于该类"
+      - "主构建、正式见证与独立重放均不读取保存目标、不调用求解器；四至八阶剩余容量只在显式--target-audit中用于有限类别证伪，不进入任意阶代数证明"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第130节定理130.2、有限证伪130.3—130.5及第130.6节；当前正文：文档/定理/面积四越区年龄曲率.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_age_curvature.py::age_curvature_layer", "src/typeb/rowmotion/area_four_overflow_age_curvature.py::triple_coordinates", "src/typeb/rowmotion/area_four_overflow_age_curvature.py::triple_records", "src/typeb/rowmotion/area_four_overflow_age_curvature.py::triple_order_certificate", "src/typeb/rowmotion/area_four_overflow_age_curvature.py::build_analysis", "src/typeb/rowmotion/area_four_overflow_age_curvature.py::normalized_values", "src/typeb/rowmotion/area_four_overflow_age_curvature.py::assignment_rows", "src/typeb/rowmotion/area_four_overflow_age_curvature.py::j_order_seven_obstacle", "src/typeb/rowmotion/area_four_overflow_age_curvature.py::class_certificate", "src/typeb/rowmotion/area_four_overflow_age_curvature.py::saved_target_audit", "src/typeb/rowmotion/area_four_overflow_age_curvature.py::verify_witness", "测试/只读面积四越区年龄曲率验证.py::build_analysis", "测试/只读面积四越区年龄曲率验证.py::exhaustive_shallow_overflow_check", "测试/只读面积四越区年龄曲率验证.py::replay"]
+    witnesses:
+      - path: "见证/行运动/面积四越区年龄曲率.json"
+        sha256: "a65bff26648b2e53f2a7e5679883397fce628ef23e0c95bac99889b7c73276c5"
+    depends_on: [T059, T142, T143, T144, T145, T146]
+    boundary: "固定(i,j)的越区年龄为0,...,i，有i次相邻转移和i-1个两步窗口；两步实际后缀为EENE或NENE且面积格不变。对H=f(x)+a*g(x)+binom(a,2)*h(x)，候选层号增量为-g(x)-a*h(x)，二阶年龄差分为-h(x)，三阶差分为零，矩形缺陷为(a-b)(g(x)-g(y))+(binom(a,2)-binom(b,2))(h(x)-h(y))。零曲率恰回到T146；等斜率且等曲率只回到T145的二次年龄可加子类。隔离保存目标审计中，i类两个五阶分支各有六阶完成，另有h(2)=-1的六阶完成，七阶分别由(2,5),(2,6)或(2,6),(3,6)碰撞于容量1的第6层；j类四至六阶唯一强制低阶参数及h(3)=0，七阶扣除四个j=6路径后只剩第7、8层，不能容纳三个j=5路径的互异连续层号；j-i类在七阶恰有六个分支，其中四个h(2)非零，八阶(3,4)固定到第8层，六分支分别再由(3,5),(3,6)或(3,7)碰撞于容量1的第8层。最小失败阶7、7、8只是这份保存目标下的穷尽低阶分支有限类别结论，不排除更高次或非多项式年龄依赖、一般不可分离多坐标规则或其他自然坐标，也不识别实际个体第二指数。实际目标分配、自然越区修补、实际三层扇、Z_n=1、C002、自然area partner、完整目标分解及原问题均未解决。"
+
+
+
+  - id: T148
+    title: "面积四越区任意寄存器—年龄函数的保持轨道、Newton有限差分饱和与三类统一平移—容量有限证伪"
+    type: theorem
+    status: proved_arbitrary_order_register_age_translations_and_newton_interpolation_with_isolated_arbitrary_function_finite_class_falsifications
+    orders: "三条寄存器—年龄保持坐标轨道、候选层号平移1/1/2及任意有限整数年龄表的整值多项式Newton插值均为任意阶代数结论；有限重放覆盖四至一百阶84281个越区位置、四至九十九阶242905条公式平移、四至十二阶131条实际路径、四至十一阶267条直接平移及四至七阶19条穷举交叉核对；保存目标证伪仅使用四至九阶"
+    assumptions:
+      - "使用T059的全路径双射、T142的实际面积格读数、T143的浅层解码、T144的全年龄闭式字与隔离剩余容量，以及T145—T147的寄存器—年龄规则、年龄斜率与年龄曲率子类"
+      - "规则类k=i+j-H(x,a)只取实际路径坐标x∈{i,j,j-i}与年龄a=n-j-1；每个H(x,a)均为完全任意整数，不假定多项式次数、有限差分或其他光滑性，也不假定实际目标属于该类"
+      - "主构建、正式见证与独立重放均不读取保存目标、不调用求解器；四至九阶剩余容量只在显式--target-audit中用于有限类别证伪，不进入任意阶代数证明"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第131节定理131.1—131.2、有限证伪131.3—131.5、显式低阶完成131.5A及第131.6节；当前正文：文档/定理/面积四越区任意年龄函数.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_arbitrary_age.py::age_function_layer", "src/typeb/rowmotion/area_four_overflow_arbitrary_age.py::newton_coefficients", "src/typeb/rowmotion/area_four_overflow_arbitrary_age.py::integer_valued_polynomial_value", "src/typeb/rowmotion/area_four_overflow_arbitrary_age.py::translation_coordinates", "src/typeb/rowmotion/area_four_overflow_arbitrary_age.py::translation_records", "src/typeb/rowmotion/area_four_overflow_arbitrary_age.py::translation_order_certificate", "src/typeb/rowmotion/area_four_overflow_arbitrary_age.py::build_analysis", "src/typeb/rowmotion/area_four_overflow_arbitrary_age.py::explicit_values", "src/typeb/rowmotion/area_four_overflow_arbitrary_age.py::assignment_rows", "src/typeb/rowmotion/area_four_overflow_arbitrary_age.py::i_certificate", "src/typeb/rowmotion/area_four_overflow_arbitrary_age.py::j_certificate", "src/typeb/rowmotion/area_four_overflow_arbitrary_age.py::gap_certificate", "src/typeb/rowmotion/area_four_overflow_arbitrary_age.py::saved_target_audit", "src/typeb/rowmotion/area_four_overflow_arbitrary_age.py::verify_witness", "测试/只读面积四越区任意年龄函数验证.py::build_analysis", "测试/只读面积四越区任意年龄函数验证.py::exhaustive_shallow_overflow_check", "测试/只读面积四越区任意年龄函数验证.py::replay"]
+    witnesses:
+      - path: "见证/行运动/面积四越区任意年龄函数.json"
+        sha256: "344dfd81457f05f40eed978cdc26025248bef5b056c6d39be07183db0d1277d0"
+    depends_on: [T059, T142, T143, T144, T145, T146, T147]
+    boundary: "对任意整值H(x,a)，T_i(n,i,j)=(n+1,i,j+1)、T_j(n,i,j)=(n,i+1,j)（要求i+1<j）与T_g(n,i,j)=(n+1,i+1,j+1)分别保持(i,a)、(j,a)、(j-i,a)，候选层号增加1、1、2；有限表H(0),...,H(d)均可由sum_r Delta^rH(0)binomial(a,r)逐点实现，故有限窗口中的任意函数与足够高次整值多项式具有相同表格表达能力。隔离保存目标下，i类两个低阶分支均在七阶把两条路径强制到容量1的第6层，证书只用年龄0和1；j类七阶扣除四个j=6路径后只剩第7、8层，不能容纳三个j=5路径的互异连续层号；j-i类七阶P必占第6、7、8层各一次，八阶Q只能实现{7:2,9:1,11:1}，其九阶平移至少产生两条第9层路径，而R_9[9]=0。三次整值多项式H_1=2-a+binomial(a,3)、H_2=2-a、H_3=2-2a+2binomial(a,2)、H_4=-a、H_5=-2精确完成四至八阶，故最小失败阶7、7、9不是旧二次八阶障碍的重复。上述失败阶只是这份保存目标下的有限类别结论，不排除真正联合i,j,j-i的多寄存器规则、一般不可分离H(i,j,a)、其他自然局部或非局部坐标、改变稳定区或深层分配的方案，也不识别实际个体第二指数。实际目标分配、实际三层扇、Z_n=1、C002、自然area partner、完整目标分解及原问题均未解决。"
+
+
+
+  - id: T149
+    title: "面积四越区联合寄存器的零混合矩形判据、逐年龄规范与轨道增量及四至九阶显式可分完成"
+    type: theorem
+    status: proved_arbitrary_order_joint_register_algebra_with_isolated_solver_free_finite_completion
+    orders: "两寄存器可加规则的零混合矩形恒等式、笛卡尔积域逆命题、逐年龄规范自由度及三条轨道增量均为任意阶代数结论；有限重放覆盖四至一百阶84281个越区位置、四至九十九阶242905条公式平移、四至十二阶131条实际路径、422个定龄矩形和四至十一阶267条直接平移；显式保存目标完成仅覆盖四至九阶49条路径"
+    assumptions:
+      - "使用T059的全路径双射、T142的实际面积格读数、T143的浅层解码、T144的全年龄闭式字与隔离剩余容量，以及T145—T148的寄存器—年龄与任意单寄存器函数结论"
+      - "规则类H(i,j,a)=A(i,a)+B(j,a)、k=i+j-H只取实际路径坐标与年龄a=n-j-1；A,B均为任意整值函数，不假定实际目标属于该类，也不把联合读取等同于不可分离"
+      - "零缺陷逆命题只陈述于固定年龄的笛卡尔积域；实际越区坐标的非矩形域不未经补充证明而外推"
+      - "主构建、正式见证与独立重放均不读取保存目标、不调用求解器；显式A,B表只在--target-audit中用于四至九阶有限完成"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第132节定理132.1—132.3、有限完成132.4及第132.4节；当前正文：文档/定理/面积四越区联合寄存器.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_joint_registers.py::joint_layer", "src/typeb/rowmotion/area_four_overflow_joint_registers.py::mixed_rectangle_defect", "src/typeb/rowmotion/area_four_overflow_joint_registers.py::translation_coordinates", "src/typeb/rowmotion/area_four_overflow_joint_registers.py::translation_records", "src/typeb/rowmotion/area_four_overflow_joint_registers.py::translation_order_certificate", "src/typeb/rowmotion/area_four_overflow_joint_registers.py::rectangle_certificate", "src/typeb/rowmotion/area_four_overflow_joint_registers.py::gauge_certificate", "src/typeb/rowmotion/area_four_overflow_joint_registers.py::translation_numeric_certificate", "src/typeb/rowmotion/area_four_overflow_joint_registers.py::build_analysis", "src/typeb/rowmotion/area_four_overflow_joint_registers.py::explicit_joint_values", "src/typeb/rowmotion/area_four_overflow_joint_registers.py::assignment_rows", "src/typeb/rowmotion/area_four_overflow_joint_registers.py::joint_completion_certificate", "src/typeb/rowmotion/area_four_overflow_joint_registers.py::saved_target_audit", "src/typeb/rowmotion/area_four_overflow_joint_registers.py::verify_witness", "测试/只读面积四越区联合寄存器验证.py::build_analysis", "测试/只读面积四越区联合寄存器验证.py::exhaustive_shallow_overflow_check", "测试/只读面积四越区联合寄存器验证.py::replay"]
+    witnesses:
+      - path: "见证/行运动/面积四越区联合寄存器.json"
+        sha256: "19e7bc0d0e2bde8582fd5af4fb93ffdd7895f93b8621901850ee1515fc7783c4"
+    depends_on: [T059, T142, T143, T144, T145, T146, T147, T148]
+    boundary: "对H(i,j,a)=A(i,a)+B(j,a)，固定年龄的混合矩形缺陷H(i,j)-H(i',j)-H(i,j')+H(i',j')恒为零；在笛卡尔积域上，零缺陷可由A(i,a)=H(i,j0,a)-H(i0,j0,a)、B(j,a)=H(i0,j,a)重构，但不在实际非矩形坐标域无证明外推。规范变换(A,B)->(A+c(a),B-c(a))保持H与k。沿T_i、T_j、T_g的候选层号增量分别为1-Delta_jB、1-Delta_iA、2-(Delta_iA+Delta_jB)，旧单寄存器常数平移1/1/2不再强制。显式17个A值与17个B值无需求解器便精确实现四至九阶49条实际路径的保存目标剩余容量，故该有限窗口不强制非零混合矩形项；T148对任意H(i,a)、H(j,a)的七阶失败排除了本联合类完成退化为这两个旧类。有限完成不是自然统计量、任意阶统一构造或实际目标识别，也不构造或排除一般不可分离规则。实际个体第二指数、实际深层分配、实际三层扇、Z_n=1、C002、自然area partner、完整目标分解及原问题均未解决。"
+
+
+
+  - id: T150
+    title: "面积四越区三角域的首行—对角线规范形、单位方格积分与显式非可分规则"
+    type: theorem
+    status: proved_arbitrary_order_actual_domain_integration_and_target_free_nonseparable_rule
+    orders: "实际定龄三角域、任意H的唯一首行—对角线规范形、实际全域零缺陷逆命题、单位方格望远镜积分、M_0的常值单位缺陷及三条轨道增量均为任意阶代数结论；有限重放覆盖四至一百阶84281个公式位置、四至十二阶131条实际路径、79337个单位方格和422个定龄矩形"
+    assumptions:
+      - "使用T059的全路径双射、T142的实际面积格读数、T143的浅层解码、T144的全年龄闭式字、T145—T148的寄存器—年龄结论及T149的联合寄存器与混合矩形定义"
+      - "固定年龄a=n-j-1，r=max(2,a)，实际域D_a={(i,j):i>=r,j>i}；H为任意整值函数，规范形只使用域内首行和对角线值"
+      - "主构建、正式见证与独立重放均不读取保存目标、不调用求解器；M_0只是目标无关的非可分代数实例，不假定实际目标采用该规则"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第133节定理133.1—133.5及第133.5节；当前正文：文档/定理/面积四越区三角域积分.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_triangular_integrability.py::canonical_decomposition", "src/typeb/rowmotion/area_four_overflow_triangular_integrability.py::rectangle_defect", "src/typeb/rowmotion/area_four_overflow_triangular_integrability.py::unit_defect", "src/typeb/rowmotion/area_four_overflow_triangular_integrability.py::demo_separable", "src/typeb/rowmotion/area_four_overflow_triangular_integrability.py::demo_interaction", "src/typeb/rowmotion/area_four_overflow_triangular_integrability.py::demo_mixed", "src/typeb/rowmotion/area_four_overflow_triangular_integrability.py::normal_form_certificate", "src/typeb/rowmotion/area_four_overflow_triangular_integrability.py::unit_square_certificate", "src/typeb/rowmotion/area_four_overflow_triangular_integrability.py::rectangle_certificate", "src/typeb/rowmotion/area_four_overflow_triangular_integrability.py::translation_numeric_certificate", "src/typeb/rowmotion/area_four_overflow_triangular_integrability.py::build_analysis", "src/typeb/rowmotion/area_four_overflow_triangular_integrability.py::verify_witness", "测试/只读面积四越区三角域积分验证.py::build_analysis", "测试/只读面积四越区三角域积分验证.py::exhaustive_shallow_overflow_check", "测试/只读面积四越区三角域积分验证.py::replay"]
+    witnesses:
+      - path: "见证/行运动/面积四越区三角域积分.json"
+        sha256: "938a94d71cc61a7c4b7d38adcc6717b5332e98b3ea9b7de25cfa1fdb9ab0b6e0"
+    depends_on: [T059, T142, T143, T144, T145, T146, T147, T148, T149]
+    boundary: "固定年龄实际域为D_a而非任意非矩形域。任意H唯一分解为A_H+B_H+M_H，其中A_H(r)=0且M_H在首行i=r与对角线j=i+1为零；对i>r,j>i+1，M_H等于锚定矩形R_{r,i;i+1,j}H，也等于sum_{u=r}^{i-1}sum_{v=i+1}^{j-1}delta_H(u,v)。故实际全域零混合缺陷当且仅当M_H=0并强制H=A_H+B_H，补上T149保留的域条件。M_0=(i-r)(j-i-1)的所有合法单位缺陷为1，任意可加扰动后的矩形缺陷为(i'-i)(j'-j)>0，因此存在任意阶、目标无关且真正非可分的显式规则；其三条层号增量为1-(i-r)、2i-j-r+3、3-j+i。该实例没有读取或拟合保存目标，不是自然统计量、保存目标完成或实际个体指数。实际越区与深层分配、实际三层扇、Z_n=1、C002、自然area partner、完整目标分解及原问题均未解决。"
+
+
+  - id: T151
+    title: "面积四越区常单位缺陷类的完整参数化、一般轨道与非可分有限完成"
+    type: theorem
+    status: proved_arbitrary_order_constant_unit_defect_class_with_isolated_finite_nonseparable_completion
+    orders: "常单位缺陷类的充要参数化、规范形与规范自由度、矩形公式、逐年龄不可分判据及三条轨道增量均为任意阶代数结论；保存目标非可分完成仅为四至九阶49条实际路径的隔离有限审计"
+    assumptions:
+      - "使用T149的联合寄存器与轨道定义及T150的实际三角域、唯一首行—对角线规范形和单位方格望远镜积分"
+      - "固定年龄a=n-j-1，r=max(2,a)，M_0=(i-r)(j-i-1)；H为任意整值函数，c(a)为该年龄所有合法单位方格的共同缺陷"
+      - "主构建不读取保存目标；保存目标只进入显式隔离审计，正式有限表直接逐路径代入，不使用求解器、分配变量或人为系数界作为证明"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第134节定理134.1—134.4及第134.5节；当前正文：文档/定理/面积四越区常单位缺陷.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_constant_unit_defect.py::classification_certificate", "src/typeb/rowmotion/area_four_overflow_constant_unit_defect.py::translation_evaluation", "src/typeb/rowmotion/area_four_overflow_constant_unit_defect.py::build_analysis", "src/typeb/rowmotion/area_four_overflow_constant_unit_defect.py::explicit_constant_defect_values", "src/typeb/rowmotion/area_four_overflow_constant_unit_defect.py::build_saved_target_audit", "src/typeb/rowmotion/area_four_overflow_constant_unit_defect.py::verify_witness", "src/typeb/rowmotion/area_four_overflow_constant_unit_defect.py::verify_audit_witness", "测试/只读面积四越区常单位缺陷验证.py::build_analysis", "测试/只读面积四越区常单位缺陷验证.py::build_saved_target_audit", "测试/只读面积四越区常单位缺陷验证.py::exhaustive_actual_path_crosscheck", "测试/只读面积四越区常单位缺陷验证.py::replay"]
+    witnesses:
+      - path: "见证/行运动/面积四越区常单位缺陷.json"
+        sha256: "1ef1e2ef88b27c541b69ff1d627ae7103e5c29f787683ec06bf68379e5035c47"
+      - path: "见证/行运动/面积四越区常单位缺陷有限审计.json"
+        sha256: "ebdc1ca71e31114f0181a3b24cb886291e7120f44f8e3b9c8ba099772efc7b1e"
+    depends_on: [T149, T150]
+    boundary: "固定年龄所有合法单位缺陷恒为c(a)当且仅当H=A_H+B_H+c(a)M_0；未规范表示有A->A+g(a)、B->B-g(a)自由度，一般矩形缺陷为c(a)(i'-i)(j'-j)，完整定龄域可分类恰为c(a)=0。三条层号增量分别为1-Delta_jB-c(a)(i-r)、1-Delta_iA-c(a)(j-2i+r-2)、2-Delta_iA-Delta_jB-c(a)(j-i-1)。隔离审计以17个A值、17个B值及c(a)=1_{a=0}直接完成四至九阶49条路径的保存目标剩余分布；年龄0矩形(2,4),(3,4),(2,5),(3,5)的H值为2,2,2,3，缺陷1且四角不超过六阶，故非可分有限完成存在。第126轮可分完成同时存在，新表与其有33条个体层号分歧，故非零缺陷不被目标强制，聚合分布不识别个体分配。该有限表没有任意阶延拓或自然性证明；实际个体第二指数、实际深层分配、实际三层扇、Z_n=1、C002、自然area partner、完整目标分解及原问题均未解决。"
+
+  - id: T152
+    title: "面积四越区定龄均匀轨道输运的锚定仿射分类、正性与等差层列及七阶有限证伪"
+    type: theorem
+    status: proved_arbitrary_order_uniform_transport_with_isolated_saved_target_finite_falsification
+    orders: "均匀输运与锚定仿射修正的充要分类、参数唯一恢复、三条轨道增量、全域正层号判据及定龄定阶等差层列均为任意阶代数结论；有限复核覆盖四至六十阶897个cohort和18271个位置、四至十二阶131条实际路径；保存目标证伪仅覆盖四至七阶"
+    assumptions:
+      - "使用T149的联合寄存器与轨道、T150的实际定龄三角域与规范积分，以及T151的常单位缺陷类；候选层号仍为k=i+j-H"
+      - "固定年龄a=n-j-1、r=max(2,a)，T_i和T_j的层号增量分别只依赖年龄、不依赖合法起点；H是任意整值函数，不假定可分性、正性或保存目标适配"
+      - "主构建不读取保存目标；保存目标只进入显式隔离审计，五至七阶分支直接由等差层列与重数容量穷尽，不使用求解器或人为参数界"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第135节定理135.1—135.3、有限证伪135.4及第135.5节；当前正文：文档/定理/面积四越区均匀轨道输运.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_uniform_transport.py::affine_H", "src/typeb/rowmotion/area_four_overflow_uniform_transport.py::transport_parameters", "src/typeb/rowmotion/area_four_overflow_uniform_transport.py::cohort_layers", "src/typeb/rowmotion/area_four_overflow_uniform_transport.py::layer_from_xy", "src/typeb/rowmotion/area_four_overflow_uniform_transport.py::universal_positivity", "src/typeb/rowmotion/area_four_overflow_uniform_transport.py::translation_evaluation", "src/typeb/rowmotion/area_four_overflow_uniform_transport.py::classification_certificate", "src/typeb/rowmotion/area_four_overflow_uniform_transport.py::build_analysis", "src/typeb/rowmotion/area_four_overflow_uniform_transport.py::explicit_low_order_completions", "src/typeb/rowmotion/area_four_overflow_uniform_transport.py::build_saved_target_audit", "src/typeb/rowmotion/area_four_overflow_uniform_transport.py::verify_witness", "src/typeb/rowmotion/area_four_overflow_uniform_transport.py::verify_audit_witness", "测试/只读面积四越区均匀轨道输运验证.py::build_analysis", "测试/只读面积四越区均匀轨道输运验证.py::build_saved_target_audit", "测试/只读面积四越区均匀轨道输运验证.py::exhaustive_actual_path_crosscheck", "测试/只读面积四越区均匀轨道输运验证.py::replay"]
+    witnesses:
+      - path: "见证/行运动/面积四越区均匀轨道输运.json"
+        sha256: "40fc3b763d9de7c93c52f7c2a2c4c0469fdb8f332072038362b8bc9c8e36b971"
+      - path: "见证/行运动/面积四越区均匀轨道输运有限审计.json"
+        sha256: "1d11d84d59e1f798d4dc8a85ce0b6e40d69bdbfbb071935e7ca8ec7d307f1900"
+    depends_on: [T149, T150, T151]
+    boundary: "定龄均匀输运当且仅当H=omega(a)+alpha(a)(i-r)+beta(a)(j-r-1)，参数由基点唯一恢复；令K=2r+1-omega、tau_i=1-beta、tau_j=1-alpha，则T_i,T_j,T_g增量为tau_i,tau_j,tau_i+tau_j。全域k>=1当且仅当K>=1、tau_i>=0、tau_i+tau_j>=0，tau_j可合法为负；固定(n,a)的层列为K+tau_i(L-1)+tau_j*x。均匀性强制所有混合矩形缺陷为零，故第128轮非可分完成不在本类且并未被排除。隔离保存目标下，五阶年龄0只有{4,4}与{4,5}两类：前者七阶产生四个第6层而容量仅1；后者在六阶只剩三种年龄1参数，七阶均产生剩余支撑之外的第6层。两份显式参数表各完成四至六阶10条路径，所以最小失败阶严格为7。该有限证伪不排除起点相关非均匀规则、一般非可分或其他坐标，不识别实际个体第二指数；实际深层分配、实际三层扇、Z_n=1、C002、自然area partner、完整目标分解及原问题均未解决。"
+
+
+  - id: T153
+    title: "面积四越区纤维均匀轨道输运的双仿射分类、变公差层列及七阶奇偶有限证伪"
+    type: theorem
+    status: proved_arbitrary_order_fiber_uniform_transport_with_isolated_saved_target_finite_falsification
+    orders: "逐保持坐标均匀与双仿射修正的充要分类、参数唯一恢复、三条轨道增量、规范混合项及变公差等差cohort均为任意阶代数结论；有限复核覆盖四至六十阶897个cohort和18271个位置、四至十二阶131条实际路径；保存目标完成与证伪仅覆盖四至七阶"
+    assumptions:
+      - "使用T149的联合寄存器与轨道、T150的实际定龄三角域与规范积分、T151的常单位缺陷类及T152的均匀输运分类；候选层号仍为k=i+j-H"
+      - "固定年龄a=n-j-1、r=max(2,a)，x=i-r、z=j-r-1；T_i增量可依赖保持的x但不依赖z，T_j增量可依赖保持的z但不依赖x，H为任意整值函数"
+      - "主构建不读取保存目标；保存目标只进入显式隔离审计，有限支撑上的有序等差枚举、重数容量和奇偶性直接穷尽分支，不使用求解器或人为参数界"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第136节定理136.1—136.3、有限证伪136.4及第136.5节；当前正文：文档/定理/面积四越区纤维均匀轨道输运.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_fiber_uniform_transport.py::bilinear_H", "src/typeb/rowmotion/area_four_overflow_fiber_uniform_transport.py::recover_H_parameters", "src/typeb/rowmotion/area_four_overflow_fiber_uniform_transport.py::transport_parameters", "src/typeb/rowmotion/area_four_overflow_fiber_uniform_transport.py::cohort_layers", "src/typeb/rowmotion/area_four_overflow_fiber_uniform_transport.py::translation_evaluation", "src/typeb/rowmotion/area_four_overflow_fiber_uniform_transport.py::classification_certificate", "src/typeb/rowmotion/area_four_overflow_fiber_uniform_transport.py::build_analysis", "src/typeb/rowmotion/area_four_overflow_fiber_uniform_transport.py::explicit_low_order_completion", "src/typeb/rowmotion/area_four_overflow_fiber_uniform_transport.py::build_saved_target_audit", "src/typeb/rowmotion/area_four_overflow_fiber_uniform_transport.py::verify_witness", "src/typeb/rowmotion/area_four_overflow_fiber_uniform_transport.py::verify_audit_witness", "测试/只读面积四越区纤维均匀轨道输运验证.py::build_analysis", "测试/只读面积四越区纤维均匀轨道输运验证.py::build_saved_target_audit", "测试/只读面积四越区纤维均匀轨道输运验证.py::exhaustive_actual_path_crosscheck", "测试/只读面积四越区纤维均匀轨道输运验证.py::replay"]
+    witnesses:
+      - path: "见证/行运动/面积四越区纤维均匀轨道输运.json"
+        sha256: "fbfadda9f9ed37ef142d66c19f30b0e3208d0f8688b3571e51b17bdb3402b238"
+      - path: "见证/行运动/面积四越区纤维均匀轨道输运有限审计.json"
+        sha256: "945f2e5396f20a13ae36c7f5b54a059aa9f441cfb4e33c17cb49cf8c1b56545d"
+    depends_on: [T149, T150, T151, T152]
+    boundary: "逐保持坐标均匀当且仅当H=omega(a)+alpha(a)x+beta(a)z+gamma(a)xz，参数由实际域四点唯一恢复。令K=2r+1-omega、u=1-alpha、v=1-beta，则k=K+vz+(u-gamma*z)x，T_i、T_j、T_g增量分别为v-gamma*x、u-gamma*z、u+v-gamma*(x+z+1)，故Delta_g=Delta_i+Delta_j-gamma；gamma=0恰回到T152。规范混合项为gamma(i-r)(j-i-1)，一般矩形缺陷为gamma(i'-i)(j'-j)。固定(n,a)的cohort层列为K+v(L-1)+(u-gamma(L-1))x，公差可随阶变化；出生后前三个非空cohort唯一恢复参数，刚出生或出生下一阶的有限窗口不代表任意阶参数恢复。隔离保存目标下，四至六阶年龄0恰有五个参数候选，七阶年龄0合法者仅两个gamma=0定向；它们迫使K(1)=4，年龄1七阶首项4+2v(1)只能为8，而[8,7,6]含支撑外6、[8,8,8]超过第8层剩余容量2，故七阶全局无解。显式参数(3,-1,1,-1),(5,0,0,0),(6,0,0,0)完成四至六阶10条路径且年龄0的gamma=-1，所以最小失败阶严格为7。该有限证伪不排除一般非均匀、更高阶混合或其他坐标规则，不识别实际个体第二指数、实际深层分配、实际三层扇、Z_n=1、C002、自然area partner、完整目标分解或原问题。"
