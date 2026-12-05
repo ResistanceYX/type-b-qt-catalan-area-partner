@@ -1,13 +1,24 @@
 schema_version: 1
 snapshot:
-  through_round: 141
+  through_round: 160
   segment: null
-  updated_on: "2026-12-04"
+  updated_on: "2026-12-05"
   original_problem_solved: false
   natural_target_independent_partner_found: false
   complete_stable_zone_proved: false
   complete_path_decomposition_for_general_n_proved: false
 notes:
+  - "第160轮新增T214—T215及第166节；证明平衡拼接满足V_(ab)=V_a+V_b、H_(ab)=H_a+H_b，且U_w(y)=y^(H_w)V_w(y^(-2n))，拼接高度端点不得误减1。对任意n>=4，(10)^(n-4)11100100与(10)^(n-4)11011000均为面积4的旋转本原Dyck字，共享V=(n-3)+(n-1)z+3z^2+z^3、无序U及P=q^4*sum_(j=0)^(n-4)x^(2j)，但完整相位轨道不同且可分别解码。因此合法返回面积与无序高度联合忘却在本原Dyck字上仍有任意阶非平凡纤维。平衡拼接、第一返回分解和循环本原性为经典输入；公开未检出不构成外部首创声明。一至八阶17576字、784对拼接及四至五十阶47对碰撞均为有限复核；未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。"
+  - "第158轮新增T209—T210及第164节；证明Dyck字总高度面积A^+=2alpha+n，并识别任意平衡字全轨道多项式的零负面积支撑恰为最低切点集C(w)。因此合法高度切片严格坍缩为[u^0]H_w=v^(2alpha_circ+n)Pi_w=v^nP_w(x,v^2)，不提供新的双变量坐标。若w=b^k且b为旋转本原块、|b|=g，则完整高度轨道满足H_(b^k)=H_b(x,u^k,v^k)(1+x^g+...+x^((k-1)g))；最低切点、返回数、循环面积及相容单位根求值均同步下降或放大，不相容根严格消失。重复主带基块统一主带与交错周期族，两返回本原块110010的平方给出非单项式基多项式(1+x^4)(1+x^6)。Dyck高度恒等式按Owczarek–Prellberg明确文献复现登记，旋转本原字、循环引理和几何级数为经典输入；公开未检出不构成外部首创声明。一至八阶17576字、268284轨道项和五十阶公式证书均为有限复核；未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。"
+  - "第157轮新增T207—T208及第163节；在AST_B平衡字上定义原点锚定的正负高度面积A^-、A^+、有符号面积S及全轨道多项式H_w。任意阶证明S右旋改变量为±2n、A^±的计数型旋转律、补字交换和主带闭式(A^-,A^+)=((n-d)^2,d^2)，其中d=min(r,2n-r)。Z_n、F_n、H_n三处必要值排除A^±、S、|S|、总面积、深度、高度和振幅等直接标量化，不以三值反推人工公式。更一般地，若R^pw=w且1<=p<2n，则任何kappa(Rw)=kappa(w)+1的等变唯一指向均矛盾；最小周期g还迫使Pi_w及H_w分解为基多项式乘以1+x^g+...+x^(2n-g)，从而在zeta^g≠1的单位根处消失，推广第155轮单字例子。经典路径面积与初等稳定子论证不宣称外部首创，公开未检出只表示检索边界。一至八阶17576字、268284轨道项和五十阶公式证书均为有限复核，未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。"
+  - "第156轮新增T205—T206及第162节；高度恒等式证明所有合法Dyck旋转普通面积相同，内在循环面积alpha_circ(w)=sum_{i:w_i=1}h_i-n min h且右旋不变，返回数等于最低切点数。因此第155轮P_w(x,q)严格分解为q^alpha_circ(w) Pi_w(x)，其中Pi_w(x)=sum_{c属于C(w)}x^c，非不变性完全来自相位因子。面积最小和面积最大合法切点集都等于C(w)，面积选相不能产生canonical pointing。循环面积、返回加权枚举和面积—返回首返递推在独立推导后检出Schütz–Zahra的arXiv:2509.14467同型结果，只登记为文献复现；项目内新增仅限AST_B对象乘积分解、选相障碍和路线限制。一至八阶穷举与一至五十阶公式证书均为有限复核，主构造不读取保存目标，未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。"
+  - "第155轮新增T203—T204及第161节；构造面积分级返回相位多项式P_w=sum_{c属于C(w)}x^c q^alpha(R^(-c)w)，在Z[q][x]/(x^(2n)-1)中满足P_(Rw)=xP_w及单位根协变。普通Dyck面积首返分解给出C_n(q)=sum_k q^(k-1)C_(k-1)C_(n-k)，带标记双射进一步给出sum_w P_w=C_n(q)(1+x+...+x^(2n-1))。主带P_(z_r)=x^(n+r)q^binom(n,2)，全部2n个多项式两两不同，故构造具体且rowmotion非不变；但x=1忘却相位后仍属旧障碍，任何只读该特化的标量化均不能成为partner。四阶11100100与11011000共享P=q^4，三阶101010在本原六次单位根处求值为0，故P不是完整坐标、单次单位根求值也不保证恢复相位。主构造不读取保存目标，未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。"
+  - "第154轮新增T201—T202及第160节；离开局部层号框架，在AST_B平衡字上定义合法相位、最低切点及保留重数的循环本原返回骨架。a属于A(w) iff -a属于C(w)，A(Rw)=A(w)-1而骨架旋转不变；带标记双射给出mA(n,m)=2nD(n,m)，Lagrange反演给出D(n,m)=(m/n)binom(2n-m-1,n-m)、A(n,m)=2binom(2n-m-1,n-m)。主带唯一合法相位为n-r、唯一切点为n+r，全部位置共享骨架{1^n0^n}，故任何rowmotion不变量或骨架型统计量都不能成为正确area partner。未配对(A,S)在六阶发生精确碰撞，不是完整可逆坐标；保留相位或其他非不变信息只是绕开障碍的方式，不是充分条件。主构造不读取保存目标、不用局部层号或求解器，未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。"
+  - "第153轮新增T199—T200及第159节；只做目标无关前提审计，不构造新子饱和候选、不替换固定基线、不读取保存目标。c=1,2两种既有截顶均稳定、正层号且Ti单位跳量，差异精确支撑在浅层越区；J2、J3、P(3;2,3)三循环保持资格、配额、全覆盖与固定基深层提升，却在三、四阶改变聚合基线，五阶起恢复相同。模型分裂为M(c,kappa)=B(kappa)⊔O(c)，两类规范支撑不相交且不能互相模拟，故撤回前提本身不能唯一选择子饱和或基线重构。第154轮据此离开局部层号修正框架，先寻找目标无关、任意阶且由实际路径或全局动力学强制的判别证书；这不是未来局部路线不可能定理，也不识别实际个体第二指数、自然area partner、完整目标分解或原问题。"
+  - "第152轮新增T197—T198及第158节；只在第121轮固定对角／深层／稳定浅层基线的隔离保存残差账中审计第149—151轮构造。任意包络H_hat=D+F（F>=0）使越区层号至多n-2，而四至九阶残差支撑均从n-1开始，故49条实际越区路径的包络可行数为0，且D-max(所需修正)=1。四阶(2,3,0)同时给出完整包络类与完整北步计数规则的最小失败证书；出生自由时正年龄子类最早五阶在(2,3,1)失败。单位激活与北步计数均49／49在支撑外，八阶(3,4,3)的首次分离只作条件来源补充。失败本质是残差要求H<D而非非负幅度不足，不归因于北步计数独有缺陷，也不为单位激活背书；不改变旧目标无关输运定理，不排除子饱和、改变基线或其他机制，不识别实际个体第二指数、自然area partner、完整目标分解或原问题。"
+  - "第151轮新增T195—T196及第157节；实际后缀的可加北步计数c#(a)=#_N(S_a)=(a-1)+给出正年龄越区H#=i、k#=j，年龄0仍分别为i+1、j-1，稳定区为0、i+j。所有正年龄内部NE纵向跳量归零，只有最后越区边i=a>=2保留跳量a，每个年龄的纵向三点为(a,0,0)，故属第146轮但不属第144轮。内部Tj年龄不变仍保留，最后越区和稳定跨界分别变化-a、+a；与第150轮单位激活的层号差为2-a（2<=a<=i）。单位N权重是实际路径上的可加字母统计量而非目标拟合，但没有唯一自然性或保存目标相容结论；有限复核、旧障碍不覆盖非成员均不识别实际个体第二指数、自然area partner、完整目标分解或原问题。"
+  - "第150轮新增T193—T194及第156节；一般后缀控制超额F_a(i)=c_a*1_{a<=i}具有全域正性充要界0<=c_a<=r_a+a-1、完整纵向横向及四区域输运，并属于第144轮纵向仿射类iff c_a=0（a>=3）。实际后缀S_a含N iff a>=2，故单位激活k_N=k_sat-1_{2<=a<=i}由路径字选择支持集；它在每个a>=2给出纵向三点(2,1,1)，保留内部Tj对称而在最后越区及稳定跨界分别变化-1、+2。几何不强制单位幅度或保存目标采用该规则；旧九阶障碍不覆盖非成员不等于目标相容，自然area partner与原问题仍未解决。"
+  - "第149轮新增T191—T192及第155节；最高稳定层与第146轮基底复合写为修正包络H_hat=max(H,D)=D+F，保持正层号、稳定校准和Ti单位跳量，完全吸收iff alpha_a<=1且omega_a<=r_a-a+1。超额F统一给出任意阶纵向与四区域输运；内部及最后越区对称迫使全部正年龄纵向跳量常数化，故对称复合仍属第144轮纵向仿射类。尖峰复合在放弃对称后给出非仿射纵向更新，延迟超额复合保持对称且严格产生横向折点但仍属旧纵向类；第138轮统一基底被完全吸收。主构造不读取保存目标，有限census不证明自然性、目标匹配、实际个体第二指数或原问题。"
   - "登记表治理证据标签，不替代数学审稿。"
   - "有限回归阶数不等于定理适用范围。"
   - "matches_committed_target 不表示目标已被独立代数重算。"
@@ -48,6 +59,10 @@ notes:
   - "第139轮新增T171—T172及第145节；任意整数对角阈值族H_f=max(0,x-f(a))具有任意阶cohort、对角面、尾项、曲率、总和与平台闭式，新生层号不超过基线。隔离保存残差审计迫使f(0)=-2、f(1)>=0，而六阶年龄0耗尽全部低层容量后，新生年龄2无法进入剩余支撑，故全类不能匹配保存残差至六阶。H*及所有非负阈值规则的最小失败阶为4；匹配四、五阶后的任意整数阈值全类最小失败阶为6。核心排除只用四至六阶，不排除一般年龄表、一般可分规则或整个纵向曲率类。"
   - "第140轮新增T173—T174及第146节；任意整数双对角阈值族H_(f,h)=max(0,x-f(a))+max(0,z-h(a))具有任意阶cohort、对角面、尾项、曲率、总和与平台闭式，旧前缀可冻结，对角尾增量可为0、1、2。隔离保存残差审计在四阶留下三类符号情形，五阶唯一迫使f(0)=-2、h(0)>=1及f(1),h(1)>=0；六阶按h(0)=1与h(0)>=2分裂，分别由支撑外层号4和新生年龄2支撑障碍排除全类。核心排除只用四至六阶；有界稳定延拓15、294、0只作有限印证，不排除一般年龄表、一般可分规则或整个纵向曲率类。"
   - "第141轮新增T175—T176及第147节；一般可加可分三角域规则H=A(x,a)+B(z,a)具有任意阶规范签名、反演、整体前缀输运、曲率出生即冻结、层号总和及无参数界有限支撑延拓。隔离保存残差审计实测四至八阶可达当前层列表状态数1、3、48、1382、84025，并构造四至九阶49条实际路径的显式零混合缺陷完成，故一般可分类未被现有保存残差排除至九阶，第140轮双阈值六阶障碍不能外推。固定八阶父状态的九阶51000个候选有90个完成，但九阶全类未穷尽，当前状态数不是历史规则数，十阶保存残差未构造，七至九阶条件目标不升格为任意阶实际目标定理。"
+  - "第143轮新增T179—T180及第149节；稳定校准后每个锚点仍有z+1个任意整数输运缺陷，共同跳量恰是其零化条件，一般可分的零混合缺陷不强制该条件，非零共同跳量也不等于NE层号不变。正年龄NE不变加稳定校准会迫使所有正年龄越区H=0及零共同跳量，但出生自由；该子类在固定保存残差基线中四至七阶可聚合完成、八阶第8层首次2对1容量失败。八阶反例不排除一般共同跳量或一般可分类，不识别实际个体指数；cohort签名支线停止机械延拓，原问题仍未解决。"
+  - "第144轮新增T181—T182及第150节；纵向仿射NE更新加稳定校准唯一确定正年龄修正，锚点缺陷精确为D_s=s v_(a-1)，显式两年龄无限规则具有非零缺陷。隔离保存残差审计中该规则完成四至八阶32条实际路径；整个仿射类的八阶必要松弛有100张有限表，均在九阶失败，故所述口径下最小失败阶为9。100不是全局规则数，不排除依赖j、非仿射更新、一般可分类或改变基线的机制；稳定校准、条件目标和实际个体第二指数边界保持不变，原问题仍未解决。"
+  - "第146轮新增T185—T186及第152节；稳定校准和定龄均匀越区输运下，T_i横向跳量年龄不变当且仅当beta_a=0，内部NE跳量对i仿射，最后越区边另有Sigma_a=omega_(a+1)-alpha_(a+1)尖峰。正层号显式规则在同一年龄给出(2,1,1)，故不属于第144轮仿射更新类；完整T_i,T_j年龄不变还须检查稳定到越区的跨界方块，最终只剩年龄0、1、2常数修正并退回第144轮零斜率子类。旧九阶障碍只逻辑覆盖该完整对称子类，本轮不重跑残差审计、不读取保存目标，不宣称尖峰自然或匹配目标，原问题仍未解决。"
+  - "第147轮新增T187—T188及第153节；Tj方块按内部、最后越区、稳定到越区及其余稳定分为四类，年龄变化分别为alpha_a-alpha_(a+1)、alpha_a-omega_(a+1)、omega_a和0。只保留内部及最后越区对称给出四整数家族，全部尖峰为零但晚期NE跳量可为非零alpha，只有稳定跨界泄漏alpha；严格链C_full<C_overflow<C_zero_spike<C_Ti由三个显式无限规则及实际路径方块分离。该中间家族仍属第144轮零尖峰仿射类，未逃脱旧九阶障碍；对称性仍是新增假设，本轮不读保存目标、不拟合参数，原问题仍未解决。"
 
 claims:
   - id: T001
@@ -3503,3 +3518,766 @@ claims:
         sha256: "239421070eea6a66884125552026fe245a019daedf0a5815dc2296e18f353a17"
     depends_on: [T175, T174, T150, D001]
     boundary: "四至八阶可达当前层列表状态数为1、3、48、1382、84025，原始精确转移数为1、3、48、1718、86281；不同旧历史可汇到同一当前状态，故去重数不是完整历史规则表数。一条显式稳定历史精确匹配R_4至R_9并覆盖49条实际越区路径，规范反演给出整数A,B表且所有混合缺陷恒为0；年龄0曲率[0,-1,2,-4]明确越出双阈值子类，因此现有保存残差不强制非零混合缺陷，一般可分类未被排除至九阶，T174六阶障碍只是子类现象。固定该历史的八阶父状态，九阶逐年龄候选10、15、10、34，共51000个笛卡尔候选；递归容量合并与直接笛卡尔积均得到90个完成，年龄3有[13,14]与[14,13]两种方向。90不是九阶全类完成数，九阶全类未穷尽，最小失败阶未确定，十阶保存残差未构造；该有限审计不识别实际规则、规范签名、个体分配、实际第二指数或自然area partner，也不解决原问题。"
+
+
+  - id: T177
+    title: "任意阶锚点cohort分裂及稳定校准与共同跳量下的完整签名生成"
+    type: theorem
+    status: proved_arbitrary_order_anchor_split_with_explicit_conditional_signature_generation
+    orders: "锚点坐标分裂与NE输运适用于任意年龄a>=3和任意z>=0；签名生成、出生层号、首步差、曲率和B常数公式在同一任意阶范围内成立，但以后述两项显式假设为前提；有限复核范围严格按第148节有限计算148.4"
+    assumptions:
+      - "固定年龄a>=3、行号z>=0，在阶N-1=2a+1+z取旧年龄a-1的路径P_s=(a-1+s,a+z+1)，0<=s<=z+1；这些实际路径跨阶均追加NE"
+      - "稳定端采用层号i+j是显式稳定校准假设，不宣称已由实际目标或路径几何单独强制"
+      - "同一旧分裂行中的所有路径在共同NE跨阶中具有相同层号跳量J_(a,z)是显式自然性假设；path_geometry_alone_forces_common_age_jump=false"
+      - "主构造不读取保存目标，不调用外部求解器；规范反演沿用T175的A(0)=0约定"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第148节定理148.1—148.2；当前正文：文档/定理/面积四越区锚点cohort分裂.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_anchor_cohort_birth.py::anchor_split", "src/typeb/rowmotion/area_four_overflow_anchor_cohort_birth.py::calibrated_row", "src/typeb/rowmotion/area_four_overflow_anchor_cohort_birth.py::generated_signature", "src/typeb/rowmotion/area_four_overflow_anchor_cohort_birth.py::formula_anchor_certificate", "src/typeb/rowmotion/area_four_overflow_anchor_cohort_birth.py::direct_anchor_certificate", "src/typeb/rowmotion/area_four_overflow_anchor_cohort_birth.py::synthetic_signature_certificate", "src/typeb/rowmotion/area_four_overflow_anchor_cohort_birth.py::build_analysis", "src/typeb/rowmotion/area_four_overflow_anchor_cohort_birth.py::verify_witness", "测试/只读面积四越区锚点cohort分裂验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四越区锚点cohort分裂.json"
+        sha256: "e37a3ad5dcb7ab59ebeb55ff5be80cb2996c95e55569870ce38fd341064e4978"
+    depends_on: [T175, T165]
+    boundary: "P_0跨阶进入稳定区且i+j=N-2=2a+z；P_(x+1)恰成为新年龄a、行号z、横坐标x的越区路径(a+x,a+z+1)，0<=x<=z。四个面积格不变，因此新生cohort是旧路径的坐标重分类而非新路径凭空出现。仅在稳定端层号i+j和共同跳量两项额外假设下，旧行K给出J_(a,z)=2a+z-K_0及L_x=2a+z+K_(x+1)-K_0；从而u_z^a=2a+z+w_(a-1)、w_a=w_(a-1)+c_1^(a-1)、c_h^a=c_(h+1)^(a-1)、B^a(z)=1-w_(a-1)，出生层号为nu_a=2a+w_(a-1)。年龄3公式nu_3=6+k_1-k_0和下一阶两点层列(7+k_1-k_0,7+k_2-k_0)同属该条件框架。路径几何本身不强制共同跳量或稳定校准，也不选择自然统计量、实际个体第二指数或原问题解答。"
+
+  - id: T178
+    title: "保存残差下锚点条件的有限识别力、3507个精确转移及显式四至九阶历史"
+    type: finite_certificate
+    status: exact_finite_saved_residual_audit_with_anchor_nonuniqueness_and_explicit_history
+    orders: "从第141轮去重后的八阶84025个可达当前层列表状态出发，只审计满足锚点条件的九阶精确转移；显式历史仅四至九阶49条实际越区路径；whole_order9_general_separable_class_exhausted=false"
+    assumptions:
+      - "保存数据来源字段为adjacent committed source_data records: published/cyclic n<=4, reported direct-computation n=5,6, conditional SL2-string completions n=7,8,9；审计不重新考证外部来源"
+      - "八、九阶审计及四至九阶显式历史使用七至九阶条件保存目标；有限匹配不升格为无条件实际目标定理"
+      - "锚点条件包含T177的稳定校准和共同跳量两项显式假设；3507只指从去重八阶当前状态出发的九阶精确转移／当前状态数，不是完整历史规则表数或实际自然规则数"
+      - "固定父状态只作第141轮旧90完成的对照；九阶一般可分全类未穷尽，十阶保存残差未构造"
+    reads_target_coefficients: true
+    conditional_target: true
+    proof: "第148节有限审计148.3及有限计算148.4；当前正文：文档/定理/面积四越区锚点cohort分裂.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_anchor_cohort_birth.py::predicted_age3_rows", "src/typeb/rowmotion/area_four_overflow_anchor_cohort_birth.py::global_anchor_audit", "src/typeb/rowmotion/area_four_overflow_anchor_cohort_birth.py::explicit_history_certificate", "src/typeb/rowmotion/area_four_overflow_anchor_cohort_birth.py::round141_fixed_parent_contrast", "src/typeb/rowmotion/area_four_overflow_anchor_cohort_birth.py::build_saved_target_audit", "src/typeb/rowmotion/area_four_overflow_anchor_cohort_birth.py::verify_audit_witness", "测试/只读面积四越区锚点cohort分裂验证.py::build_saved_target_audit"]
+    witnesses:
+      - path: "见证/行运动/面积四越区锚点cohort分裂有限审计.json"
+        sha256: "bbd5ea4807280a991aa8b44b0c20766f8cdee8d73b4ad44315084de9b6f791ad"
+    depends_on: [T177, T176, T175, D001]
+    boundary: "84025个八阶当前状态中8055个满足年龄3出生校准，出生层号7、8、9的census为6540、1356、159；1464个父状态的预测九阶年龄3层列落入残差支撑，574个至少有一个精确完成。完整笛卡尔积联合候选1497412个，直接笛卡尔精确完成与递归容量合并均为3507，去重九阶当前状态也是3507。有解父状态的完成数分布为3个171父、6个269父、9个76父、12个58父；年龄3层列census为[8,8]共3144、[8,10]共327、[10,8]共36，首步差分别0、2、-2。共同跳量显著压缩首步差但没有唯一识别实际规则。一条显式历史完成四至九阶49条路径，年龄3层列为[7]、[8,8]且首步差0。第141轮固定父状态[10,11,7]在新锚点子类中预测[8,4]，4不在九阶残差支撑，旧90完成在该子类保留0；这不否定一般可分类、实际目标或旧完成在原规则类中的有效性。3507不是九阶全类完成数，九阶全类未穷尽，十阶保存残差未构造；不识别实际个体第二指数、自然area partner、完整目标分解或原问题。"
+
+
+  - id: T179
+    title: "锚点输运缺陷的完备参数化、共同跳量独立性与正年龄NE不变后果"
+    type: theorem
+    status: proved_arbitrary_order_with_explicit_target_free_path_rule_counterexamples
+    orders: "锚点缺陷参数化和可分规范公式适用于任意年龄a>=3、任意z>=0；正年龄NE不变后果适用于任意固定浅层行对；有限路径与公式复核范围严格按第149节"
+    assumptions:
+      - "稳定端采用层号i+j仍是显式稳定校准假设，不宣称已由实际目标或路径几何单独强制"
+      - "旧层列K与任意整数D_1,...,D_(z+1)为主构造输入；主构造不读取保存目标，不调用外部求解器"
+      - "零规则、bullet、circ和ne_birth是用于证明逻辑独立性的目标无关形式路径规则，不宣称为自然规则或实际目标候选"
+      - "正年龄NE不变结论只在额外假定所有正年龄NE延拓保持层号时成立；出生到年龄1的EE不在该假设内"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第149节定理149.1—149.3；当前正文：文档/定理/面积四越区锚点输运缺陷.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_anchor_transport_defect.py::transport_certificate", "src/typeb/rowmotion/area_four_overflow_anchor_transport_defect.py::layers_with_defects", "src/typeb/rowmotion/area_four_overflow_anchor_transport_defect.py::formula_defect_certificate", "src/typeb/rowmotion/area_four_overflow_anchor_transport_defect.py::direct_rule_certificate", "src/typeb/rowmotion/area_four_overflow_anchor_transport_defect.py::ne_invariance_certificate", "src/typeb/rowmotion/area_four_overflow_anchor_transport_defect.py::build_analysis", "src/typeb/rowmotion/area_four_overflow_anchor_transport_defect.py::verify_witness", "测试/只读面积四越区锚点输运缺陷验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四越区锚点输运缺陷.json"
+        sha256: "6a9e4d59addaf84213beedcdaa5ce8d5881d087101b868670235a8c192080f42"
+    depends_on: [T177, T175, T169, T143]
+    boundary: "旧naive层号为K_s^0=2a+z+s，新naive层号为L_x^0=2a+z+x+1；h_s=K_s^0-K_s、eta_x=L_x^0-L_x，端点跳量J=h_0，缺陷D_s=h_s-eta_(s-1)-h_0。完整反演为L_x=2a+z+K_(x+1)-K_0+D_(x+1)，故稳定校准后仍有z+1个任意整数自由，共同跳量当且仅当所有D_s=0。一般可分规范中D_(x+1)=A_b(x+1)-A_a(x)-B_a(z)，共同跳量等价于B_a(z)=A_b(1)及A_a(x)=A_b(x+1)-A_b(1)；零混合缺陷不等于零锚点缺陷。显式路径规则在相同旧行和稳定校准下分别给出跳量(0,0,0)与(0,0,-1)，另一规则给出非零共同跳量-2。若所有正年龄NE延拓保持层号，则稳定校准迫使一切正年龄越区H=0、J=D_s=0，但年龄0修正自由。结论不排除未来新的自然性原则，不选择第142轮3507个转移，不识别实际目标或自然area partner。"
+
+  - id: T180
+    title: "正年龄NE层号不变子类在保存残差中的八阶首次容量障碍"
+    type: finite_certificate
+    status: exact_finite_saved_residual_subclass_falsification_with_minimal_order8_paths
+    orders: "只审计第127节固定对角／深层／稳定浅层基线下的四至九阶越区残差；四至七阶聚合出生分配可完成，八阶首次失败；不是任意阶实际目标不可能定理"
+    assumptions:
+      - "保存数据来源字段为adjacent committed source_data records: published/cyclic n<=4, reported direct-computation n=5,6, conditional SL2-string completions n=7,8,9；审计不重新考证外部来源"
+      - "规则类为稳定校准加所有正年龄NE延拓保持层号，年龄0修正自由；正年龄越区路径因此被迫进入层号i+j"
+      - "七至九阶使用条件保存目标；审计只判断该NE不变子类，不排除非零共同跳量、一般共同跳量子类、一般可分类或实际目标"
+      - "十阶保存残差未构造；主构造不调用本审计"
+    reads_target_coefficients: true
+    conditional_target: true
+    proof: "第149节有限证伪149.4；当前正文：文档/定理/面积四越区锚点输运缺陷.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_anchor_transport_defect.py::build_saved_target_audit", "src/typeb/rowmotion/area_four_overflow_anchor_transport_defect.py::verify_audit_witness", "测试/只读面积四越区锚点输运缺陷验证.py::build_saved_target_audit"]
+    witnesses:
+      - path: "见证/行运动/面积四越区锚点输运缺陷有限审计.json"
+        sha256: "abfbe87af88d6ce3272be42474700e135d02b07c745ddc7780e040cc21791867"
+    depends_on: [T179, T143, D001]
+    boundary: "四至七阶扣除正年龄被迫贡献后的有符号剩余均非负，总重数恰等于自由出生路径数；八阶被迫层号重数为7:2、8:2、9:2、10:1、11:1，而第8层保存残差容量只有1，故首次出现-1。两条实际障碍路径为(i,j,a)=(3,5,2)的NNENEENNEENNEENE与(2,6,1)的NNENENEENENENNEE，均被迫进入第8层，面积格和路径—分拆互逆已复核。九阶另有第9层-3、第10层-1，但不改变最小失败阶8。该有限结论不排除一般可分或共同跳量类，不识别实际个体第二指数、任意阶实际目标延拓、自然area partner、完整目标分解或原问题。"
+
+
+  - id: T181
+    title: "纵向仿射NE更新的累积修正、锚点跳量与非零缺陷机制"
+    type: theorem
+    status: proved_arbitrary_order_with_explicit_infinite_nonzero_defect_rule
+    orders: "任意固定浅层行对与1<=a<=i的正年龄NE延拓；任意锚点年龄a>=3、z>=0；有限公式和实际路径复核范围严格按第150节"
+    assumptions:
+      - "稳定端采用层号i+j仍是显式稳定校准假设，不宣称已由实际目标或路径几何单独强制"
+      - "正年龄NE跳量满足k_(i,j)(a+1)-k_(i,j)(a)=u_a+i v_a，其中u_a,v_a为目标无关整数序列；年龄0的EE出生不在该更新方程内"
+      - "显式两年龄规则用于证明非零缺陷机制的逻辑可实现性，不宣称为自然规则或实际目标候选"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第150节定义150.1、定理150.1—150.2及显式规则150.3；当前正文：文档/定理/面积四越区仿射NE输运.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_affine_ne_transport.py::ne_jump", "src/typeb/rowmotion/area_four_overflow_affine_ne_transport.py::correction", "src/typeb/rowmotion/area_four_overflow_affine_ne_transport.py::layer", "src/typeb/rowmotion/area_four_overflow_affine_ne_transport.py::anchor_rule_certificate", "src/typeb/rowmotion/area_four_overflow_affine_ne_transport.py::two_bump_correction", "src/typeb/rowmotion/area_four_overflow_affine_ne_transport.py::build_analysis", "src/typeb/rowmotion/area_four_overflow_affine_ne_transport.py::verify_witness", "测试/只读面积四越区仿射NE输运验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四越区仿射NE输运.json"
+        sha256: "44dae94ed390945cf32d0384d8fab2f499febe749759dcfa093a5ae505b4074e"
+    depends_on: [T179, T177, T169]
+    boundary: "稳定校准反推H_a(i)=sum_(ell=a)^i(u_ell+i v_ell)，稳定区修正为零。锚点旧年龄b=a-1、横坐标i_s=b+s时，共同NE后的跳量J_s=u_b+(b+s)v_b，故D_s=J_s-J_0=s v_b；v_b=0等价于共同跳量，但公共跳量仍可因u_b非零。一般可分规范中B_a(z)=H_a(max(2,a))，与z无关，这是更新只读取i和年龄的后果，不反向证明一般可分类都满足该更新。显式两年龄规则(u_1,v_1)=(-2,1)、(u_2,v_2)=(2,-1)、其余为零，在a=3,z=0,1分别产生缺陷(-1)与(-1,-2)。30856、16618、90、165、120、86、858等仅为有限复核；参数自然性、实际个体第二指数、实际目标分配、自然area partner与原问题仍未解决。"
+
+  - id: T182
+    title: "固定保存残差下显式仿射规则的四至八阶完成与全类九阶首次障碍"
+    type: finite_certificate
+    status: exact_finite_saved_residual_audit_with_explicit_completion_and_whole_affine_class_minimal_failure_order9
+    orders: "只审计第127节固定对角／深层／稳定浅层基线下的四至九阶越区残差；显式两年龄规则完成四至八阶32条实际路径，整个纵向仿射NE更新类在该口径下最早九阶失败；不是任意阶实际目标不可能定理"
+    assumptions:
+      - "保存数据来源字段为adjacent committed source_data records: published/cyclic n<=4, reported direct-computation n=5,6, conditional SL2-string completions n=7,8,9；审计不重新考证外部来源"
+      - "规则类为T181的稳定校准加纵向仿射NE更新，年龄0出生自由；保存残差采用既有固定基线，七至九阶使用条件保存目标"
+      - "100只指通过四至八阶支撑、有符号容量和必要仿射关系的有限松弛表数；没有逐一构造这些表的无限延拓，不称为全局规则数或完整历史数"
+      - "全类九阶排除使用任意真实全局规则若完成至八阶必诱导上述必要松弛表之一；最小失败阶的八阶可完成部分由显式无限规则保证"
+    reads_target_coefficients: true
+    conditional_target: true
+    proof: "第150.4—150.5节及有限证伪150.4；当前正文：文档/定理/面积四越区仿射NE输运.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_affine_ne_transport.py::explicit_rule_order", "src/typeb/rowmotion/area_four_overflow_affine_ne_transport.py::correction_domains", "src/typeb/rowmotion/area_four_overflow_affine_ne_transport.py::relaxation_audit", "src/typeb/rowmotion/area_four_overflow_affine_ne_transport.py::build_saved_target_audit", "src/typeb/rowmotion/area_four_overflow_affine_ne_transport.py::verify_audit_witness", "测试/只读面积四越区仿射NE输运验证.py::build_saved_target_audit"]
+    witnesses:
+      - path: "见证/行运动/面积四越区仿射NE输运有限审计.json"
+        sha256: "e51f884ad0c62be72248bab6d118789ad545fecf56f10ef5b8c5e59a3ca3e1c8"
+    depends_on: [T181, T179, T143, D001]
+    boundary: "显式两年龄规则在四至八阶的逐路径分配共32条，扣除正年龄被迫贡献后的有符号剩余均非负且恰供自由出生路径补足；九阶第9、10层分别出现-2、-1。八个修正值的候选域只由对应实际路径层号必须落在残差支撑得到，无人工参数界，笛卡尔积36000；结合四至八阶容量及必要仿射关系恰有100张表，按(H_1(2),H_2(2),H_1(3))分为(0,0,0)的29张、(1,-2,1)的42张和(1,-1,0)的29张。三类分别由(i,j,a)=(2,7,1)、(3,7,1)、(2,6,2)的九阶实际路径被迫进入第9层，而九阶残差支撑为{8,10,11,12,13,14}。该结论不排除依赖j的更新、非仿射或高阶更新、一般可分类、改变固定基线或其他路径机制；十阶保存残差未构造，也不识别实际个体第二指数、任意阶实际保存目标、实际深层分配、自然area partner、完整目标分解或原问题。"
+
+  - id: T183
+    title: "浅层实际路径横向移动与EE／NE延拓交换及跳量恒等式"
+    type: arbitrary_order_theorem
+    status: proved_target_independent_actual_path_commutation_with_automatic_integer_layer_jump_identity
+    orders: "全部i>=2、j>i、a>=0及合法T_i、T_j、T_g横向方块；不是有限阶枚举结论"
+    assumptions:
+      - "浅层实际路径字严格分解为出生因子B_{i,j}与年龄因子S_a，其中S_0为空、a>=1时S_a=EE(NE)^(a-1)"
+      - "横向移动只改变出生坐标，纵向延拓年龄0追加EE、正年龄追加NE；深层horizontal_pair_lift不属于本操作类"
+      - "跳量恒等式中的层号可为任意整数规则，不预设稳定校准、正性或保存目标匹配"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第151.1—151.2节、定理151.1及公式151.1—151.8；当前正文：文档/定理/面积四越区横向NE交换.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_horizontal_ne_commutation.py::vertical", "src/typeb/rowmotion/area_four_overflow_horizontal_ne_commutation.py::horizontal", "src/typeb/rowmotion/area_four_overflow_horizontal_ne_commutation.py::square_coordinates", "src/typeb/rowmotion/area_four_overflow_horizontal_ne_commutation.py::jump_record", "src/typeb/rowmotion/area_four_overflow_horizontal_ne_commutation.py::formula_certificate", "src/typeb/rowmotion/area_four_overflow_horizontal_ne_commutation.py::direct_path_certificate", "测试/只读面积四越区横向NE交换验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四越区横向NE交换.json"
+        sha256: "bb7d8b8b65dedce71ce0d46dd30747de3ee2ce1bdfc365e42015116d5df346bc"
+    depends_on: [T167, T165]
+    boundary: "两种复合顺序的实际路径字均为B_{i',j'}S_{a+1}，故坐标、路径字、阶、面积格和根滤子分拆一致。对任意整数层号定义V(P)=k(UP)-k(P)、h_H(P)=k(HP)-k(P)，均有h_H(P)+V(HP)-V(P)-h_H(UP)=0；这只是四项消去，不能排除任何层号赋值。第144轮V_a(i,j)=u_a+i v_a的j无关性等价于另加T_i横向跳量的年龄不变性h_{a+1}=h_a，并非交换几何的推论。32509、95874、165、224等仅为有限复核；稳定校准、实际个体第二指数、实际目标分配、自然area partner、完整目标分解和原问题仍未解决。"
+
+  - id: T184
+    title: "正层号稳定校准横向均匀而纵向j相关的无限反例族"
+    type: arbitrary_order_theorem
+    status: proved_explicit_infinite_counterexample_family_to_forced_j_independent_vertical_transport
+    orders: "任意c_a属于{0,1}的全部浅层状态；含精确四路径反例，不依赖保存目标或有限枚举上界"
+    assumptions:
+      - "令y=j-i-1；越区a<=i时H_c=c_a y，稳定区a>=i+1时H_c=0，层号k_c=i+j-H_c"
+      - "固定年龄横向均匀性只在横向移动两端均处于越区时陈述；稳定端校准为k_c=i+j"
+      - "该族用于证明逻辑非约束，不宣称自然性或保存残差匹配"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第151.3节、定理151.2—151.3及公式151.9—151.14；当前正文：文档/定理/面积四越区横向NE交换.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_horizontal_ne_commutation.py::c_correction", "src/typeb/rowmotion/area_four_overflow_horizontal_ne_commutation.py::c_layer", "src/typeb/rowmotion/area_four_overflow_horizontal_ne_commutation.py::c_vertical_formula", "src/typeb/rowmotion/area_four_overflow_horizontal_ne_commutation.py::c_overflow_layer_formula", "src/typeb/rowmotion/area_four_overflow_horizontal_ne_commutation.py::counterexample_certificate", "测试/只读面积四越区横向NE交换验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四越区横向NE交换.json"
+        sha256: "bb7d8b8b65dedce71ce0d46dd30747de3ee2ce1bdfc365e42015116d5df346bc"
+    depends_on: [T183, T181]
+    boundary: "越区k_c=2i+1+(1-c_a)y>=2i+1>=5，故全族层号为正且稳定区校准为i+j；横向增量分别为1-c_a、1+c_a、2。纵向跳量V_a在a>i时为0、a<i时为(c_a-c_{a+1})y、a=i时为c_a y，可以依赖j。取c_0=c_1=0、其余为1，P=(2,4,1)的T_i方块按P,UP,T_iP,UT_iP给出层号(6,5,7,5)，纵向跳量由-1变为-2，横向跳量由1变为0，交换恒等式仍成立。4640与464仅为有限复核；该族不匹配保存残差，不排除另加独立横向年龄不变律的规则，也不识别实际目标、个体第二指数、自然area partner或原问题。"
+
+
+  - id: T185
+    title: "Ti横向年龄不变的充要分类、最后越区尖峰与正层号非仿射显式规则"
+    type: arbitrary_order_theorem
+    status: proved_target_independent_classification_with_explicit_positive_rule_outside_round144_affine_updates
+    orders: "全部浅层状态、全部年龄和任意整数参数的分类、正性、内部及边界跳量均为任意阶结论；有限公式复核三至六十阶，实际路径复核四至十二阶"
+    assumptions:
+      - "稳定区采用层号i+j仍是显式稳定校准假设；越区区采用T152的定龄均匀输运，候选层号为k=i+j-H"
+      - "Ti横向年龄不变性指每个合法Ti方块的横向跳量在纵向EE／NE延拓前后相等；这是新增独立条件，不由第145轮路径交换自动推出"
+      - "显式尖峰规则只证明新自由度的逻辑可实现性，不宣称自然性、保存残差匹配或实际目标识别"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第152.1—152.2节、定理152.1—152.2及公式152.1—152.15；当前正文：文档/定理/面积四越区横向年龄不变与边界尖峰.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_horizontal_age_invariance.py::correction", "src/typeb/rowmotion/area_four_overflow_horizontal_age_invariance.py::recovered_parameters", "src/typeb/rowmotion/area_four_overflow_horizontal_age_invariance.py::interior_update_parameters", "src/typeb/rowmotion/area_four_overflow_horizontal_age_invariance.py::boundary_spike", "src/typeb/rowmotion/area_four_overflow_horizontal_age_invariance.py::vertical_closed_formula", "src/typeb/rowmotion/area_four_overflow_horizontal_age_invariance.py::normal_form_certificate", "src/typeb/rowmotion/area_four_overflow_horizontal_age_invariance.py::direct_path_certificate", "测试/只读面积四越区横向年龄不变验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四越区横向年龄不变.json"
+        sha256: "da1b4bd2ae9759f17fc10b22bfda389c6fabf6c8563e61e89e134b991f9c65a1"
+    depends_on: [T184, T183, T181, T152]
+    boundary: "Ti年龄不变当且仅当beta_a=0，且此时Ti横向跳量在全域恒为1；越区H=omega_a+alpha_a(i-r_a)，全域正层号恰为omega_a<=2r_a、alpha_a<=2。内部NE跳量为u_a+i v_a，最后越区边为omega_a=u_a+a v_a+Sigma_a，其中Sigma_a=omega_(a+1)-alpha_(a+1)。本类内部属于第144轮仿射更新类当且仅当全部Sigma_a=0，不主张两个完整类单向包含。显式规则omega_0=omega_1=0、omega_2=2、其余omega_a=1且alpha=beta=0，层号全正，年龄2的三条九阶实际路径及NE延拓给出跳量(2,1,1)，故不属于第144轮仿射类；Tj方块另有1到0的年龄变化。32509、18271、17487、784、1485和165均为有限复核；实际个体第二指数、自然area partner、完整目标分解和原问题仍未解决。"
+
+  - id: T186
+    title: "完整Ti与Tj横向年龄不变性的三类方块证明及有限早期修正坍缩"
+    type: arbitrary_order_theorem
+    status: proved_full_horizontal_age_invariance_collapses_to_constant_corrections_at_ages0_1_2
+    orders: "全部浅层Ti、Tj及导出的Tg方块为任意阶分类；三组任意早期整数参数的横向、纵向和正性公式均为任意阶结论；有限复核范围与T185相同"
+    assumptions:
+      - "继承T185的稳定校准、定龄均匀越区输运及Ti年龄不变分类，进一步要求每个合法Tj方块的横向跳量沿纵向延拓不变"
+      - "完整对称性的证明必须同时覆盖内部越区、最后越区起点和稳定到越区的跨界Tj方块，不能只检查前两类"
+      - "第144轮九阶有限障碍对坍缩子类的作用只是已有定理的逻辑包含，本轮不读取保存目标、不重跑或重新登记该旧审计"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第152.3节、定理152.3及公式152.16—152.18；当前正文：文档/定理/面积四越区横向年龄不变与边界尖峰.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_horizontal_age_invariance.py::full_omega", "src/typeb/rowmotion/area_four_overflow_horizontal_age_invariance.py::full_layer", "src/typeb/rowmotion/area_four_overflow_horizontal_age_invariance.py::full_vertical_formula", "src/typeb/rowmotion/area_four_overflow_horizontal_age_invariance.py::formula_certificate", "src/typeb/rowmotion/area_four_overflow_horizontal_age_invariance.py::build_analysis", "测试/只读面积四越区横向年龄不变验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四越区横向年龄不变.json"
+        sha256: "da1b4bd2ae9759f17fc10b22bfda389c6fabf6c8563e61e89e134b991f9c65a1"
+    depends_on: [T185, T183, T181]
+    boundary: "内部方块迫使alpha_a为全年龄常数alpha，最后越区起点方块迫使omega_b=alpha（b>=3），稳定到越区跨界方块再迫使omega_a=0（a>=3），故alpha及所有alpha_a均为零。完整类恰为年龄0、1、2的任意整数常数修正，其余修正为零；三种横向跳量恒为1、1、2，正年龄纵向跳量仅V1=omega_1-omega_2、V2=omega_2，年龄3起全零，正性恰为三个早期omega均不超过4。该类属于第144轮零斜率仿射更新子类，因此旧九阶障碍逻辑覆盖本类，但不覆盖T185的非零尖峰规则。30856等计数只作有限复核；尖峰未被实际几何选择，稳定校准、实际目标分配、自然area partner和原问题仍未解决。"
+
+
+  - id: T187
+    title: "Tj横向年龄变化的四区域闭式及内部、最后越区、稳定跨界不变性判据"
+    type: arbitrary_order_theorem
+    status: proved_four_region_Tj_age_change_classification_with_region_specific_invariance_criteria
+    orders: "全部合法浅层Tj方块、全部年龄和任意整数参数的四分类及年龄变化公式均为任意阶结论；有限公式复核三至六十阶，实际路径复核四至十二阶"
+    assumptions:
+      - "继承T185的稳定校准、定龄均匀越区输运及Ti年龄不变法形式；稳定校准仍是显式假设"
+      - "内部、最后越区、稳定到越区及其余稳定方块按两个年龄的Tj边位置分类；横向年龄不变性不是第145轮路径交换的自动推论"
+      - "各区域不变性判据只描述该形式规则类，不宣称实际路径几何或保存目标已强制任何一类对称"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第153.1节、定理153.1及公式153.1—153.5；当前正文：文档/定理/面积四越区横向边界对称.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_boundary_symmetry.py::tj_square_kind", "src/typeb/rowmotion/area_four_overflow_boundary_symmetry.py::tj_age_change_formula", "src/typeb/rowmotion/area_four_overflow_boundary_symmetry.py::observed_tj_age_change", "src/typeb/rowmotion/area_four_overflow_boundary_symmetry.py::trichotomy_certificate", "测试/只读面积四越区横向边界对称验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四越区横向边界对称.json"
+        sha256: "ad3af8be296208b39453a9599b37d8c1d3e21aace5faf8bd57429473f021ae6d"
+    depends_on: [T186, T185, T184, T181]
+    boundary: "内部、最后越区、稳定到越区及其余稳定方块的年龄变化依次为alpha_a-alpha_(a+1)、alpha_a-omega_(a+1)、omega_a和0。内部不变当且仅当alpha_a全年龄恒定；最后越区不变当且仅当omega_(a+1)=alpha_a（a>=2）；稳定跨界不变当且仅当omega_a=0（a>=3）。只有先假设内部对称，最后越区变化才等于-Sigma_a并可与零尖峰互换。30856、16618、756、729、12753及实际120个方块均为有限复核；没有识别实际目标、个体第二指数或自然area partner。"
+
+  - id: T188
+    title: "越区包含对称的四整数家族、稳定跨界泄漏与严格四级对称性链"
+    type: arbitrary_order_theorem
+    status: proved_four_integer_family_and_strict_full_overflow_zero_spike_Ti_chain_with_actual_path_separators
+    orders: "四整数参数的分类、正性、纵向跳量、跨界泄漏、严格链和三个无限显式分离规则均为任意阶结论；有限复核范围与T187相同"
+    assumptions:
+      - "越区包含对称只要求内部及最后越区Tj方块年龄不变，不要求稳定到越区方块不变；这是新增假设而非实际几何结论"
+      - "中间规则和交替零尖峰规则只用于证明类间严格分离，不宣称自然性或保存残差匹配"
+      - "零尖峰家族属于第144轮仿射更新类；旧九阶障碍的逻辑覆盖保留，本轮不重跑或重新包装旧审计"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第153.2—153.4节、定理153.2—153.3及公式153.6—153.12；当前正文：文档/定理/面积四越区横向边界对称.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_boundary_symmetry.py::family_layer", "src/typeb/rowmotion/area_four_overflow_boundary_symmetry.py::family_vertical_formula", "src/typeb/rowmotion/area_four_overflow_boundary_symmetry.py::middle_layer", "src/typeb/rowmotion/area_four_overflow_boundary_symmetry.py::alternating_layer", "src/typeb/rowmotion/area_four_overflow_boundary_symmetry.py::family_certificate", "src/typeb/rowmotion/area_four_overflow_boundary_symmetry.py::direct_path_certificate", "测试/只读面积四越区横向边界对称验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四越区横向边界对称.json"
+        sha256: "ad3af8be296208b39453a9599b37d8c1d3e21aace5faf8bd57429473f021ae6d"
+    depends_on: [T187, T186, T185, T181]
+    boundary: "越区包含对称恰为alpha_a=alpha及omega_a=alpha（a>=3），早期omega_0、omega_1、omega_2任意；正性恰为三个早期omega<=4且alpha<=2。全部尖峰为零，晚期NE跳量为alpha，稳定跨界Tj、Tg年龄变化也为alpha，完整对称子类恰为alpha=0。严格链C_full<C_overflow<C_zero_spike<C_Ti分别由中间规则、交替零尖峰规则和第146轮尖峰规则分离，并有实际路径方块。中间家族仍属第144轮零尖峰仿射类，未绕过旧九阶障碍；130036、123424、165和120只是有限复核，原问题仍未解决。"
+
+
+  - id: T189
+    title: "去年龄Tj核心圆柱及核心only横向输运的对称坍缩障碍"
+    type: arbitrary_order_theorem
+    status: proved_age_stripped_actual_path_and_root_filter_core_with_core_only_transport_obstruction
+    orders: "全部合法浅层Tj行对及全部年龄的核心圆柱、行损失移动和核心only后果均为任意阶结论；有限公式复核三至六十阶，实际路径复核四至十二阶"
+    assumptions:
+      - "去年龄核心固定为K_{i,j}=(B_{i,j},B_{i+1,j})，纵向延拓只改变年龄后缀S_a"
+      - "核心only横向输运指h_a(i,j)=Phi(B_{i,j},B_{i+1,j})；坍缩后果另在第146轮稳定校准、定龄均匀越区输运和Ti年龄不变基底内陈述"
+      - "该障碍不排除读取路径后缀、总长度、全局阶或其他额外坐标的规则"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第154.1节、定理154.1及公式154.1—154.3；当前正文：文档/定理/面积四越区顶层饱和几何.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_top_layer_saturation.py::partition_losses", "src/typeb/rowmotion/area_four_overflow_top_layer_saturation.py::core_certificate", "src/typeb/rowmotion/area_four_overflow_top_layer_saturation.py::direct_path_certificate", "测试/只读面积四越区顶层饱和几何验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四越区顶层饱和几何.json"
+        sha256: "a8401a5b092f7b604d15b8eaf235bf95b18329ef48b96a2bb73233f56e572073"
+    depends_on: [T187, T186, T185, T183]
+    boundary: "固定(i,j)后，所有年龄的源和目标出生因子相同；根滤子中Tj只把活动单位损失从第i行移到第i+1行，第1行和第j行不动。若横向跳量只读此核心，则全部Tj方块年龄不变，并在指定基底内迫使晚期alpha及omega均为零，只剩年龄0、1、2修正。30856个核心和165条实际路径只是有限复核；不排除核心以外几何，不识别实际目标、个体第二指数、自然area partner或原问题。"
+
+  - id: T190
+    title: "最高稳定层截顶族的全域三判据、唯一饱和规则与四区域泄漏"
+    type: arbitrary_order_theorem
+    status: proved_cap_family_transport_and_unique_stable_positive_overflow_symmetric_saturation
+    orders: "任意整数c的修正、三条轨道输运、唯一泄漏阈值、三个全域充要条件及c=2参数恢复均为任意阶结论；有限公式复核三至六十阶，实际路径复核四至十二阶"
+    assumptions:
+      - "k_c(i,j,a)=min(i+j,n-c)，其中n=j+a+1；稳定校准、正层号和越区包含对称是三个分别陈述的全域要求"
+      - "饱和规则k_sat=min(i+j,n-2)是目标无关的全局阶敏感几何候选，不宣称由保存目标或自然性原则强制"
+      - "c=2属于第147轮四整数家族和第144轮零尖峰仿射更新类，旧九阶障碍的逻辑覆盖保留"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第154.2—154.4节、定理154.2—154.3及公式154.4—154.16；当前正文：文档/定理/面积四越区顶层饱和几何.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_top_layer_saturation.py::cap_correction", "src/typeb/rowmotion/area_four_overflow_top_layer_saturation.py::cap_layer", "src/typeb/rowmotion/area_four_overflow_top_layer_saturation.py::cap_vertical_formula", "src/typeb/rowmotion/area_four_overflow_top_layer_saturation.py::cap_horizontal_formula", "src/typeb/rowmotion/area_four_overflow_top_layer_saturation.py::cap_age_change_formula", "src/typeb/rowmotion/area_four_overflow_top_layer_saturation.py::saturated_parameters", "src/typeb/rowmotion/area_four_overflow_top_layer_saturation.py::cap_certificate", "测试/只读面积四越区顶层饱和几何验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四越区顶层饱和几何.json"
+        sha256: "a8401a5b092f7b604d15b8eaf235bf95b18329ef48b96a2bb73233f56e572073"
+    depends_on: [T189, T188, T187, T181]
+    boundary: "Delta_Ti=1、Delta_Tj=1_{a>=i+c}、Delta_Tg=1+1_{a>=i+c}、V_a=1_{a<=i+c-2}，Tj及Tg年龄变化恰为1_{a=i+c-1}。稳定校准iff c<=2，正层号iff c<=3，越区包含对称iff c>=2，故唯一交集c=2。饱和参数为(omega_0,omega_1,omega_2,alpha)=(3,2,1,1)，只在稳定到越区泄漏1。c<=0、1、2、>=3的非零阈值分别落在内部、最后、跨界和其余稳定区域。162545、154280、32509、165和84等均为有限复核；未比较保存目标，未证明自然性或目标相容性，未绕过旧九阶障碍，实际个体第二指数、完整目标分解和原问题仍未解决。"
+
+
+  - id: T191
+    title: "非仿射饱和包络的保持性、完全吸收判据与超额四区域输运"
+    type: arbitrary_order_theorem
+    status: proved_envelope_preservation_absorption_criterion_and_excess_transport_formulas
+    orders: "全部浅层状态、全部年龄及第146轮任意整数基底的包络、保持性、吸收和输运公式均为任意阶结论；有限公式复核三至六十阶，实际路径复核四至十二阶"
+    assumptions:
+      - "继承T185的正层号、稳定校准且Ti跳量恒为1的基底；最高稳定层截顶在层号上为k_hat=min(k,n-2)，在修正量上为H_hat=max(H,D)=D+F"
+      - "D_a(i)=max(0,i-a+1)，F_a(i)=max(0,H_a(i)-D_a(i))；稳定区H=D=F=0"
+      - "主构造不读取保存目标；稳定校准与横向规则类仍是显式假设，不宣称自然性或目标识别"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第155.1—155.2节、定理155.1—155.2及公式155.1—155.12；当前正文：文档/定理/面积四越区非仿射饱和包络.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_nonaffine_saturation_envelope.py::clock", "src/typeb/rowmotion/area_four_overflow_nonaffine_saturation_envelope.py::excess", "src/typeb/rowmotion/area_four_overflow_nonaffine_saturation_envelope.py::envelope_correction", "src/typeb/rowmotion/area_four_overflow_nonaffine_saturation_envelope.py::absorption_criterion", "src/typeb/rowmotion/area_four_overflow_nonaffine_saturation_envelope.py::generic_vertical_formula", "src/typeb/rowmotion/area_four_overflow_nonaffine_saturation_envelope.py::generic_tj_age_change", "测试/只读面积四越区非仿射饱和包络验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四越区非仿射饱和包络.json"
+        sha256: "59708a4b79de49b746ffb3a3fdc375a3a1c38f32abd49545fd56f005943b228a"
+    depends_on: [T190, T188, T187, T185, T181]
+    boundary: "包络保持正层号、稳定校准和Ti单位跳量；最小值全域在(2,3,0)达到。第146轮基底完全被吸收当且仅当alpha_a<=1且omega_a<=r_a-a+1，即omega_0<=3、omega_1<=2、omega_a<=1（a>=2）并同时alpha_a<=1。一般有Delta_Ti=1，越区纵向跳量V_a(i)=1+F_a(i)-F_(a+1)(i)，四区域Tj年龄变化由超额差分及C_a=F_a(r_a)显式给出，稳定区为0。该公式不排除非仿射复合，也不证明其对称、自然或目标相容。65018、61712、32509、165和84等均为有限复核，实际个体第二指数、完整目标分解与原问题仍未解决。"
+
+  - id: T192
+    title: "对称饱和复合的纵向仿射坍缩及尖峰、延迟超额两类严格分离"
+    type: arbitrary_order_theorem
+    status: proved_symmetric_longitudinal_affine_collapse_with_two_explicit_infinite_separating_rules
+    orders: "对称坍缩、两个显式无限规则的输运与类成员关系、第138轮统一基底吸收均为任意阶结论；非仿射三点证书和有限census只作独立佐证"
+    assumptions:
+      - "对称复合指内部及最后越区Tj方块年龄不变；稳定到越区对称不另行要求"
+      - "尖峰复合与延迟超额复合是目标无关显式无限规则，只用于分离横向非仿射性、纵向非仿射性和对称性，不宣称由实际目标选择"
+      - "第144轮旧九阶障碍对对称复合仅按已证成员关系逻辑适用，本轮不读取保存目标或重跑旧残差审计"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第155.3—155.4节、定理155.3、推论155.4及公式155.13—155.24；当前正文：文档/定理/面积四越区非仿射饱和包络.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_nonaffine_saturation_envelope.py::basepoint_excess", "src/typeb/rowmotion/area_four_overflow_nonaffine_saturation_envelope.py::spike_composite_layer", "src/typeb/rowmotion/area_four_overflow_nonaffine_saturation_envelope.py::spike_vertical_formula", "src/typeb/rowmotion/area_four_overflow_nonaffine_saturation_envelope.py::delayed_composite_correction", "src/typeb/rowmotion/area_four_overflow_nonaffine_saturation_envelope.py::delayed_C", "src/typeb/rowmotion/area_four_overflow_nonaffine_saturation_envelope.py::delayed_vertical_formula", "src/typeb/rowmotion/area_four_overflow_nonaffine_saturation_envelope.py::uniform_base_layer", "src/typeb/rowmotion/area_four_overflow_nonaffine_saturation_envelope.py::direct_path_certificate", "测试/只读面积四越区非仿射饱和包络验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四越区非仿射饱和包络.json"
+        sha256: "59708a4b79de49b746ffb3a3fdc375a3a1c38f32abd49545fd56f005943b228a"
+    depends_on: [T191, T190, T188, T185, T181, T169]
+    boundary: "内部及最后越区对称迫使V_0=1+C_0-C_1、V_1=1+C_1-C_2及V_a=1+C_a（a>=2），故全部正年龄更新都是v_a=0的第144轮纵向仿射更新，旧九阶障碍逻辑覆盖全部这种对称复合。尖峰复合H_hat=D+1_{(i,a)=(2,2)}给出实际三点纵向跳量(0,1,1)，二阶差分-1，确实越出第144轮类，但内部和最后越区分别泄漏+1、-1。延迟超额复合保持内部、最后和其余稳定对称，只在稳定跨界泄漏；年龄2修正1,2,4,6,8,...有横向折点并严格越出第146轮定龄仿射类，但正年龄纵向跳量仅1或2，仍属第144轮类。第138轮H*<=D，故其复合完全被吸收。不得把横向折点等同于新纵向机制，也不得宣称所有非仿射基底均被吸收；自然性、实际个体第二指数、保存目标相容、完整目标分解和原问题仍未解决。"
+
+
+  - id: T193
+    title: "后缀控制越区超额的正性、完整输运与第144轮成员充要判据"
+    type: arbitrary_order_theorem
+    status: proved_suffix_controlled_positivity_transport_and_longitudinal_affine_membership_criteria
+    orders: "任意非负整数序列c_a、全部浅层状态与全部年龄的正性、校准、三轨道输运和类成员判据均为任意阶结论；有限公式复核三至六十阶，一般三序列复核三至十六阶"
+    assumptions:
+      - "浅层状态为(i,j,a)，i>=2、j>i、a>=0，n=j+a+1；r_a=max(2,a)，D_a(i)=max(0,i-a+1)"
+      - "F_a(i)=c_a（a<=i），稳定区F=0；后缀控制仅指c_a由S_a决定，稳定区归零仍由越区窗口负责"
+      - "主构造不读取保存目标；c_a非负、稳定校准与候选规则类是显式假设，不宣称自然性或目标识别"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第156.1—156.3节、定理156.1—156.3及公式156.1—156.12；当前正文：文档/定理/面积四越区后缀北步激活.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_suffix_north_activation.py::controlled_correction", "src/typeb/rowmotion/area_four_overflow_suffix_north_activation.py::controlled_layer", "src/typeb/rowmotion/area_four_overflow_suffix_north_activation.py::positivity_age_bound", "src/typeb/rowmotion/area_four_overflow_suffix_north_activation.py::vertical_formula", "src/typeb/rowmotion/area_four_overflow_suffix_north_activation.py::horizontal_formula", "src/typeb/rowmotion/area_four_overflow_suffix_north_activation.py::tj_age_change_formula", "src/typeb/rowmotion/area_four_overflow_suffix_north_activation.py::round144_affine_age", "测试/只读面积四越区后缀北步激活验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四越区后缀北步激活.json"
+        sha256: "45306b16c02944f2ae67b09e032112d70e66fc87bab2fb0837057bd0b406436a"
+    depends_on: [T191, T190, T185, T181]
+    boundary: "k_c=j+a-1-c_a（越区）及i+j（稳定），稳定校准且Ti跳量恒为1；全域正性iff 0<=c_a<=r_a+a-1，最小越区层号在(r_a,r_a+1,a)达到，c_2=4给出零层反例。最后越区纵向跳量1+c_a，内部为1+c_a-c_(a+1)；横向及四区域公式均为显式分段式。全规则属于第144轮纵向仿射类iff c_a=0（a>=3），二阶差分恰为c_(a+1)；only_two仍仿射而only_three非仿射。该族属于第146轮定龄仿射基底和第149轮包络，但稳定校准及后缀系数并未被实际目标强制。32509、30856、1365、1092等均为有限复核，不排除其他机制，不识别实际个体第二指数、自然area partner、完整目标分解或原问题。"
+
+  - id: T194
+    title: "实际后缀北步单位激活的持续非仿射机制与最后越区稳定截断"
+    type: arbitrary_order_theorem
+    status: proved_actual_suffix_support_selection_and_persistent_nonaffine_last_overflow_mechanism
+    orders: "实际后缀字母表、单位激活的任意阶输运、每个a>=2的非仿射三点及四区域对称／失对称均为任意阶结论；实际路径复核四至十二阶，完整实际方块源阶三至十一阶"
+    assumptions:
+      - "实际路径后缀S_0为空、S_a=EE(NE)^(a-1)（a>=1），故S_a含N iff a>=2"
+      - "c_N(a)=1_{a>=2}，k_N=k_sat-1_{2<=a<=i}；支持集由路径字选择，单位1只是最小正规范化"
+      - "不读取或比较保存目标，不重跑旧九阶残差审计；旧障碍不覆盖非成员不被解释为目标相容"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第156.4—156.6节、定理156.4及公式156.13—156.19；当前正文：文档/定理/面积四越区后缀北步激活.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_suffix_north_activation.py::suffix_text", "src/typeb/rowmotion/area_four_overflow_suffix_north_activation.py::north_c", "src/typeb/rowmotion/area_four_overflow_suffix_north_activation.py::north_direct_layer", "src/typeb/rowmotion/area_four_overflow_suffix_north_activation.py::north_vertical_formula", "src/typeb/rowmotion/area_four_overflow_suffix_north_activation.py::north_horizontal_formula", "src/typeb/rowmotion/area_four_overflow_suffix_north_activation.py::north_tj_age_change_formula", "src/typeb/rowmotion/area_four_overflow_suffix_north_activation.py::direct_path_certificate", "测试/只读面积四越区后缀北步激活验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四越区后缀北步激活.json"
+        sha256: "45306b16c02944f2ae67b09e032112d70e66fc87bab2fb0837057bd0b406436a"
+    depends_on: [T193, T192, T191, T190, T187, T185, T181]
+    boundary: "规则正层号、稳定校准、Ti单位跳量，属第146轮但不属第144轮；V_0=1、V_1=0，每个a>=2在i=a,a+1,a+2的纵向跳量为(2,1,1)，二阶差分1。全部内部Tj方块年龄不变，最后越区及稳定到越区分别变化-1、+2，故第149轮对称坍缩前提不成立；非仿射性来自持续后缀激活与最后越区稳定截断的耦合。代表方块层号为(4,4,4,4)、(4,4,6,5)、(6,5,6,7)。15022、27、165、50、84等只是有限复核；实际路径字不强制单位幅度或保存目标采用该规则，未证明自然area partner、实际个体第二指数、完整目标分解或原问题。"
+
+
+  - id: T195
+    title: "可加后缀北步计数的越区层号坍缩与最后边纵向集中"
+    type: arbitrary_order_theorem
+    status: proved_additive_north_count_layer_collapse_and_last_edge_vertical_concentration
+    orders: "实际后缀北步计数、全部浅层状态的坍缩层号、纵向末边集中及每个正年龄的非仿射三点均为任意阶结论；有限公式复核三至六十阶，实际路径复核三至十二阶"
+    assumptions:
+      - "浅层状态为(i,j,a)，i>=2、j>i、a>=0，n=j+a+1；实际后缀S_0为空、S_a=EE(NE)^(a-1)（a>=1）"
+      - "c#(a)=#_N(S_a)=(a-1)+，沿用第150轮稳定校准后缀控制及第149轮饱和包络；主构造不读取保存目标"
+      - "单位N权重是实际路径上的可加字母统计量，不宣称唯一自然幅度或目标采用该规则"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第157.1—157.2节、定理157.1—157.2及公式157.1—157.8；当前正文：文档/定理/面积四越区后缀北步计数.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_suffix_north_count.py::suffix_north_count", "src/typeb/rowmotion/area_four_overflow_suffix_north_count.py::count_c", "src/typeb/rowmotion/area_four_overflow_suffix_north_count.py::collapsed_correction", "src/typeb/rowmotion/area_four_overflow_suffix_north_count.py::collapsed_layer", "src/typeb/rowmotion/area_four_overflow_suffix_north_count.py::concentrated_vertical_formula", "src/typeb/rowmotion/area_four_overflow_suffix_north_count.py::unit_contrast", "测试/只读面积四越区后缀北步计数验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四越区后缀北步计数.json"
+        sha256: "7288364be42e62b38b72b46ee2d57a6e519b9d3225655bcf50453fc0b74c61f9"
+    depends_on: [T194, T193, T192, T191, T190, T185, T181]
+    boundary: "正年龄越区H#=i、k#=j，年龄0为i+1、j-1，稳定区为0、i+j；规则正层号、稳定校准且Ti单位跳量，第146轮参数alpha_a=1、omega=(3,2,2,3,4,...)。V#_0=1，所有正年龄内部NE边及稳定边跳量为0，仅i=a>=2的最后越区边跳量为a；固定j>=a+3的三点为(a,0,0)，二阶差分a，故不属第144轮。与单位激活的层号差为2-a（2<=a<=i），年龄2相同、年龄3起分离。32509、113680、13482、27、165和80均为有限复核，未证明唯一自然性、保存目标相容、实际个体第二指数、自然area partner、完整目标分解或原问题。"
+
+  - id: T196
+    title: "北步计数规则的完整横向输运与四区域年龄变化"
+    type: arbitrary_order_theorem
+    status: proved_north_count_horizontal_transport_and_four_region_age_changes
+    orders: "全部合法Tj方块、全部Tg方块及内部、最后越区、稳定到越区、其余稳定区的年龄变化均为任意阶结论；有限公式复核三至六十阶，实际完整方块源阶三至十一阶"
+    assumptions:
+      - "使用T195的可加北步计数层号k#及第145—147轮合法方块和四区域定义"
+      - "Tj只取j>=i+2的合法方块；Tg在全部状态比较，合法方块上的年龄变化与Tj相同"
+      - "不读取或比较保存目标；内部对称保留不推出最后边或跨界对称，也不构成目标证据"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第157.3节、定理157.3及公式157.9—157.13；当前正文：文档/定理/面积四越区后缀北步计数.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_suffix_north_count.py::count_horizontal_formula", "src/typeb/rowmotion/area_four_overflow_suffix_north_count.py::count_tj_age_change_formula", "src/typeb/rowmotion/area_four_overflow_suffix_north_count.py::formula_certificate", "src/typeb/rowmotion/area_four_overflow_suffix_north_count.py::direct_path_certificate", "测试/只读面积四越区后缀北步计数验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四越区后缀北步计数.json"
+        sha256: "7288364be42e62b38b72b46ee2d57a6e519b9d3225655bcf50453fc0b74c61f9"
+    depends_on: [T195, T194, T193, T187, T185, T183]
+    boundary: "Tj跳量按a<=i、a=i+1、a>i+1为0、1-a、1；Tg为1、2-a、2。四区域年龄变化chi#=(0,-a,+a,0)，故内部Tj对称全部保留，最后越区和稳定到越区以幅度a失对称，第149轮对称坍缩前提不成立。代表方块层号为(4,4,4,4)、(4,4,6,4)、(6,4,6,7)，与第150轮单位激活在后两者分离。30856、32509、84及四区域有限计数不证明自然性或目标相容；旧九阶障碍不覆盖该非成员不是成功证据，实际个体第二指数、自然area partner、完整目标分解和原问题仍未解决。"
+
+
+  - id: T197
+    title: "固定保存残差中的饱和天花板、四十九路径障碍与四阶最小证书"
+    type: finite_certificate
+    status: exact_finite_saved_residual_obstruction_for_whole_saturation_envelope_class_with_minimum_failure_order4
+    orders: "只审计第121轮固定对角／深层／稳定浅层基线下的四至九阶越区残差；49条实际路径均不能由任何H>=D的第149轮包络放入残差支撑，完整包络类及完整北步计数规则最早四阶失败；不是任意阶实际目标不可能定理"
+    assumptions:
+      - "保存数据来源字段为adjacent committed source_data records: published/cyclic n<=4, reported direct-computation n=5,6, conditional SL2-string completions n=7,8,9；审计不重新考证外部来源"
+      - "固定基线只移除越区浅层路径；四阶最小证书使用已发表／循环来源，七至九阶条件保存目标只承担补充普查"
+      - "第149轮包络为H_hat=max(H,D)=D+F且F>=0；D_a(i)=max(0,i-a+1)，越区中D=i-a+1"
+    reads_target_coefficients: true
+    conditional_target: true
+    proof: "第158.1—158.2节、定理158.1—158.2及公式158.1—158.9；当前正文：文档/定理/面积四越区饱和地板残差障碍.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_saturation_floor_residual_obstruction.py::saturation_floor", "src/typeb/rowmotion/area_four_overflow_saturation_floor_residual_obstruction.py::saturation_layer", "src/typeb/rowmotion/area_four_overflow_saturation_floor_residual_obstruction.py::required_corrections", "src/typeb/rowmotion/area_four_overflow_saturation_floor_residual_obstruction.py::audit_path", "src/typeb/rowmotion/area_four_overflow_saturation_floor_residual_obstruction.py::audit_order", "src/typeb/rowmotion/area_four_overflow_saturation_floor_residual_obstruction.py::build_saved_target_audit", "测试/只读面积四越区饱和地板残差障碍验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四越区饱和地板残差障碍.json"
+        sha256: "6b29f61a035335a64eb64114a05d2955600ea2a4a4767aaa1ef696ef1487b5bd"
+    depends_on: [T195, T191, T143, D001]
+    boundary: "四至九阶残差最小支撑均为n-1，而任意包络在每条越区路径上的层号至多n-2；所需最大修正为D-1，故49条路径的包络可行数为0。四阶唯一路径NNENENEN的状态(2,3,0)有naive层号5、D=3、饱和层号及k#=kN=2，R4={3:1}唯一要求H=2，与H>=3矛盾；该证书不使用条件七至九阶目标。非负后缀超额只会进一步降低层号。结论只证伪固定保存残差中的包络完成，不否定第149—151轮目标无关定理，不排除子饱和、改变基线或其他机制，也不识别实际个体第二指数、自然area partner、完整目标分解或原问题。"
+
+  - id: T198
+    title: "出生自由下正年龄包络的五阶最小障碍及单位／计数共同失败"
+    type: finite_certificate
+    status: exact_finite_positive_age_free_birth_obstruction_order5_with_count_unit_control_census
+    orders: "固定保存残差中，出生路径自由而正年龄路径仍由H>=D确定的子类最早五阶失败；四至九阶28条正年龄路径纳入49路径普查，单位激活与北步计数均49／49在支撑外；八阶首次分离仅作条件来源补充"
+    assumptions:
+      - "年龄0路径可以任意分配，正年龄越区路径仍使用第149轮包络；这不是对出生规则的拟合或识别"
+      - "五阶最小证书使用报告的直接计算保存目标；四阶没有正年龄越区路径，故其残差可由自由出生路径承担"
+      - "北步计数与单位激活只是两个对照规则；二者分离不被解释为任一规则的目标证据"
+    reads_target_coefficients: true
+    conditional_target: true
+    proof: "第158.3—158.5节、定理158.3、命题158.4及公式158.10—158.17；当前正文：文档/定理/面积四越区饱和地板残差障碍.md"
+    code: ["src/typeb/rowmotion/area_four_overflow_saturation_floor_residual_obstruction.py::certificate_from_path", "src/typeb/rowmotion/area_four_overflow_saturation_floor_residual_obstruction.py::build_saved_target_audit", "src/typeb/rowmotion/area_four_overflow_saturation_floor_residual_obstruction.py::verify_witness", "测试/只读面积四越区饱和地板残差障碍验证.py::audit_path", "测试/只读面积四越区饱和地板残差障碍验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四越区饱和地板残差障碍.json"
+        sha256: "6b29f61a035335a64eb64114a05d2955600ea2a4a4767aaa1ef696ef1487b5bd"
+    depends_on: [T197, T195, T194, T193, T191, D001]
+    boundary: "五阶正年龄路径NNENENENEE的状态(2,3,1)有D=2、k#=kN=3，R5={4:2,5:1}要求H=1或0，均小于D，故出生自由也不能修复。四至九阶路径数1,3,6,9,13,17，出生数1,2,3,4,5,6，正年龄数0,1,3,5,8,11；每阶完整计数及单位分布均不等于残差。八阶(3,4,3)有k#=4、kN=5而支撑从7开始，全部不同状态仅(8,(3,4,3))、(9,(3,5,3))、(9,(4,5,3))。失败不是北步计数独有缺陷，也不为单位激活背书；有限条件证伪不识别任意阶实际目标、实际个体第二指数、自然area partner、完整目标分解或原问题。"
+
+
+
+  - id: T199
+    title: "截顶双规范的共同结构、精确支撑与对称前提分离"
+    type: arbitrary_order_theorem
+    status: proved_two_cap_gauge_with_exact_overflow_support_and_optional_symmetry_separator
+    orders: "全部浅层状态i>=2、j>i、a>=0及n=j+a+1；有限公式复核三至六十阶"
+    assumptions:
+      - "只比较第148节已经定义的c=1,2形式截顶，不把c=1提名为新子饱和候选"
+      - "实际路径字、面积格和路径类型固定；稳定校准、正层号和单位Ti跳量是显式结构条件，越区包含Tj对称另列为可选前提"
+      - "主构造不读取保存目标，不作目标相容或自然性断言"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第159.1—159.2节、定理159.1及公式159.1—159.6；当前正文：文档/定理/面积四前提撤回双规范审计.md"
+    code: ["src/typeb/rowmotion/area_four_premise_retraction_gauge_audit.py::cap_layer", "src/typeb/rowmotion/area_four_premise_retraction_gauge_audit.py::cap_formula_certificate", "测试/只读面积四前提撤回双规范审计验证.py::cap_formula_certificate"]
+    witnesses:
+      - path: "见证/行运动/面积四前提撤回双规范审计.json"
+        sha256: "6aab9f623ddfedc23cfa3997c1251716dd58346c4fa985cb0f03cf150bab4bd5"
+    depends_on: [T191, T190, T187, T185, T181, T143]
+    boundary: "c=1,2均在稳定区H=0、k=i+j，在越区k_c=n-c且H_1=D-1、H_2=D，故k_1-k_2在18271个有限越区复核状态均为1、稳定区均为0；两者均正层号且Ti单位跳量。chi_(Tj,c)=1_(a=i+c-1)说明对称能区分二者，但选择对称仍是附加前提，不是路径几何强制。32509、65018等仅为有限复核；不背书c=1、不撤销c=2的目标无关定理，不识别实际目标或自然partner。"
+
+  - id: T200
+    title: "深层三循环的聚合基线效应、双规范不可模拟与局部路线恢复闸门"
+    type: arbitrary_order_theorem
+    status: proved_deep_cycle_aggregate_reach_and_independent_two_gauge_split_with_branch_audit
+    orders: "三循环的资格、配额、全覆盖、固定基提升及出生阶效应为任意阶结论；基线分布仅三、四阶改变；有限聚合复核三至二十二阶，实际路径复核三至十二阶"
+    assumptions:
+      - "最老优先分配中只循环J2:2→4、J3:3→2、P(3;2,3):4→3，其余基不变；该替代只作前提审计，不采用为新基线"
+      - "M(c,kappa)=B(kappa)⊔O(c)，B含对角、稳定浅层和已出生深层轨道，O只含浅层越区"
+      - "分支裁决要求新的目标无关任意阶路径／全局动力学强制证书；可选对称、字母统计量、排队或分段函数不自动满足该闸门"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第159.3—159.5节、定理159.2—159.3、分支决定159.4及公式159.7—159.16；当前正文：文档/定理/面积四前提撤回双规范审计.md"
+    code: ["src/typeb/rowmotion/area_four_premise_retraction_gauge_audit.py::cycled_assignment", "src/typeb/rowmotion/area_four_premise_retraction_gauge_audit.py::baseline_and_overflow", "src/typeb/rowmotion/area_four_premise_retraction_gauge_audit.py::aggregate_certificate", "src/typeb/rowmotion/area_four_premise_retraction_gauge_audit.py::build_analysis", "测试/只读面积四前提撤回双规范审计验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/行运动/面积四前提撤回双规范审计.json"
+        sha256: "6aab9f623ddfedc23cfa3997c1251716dd58346c4fa985cb0f03cf150bab4bd5"
+    depends_on: [T199, T143, T136, T134]
+    boundary: "三循环保持资格、每层k-1配额、相同基并集、全覆盖及固定基深层提升；三阶仅J2出生、四阶J2/J3出生，故聚合深层标签改变，五阶起三条基均出生而分布恢复相同。四阶基线由{1:1,2:2,3:1}变为{1:1,2:2,4:1}，浅层NNENENEN另有k_1=3、k_2=2且不受三循环影响，证明逐路径防火墙不等于聚合基线不可达。B不依赖c、O不依赖kappa，两规范不能互相模拟；当前前提包无新强制证书，第154轮离开局部层号框架。605、165、27、2420及20阶80次评估均为有限复核；不排除未来新几何恢复局部路线，不证明目标相容、实际个体指数、完整分解或原问题。"
+
+
+  - id: T201
+    title: "合法相位—最低切点、循环返回骨架旋转律与精确返回计数"
+    type: arbitrary_order_theorem
+    status: proved_legal_phase_minimum_cut_skeleton_rotation_and_lagrange_closed_form
+    orders: "切点刻画、骨架旋转律、带标记双射及闭式适用于任意n>=1和1<=m<=n；有限穷举一至八阶，公式复核一至一百阶"
+    assumptions:
+      - "AST_B平衡字双射及rowmotion—右旋等变性采用第100节已发表构造的独立复现，不宣称新双射"
+      - "循环引理、Catalan本原块分解和Lagrange反演是经典输入；骨架保留合法Dyck旋转的重数但忘记相位"
+      - "主构造不读取保存目标、不使用局部层号模型或求解器，不把有限回归外推为定理"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第160.1—160.3节、定义160.1、定理160.1—160.3及公式160.1—160.14；第160.5节另给六阶非单射反例；当前正文：文档/定理/循环返回骨架与主带相位障碍.md"
+    code: ["src/typeb/transport/astb_cyclic_return_skeleton.py::legal_rotation_amounts", "src/typeb/transport/astb_cyclic_return_skeleton.py::minimum_cut_positions", "src/typeb/transport/astb_cyclic_return_skeleton.py::skeleton_multiset", "src/typeb/transport/astb_cyclic_return_skeleton.py::expected_dyck_return_count", "src/typeb/transport/astb_cyclic_return_skeleton.py::expected_balanced_legal_count", "src/typeb/transport/astb_cyclic_return_skeleton.py::phase_skeleton_noninjectivity_example", "测试/只读循环返回骨架相位障碍验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/运输/astb-cyclic-return-skeleton.json"
+        sha256: "b4042f02cdf86f1c1207af7b6905d1e48827da15a1ca3dc0ada19c78c5d6899f"
+    depends_on: [T117]
+    boundary: "a属于A(w) iff -a属于C(w)，每个合法Dyck旋转的返回数等于|A(w)|；A(Rw)=A(w)-1而S(Rw)=S(w)。带标记对(w,a)与D_(n,m)×Z_(2n)显式双射，故mA(n,m)=2nD(n,m)，并有D(n,m)=(m/n)binom(2n-m-1,n-m)、A(n,m)=2binom(2n-m-1,n-m)；平均合法相位数2n/(n+1)是平衡字等权比值。17576、2055、268284、31042及一百阶均为有限复核。六阶字111000110100与110100111000共享A=[0,6]和相同骨架多重集而带相位分配不同，故未配对(A,S)不是完整可逆坐标；该碰撞只是一个精确有限反例，不冒充任意阶新定理，也不构造自然partner。"
+
+  - id: T202
+    title: "主带共同本原骨架与rowmotion不变量／骨架型partner统一排除"
+    type: arbitrary_order_theorem
+    status: proved_principal_band_common_primitive_skeleton_and_two_class_partner_obstruction
+    orders: "主带相位与骨架适用于任意n>=1；partner排除适用于任意n>=2；有限主带复核二至一百阶10098个位置"
+    assumptions:
+      - "主带z_r=R^r(0^n1^n)与路径W_(n,r)的对应使用第100节规范化；Z_n、F_n、H_n分别为r=0、2n-1、2n-2"
+      - "正确partner的必要值s(Z_n)=n^2、s(F_n)=0、s(H_n)=1来自既有目标无关端点和唯一最长弦定理，不读取保存目标"
+      - "排除只针对rowmotion不变量及s=f(S)的骨架型统计量，不预设相位敏感或其他非不变构造成功或失败"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第160.4节、定理160.4—160.5及公式160.15—160.19；当前正文：文档/定理/循环返回骨架与主带相位障碍.md"
+    code: ["src/typeb/transport/astb_cyclic_return_skeleton.py::main_band_certificate", "src/typeb/transport/astb_cyclic_return_skeleton.py::build_analysis", "测试/只读循环返回骨架相位障碍验证.py::band_data"]
+    witnesses:
+      - path: "见证/运输/astb-cyclic-return-skeleton.json"
+        sha256: "b4042f02cdf86f1c1207af7b6905d1e48827da15a1ca3dc0ada19c78c5d6899f"
+    depends_on: [T201, T120, T117, T061]
+    boundary: "R^(n-r)z_r=1^n0^n是本原Dyck字，故主带唯一合法相位a=n-r、唯一最低切点c=n+r，全部位置共享S={1^n0^n}且|A|=1。Z_n、F_n、H_n在同一rowmotion轨道上，而n>=2时n^2、0、1两两不同，故任何轨道不变统计量均不能成为正确partner；骨架旋转不变使所有s=f(S)同属排除，包括合法相位数、返回组成和本原块函数。该结论不覆盖保留原字相位、面积联合或其他rowmotion非不变信息，也不宣称一切未来候选必须显式使用A(w)；10098个位置只是有限复核，未识别实际个体第二指数、自然area partner、完整目标分解或原问题。"
+
+
+  - id: T203
+    title: "面积分级返回相位多项式、旋转协变与q-Catalan聚合分解"
+    type: arbitrary_order_theorem
+    status: proved_return_phase_area_rotation_covariance_and_marked_q_catalan_factorization
+    orders: "普通Dyck面积首返递推、双变量带标记双射、旋转及单位根协变、聚合分解均适用于任意n>=1；有限穷举一至八阶，首返卷积复核一至五十阶"
+    assumptions:
+      - "AST_B平衡字双射及rowmotion—右旋等变性采用第100节已发表构造的独立复现，不宣称新双射"
+      - "普通Dyck面积alpha=sum_{i:d_i=1}h_(i-1)=sum_k(2k-1-p_k)，普通面积q-Catalan及首返递推为经典输入"
+      - "P_w=sum_{c属于C(w)}x^c q^alpha(R^(-c)w)在Z[q][x]/(x^(2n)-1)中定义；主构造不读取保存目标、不使用局部层号或求解器"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第161.1—161.3节、引理161.1、定义161.1、定理161.1—161.2及公式161.1—161.11；当前正文：文档/定理/面积分级返回相位多项式.md"
+    code: ["src/typeb/transport/astb_return_phase_area_polynomial.py::dyck_area", "src/typeb/transport/astb_return_phase_area_polynomial.py::dyck_area_from_one_positions", "src/typeb/transport/astb_return_phase_area_polynomial.py::return_phase_terms", "src/typeb/transport/astb_return_phase_area_polynomial.py::area_q_catalan", "src/typeb/transport/astb_return_phase_area_polynomial.py::verify_order", "测试/只读面积分级返回相位多项式验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/运输/astb-return-phase-area-polynomial.json"
+        sha256: "b9e0122b9706b89154bdc0b1534c810a4d06ac6e82a7ef455b43c0e32e62f764"
+    depends_on: [T201, T117]
+    boundary: "d=1u0v的首返分解给出alpha(d)=alpha(u)+(k-1)+alpha(v)，故C_n(q)=sum_k q^(k-1)C_(k-1)C_(n-k)。C(Rw)=C(w)+1且R^(-c-1)(Rw)=R^(-c)w，故P_(Rw)=xP_w，任意2n次单位根求值同步乘以该单位根；(w,c)与(D_n,c)的双射保持x^c q^alpha(d)，故sum_w P_w=C_n(q)(1+x+...+x^(2n-1))。17576、2055、31042、33097及五十阶均为有限复核。P是压缩而非完整坐标，四阶11100100与11011000共享q^4；周期字101010在本原六次单位根处消失，协变不保证非零或可解码。未构造自然partner。"
+
+  - id: T204
+    title: "主带返回相位单项式两两区分与相位忘却标量化障碍"
+    type: arbitrary_order_theorem
+    status: proved_principal_band_phase_monomial_separation_and_phase_forgetting_partner_obstruction
+    orders: "主带单项式及非不变性适用于任意n>=1；相位忘却partner排除适用于任意n>=2；有限主带复核二至五十阶2548个位置"
+    assumptions:
+      - "主带z_r=R^r(0^n1^n)与路径W_(n,r)的对应沿用第100、160节，Z_n、F_n、H_n分别为r=0、2n-1、2n-2"
+      - "正确partner必要值n^2、0、1来自既有目标无关端点和唯一最长弦定理，不读取保存目标"
+      - "排除仅针对只读取P_w(1,q)的统计量，不预设一般多项式或其他非不变构造成功或失败"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第161.4—161.5节、定理161.3—161.4及公式161.12—161.13；当前正文：文档/定理/面积分级返回相位多项式.md"
+    code: ["src/typeb/transport/astb_return_phase_area_polynomial.py::main_band_certificate", "src/typeb/transport/astb_return_phase_area_polynomial.py::fourth_order_collision_example", "src/typeb/transport/astb_return_phase_area_polynomial.py::periodic_root_vanishing_example", "测试/只读面积分级返回相位多项式验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/运输/astb-return-phase-area-polynomial.json"
+        sha256: "b9e0122b9706b89154bdc0b1534c810a4d06ac6e82a7ef455b43c0e32e62f764"
+    depends_on: [T203, T202, T201, T120, T117, T061]
+    boundary: "主带唯一切点n+r和合法Dyck字1^n0^n给出P_(z_r)=x^(n+r mod 2n)q^binom(n,2)，全部2n个多项式两两不同且每步右旋均改变，故该全局构造不是rowmotion不变量。x=1后整个主带坍缩为同一q^binom(n,2)，任何s=f(P(1,q))在Z_n、F_n、H_n上不能分别取n^2、0、1。一般P不被此排除，但非不变性不是partner充分条件，也未提出自然整数标量化。四阶碰撞和三阶单位根消失只是精确有限反例；2548个位置只是有限复核，未识别实际个体第二指数、完整目标分解或原问题。"
+
+  - id: T205
+    title: "合法旋转同面积、内在循环面积与AST_B面积相位乘积分解"
+    type: arbitrary_order_theorem_with_literature_reproduction_boundary
+    status: proved_same_area_return_count_factorization_and_rotation_laws
+    orders: "定义、同面积、返回数、乘积分解和旋转律适用于任意n>=1；有限穷举一至八阶，公式证书一至五十阶"
+    assumptions:
+      - "w是长度2n且含n个0、n个1的平衡二进制字，R为右旋，C(w)为最低切点集"
+      - "alpha为普通Dyck面积，Pi_w(x)=sum_{c属于C(w)}x^c，模x^(2n)-1"
+      - "循环面积名称不暗示外部首创；同型周期能量与q-s Catalan框架按文献复现处理"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第162.1—162.3节、定理162.1—162.2及引理162.1；当前正文：文档/定理/循环面积相位分解.md"
+    code: ["src/typeb/transport/astb_cyclic_area_phase_split.py::cyclic_area", "src/typeb/transport/astb_cyclic_area_phase_split.py::return_phase_terms", "src/typeb/transport/astb_cyclic_area_phase_split.py::verify_order", "测试/只读循环面积相位分解验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/运输/astb-cyclic-area-phase-split.json"
+        sha256: "ebe1395a87a58b9f0dd994714695725f0b714d42a3c74a1ed1655e6886380b9f"
+    depends_on: [T203, T201, T117]
+    boundary: "任意c属于C(w)均有alpha(R^(-c)w)=sum_{i:w_i=1}h_i-n min h=alpha_circ(w)，故P_w(x,q)=q^alpha_circ(w)Pi_w(x)；alpha_circ(Rw)=alpha_circ(w)，Pi_(Rw)=xPi_w，返回数r(R^(-c)w)=|C(w)|。非不变性只来自相位因子，不是切点间面积变化。17576个平衡字、31042个相位项、20875个循环面积系数和五十阶公式证书均为有限复核；循环面积本身不是partner，也未识别实际个体第二指数或原问题。"
+
+  - id: T206
+    title: "面积选相障碍、返回加权复现公式与循环面积极值类"
+    type: arbitrary_order_theorem_with_literature_reproduction_boundary
+    status: proved_area_pointing_obstruction_and_extrema_reproduced_return_weighted_enumeration
+    orders: "选相障碍、零面积及最大面积类适用于任意n>=1；返回加权枚举与首返递推为独立复现的文献输入；有限穷举一至八阶，公式证书一至五十阶"
+    assumptions:
+      - "canonical pointing须由合法切点普通面积本身选择，不允许另加编号、字典序或目标信息破平"
+      - "A_n(q)=sum_w q^alpha_circ(w)，G_n(q,z)=sum_{Dyck d}q^alpha(d)z^r(d)"
+      - "Schütz–Zahra, Mixed order phase transition in a locally constrained exclusion process, arXiv:2509.14467，仅作复现定位"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第162.3—162.6节、定理162.3—162.5、引理162.2及文献定位；当前正文：文档/定理/循环面积相位分解.md"
+    code: ["src/typeb/transport/astb_cyclic_area_phase_split.py::area_return_polynomials", "src/typeb/transport/astb_cyclic_area_phase_split.py::cyclic_area_q_polynomial", "src/typeb/transport/astb_cyclic_area_phase_split.py::main_band_certificate", "测试/只读循环面积相位分解验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/运输/astb-cyclic-area-phase-split.json"
+        sha256: "ebe1395a87a58b9f0dd994714695725f0b714d42a3c74a1ed1655e6886380b9f"
+    depends_on: [T205, T204, T202]
+    boundary: "全部合法切点面积相同，故argmin与argmax都等于C(w)，面积选相不能产生canonical pointing；循环面积旋转不变，不能成为正确partner。独立推出后检出文献同型结果，A_n(q)=2n sum_r G_(n,r)(q)/r=2n integral_0^1 G_n(q,z)/z dz及G_n=z sum_k q^(k-1)C_(k-1)G_(n-k)只登记为复现，不宣称外部首创。零面积恰为(10)^n的两个旋转字，最大面积binom(n,2)恰为主带2n字；2055个Dyck字、272000个联合系数、8162个多切点字和2548个主带位置均为有限复核，未构造自然partner或完整目标分解。"
+
+
+  - id: T207
+    title: "原点正负高度面积的旋转律、主带闭式与直接标量化失败"
+    type: arbitrary_order_theorem
+    status: proved_origin_height_area_rotation_laws_principal_band_formulas_and_scalarization_obstructions
+    orders: "高度面积定义、旋转律、补字协变、主带公式和九种直接标量化排除适用于任意n>=1（主带三点排除为n>=2）；有限穷举一至八阶，主带公式复核二至五十阶"
+    assumptions:
+      - "w为长度2n的平衡二进制字，h_i为原点锚定高度，A^-=-sum min(h_i,0)，A^+=sum max(h_i,0)，S=A^+-A^-"
+      - "主带z_r=R^r(0^n1^n)，d=min(r,2n-r)，Z_n、F_n、H_n分别为r=0、2n-1、2n-2"
+      - "必要值n^2、0、1沿用既有目标无关端点和唯一最长弦定理；只排除列出的直接标量化，不排除一切未知自然函数"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第163.2—163.4节、定理163.3—163.4及公式163.4—163.17；当前正文：文档/定理/原点高度面积与周期稳定子.md"
+    code: ["src/typeb/transport/astb_origin_height_stabilizer.py::height_areas", "src/typeb/transport/astb_origin_height_stabilizer.py::rotation_law_rhs", "src/typeb/transport/astb_origin_height_stabilizer.py::main_band_certificate", "测试/只读原点高度稳定子验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/运输/astb-origin-height-stabilizer.json"
+        sha256: "af48b9630af9a167a17d36c6db4241767bbb8ac0f89c2a6c1dd148b0ccd0e139"
+    depends_on: [T205, T204, T201, T120, T117]
+    boundary: "S(Rw)-S(w)按末位为+2n或-2n，故S mod 2n旋转不变；A^±另有精确计数型旋转律。主带(A^-,A^+)=((n-d)^2,d^2)，在Z_n、F_n、H_n分别为(n^2,0)、((n-1)^2,1)、((n-2)^2,4)，所以A^±、S、|S|、总面积、深度、高度及振幅均不能直接给出必要值n^2、0、1。H_w虽满足H_(Rw)=xH_w且有主带基多项式，但未提出自然整数标量化。17576字、268284轨道项和2548主带位置均为有限复核；未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。"
+
+  - id: T208
+    title: "周期稳定子排除等变典范指向并强制几何相位因子与单位根消失"
+    type: arbitrary_order_theorem
+    status: proved_stabilizer_pointing_obstruction_geometric_factorization_and_root_vanishing
+    orders: "任意平衡字及任意非平凡旋转稳定子；有限穷举一至八阶，交错周期族公式复核二至五十阶"
+    assumptions:
+      - "指向满足kappa(Rw)=kappa(w)+1 mod 2n，不要求其位于合法切点集，也不要求面积意义或自然性"
+      - "F_w为满足F_(Rw)=xF_w的任意系数多项式，g为w的最小正旋转周期，m=2n"
+      - "稳定子论证属于初等群作用事实；公开未检出不构成外部首创声明"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第163.1、163.4节、定理163.1—163.2及公式163.1—163.3、163.18；当前正文：文档/定理/原点高度面积与周期稳定子.md"
+    code: ["src/typeb/transport/astb_origin_height_stabilizer.py::minimal_rotation_period", "src/typeb/transport/astb_origin_height_stabilizer.py::geometric_factor", "src/typeb/transport/astb_origin_height_stabilizer.py::alternating_period_certificate", "测试/只读原点高度稳定子验证.py::factor"]
+    witnesses:
+      - path: "见证/运输/astb-origin-height-stabilizer.json"
+        sha256: "af48b9630af9a167a17d36c6db4241767bbb8ac0f89c2a6c1dd148b0ccd0e139"
+    depends_on: [T207, T205, T203, T202]
+    boundary: "R^pw=w且1<=p<2n时，等变指向迫使p=0 mod 2n，故不存在；即使不限制合法切点也同样失败。最小周期g给出F_w=B_w(1+x^g+...+x^(2n-g))，所以在zeta^g≠1时F_w(zeta)=0，适用于返回相位Pi_w和全轨道高度面积H_w。交错字(10)^n精确给出Pi=1+x^2+...+x^(2n-2)及H=(v^n+xu^n)(1+x^2+...+x^(2n-2))。不宣称本原字不消失、协变即可解码或相位是完整坐标；108个非本原字、216个非平凡因子及四十九阶交错族均为有限复核，未构造自然partner或原问题解答。"
+
+  - id: T209
+    title: "合法高度纤维的零负面积支撑与返回相位坍缩"
+    type: arbitrary_order_theorem
+    status: proved_legal_height_fiber_zero_support_and_return_phase_collapse
+    orders: "任意n>=1及任意平衡字、合法相位；有限穷举一至八阶，主带公式复核二至五十阶"
+    assumptions:
+      - "沿用第161—163节的最低切点集C(w)、普通Dyck面积alpha、循环面积alpha_circ、返回相位Pi_w及全轨道高度面积H_w"
+      - "[u^0]表示保留A^-=0的全部项而保留x,v；不是忘却相位或正高度面积"
+      - "Dyck恒等式A^+=2alpha+n按Owczarek–Prellberg文献复现登记，不宣称外部首创"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第164.1节、定理164.1—164.2及公式164.1—164.4；当前正文：文档/定理/本原块提升与合法纤维.md"
+    code: ["src/typeb/transport/astb_primitive_block_fiber.py::height_areas", "src/typeb/transport/astb_primitive_block_fiber.py::legal_slice", "src/typeb/transport/astb_primitive_block_fiber.py::main_band_certificate", "测试/只读本原块合法纤维验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/运输/astb-primitive-block-fiber.json"
+        sha256: "f730b528e9b507cb05d1d5818cfce4e68c878bd791ec20c63a8b8b1eb25177d1"
+    depends_on: [T207, T205, T203, T202]
+    boundary: "A^-(R^-r w)=0当且仅当r属于C(w)，且合法项均有A^+=2alpha_circ+n，故[u^0]H_w=v^(2alpha_circ+n)Pi_w=v^nP_w(x,v^2)。合法纤维没有产生新的双变量信息；超出旧对象的信息只能位于非合法相位，但全轨道也未被称为完整可逆坐标。主带切片为x^(n+r)v^(n^2)。31042个合法纤维项和2548个主带位置均为有限复核，未构造自然整数标量化、自然partner或原问题解答。"
+
+  - id: T210
+    title: "旋转本原块的全轨道提升、返回纤维放大与根滤波下降"
+    type: arbitrary_order_theorem
+    status: proved_primitive_block_full_orbit_lift_return_scaling_and_root_descent
+    orders: "任意平衡字及其最小周期分解w=b^k；有限穷举一至八阶，重复主带基块公式复核至半长五十"
+    assumptions:
+      - "g为w的最小正旋转周期，b=w_1...w_g，k=2n/g；总平衡迫使g=2a且b为旋转本原平衡字"
+      - "G_(g,k)(x)=1+x^g+...+x^((k-1)g)；本原块分解不选择合法切点，不是canonical pointing"
+      - "旋转本原字、循环引理与几何级数为经典输入；公开未检出不构成外部首创声明"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第164.2—164.3节、定理164.3—164.4及公式164.5—164.17；当前正文：文档/定理/本原块提升与合法纤维.md"
+    code: ["src/typeb/transport/astb_primitive_block_fiber.py::primitive_block", "src/typeb/transport/astb_primitive_block_fiber.py::lifted_terms", "src/typeb/transport/astb_primitive_block_fiber.py::mountain_block_certificate", "src/typeb/transport/astb_primitive_block_fiber.py::detailed_examples", "测试/只读本原块合法纤维验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/运输/astb-primitive-block-fiber.json"
+        sha256: "f730b528e9b507cb05d1d5818cfce4e68c878bd791ec20c63a8b8b1eb25177d1"
+    depends_on: [T209, T208, T205, T202]
+    boundary: "H_(b^k)=H_b(x,u^k,v^k)G_(g,k)，最低切点、返回数、循环面积均按k放大；在2n次单位根zeta处，zeta^g≠1时严格为0，zeta^g=1时为k倍本原块在缩放变量处的求值，相容不自动保证非零。重复主带基块统一主带和交错周期族；b=110010、k=2给出Pi=(1+x^4)(1+x^6)，故基多项式不必单项式。108个非本原字、1524个周期轨道项、216次非平凡相容根复核及207个基块对均为有限计算；未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。"
+
+
+  - id: T211
+    title: "有符号高度轨道的原点高度恒等式、逐比特逆解码与完整相位坐标"
+    type: arbitrary_order_theorem
+    status: proved_signed_height_orbit_lossless_bit_decoding_and_complete_phase_labeled_coordinates
+    orders: "任意n>=1、任意平衡字及全部2n个相位；有限穷举一至八阶"
+    assumptions:
+      - "m=2n，h为原点锚定高度并作周期延拓，H=sum_(r=0)^(m-1)h_r，s_r=A^+(R^-r w)-A^-(R^-r w)"
+      - "S_w(x)=sum_rs_rx^r与L_w(x,y)=sum_rx^ry^(s_r)=H_w(x,y^-1,y)是两种不同对象；完整坐标只指无损可逆"
+      - "有符号格路径面积与线性代数反演为经典工具；公开未检出不构成外部首创声明"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第165.1节、定理165.1及公式165.1—165.5；当前正文：文档/定理/有符号高度轨道解码.md"
+    code: ["src/typeb/transport/astb_signed_height_orbit.py::signed_orbit", "src/typeb/transport/astb_signed_height_orbit.py::signed_orbit_from_profile", "src/typeb/transport/astb_signed_height_orbit.py::decode_signed_orbit", "src/typeb/transport/astb_signed_height_orbit.py::recovered_height_profile", "测试/只读有符号高度轨道验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/运输/astb-signed-height-orbit.json"
+        sha256: "7b480dcb8debd15030e7fd22622edfab16d0e28559b3933483e3d4306ca5c6c1"
+    depends_on: [T209, T207, T203]
+    boundary: "s_r=H-2nh_r，s_0=H，h_r=(s_0-s_r)/(2n)，且s_r-s_(r+1)=2n(2w_(r+1)-1)，故完整相位向量可逐比特解码，S_w、L_w和H_w均为完整相位标签坐标。每条轨道零和，但完备只是原字高度剖面的可逆重编码，不是低维压缩、自然整数标量化或自然partner。17576字与268284项均为有限复核；实际个体第二指数、完整目标分解和原问题未解决。"
+
+  - id: T212
+    title: "有符号轨道的根滤波、补字聚合零和与无序相位忘却碰撞"
+    type: arbitrary_order_theorem_and_exact_finite_counterexample
+    status: proved_root_filter_complement_aggregate_zero_and_exact_unordered_phase_forgetting_collision
+    orders: "根滤波、补字对合及全空间零多项式适用于任意n>=1；四阶无序忘却碰撞是精确有限反例"
+    assumptions:
+      - "A_w(x)=sum_(j=1)^(2n)(2w_j-1)x^(j-1)，全部运算在Z[x]/(x^(2n)-1)或精确单位根求值中进行"
+      - "U_w(y)=L_w(1,y)=sum_ry^(s_r)是无序Laurent对象，不等于线性相位积分S_w(1)=sum_rs_r"
+      - "四阶碰撞只否定U_w的普遍完备性，不宣称单个固定根可解码所有平衡字"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第165.2—165.3节、定理165.2—165.3及公式165.6—165.16；当前正文：文档/定理/有符号高度轨道解码.md"
+    code: ["src/typeb/transport/astb_signed_height_orbit.py::cyclic_difference", "src/typeb/transport/astb_signed_height_orbit.py::evaluate_at_i", "src/typeb/transport/astb_signed_height_orbit.py::unphased_multiset", "src/typeb/transport/astb_signed_height_orbit.py::collision_certificate", "测试/只读有符号高度轨道验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/运输/astb-signed-height-orbit.json"
+        sha256: "7b480dcb8debd15030e7fd22622edfab16d0e28559b3933483e3d4306ca5c6c1"
+    depends_on: [T211, T203]
+    boundary: "(1-x^-1)S_w=2nA_w，故非主根处S_w消失当且仅当步序列Fourier和消失；S_w(1)=0，S_w(-1)=2n*sum_j(-1)^(j-1)w_j。补字使轨道反号，故固定阶全空间S_w之和为零。11100100与11011000共享合法切片v^12、无序U=y^-12+3y^-4+3y^4+y^12及1、-1求值，却有不同相位轨道，并在i处分别为16+16i、16-16i。线性积分不宣称U恒为零，四阶反例与72个聚合零系数均为有限证据；未构造自然partner或原问题解答。"
+
+  - id: T213
+    title: "有符号高度轨道的旋转本原块提升与主带锯齿闭式"
+    type: arbitrary_order_theorem
+    status: proved_signed_orbit_primitive_block_lift_root_descent_and_principal_band_sawtooth_formula
+    orders: "任意旋转本原块分解w=b^k、任意2n次相容或不相容单位根及任意主带相位；有限穷举一至八阶，主带复核一至五十阶"
+    assumptions:
+      - "g为本原平衡块b的长度，G_(g,k)=1+x^g+...+x^((k-1)g)，z_r=R^r(0^n1^n)"
+      - "有符号系数自身按k放大，因此相容根总因子为k^2；不得与第164节完整高度轨道的k倍根下降混写"
+      - "本原块下降不是canonical pointing，相容根不自动非零"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第165.4节、定理165.4—165.5及公式165.17—165.21；当前正文：文档/定理/有符号高度轨道解码.md"
+    code: ["src/typeb/transport/astb_signed_height_orbit.py::lift_signed_orbit", "src/typeb/transport/astb_signed_height_orbit.py::main_band_certificate", "src/typeb/transport/astb_signed_height_orbit.py::detailed_examples", "测试/只读有符号高度轨道验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/运输/astb-signed-height-orbit.json"
+        sha256: "7b480dcb8debd15030e7fd22622edfab16d0e28559b3933483e3d4306ca5c6c1"
+    depends_on: [T211, T210]
+    boundary: "s_(c+gj)(b^k)=k*s_c(b)，S_(b^k)=k*S_b*G_(g,k)；不相容根处为0，相容根处为k^2*S_b(zeta)。主带基字满足s_r=n(2min(r,2n-r)-n)，S_(z_0)(-1)=n((-1)^n-1)，右旋仅将相位多项式乘以x^r。108个非本原字、1524个周期项、2550个主带旋转和171700个主带系数均为有限复核；本原块提升不给出自然标量化、自然partner、完整目标分解或原问题解答。"
+
+
+  - id: T214
+    title: "平衡拼接的高度多项式加性与无序高度—有符号轨道换算"
+    type: arbitrary_order_theorem
+    status: proved_balanced_concatenation_height_additivity_and_unordered_laurent_conversion
+    orders: "任意平衡字a、b及任意n>=1；有限穷举一至八阶，左右各一至三阶拼接交叉复核"
+    assumptions:
+      - "V_w(z)=sum_(r=0)^(2n-1)z^(h_r)排除每块终点，H_w=sum_(r=0)^(2n-1)h_r，U_w(y)=sum_ry^(s_r)"
+      - "第159轮恒等式s_r=H_w-2nh_r已独立证明；本主张不增加U_ab的简单乘法规则"
+      - "平衡拼接与格路径高度为经典输入；公开未检出不构成外部首创声明"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第166.1节、定理166.1及公式166.1—166.5；当前正文：文档/定理/联合相位忘却本原碰撞.md"
+    code: ["src/typeb/transport/astb_joint_phase_forgetting.py::height_polynomial", "src/typeb/transport/astb_joint_phase_forgetting.py::unordered_from_height", "src/typeb/transport/astb_joint_phase_forgetting.py::concatenation_certificate", "测试/只读联合相位忘却验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/运输/astb-joint-phase-forgetting.json"
+        sha256: "82cb26df1604c989fe0eedf47dece3dbedf9ea0c9686ad936914a02baa5d41a9"
+    depends_on: [T211, T209]
+    boundary: "V_(ab)=V_a+V_b且H_(ab)=H_a+H_b，后一块原点补上前一块被排除的终点，不能误减1；U_w(y)=y^(H_w)V_w(y^(-2n))。该换算保留无序高度重数但忘却相位，不提供U_ab的简单乘积律，也不恢复原字。17576字、268284轨道项、784对拼接、8288个拼接高度项和3020个合并系数均为有限复核；未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。"
+
+  - id: T215
+    title: "合法返回面积与无序高度联合忘却的任意阶本原碰撞族"
+    type: arbitrary_order_theorem_and_exact_counterexample_family
+    status: proved_primitive_joint_phase_forgetting_collisions_in_every_order_at_least_four
+    orders: "任意n>=4；显式公式、第一返回分解和本原性均为任意阶证明，有限逐阶复核四至五十阶"
+    assumptions:
+      - "w_(n,1)=(10)^(n-4)11100100，w_(n,2)=(10)^(n-4)11011000；联合键(P_w,U_w)不含完整相位标签轨道"
+      - "P_w使用第155轮最低切点与合法Dyck面积定义，合法旋转同面积使用第156轮定理，完整轨道单射使用第159轮逆解码"
+      - "第一返回分解和循环字本原性为经典工具；公开未检出不构成外部首创声明"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第166.2—166.3节、定理166.2—166.3及公式166.6—166.15；当前正文：文档/定理/联合相位忘却本原碰撞.md"
+    code: ["src/typeb/transport/astb_joint_phase_forgetting.py::family_words", "src/typeb/transport/astb_joint_phase_forgetting.py::verify_family_order", "src/typeb/transport/astb_joint_phase_forgetting.py::first_return_components", "src/typeb/transport/astb_joint_phase_forgetting.py::family_certificate", "测试/只读联合相位忘却验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/运输/astb-joint-phase-forgetting.json"
+        sha256: "82cb26df1604c989fe0eedf47dece3dbedf9ea0c9686ad936914a02baa5d41a9"
+    depends_on: [T214, T212, T211, T205, T203]
+    boundary: "两字均为面积4、高度和n+8的旋转本原Dyck字，共享V=(n-3)+(n-1)z+3z^2+z^3、U=(n-3)y^(n+8)+(n-1)y^(8-n)+3y^(8-3n)+y^(8-5n)及P=q^4*sum_(j=0)^(n-4)x^(2j)，但完整相位轨道不同且可分别解码。唯一长度8第一返回分量排除非平凡保持旋转。因此(P,U)在本原Dyck字上于每个n>=4均非单射；不否定其他相位信息或未来统计量，也不构造自然partner。四至五十阶47对、94字、5076轨道项及2256个合法面积项均为有限复核，原问题未解决。"
