@@ -546,9 +546,9 @@ class Round130Tests(unittest.TestCase):
         for phrase in ("定理136.1", "定理136.2", "定理136.3", "有限证伪136.4",
                        "原问题仍未解决", "不排除一般非均匀", HASH, AUDIT_HASH):
             self.assertIn(phrase, theorem)
-        self.assertIn("当前正式成果到第141轮", readme)
-        self.assertIn("第 57—147 节分别记录第 51—141 轮", outcomes)
-        self.assertIn("through_round: 141", registry)
+        self.assertIn("当前正式成果到第160轮", readme)
+        self.assertIn("第 57—166 节分别记录第 51—160 轮", outcomes)
+        self.assertIn("through_round: 160", registry)
         self.assertIn("id: T153", registry)
         self.assertIn("第130轮聚焦验收记录", reproduction)
         self.assertIn("只读面积四越区纤维均匀轨道输运验证.py",

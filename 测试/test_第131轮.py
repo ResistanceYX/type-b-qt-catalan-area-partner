@@ -360,9 +360,9 @@ class Round131Tests(unittest.TestCase):
         for phrase in ("定理137.1","定理137.2","有限完成137.3","原问题仍未解决",HASH,AUDIT_HASH):
             self.assertIn(phrase,theorem)
         self.assertIn("第145轮",log)
-        self.assertIn("当前正式成果到第141轮",readme)
-        self.assertIn("第 57—147 节分别记录第 51—141 轮",outcomes)
-        self.assertIn("through_round: 141",registry)
+        self.assertIn("当前正式成果到第160轮",readme)
+        self.assertIn("第 57—166 节分别记录第 51—160 轮",outcomes)
+        self.assertIn("through_round: 160",registry)
         self.assertIn("id: T154",registry)
         self.assertIn("第131轮聚焦验收记录",reproduction)
         self.assertIn("只读面积四越区纵向曲率输运验证.py",

@@ -360,10 +360,10 @@ class Round140Tests(unittest.TestCase):
             self.assertIn(phrase, theorem)
         self.assertIn("第141轮", log)
         self.assertIn("KeyError: 2", log)
-        self.assertIn("当前正式成果到第141轮", (ROOT / "README.md").read_text(encoding="utf-8"))
-        self.assertIn("第 57—147 节分别记录第 51—141 轮", (ROOT / "成果.md").read_text(encoding="utf-8"))
+        self.assertIn("当前正式成果到第160轮", (ROOT / "README.md").read_text(encoding="utf-8"))
+        self.assertIn("第 57—166 节分别记录第 51—160 轮", (ROOT / "成果.md").read_text(encoding="utf-8"))
         registry = (ROOT / "主张登记.yaml").read_text(encoding="utf-8")
-        self.assertIn("through_round: 141", registry)
+        self.assertIn("through_round: 160", registry)
         self.assertIn("id: T173", registry); self.assertIn("id: T174", registry)
         self.assertIn("第140轮聚焦验收记录", (ROOT / "文档" / "复现.md").read_text(encoding="utf-8"))
         test_readme = (ROOT / "测试" / "README.md").read_text(encoding="utf-8")
@@ -373,7 +373,7 @@ class Round140Tests(unittest.TestCase):
         counts = (sum(x.startswith('run("测试/只读') for x in lines),
                   sum('"--verify"' in x or '"--verify-audit"' in x for x in lines),
                   sum("typeb/core/research.py" in x for x in lines))
-        self.assertEqual(counts, (69, 86, 1))
+        self.assertEqual(counts, (88, 108, 1))
         self.assertEqual(digest(WITNESS), HASH); self.assertEqual(digest(AUDIT), AUDIT_HASH)
         for name, expected in OLD_WITNESSES.items():
             self.assertEqual(digest(ROOT / "见证" / "行运动" / name), expected, name)

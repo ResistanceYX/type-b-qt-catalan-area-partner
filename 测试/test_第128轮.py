@@ -524,7 +524,7 @@ class Round128Tests(unittest.TestCase):
                        "KeyError: ('C', 3)", "B(3,3)", "不自动开始第129轮"):
             self.assertIn(phrase, log)
         registry = (ROOT / "主张登记.yaml").read_text(encoding="utf-8")
-        for phrase in ("through_round: 141", "id: T151", HASH, AUDIT_HASH,
+        for phrase in ("through_round: 160", "id: T151", HASH, AUDIT_HASH,
                        "original_problem_solved: false"):
             self.assertIn(phrase, registry)
         for name, expected in OLD_WITNESSES.items():
@@ -535,10 +535,10 @@ class Round128Tests(unittest.TestCase):
                          "文档/定理/README.md", "文档/路线图.md", "测试/快速检查.py"):
             self.assertIn("128", (ROOT / relative).read_text(encoding="utf-8"), relative)
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
-        self.assertIn("当前正式成果到第141轮", readme)
+        self.assertIn("当前正式成果到第160轮", readme)
         self.assertIn("面积四越区常单位缺陷.md", readme)
         outcomes = (ROOT / "成果.md").read_text(encoding="utf-8")
-        self.assertIn("第 57—147 节分别记录第 51—141 轮", outcomes)
+        self.assertIn("第 57—166 节分别记录第 51—160 轮", outcomes)
         self.assertIn("33条个体层号分歧", outcomes)
         theorem_index = (ROOT / "文档" / "定理" / "README.md").read_text(encoding="utf-8")
         self.assertIn("| 134 | [面积四越区常单位缺陷]", theorem_index)
@@ -563,16 +563,16 @@ class Round128Tests(unittest.TestCase):
         read_only = sum(line.startswith('run("测试/只读') for line in lines)
         verifies = sum('"--verify"' in line or '"--verify-audit"' in line for line in lines)
         base = sum('typeb/core/research.py' in line for line in lines)
-        self.assertEqual((read_only, verifies, base), (69, 86, 1))
+        self.assertEqual((read_only, verifies, base), (88, 108, 1))
 
     def test_15_registry_check_and_all_frozen_hashes_remain_fixed(self) -> None:
         checked = subprocess.run([sys.executable, "测试/检查登记.py"], cwd=ROOT, text=True,
                                  stdout=subprocess.PIPE, stderr=subprocess.PIPE)
         self.assertEqual(checked.returncode, 0, checked.stderr)
         registry = json.loads(checked.stdout)
-        self.assertEqual(registry["claims_checked"], 180)
-        self.assertEqual(registry["witness_hash_records_checked"], 176)
-        self.assertEqual(registry["through_round"], 138)
+        self.assertEqual(registry["claims_checked"], 229)
+        self.assertEqual(registry["witness_hash_records_checked"], 223)
+        self.assertEqual(registry["through_round"], 160)
         self.assertFalse(registry["original_problem_solved"])
         self.assertEqual(digest(WITNESS), HASH)
         self.assertEqual(digest(AUDIT), AUDIT_HASH)

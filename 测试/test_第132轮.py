@@ -352,9 +352,9 @@ class Round132Tests(unittest.TestCase):
         for phrase in ("定理138.1","定理138.2","有限完成138.3","原问题仍未解决",HASH,AUDIT_HASH):
             self.assertIn(phrase,theorem)
         self.assertIn("第145轮",log)
-        self.assertIn("当前正式成果到第141轮",readme)
-        self.assertIn("第 57—147 节分别记录第 51—141 轮",outcomes)
-        self.assertIn("through_round: 141",registry)
+        self.assertIn("当前正式成果到第160轮",readme)
+        self.assertIn("第 57—166 节分别记录第 51—160 轮",outcomes)
+        self.assertIn("through_round: 160",registry)
         self.assertIn("id: T155",registry)
         self.assertIn("第132轮聚焦验收记录",reproduction)
         self.assertIn("只读面积四越区cohort曲率冻结验证.py",(ROOT/"测试"/"README.md").read_text(encoding="utf-8"))

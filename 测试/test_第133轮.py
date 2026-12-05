@@ -340,9 +340,9 @@ class Round133Tests(unittest.TestCase):
         for phrase in ("定理139.1","定理139.2","有限完成139.3","非识别139.4","原问题仍未解决",HASH,AUDIT_HASH):
             self.assertIn(phrase,theorem)
         self.assertIn("第145轮",log)
-        self.assertIn("当前正式成果到第141轮",readme)
-        self.assertIn("第 57—147 节分别记录第 51—141 轮",outcomes)
-        self.assertIn("through_round: 141",registry)
+        self.assertIn("当前正式成果到第160轮",readme)
+        self.assertIn("第 57—166 节分别记录第 51—160 轮",outcomes)
+        self.assertIn("through_round: 160",registry)
         self.assertIn("id: T159",registry)
         self.assertIn("第133轮聚焦验收记录",reproduction)
         self.assertIn("只读面积四越区联合cohort延拓验证.py",(ROOT/"测试"/"README.md").read_text(encoding="utf-8"))

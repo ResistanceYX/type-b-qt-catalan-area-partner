@@ -313,7 +313,7 @@ class Round121Tests(unittest.TestCase):
         for phrase in (HASH, "证据分级", "保存目标", "有限证伪", "任意阶"):
             self.assertIn(phrase, log)
         registry = (ROOT / "主张登记.yaml").read_text(encoding="utf-8")
-        self.assertIn("through_round: 128", registry)
+        self.assertIn("through_round: 160", registry)
         self.assertIn("id: T144", registry)
         self.assertIn(HASH, registry)
         for relative in ("README.md", "成果.md", "文档/复现.md", "测试/README.md",
