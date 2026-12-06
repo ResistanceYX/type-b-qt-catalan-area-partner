@@ -1,13 +1,28 @@
 schema_version: 1
 snapshot:
-  through_round: 160
+  through_round: 175
   segment: null
-  updated_on: "2026-12-05"
+  updated_on: "2026-12-06"
   original_problem_solved: false
   natural_target_independent_partner_found: false
   complete_stable_zone_proved: false
   complete_path_decomposition_for_general_n_proved: false
 notes:
+  - "第175轮新增T251—T253及第181节；独立引入Ricardo Mamede的Type A/B NN—NC双射，Definition 3明确单根反链逐根固定，故秩一像恰为全部n^2个NC反射，而非由根数与反射数相同反推。固定r_1=e_1、r_i=e_i-e_(i-1)，三类正根e_i、e_i-e_j、e_i+e_j的Stump面积分别为2i-1、2(i-j)-1、2(i+j-1)，高度分别为i、i-j、i+j；因此短根和差根面积为2ht-1，和根为2ht-2，统一有floor(area/2)=ht-1。秩一面积多项式、一次系数n及总面积n(8n^2-3n+1)/6均有任意阶证明。根序按高度分级使每条覆盖只增加一条单根；七类覆盖共(n-1)(2n-1)条，其中n-1条短根到和根的边增量1，其余2(n-1)^2条增量2，故面积沿每条Mamede根序覆盖严格增加。Mamede双射、单根固定、根系与根序为明确文献复现；面积—高度公式、面积多项式、覆盖分类及增量分布公开未检出，不构成外部首创。一至十阶385个正根与615条覆盖、一至五阶4282个带号排列和350个NC元素、完整55个秩一NC对照，以及一至五十阶42925个根单元和82075条公式覆盖均为有限复核。唯一正式见证15997字节，SHA-256为20eb6307381b30b863c5eee4ffcf36b263bc6fa75a9b769e1e685d72ad468e2b；独立标准库端从欧氏向量恢复坐标、以超平面反射生成带号排列，普通与优化模式逐字节一致。未构造partner候选，不读取保存目标、不调用求解器、不运行保存目标审计。自然partner、实际个体第二指数、任意阶实际保存目标、完整目标分解和原问题仍未解决；不打包、不上传、不开始第176轮。"
+  - "第174轮新增T248—T250及第180节；独立引入Rodica Simion的Type B非交叉分拆(L,R)编码、秩rk=n-|L|、公共元素删除及对称布尔分解，正式问题收窄到基本对角布尔块B(empty,empty)={eta(S,S)}。任意阶证明NC一行记法负项绝对值随位置严格递减，从而Stump面积l_S(rev(w))化为inv(w_+)+sum_(w_p<0)(p-1-w_p)。令T=[n]\\S，则T为空时面积、秩均为0；T非空时面积2max(T)-|T|、秩|T|，联合多项式为1+sum_(m=1)^n t^m sum_(h=m)^n binom(h-1,m-1)q^(2h-m)。公共元素覆盖的细减粗面积差：T={i}时1-2i；i<maxT时为1；i=maxT且|T|>=2时为1-2(maxT-max(T\\{i}))。从S=empty顶端出发，i<n时差分+1而i=n时差分-1，故任意n>=2面积沿同类覆盖可增可减。Simion定义与Stump接口为明确文献复现；紧凑公式、对角闭式及覆盖差分公开未检出，不构成外部首创。一般直接父块局部律虽在一至七阶8433条探索边上成立，但两点块、中心对称及双负退化未纳入本轮一般证明，故不登记为任意阶定理。一至六阶扫描50362个带号排列、检查1274个NC元素及1274个(L,R)对；对角块穷举一至十阶2046个元素和9217条覆盖边；一至五十阶22100个代表单元和1275条顶端边均为有限复核。唯一正式见证12466字节，SHA-256为26d0a4fa74bca42787bb2ce566ede6bc8d20820804d8e3748eb04b05cb15d802；独立端不导入typeb，以Reiner外层块删除反取(L,R)，普通与优化模式逐字节一致。未构造partner候选，不读取保存目标、不调用求解器、不运行保存目标审计。自然partner、实际个体第二指数、完整目标分解和原问题仍未解决；不打包、不上传、不开始第175轮。"
+  - "第173轮新增T245—T247及第179节；独立引入Reiner的Type B非交叉分拆、Athanasiadis块型计数、Kim的整数分拆类型及Cheng–Eu–Fu–Yao的轨道支撑映射，固定c=(2,...,n,-1)、K(w)=cw^(-1)与Stump原面积l_S(rev(w))。显式族w_(n,j)=(1,...,j-1,-j,j+1,...,n)是对合；K(w_(n,j))的正轨道为(1,...,j,-(j+1),...,-n)，故l_T(w)=1、l_T(K(w))=n-1，任意阶均属于NC。其Reiner块型均为一个大小2零块和n-1对非零单点块，即lambda=(1^(n-1))；由零块大小2(n-|lambda|)恢复及轨道—块双射，完整纤维恰为这n个元素。rev不改变该族，Brenti公式给出面积(j-1)+j=2j-1，故同一纤维面积恰为1,3,...,2n-1，每个n>=2均有同块型异面积碰撞，跨度2n-2。该定理只证明面积不是Reiner块型的函数，不排除任何块型函数成为area partner：局部贡献t^(s(lambda))(q+q^3+...+q^(2n-1))不必独自对称，其他纤维可能补偿；不得把碰撞升级为全类排除。Reiner定义、Athanasiadis计数和轨道—块映射为明确文献复现；显式族、面积闭式与不可恢复性公开未检出，不构成外部首创。一至六阶共扫描50362个带号排列、1274个NC元素、74个块型纤维，62个块型存在面积碰撞，全部纤维大小符合计数公式；一至五十阶1275个闭式族成员及独立ballot面积边际均为有限复核。唯一正式见证116441字节，SHA-256为d94b5484f6f540e95fb309813a76c261ec5205111fb61eddc42cfd932beeaa37；独立标准库端普通与优化模式输出一致。未构造partner候选，不读取保存目标、不调用求解器、不运行保存目标审计。自然partner、实际个体第二指数、完整目标分解和原问题仍未解决。第175轮仅为暂定打包点，本轮不打包、不上传、不开始第174轮。"
+  - "第172轮新增T242—T244及第178节；独立引入Christian Stump学位论文Definition 2.31与Proposition 2.33的Type B双倍major及Gaussian二项式边际，固定m(D)=neg(D)+sum_(D_iD_(i+1)=EN)(2n-i)，不扫描反转、补字、下降权重或端点修补。反向字EN对应原字NE，Abel求和给出任意阶恒等式m(D)=maj_EN(D^R)；Z_n=(NE)^n、F_n=N^(2n)、H_n=N^(2n-1)E的面积分别为0、n^2、n^2-1，m值分别为n^2、0、1，三个必要端点全部通过。任意阶证明m(D)=1当且仅当D=H_n；第105节面积一完整分类给出m(A_(n,j))=(n-1)^2+1+2j（0<=j<=n-2）与m(B_n)=n^2-1，故B_n实现联合单元(1,n^2-1)，第169轮近满转置障碍不适用。若m是area partner，q,t对称性强制统计量边际等于面积边际；但一次纤维基数恒为1，而n>=2时面积一纤维有n条，故每个n>=2均被排除，证明不读取保存目标、不使用C002。Stump命题经形式变量替换给出sum_D x^(m(D))=[2n choose n]_x，属于明确文献复现；反向恒等式、一次纤维唯一性和面积一闭式公开未检出，不构成外部首创。一至七阶4706条路径、1262个联合单元、4706次反向恒等式及转移恒等式复核，联合对称与面积边际匹配均仅在一阶；面积一闭式复核49阶、端点公式50阶，均为有限验证。二阶首个非对称单元为(area,m)=(1,2)系数1而(2,1)系数0。唯一正式见证456732字节，SHA-256为cfc8149f170cbb0360acbc2d96fac2a466b41f3ccf9d88f60b2d17712cf0df8e；独立标准库端以平衡二进制字普通EN-major复核Gaussian边际，并逐字段、逐规范字节重放。未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。第175轮仅为暂定打包点，本轮不打包、不上传、不开始第173轮。"
+  - "第171轮新增T239—T241及第177节；独立引入Han–Lee–Li–Loehr的Type A successor map，经既有gamma(D)=double(mu(D))坐标研究直接运输。自共轭gamma自动满足successor定义域；非空source的像仍自共轭当且仅当source为偶值成对楼梯E_m=(2m,2m,...,2,2)，其像为奇值成对楼梯O_m。严格坐标大小分别为m(m+1)+ceil(m/2)与m(m+1)+1+floor(m/2)，故原Type B面积只在偶数m时下降1，奇数m保持不变；空图另给出F_n到H_n的面积降一箭头。E_m、O_m恰在n>=m+1拟合实际路径，固定阶共有n条运输箭头、(n+1)//2条面积降一及n//2条面积不变。所有第一步像(1)或O_m都不能再次形成自共轭successor像，故不存在两条首尾相接的运输箭头或三路径链。普通图size增1不等于严格坐标size增1，根源是doubled图的对角行数改变；raw dinv增量不登记为partner。successor性质为明确文献复现，deficit至多11结果不扩大为完整分解；自共轭分类公开未检出不构成外部首创。一至七阶4706条路径、3431个同三角形像、28条运输箭头、16条面积降一、12条面积不变及零条两步链均为有限复核；五十组空箭头与m<=50族公式重放不替代任意阶证明。本轮未提出新第二指数，故不读取保存目标。未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。第175轮仅为暂定打包点，本轮不打包、不上传、不开始第172轮。"
+  - "第170轮新增T236—T238及第176节；明确复现Stump的Type B非交叉面积传输与Armstrong–Stump–Thomas的Kreweras补，固定c=(1,2,...,n,-1)、K(w)=cw^(-1)，唯一候选为s_kd(D)=l_S(rev(K(w(D))))。l_S是简单反射长度，l_T是定义NC的全反射长度；phi_n的像为rev(NC)，rev只逆序重排负数子序列。零面积与满面积根理想的唯一性分别强制w(Z_n)=e和w(F_n)=rev(w_0)=[-n,...,-1]，直接计算得s_kd(Z_n)=n、s_kd(F_n)=n^2-1，而正确partner必要值为n^2、0，故每个n>=2均被两个端点同时排除。普通rowmotion把满根理想送到空理想，该端面积为0，所以当前复合不是普通rowmotion后面积的换名；这不否定文献中的等变关系。主端以循环公式计算l_T，独立端以rank_Q(w-id)精确消元复核；一至四阶442个带号排列、一至六阶50362次扫描、1274个NC元素、418个联合单元及五十阶端点重放均为有限验证。一至六阶对偶面积与原面积一变量边际相同只是有限观察，逐点不相等数为2、5、20、68、247、914，不构成任意阶定理或partner证据。保存目标仅在固定构造与见证后的一至四阶隔离专项读取，一阶一致而二至四阶失败，不进入主见证。面积传输和Kreweras定义属于明确文献复现，端点公式公开未检出不构成外部首创。未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。第175轮仅为暂定打包点，本轮不打包、不上传、不开始第171轮。"
+  - "第169轮新增T233—T235及第175节；直接在原Type B路径上用栈把每个E与最近的尚未匹配N配对，得到非交叉弦森林，并固定无参数统计量s_nf=n^2-area+rho，其中rho为严格祖先—后代弦对数，不是对角配对、普通逆序或根滤子链变体。直接包含区间枚举、父指针深度和与子树后代数和三种计数一致；父弦是唯一最短严格包含弦。Z_n、F_n、H_n的rho均为0，故三端点值为n^2、0、1。面积一路径中，n-1条A_(n,i)的中心NNEE产生唯一嵌套对，故取值n^2；B_n=(NE)^(n-1)NN没有嵌套对，取值n^2-1。于是W_n=NNEE(NE)^(n-2)给出(1,n^2)，其转置要求唯一满面积路径F_n取值1而实际为0，故每个n>=2均不是area partner；H_n与B_n分别实现(n^2-1,1)和(1,n^2-1)，所以第168轮的第二条近满面积障碍不适用于本轮。反证不读取保存目标、不依赖C002或有限趋势。后置隔离审计只比较一至四阶，一阶一致，二阶候选与目标各6个单元且仅缺(1,1)、多(1,4)，三、四阶为16/20和39/55个单元并失败；低阶接近不是partner证据。栈匹配、非交叉弦和森林祖先序为经典背景，公开未检出同型组合不构成外部首创。一至七阶4706条路径、47302次非交叉检查、672个联合单元及一至五十阶公式重放均为有限复核；未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。第175轮仅为暂定打包点，本轮不打包、不上传、不开始第170轮。"
+  - "第168轮新增T230—T232及第174节；直接在原Type B路径的根理想I与补根滤子F之间计数p∈I、q,r∈F且p覆盖q、q覆盖r的混合三元链M，并固定无参数统计量s_mc=|F|+M=n^2-area+M，不调用旧ζ、中心闭包、符号秩或平衡字运输。边界活动恒等式M=sum_(q∈F)a(q)b(q)按三元组计数，不按共同终点去重。极小根脊柱与唯一最大根给出M=0当且仅当路径属于{Z_n,F_n,H_n}，故三端点值依次为n^2、0、1，但端点相容不是partner证据。面积一路径恰为n个单根理想{m_i}，链数在二阶为(1,1)，n>=3时为(1,3,4,...,4,2)，故全部面积一候选值至少n^2。W_n=NNEE(NE)^(n-2)给出(1,n^2)，其转置要求满面积唯一路径F_n取值1而实际为0；唯一近满路径H_n贡献(n^2-1,1)，其转置要求的(1,n^2-1)又被面积一统一下界排除，故每个n>=2均不是area partner。两条反证均不读取保存目标、不依赖C002或有限趋势。后置隔离审计只比较一至四阶保存目标，一阶一致而二至四阶失败。根理想与覆盖为经典背景，公开未检出同型组合不构成外部首创。一至七阶4706条路径、809个联合单元及一至五十阶公式重放均为有限复核；未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。第175轮仅为暂定打包点，本轮不打包、不上传、不开始第169轮。"
+  - "第167轮新增T228—T229及第173节；直接在原N/E路径上令前n个N的带号秩为+(y-x)、其余N为-(2n-x-y)，并把既有Type B四条件dinv建议公式作用于该序列，不调用旧ζ、sweep、中心闭包或平衡字运输。其绝对值逐项恢复原面积向量，符号保留上下边界方向，不冒充新的完整可逆坐标。任意阶完整分型计数给出d(Z_n)=n^2、d(F_1)=1、d(F_n)=4n-2（n>=2），以及d(H_1)=1、d(H_2)=4、d(H_n)=4n-5（n>=3）。F_n首步仍在原点，自项已强制d(F_n)>=1，故每个n>=1均违反必要值0；H_n另在每个n>=2违反必要值1。主构造先完成，必要端点只进入后置隔离审计，不读取保存目标。结论只排除这一明确构造，不覆盖其他符号／反序、修改配对或自项、非线性及非局部统计量。八种约定的有限表与退化为负面积向量的全负旁支均未提升为任意阶定理。四条件配对为文献输入，公开未检出同型组合不构成外部首创。一至八阶17576条路径、2906个联合单元和一至五十阶50组端点证书均为有限复核；未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。第175轮仅为暂定打包点，本轮不打包、不上传、不开始第168轮。"
+  - "第166轮新增T226—T227及第172节；直接在原Type B路径上按N步到主对角线y=x与反对角线x+y=2n的较近者分裂面积，令k=#N-n、b_i为第i个N前的E数，则A_-=binom(n,2)-sum_(i<=n)b_i、A_+=k(2n-k+1)/2-sum_(i>n)b_i且A_-+A_+=area。固定k层有逐坐标锐利界，M_(n,k)=(NE)^(n-k)N^(2k)与U_(n,k)=N^(n+k)E^(n-k)分别同时达到下界和上界；山谷覆盖恰增加A_-或A_+之一，末步覆盖恒使(k,A_-,A_+)变为(k+1,A_-,A_++1)。后置隔离审计把实仿射类化为s_lambda=n^2-2lambda A_--2(1-lambda)A_++(1-2lambda)k，只有lambda=1/2退回旧余面积；二阶统一参数截口唯一留下s_low=n^2-2A_--k，但其在每个n>=3使转置单元(n^2-2,1)与(1,n^2-2)的重数分别为1和n-1。为封闭逐阶独立系数量词，三阶五路径证书另由NENNNN的恒定对(4,5)迫使lambda_3=1/2，再给出转置重数3!=2；故整个逐阶实仿射类也无解。结论不覆盖非线性或不可分函数、其他边界／位置权重或类外原路径机制。公开未检出同型表述不构成外部首创。一至八阶17576条路径、67071条覆盖边及二至五十阶49组闭式证书均为有限复核；主构造与正式审计不读保存目标，一次被放弃的探索性碰撞分布读取不识别个体指数。未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。第175轮仅为暂定打包点，本轮不打包、不上传、不开始第167轮。"
+  - "第165轮新增T224—T225及第171节；八种三字母子序列N_pi按零返回本原块唯一分为同块、两块2+1／1+2和三块贡献，跨块C_pi=N_pi-sum_jN_pi(b_j)满足总量binom(2n,3)-sum_jbinom(2k_j,3)。两块项读取块内二模式计数，四阶00011101与00101101共享符号--和半长(3,1)却有C_011=9,8，故确实越出第164轮纯半长双线性类。任意完整块得分加固定线性跨块三模式项在前两个主带端点下迫使a000+a111+a001=2a010+a110及1+a011+2a010+a110=0，留下六维实系数幸存空间，唯一单模式幸存者为-C_011；这只是中间相容性，不是候选。第三端点h_n=0^(n-2)1^n00=z_(n-2)1100使残量化为-m^2+(K-1)m，K=a000+a111+a100+a110；三阶迫使K=2，四阶00111100统一留下残量-2，实值放宽同样无解。整数分支2C_100-C_011通过三阶及以前全部三端点，证明全类最小被迫失败不能提前到三阶；单模式-C_011则已在三阶失败。该结论不覆盖非线性三模式泛函、长度四及以上模式、位置／ambient-order依赖、类外非局部统计量或直接原路径机制。普通子序列计数和返回分解为经典工具，公开未检出不构成外部首创。零至八阶17577字、140616个模式值、69804块、128676个两块分配、144288个三块分配、6715824个跨块模式出现及二至五十阶1176个主带模式值均为有限复核；未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。第175轮仅为暂定打包点，本轮不打包、不上传、不开始第166轮。"
+  - "第164轮新增T222—T223及第170节；对平衡字10-逆序I与01-共逆序J，跨零返回块j<l的四种有序字母对00、01、10、11均恰有k_j*k_l个，故I=sum I(b_j)+X、J=sum J(b_j)+X，X=sum_(j<l)k_j*k_l。由此I+J=n^2、2X=n^2-sum k_j^2，而I-J逐块可加。右旋满足I(Rw)=I(w)+n(2w_last-1)、J(Rw)=J(w)-n(2w_last-1)，主带z_r=R^r(0^n1^n)有I=n*min(r,2n-r)、J=n^2-I；zero_n、full_n分别为(0,n^2)与(n,n(n-1))。后置隔离端点审计进一步排除任意完整块得分加带号半长全对双线性项A+B k_j+C k_l+D k_j k_l：full_n=zero_(n-1)10迫使m^2+U+Vm=0对所有m>=1成立，前两式迫使U=2、V=-3，m=3残量为2，实值放宽同样失败，被迫分支最小显式失败为四阶full_4=00011110。该结论不覆盖内部结构敏感或高阶长度耦合、三块以上作用、位置／阶数依赖、类外非可加统计量或直接原路径构造。普通逆序和高斯二项式分布为经典输入，公开未检出不构成外部首创。零至八阶17577字、69804块、128676跨块对、1198128有序跨块字母对及一至五十阶2600个主带轨道项均为有限复核；未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。第175轮仅为暂定打包点，本轮不打包、不上传、不开始第165轮。"
+  - "第163轮新增T220—T221及第169节；任意平衡字的普通des/maj按带号零返回块分解，跨块下降恰为负—负边界，maj另含块起点乘块内des的仿射平移项，非空字cdes只在首末块均负时再加1。符号相邻计数有有理级数S(u,y)=u(2+u(1-y))/(1-u(1+y)-u^2(1-y))及递推N_r=(1+y)N_(r-1)+(1-y)N_(r-2)，固定块数后与Catalan长度卷积完全分离。主带zero_n、full_n的(des,maj,cdes)分别为(0,0,1)、(1,2n-1,1)。后置隔离端点审计进一步排除任意完整块得分、起点线性项及只读相邻符号的常数／线性边界项组成的固定仿射类：full_n=zero_(n-1)10迫使m^2+A+2mB=0对所有m>=1成立，m=1,2给出整数矛盾2B=-3；实值放宽迫使A=2、2B=-3，而m=3残量为2。该结论不覆盖非线性位置、读取完整相邻块内部／长度的耦合、其他非仿射统计量或直接原路径构造。普通平衡字cdes/maj精化按Alexandersson–Linusson–Potka–Uhlin的arXiv:2010.11157第6.2节明确文献复现登记，经典major、转移矩阵和Catalan卷积不主张外部首创。零至八阶17577字、13057个负—负边界、121个联合分布单元及一至五十阶公式重放均为有限复核；未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。第175轮仅为暂定打包点，本轮不打包、不上传、不开始第164轮。"
+  - "第162轮新增T218—T219及第168节；任意平衡字按全部原点零返回位置唯一分解为带号本原块1d0或0*complement(d)*1，保留原相位且不同于旋转周期块与普通Dyck首返。以z记块数得B(x,z)=1/(1-2zxC(x))，B(x,1)=1/sqrt(1-4x)，并有Catalan组成卷积。主带满足full_n=zero_(n-1)10，故对任意固定、位置无关且不依赖ambient order的完整块得分phi，S(w)=sum phi(b_j)若满足必要端点值zero_n为n^2、full_n为0，就会迫使phi(10)=-(n-1)^2对所有n>=2成立；一、二阶另给出phi(10)=0与-1的最小冲突。该障碍只排除固定局部块可加类，不覆盖位置、块间耦合、阶数依赖、其他非可加统计量或直接原路径构造。平衡字cdes/maj精化按Alexandersson–Linusson–Potka–Uhlin的arXiv:2010.11157第6.2节Lemma 43、Proposition 44明确文献复现登记，经典分解和计数不主张外部首创。零至八阶17577字（含空字）、69804块及一至五十阶公式重放均为有限复核；未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。第175轮仅为暂定打包点，本轮不打包、不上传、不开始第163轮。"
+  - "第161轮新增T216—T217及第167节；首返分解给出面积、峰数、峰位置major、峰高超额和谷坐标的任意阶联合递推，非空字满足l=p-1、M-N=n，谷坐标冗余，面积—峰数—major—峰高另满足四变量闭包。普通面积递推为旧成果，major/des与sumpeaks/npea类递推按arXiv:1112.6014明确文献复现登记。三组任意阶显式族分离面积、major和峰高；但零面积端与满面积端共享合法Dyck代表1^n0^n，而必要第二指数分别为n^2与0，故忘却原相位的代表统计量均失败，不覆盖原平衡字或原Type B路径上的非旋转不变构造。零至八阶2056字、九个联合多项式及至五十阶公式重放均为有限复核；未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。第175轮仅为暂定打包点，本轮不打包、不上传、不开始第162轮。"
   - "第160轮新增T214—T215及第166节；证明平衡拼接满足V_(ab)=V_a+V_b、H_(ab)=H_a+H_b，且U_w(y)=y^(H_w)V_w(y^(-2n))，拼接高度端点不得误减1。对任意n>=4，(10)^(n-4)11100100与(10)^(n-4)11011000均为面积4的旋转本原Dyck字，共享V=(n-3)+(n-1)z+3z^2+z^3、无序U及P=q^4*sum_(j=0)^(n-4)x^(2j)，但完整相位轨道不同且可分别解码。因此合法返回面积与无序高度联合忘却在本原Dyck字上仍有任意阶非平凡纤维。平衡拼接、第一返回分解和循环本原性为经典输入；公开未检出不构成外部首创声明。一至八阶17576字、784对拼接及四至五十阶47对碰撞均为有限复核；未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。"
   - "第158轮新增T209—T210及第164节；证明Dyck字总高度面积A^+=2alpha+n，并识别任意平衡字全轨道多项式的零负面积支撑恰为最低切点集C(w)。因此合法高度切片严格坍缩为[u^0]H_w=v^(2alpha_circ+n)Pi_w=v^nP_w(x,v^2)，不提供新的双变量坐标。若w=b^k且b为旋转本原块、|b|=g，则完整高度轨道满足H_(b^k)=H_b(x,u^k,v^k)(1+x^g+...+x^((k-1)g))；最低切点、返回数、循环面积及相容单位根求值均同步下降或放大，不相容根严格消失。重复主带基块统一主带与交错周期族，两返回本原块110010的平方给出非单项式基多项式(1+x^4)(1+x^6)。Dyck高度恒等式按Owczarek–Prellberg明确文献复现登记，旋转本原字、循环引理和几何级数为经典输入；公开未检出不构成外部首创声明。一至八阶17576字、268284轨道项和五十阶公式证书均为有限复核；未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。"
   - "第157轮新增T207—T208及第163节；在AST_B平衡字上定义原点锚定的正负高度面积A^-、A^+、有符号面积S及全轨道多项式H_w。任意阶证明S右旋改变量为±2n、A^±的计数型旋转律、补字交换和主带闭式(A^-,A^+)=((n-d)^2,d^2)，其中d=min(r,2n-r)。Z_n、F_n、H_n三处必要值排除A^±、S、|S|、总面积、深度、高度和振幅等直接标量化，不以三值反推人工公式。更一般地，若R^pw=w且1<=p<2n，则任何kappa(Rw)=kappa(w)+1的等变唯一指向均矛盾；最小周期g还迫使Pi_w及H_w分解为基多项式乘以1+x^g+...+x^(2n-g)，从而在zeta^g≠1的单位根处消失，推广第155轮单字例子。经典路径面积与初等稳定子论证不宣称外部首创，公开未检出只表示检索边界。一至八阶17576字、268284轨道项和五十阶公式证书均为有限复核，未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。"
@@ -4281,3 +4296,736 @@ claims:
         sha256: "82cb26df1604c989fe0eedf47dece3dbedf9ea0c9686ad936914a02baa5d41a9"
     depends_on: [T214, T212, T211, T205, T203]
     boundary: "两字均为面积4、高度和n+8的旋转本原Dyck字，共享V=(n-3)+(n-1)z+3z^2+z^3、U=(n-3)y^(n+8)+(n-1)y^(8-n)+3y^(8-3n)+y^(8-5n)及P=q^4*sum_(j=0)^(n-4)x^(2j)，但完整相位轨道不同且可分别解码。唯一长度8第一返回分量排除非平凡保持旋转。因此(P,U)在本原Dyck字上于每个n>=4均非单射；不否定其他相位信息或未来统计量，也不构造自然partner。四至五十阶47对、94字、5076轨道项及2256个合法面积项均为有限复核，原问题未解决。"
+
+  - id: T216
+    title: "首返面积—峰数—major—峰高联合递推及谷坐标冗余"
+    type: arbitrary_order_theorem_and_literature_reproduction
+    status: proved_first_return_joint_closure_with_valley_coordinate_redundancy
+    orders: "任意Dyck字及任意n>=1；直接枚举和联合多项式有限复核零至八阶"
+    assumptions:
+      - "d=1u0v，k=|u|/2+1；alpha为普通Dyck面积，p为10峰数，M为一基峰位置和，H为峰高超额和"
+      - "l为01谷数，N为一基谷位置和；空字六统计量均为0，必须单列"
+      - "普通面积首返递推是旧成果；major/des与sumpeaks/npea递推按Cheng–Elizalde–Kasraoui–Sagan的arXiv:1112.6014明确文献复现登记"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第167.1—167.2节、定理167.1及其四变量生成函数推论；当前正文：文档/定理/首返峰谷联合递推与相位障碍.md"
+    code: ["src/typeb/transport/astb_first_return_peak_recursion.py::recursive_statistics", "src/typeb/transport/astb_first_return_peak_recursion.py::joint_polynomial", "src/typeb/transport/astb_first_return_peak_recursion.py::verify_order", "测试/只读首返峰谷递推验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/运输/astb-first-return-peak-recursion.json"
+        sha256: "8f6b72a57c4ed358199ac16e07c21ab0b56811c19c85cfe0076855212f5b9de0"
+    depends_on: [T203, T205]
+    boundary: "alpha=alpha_u+alpha_v+k-1，p=p_u+p_v+[k=1]，M=M_u+p_u+M_v+2k*p_v+[k=1]，H=H_u+H_v+p_u；非空半长n字恒有l=p-1、M-N=n。四变量公式只是联合闭包，不选择自然整数partner。2056字、2055个非空谷恒等式、九个多项式和1180个稀疏项均为有限复核；不主张外部首创，不构造实际个体第二指数、完整目标分解或原问题解答。"
+
+  - id: T217
+    title: "峰谷坐标任意阶分离族与合法Dyck代表端点障碍"
+    type: arbitrary_order_theorem_and_exact_counterexample_families
+    status: proved_coordinate_separation_families_and_phase_forgetting_endpoint_obstruction
+    orders: "四族分离任意n>=4，面积分离任意n>=5，峰高分离任意n>=6，共同代表障碍任意n>=2；公式有限重放至五十阶"
+    assumptions:
+      - "所有分离族均由(10)^r前缀和显式非空核心构成；前缀峰位置为1,3,...,2r-1"
+      - "原零面积端0^n1^n与满面积端0^(n-1)1^n0分别左旋n和n-1位后均为1^n0^n"
+      - "障碍只覆盖依赖合法Dyck代表而忘却原相位的统计量，不覆盖原平衡字或原Type B路径上的非旋转不变构造"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第167.3—167.4节、定理167.2及三组显式闭式；当前正文：文档/定理/首返峰谷联合递推与相位障碍.md"
+    code: ["src/typeb/transport/astb_first_return_peak_recursion.py::family_certificate", "src/typeb/transport/astb_first_return_peak_recursion.py::verify_area_family_order", "src/typeb/transport/astb_first_return_peak_recursion.py::verify_height_family_order", "src/typeb/transport/astb_first_return_peak_recursion.py::phase_obstruction_certificate", "测试/只读首返峰谷递推验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/运输/astb-first-return-peak-recursion.json"
+        sha256: "8f6b72a57c4ed358199ac16e07c21ab0b56811c19c85cfe0076855212f5b9de0"
+    depends_on: [T216, T203, T094]
+    boundary: "固定(p,M,H)不能确定面积，固定(alpha,p,M)不能确定峰高，固定(alpha,p,H)不能确定M；这些分离不构成自然partner。共同代表1^n0^n的六统计量为(binomial(n,2),1,n,n-1,0,0)，但两端必要第二指数为n^2和0，故代表函数必失败。障碍不排除直接保留原相位的机制；有限重放不替代任意阶证明，原问题未解决。"
+
+
+  - id: T218
+    title: "平衡字带号零返回本原分解、块数生成函数与主带拼接恒等式"
+    type: arbitrary_order_theorem_and_classical_combinatorial_structure
+    status: proved_signed_zero_return_decomposition_counting_closure_and_main_band_identity
+    orders: "任意平衡字及任意n>=1；直接分解与三种块数计算有限复核零至八阶，主带公式有限重放一至五十阶"
+    assumptions:
+      - "以原点锚定高度在每个零返回处切分；正块为1d0，负块为0*complement(d)*1，其中d为普通Dyck字"
+      - "x标记半长、z标记块数；C(x)为Catalan生成函数；zero_n=0^n1^n，full_n=0^(n-1)1^n0，zero_0为空字"
+      - "零返回拼接和Catalan序列计数为经典输入；不主张该分解或生成函数的外部首创"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第168.1—168.3节、定理168.1—168.3；当前正文：文档/定理/零返回带号本原块与可加障碍.md"
+    code: ["src/typeb/transport/astb_zero_return_block_obstruction.py::signed_zero_return_decomposition", "src/typeb/transport/astb_zero_return_block_obstruction.py::block_count_polynomial", "src/typeb/transport/astb_zero_return_block_obstruction.py::composition_coefficient", "src/typeb/transport/astb_zero_return_block_obstruction.py::verify_main_band_order", "测试/只读零返回块障碍验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/运输/astb-zero-return-block-obstruction.json"
+        sha256: "e4394a4ed123c91bcf32411c83c6db0b3b8906c771a448857cff79495a288ed7"
+    depends_on: [T203, T207]
+    boundary: "分解唯一、可逆并保留原相位，但不同于第158轮旋转周期块和第161轮普通Dyck首返。B(x,z)=1/(1-2zxC(x))，B(x,1)=1/sqrt(1-4x)，系数为2^r乘Catalan组成卷积；主带full_n=zero_(n-1)10。17577字（含空字）、69804块、九个多项式45系数和五十阶主带均为有限复核；结构计数和可逆编码都不是自然整数partner，不识别实际个体第二指数、完整目标分解或原问题解答。"
+
+  - id: T219
+    title: "主带端点对固定局部零返回块可加统计量的任意阶排除"
+    type: arbitrary_order_theorem_and_exact_minimal_counterexample
+    status: proved_no_fixed_position_independent_block_additive_transported_area_partner
+    orders: "一般恒等式适用于任意n>=2，非存在结论覆盖整个所述统一统计量类；一、二阶为最小显式冲突，隔离审计有限重放一至五十阶"
+    assumptions:
+      - "S(empty)=0且S(w)=sum_j phi(b_j)；phi是固定整数函数，可读取完整带号本原块，但不得读取块位置、其他块或ambient order n"
+      - "必要端点S(zero_n)=n^2、S(full_n)=0来自此前已证明的唯一最长SL2-string条件，只在构造完成后的隔离审计使用"
+      - "主构造和审计均不读取保存目标文件；该审计不定义候选"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第168.3节、定理168.4及最小两阶冲突；当前正文：文档/定理/零返回带号本原块与可加障碍.md"
+    code: ["src/typeb/transport/astb_zero_return_block_obstruction.py::isolated_endpoint_obstruction", "src/typeb/transport/astb_zero_return_block_obstruction.py::verify_main_band_order", "测试/只读零返回块障碍验证.py::isolated_endpoint_obstruction"]
+    witnesses:
+      - path: "见证/运输/astb-zero-return-block-obstruction.json"
+        sha256: "e4394a4ed123c91bcf32411c83c6db0b3b8906c771a448857cff79495a288ed7"
+    depends_on: [T218, T207]
+    boundary: "若S正确，则n>=2时0=S(full_n)=(n-1)^2+phi(10)，同一phi(10)被迫等于所有-(n-1)^2；一阶另迫使phi(10)=0而二阶迫使-1。结论覆盖任意完整块内部area、major、峰谷或其他固定局部得分之和，不覆盖块位置、块间耦合、显式阶数依赖、其他非可加统计量或直接原路径构造；普通平衡字major的跨块位置效应不在该排除内，其cdes/maj精化另按arXiv:2010.11157明确文献复现登记。未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。"
+
+
+  - id: T220
+    title: "零返回普通主指数的负—负边界分解与符号—长度联合因子化"
+    type: arbitrary_order_theorem_and_classical_combinatorial_structure
+    status: proved_zero_return_des_maj_cdes_boundary_decomposition_and_sign_length_factorization
+    orders: "任意平衡字、任意r>=1及任意主带阶n>=1；直接穷举零至八阶，符号与主带公式有限重放一至五十阶"
+    assumptions:
+      - "零返回切点0=c_0<...<c_r=2n、带号本原块b_j及符号sigma_j沿用T218；普通下降采用一基位置i，w_i=1且w_(i+1)=0"
+      - "N_r(y)以y标记正负号序列的负—负相邻数；x标记半长、z标记块数，C(x)为Catalan生成函数"
+      - "普通major、转移矩阵、序列构造和Catalan卷积为经典输入；平衡字cdes/maj精化按arXiv:2010.11157第6.2节明确文献复现"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第169.1—169.3节、定理169.1—169.3；当前正文：文档/定理/零返回主指数边界与仿射位置障碍.md"
+    code: ["src/typeb/transport/astb_zero_return_major_boundary.py::major_decomposition", "src/typeb/transport/astb_zero_return_major_boundary.py::sign_adjacency_polynomial", "src/typeb/transport/astb_zero_return_major_boundary.py::catalan_composition", "src/typeb/transport/astb_zero_return_major_boundary.py::verify_main_band_major", "测试/只读零返回主指数边界验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/运输/astb-zero-return-major-boundary.json"
+        sha256: "70867b673df85e4724eccccc9f8f9f0f8b99781635cfb0409df5442b6120c39f"
+    depends_on: [T218]
+    boundary: "块间边界为下降iff两侧均负；des为块内des与这些边界数之和，maj另有c_(j-1)des(b_j)平移项及c_j负—负边界项，非空字cdes在首末均负时加1。S(u,y)=u(2+u(1-y))/(1-u(1+y)-u^2(1-y))，F(x,z,y)=1+S(zxC(x),y)，固定块数后符号与长度分离。主带zero_n、full_n的(des,maj,cdes)分别为(0,0,1)、(1,2n-1,1)。17577字、13057个边界、121个联合分布单元和五十阶重放均为有限复核；经典重编码不冒充自然整数partner，未识别实际个体第二指数、完整目标分解或原问题解答。"
+
+  - id: T221
+    title: "主带端点对仿射块位置／符号边界统计量类的任意阶排除"
+    type: arbitrary_order_theorem_and_exact_minimal_counterexample
+    status: proved_no_affine_block_position_sign_boundary_transported_area_partner_even_over_reals
+    orders: "非存在结论覆盖整个所述固定、阶数无关统计量类；m=1,2给出整数最小冲突，实值放宽在m=3留下残量2；隔离表达式有限重放一至五十阶"
+    assumptions:
+      - "S(w)=sum_j(phi(b_j)+c_(j-1)psi(b_j))+sum_(j<r)(theta(sigma_j,sigma_(j+1))+c_j eta(sigma_j,sigma_(j+1)))且S(empty)=0"
+      - "phi、psi为固定整数函数并任意读取完整块；theta、eta为固定整数函数但只读相邻符号；不得显式读取ambient order n"
+      - "必要端点S(zero_n)=n^2、S(full_n)=0来自此前已证明的唯一最长SL2-string条件，只在构造完成后的隔离审计使用；主构造和审计均不读取保存目标文件"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第169.4节、定理169.4及实值放宽；当前正文：文档/定理/零返回主指数边界与仿射位置障碍.md"
+    code: ["src/typeb/transport/astb_zero_return_major_boundary.py::isolated_affine_sign_boundary_obstruction", "src/typeb/transport/astb_zero_return_major_boundary.py::verify_main_band_major", "测试/只读零返回主指数边界验证.py::isolated_affine_sign_boundary_obstruction"]
+    witnesses:
+      - path: "见证/运输/astb-zero-return-major-boundary.json"
+        sha256: "70867b673df85e4724eccccc9f8f9f0f8b99781635cfb0409df5442b6120c39f"
+    depends_on: [T220, T219, T207]
+    boundary: "一阶迫使phi(10)=0；令A=theta(-,+)、B=psi(10)+eta(-,+)，full_n=zero_(n-1)10迫使m^2+A+2mB=0对所有m=n-1>=1成立。m=1,2相减得2B=-3，违反整数性；实值时A=2、2B=-3，表达式化为(m-1)(m-2)，m=3为2。普通major属于该类但本身不是候选。结论不覆盖非线性位置、显式阶数依赖、读取完整相邻块内部或块长的耦合、其他非仿射／非可加统计量或直接原路径构造；未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。"
+
+
+  - id: T222
+    title: "零返回逆序—共逆序成对分解、旋转律与主带锯齿"
+    type: arbitrary_order_theorem_and_classical_combinatorial_structure
+    status: proved_zero_return_inversion_coinversion_pairing_rotation_and_main_band_formulas
+    orders: "任意平衡字及任意主带阶n>=1；直接穷举零至八阶，主带公式有限重放一至五十阶"
+    assumptions:
+      - "I计10有序位置对，J计01有序位置对；零返回本原块b_j、符号sigma_j及半长k_j=|b_j|/2沿用T218"
+      - "X(w)=sum_(j<l)k_j*k_l，Q(w)=sum_j k_j^2；块内I,J均把本原块作为独立原字计算"
+      - "普通二进制字逆序及其高斯二项式分布为经典输入，不主张外部首创"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第170.1—170.2节、定理170.1—170.2；当前正文：文档/定理/零返回逆序成对结构与双线性长度障碍.md"
+    code: ["src/typeb/transport/astb_zero_return_inversion_pairing.py::inversion_decomposition", "src/typeb/transport/astb_zero_return_inversion_pairing.py::verify_rotation_law", "src/typeb/transport/astb_zero_return_inversion_pairing.py::verify_main_band_order", "测试/只读零返回逆序成对验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/运输/astb-zero-return-inversion-pairing.json"
+        sha256: "7101bac21896002a816eeb9798596e6fa9d9e01cd2dfec3745d5e9cb3efc2b84"
+    depends_on: [T218, T207]
+    boundary: "跨块四种有序字母对均为k_j*k_l，故I=sum I(b_j)+X、J=sum J(b_j)+X，I+J=n^2、2X=n^2-Q且I-J块可加。右旋增量为±n，主带I=n*min(r,2n-r)、J=n^2-I；zero_n、full_n的(I,J)分别为(0,n^2)、(n,n(n-1))。这些结构及高斯分布复核不是自然partner或实际第二指数。17577字、69804块、128676跨块对、1198128有序跨块字母对、九个高斯多项式和2600个主带轨道项均为有限复核，原问题未解决。"
+
+  - id: T223
+    title: "主带端点对带号半长双线性全对耦合类的任意阶排除"
+    type: arbitrary_order_theorem_and_exact_minimal_counterexample
+    status: proved_no_all_pairs_sign_indexed_bilinear_half_length_transported_area_partner_even_over_reals
+    orders: "非存在结论覆盖整个所述固定、阶数无关统计量类；被迫实参数分支在m=3即四阶留下残量2，隔离表达式有限重放一至五十阶"
+    assumptions:
+      - "S(w)=sum_j phi(b_j)+sum_(j<l)(A_(sigma_j,sigma_l)+B_(sigma_j,sigma_l)k_j+C_(sigma_j,sigma_l)k_l+D_(sigma_j,sigma_l)k_j*k_l)，S(empty)=0"
+      - "phi任意读取完整块；A,B,C,D为四种有序符号对上的固定整数系数，不读取ambient order；实值放宽另行覆盖"
+      - "必要端点S(zero_n)=n^2、S(full_n)=0只在构造完成后的隔离审计使用；主构造和审计均不读取保存目标文件"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第170.3—170.4节、定理170.3及实值放宽；当前正文：文档/定理/零返回逆序成对结构与双线性长度障碍.md"
+    code: ["src/typeb/transport/astb_zero_return_inversion_pairing.py::bilinear_statistic", "src/typeb/transport/astb_zero_return_inversion_pairing.py::isolated_bilinear_length_obstruction", "测试/只读零返回逆序成对验证.py::isolated_bilinear_length_obstruction"]
+    witnesses:
+      - path: "见证/运输/astb-zero-return-inversion-pairing.json"
+        sha256: "7101bac21896002a816eeb9798596e6fa9d9e01cd2dfec3745d5e9cb3efc2b84"
+    depends_on: [T222, T219, T221, T207]
+    boundary: "普通I,J均属于该类。zero_n迫使phi(zero_n)=n^2，full_1迫使phi(10)=0；full_n=zero_(n-1)10令m=n-1，迫使m^2+U+Vm=0，其中U=A_(-,+)+C_(-,+)、V=B_(-,+)+D_(-,+)。m=1,2迫使U=2、V=-3，m=3残量2，二阶差分证书也为2，实值放宽无解。该最小证书不排除具体成员更早失败。结论不覆盖内部结构敏感或高次长度耦合、三块以上作用、位置／阶数依赖、类外非可加统计量或直接原路径构造；未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。"
+
+
+  - id: T224
+    title: "零返回八模式三字母子序列分解与内部敏感主带闭式"
+    type: arbitrary_order_theorem_and_classical_combinatorial_structure
+    status: proved_zero_return_three_pattern_allocation_and_interior_sensitive_band_formulas
+    orders: "任意平衡字及任意主带阶n>=1（第三端点n>=2）；直接穷举零至八阶，主带公式有限重放二至五十阶"
+    assumptions:
+      - "N_pi计位置i<j<k上字母依次为pi的子序列；零返回本原块b_j及半长k_j沿用T218"
+      - "C_pi(w)=N_pi(w)-sum_jN_pi(b_j)；两块项按2+1与1+2分配，三块项按1+1+1分配"
+      - "第三端点平衡字像h_n=0^(n-2)1^n00=z_(n-2)1100沿用T207；普通子序列计数及返回分解为经典输入"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第171.1—171.2节、定理171.1—171.2及四阶最小内部敏感证书；当前正文：文档/定理/零返回三字母内部耦合与三端点障碍.md"
+    code: ["src/typeb/transport/astb_zero_return_three_pattern.py::pattern_decomposition", "src/typeb/transport/astb_zero_return_three_pattern.py::main_band_formulas", "src/typeb/transport/astb_zero_return_three_pattern.py::full_cross_formulas", "src/typeb/transport/astb_zero_return_three_pattern.py::third_cross_formulas", "src/typeb/transport/astb_zero_return_three_pattern.py::interior_sensitivity_certificate", "测试/只读零返回三字母耦合验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/运输/astb-zero-return-three-pattern.json"
+        sha256: "fe747f18c8aff6c4ed5490162c6d7b4912a8aabcdb405635b68f0ea498b73b14"
+    depends_on: [T218, T222, T207]
+    boundary: "任意N_abc等于同块项、两块N_ab(b_j)#_c(b_l)+#_a(b_j)N_bc(b_l)项及三块字母乘积项之和；sum_pi C_pi=binom(2n,3)-sum_jbinom(2k_j,3)。四阶00011101与00101101共享符号和半长却有C_011=9,8，故不是纯长度耦合。17577字、140616个八模式值、128676个两块分配、144288个三块分配及1176个主带模式值均为有限复核；结构和闭式不是自然partner、实际第二指数或原问题解答。"
+
+  - id: T225
+    title: "内部敏感线性跨块三模式类的两端点幸存与三端点任意阶排除"
+    type: arbitrary_order_theorem_and_exact_minimal_counterexample
+    status: proved_no_arbitrary_local_linear_cross_three_pattern_transported_area_partner_even_over_reals
+    orders: "两条主带关系及第三端点排除适用于所有阶；全类被迫分支最小显式失败为四阶，主带公式有限重放二至五十阶"
+    assumptions:
+      - "S(w)=sum_jphi(b_j)+sum_pi a_pi C_pi(w)，S(empty)=0；phi任意读取完整块，a_pi固定且不读取ambient order"
+      - "必要端点S(z_n)=n^2、S(f_n)=0、S(h_n)=1只在构造完成后的隔离审计使用；主构造和审计均不读取保存目标文件"
+      - "前两端点的中间幸存不登记为候选；实值放宽另由同一多项式证明覆盖"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第171.3—171.4节、定理171.3—171.4及最小性分支2C_100-C_011；当前正文：文档/定理/零返回三字母内部耦合与三端点障碍.md"
+    code: ["src/typeb/transport/astb_zero_return_three_pattern.py::cross_statistic", "src/typeb/transport/astb_zero_return_three_pattern.py::isolated_three_endpoint_obstruction", "测试/只读零返回三字母耦合验证.py::isolated_three_endpoint_obstruction"]
+    witnesses:
+      - path: "见证/运输/astb-zero-return-three-pattern.json"
+        sha256: "fe747f18c8aff6c4ed5490162c6d7b4912a8aabcdb405635b68f0ea498b73b14"
+    depends_on: [T224, T223, T207]
+    boundary: "前两个主带端点迫使a000+a111+a001=2a010+a110及1+a011+2a010+a110=0，留下六维实系数空间，唯一单模式幸存者为-C_011。第三端点在主带关系下有残量-m^2+(K-1)m，K=a000+a111+a100+a110；三阶迫使K=2，四阶残量-2，实值无解。2C_100-C_011通过三阶及以前全部三端点，故全类不能提前到三阶排除；-C_011个别分支已在三阶失败。结论不覆盖非线性三模式泛函、长度四及以上模式、位置／ambient-order依赖、类外非局部统计量或直接原路径构造；未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。"
+
+  - id: T226
+    title: "原路径最近双对角面积分裂、锐利固定层界与覆盖二色律"
+    type: arbitrary_order_theorem_and_direct_path_structure
+    status: proved_two_boundary_area_ranks_sharp_bounds_and_two_color_cover_law
+    orders: "任意n及任意固定0<=k<=n；直接穷举一至八阶，显式端点公式有限重放二至五十阶"
+    assumptions:
+      - "原N/E字保持y>=x；N步从(x,y)出发的面积贡献为min(y-x,2n-x-y)，等距时归入上边界不改变数值"
+      - "k=#N-n，b_i为第i个N前的E数；前n个N归入A_-，其余k个归入A_+"
+      - "固定层总面积区间沿用第34节；本轮新增的是两个分量的锐利界、同时极值字和覆盖二色律"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第172.1—172.2节、定理172.1—172.3；当前正文：文档/定理/双对角面积秩与仿射障碍.md"
+    code: ["src/typeb/transport/dual_diagonal_area_rank.py::raw_data", "src/typeb/transport/dual_diagonal_area_rank.py::coordinate_bounds", "src/typeb/transport/dual_diagonal_area_rank.py::cover_law", "src/typeb/transport/dual_diagonal_area_rank.py::closed_form_certificate", "测试/只读双对角面积秩验证.py::rebuild"]
+    witnesses:
+      - path: "见证/运输/dual-diagonal-area-rank.json"
+        sha256: "f6ed2173d5d0cdb5aa8697b72fba0334c1c0977b6eed6bfba3de9f00c3cdbb5a"
+    depends_on: [T001]
+    boundary: "A_-+A_+=area，但二维分量不是普通面积换名。一至八阶17576条路径、67071条覆盖边和二至五十阶1323个固定层端点均为有限复核；覆盖秩、坐标界和极值字不给出自然第二指数、实际目标分配或完整目标分解，公开未检出不构成外部首创。"
+
+  - id: T227
+    title: "双对角坐标实仿射类的二阶截口、任意阶纤维障碍与三阶全参数排除"
+    type: arbitrary_order_theorem_and_exact_finite_real_parameter_counterexample
+    status: proved_no_two_diagonal_real_affine_area_partner_even_with_order_dependent_coefficients
+    orders: "参数化和s_low排除覆盖任意n；二阶统一参数截口唯一，三阶五路径证书封闭逐阶独立实参数；有限重放一至八阶及二至五十阶"
+    assumptions:
+      - "固定阶审计s=c_n+alpha_n*A_-+beta_n*A_++gamma_n*k，系数为实数并允许逐阶独立"
+      - "必要端点s(Z_n)=n^2、s(F_n)=0、s(H_n)=1及联合q,t对称性只在构造完成后的隔离审计使用"
+      - "面积一路径分类沿用第105节引理105.1；主构造和正式审计不读取保存目标文件，不调用求解器"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第172.3—172.5节、定理172.4—172.6；当前正文：文档/定理/双对角面积秩与仿射障碍.md"
+    code: ["src/typeb/transport/dual_diagonal_area_rank.py::affine_statistic", "src/typeb/transport/dual_diagonal_area_rank.py::order_two_symmetry_audit", "src/typeb/transport/dual_diagonal_area_rank.py::order_three_real_affine_obstruction", "src/typeb/transport/dual_diagonal_area_rank.py::isolated_audit", "测试/只读双对角面积秩验证.py::order_three_obstruction"]
+    witnesses:
+      - path: "见证/运输/dual-diagonal-area-rank.json"
+        sha256: "f6ed2173d5d0cdb5aa8697b72fba0334c1c0977b6eed6bfba3de9f00c3cdbb5a"
+    depends_on: [T226, T122, T207]
+    boundary: "三端点迫使s_lambda=n^2-2lambda A_--2(1-lambda)A_++(1-2lambda)k。统一参数子类的二阶对称唯一留下s_low；其在每个n>=3有转置重数1!=n-1。若lambda_n逐阶独立，三阶NENNNN的恒定对(4,5)迫使lambda_3=1/2，随后(4,5)与(5,4)重数为3和2，故全类无解。结论不覆盖非线性或不可分函数、其他边界／位置权重或类外原路径机制；未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。"
+
+  - id: T228
+    title: "原路径带号双对角秩的四条件配对分型普查与三端点任意阶闭式"
+    type: arbitrary_order_theorem_and_direct_path_statistic
+    status: proved_signed_rank_sequences_typed_pair_census_and_endpoint_formulas
+    orders: "定义、显式秩序列、完整分型普查及Z_n/F_n/H_n公式适用于任意n>=1；穷举复核一至八阶，显式证书重放一至五十阶"
+    assumptions:
+      - "原N/E字保持y>=x；前n个N取+(y-x)，其余N取-(2n-x-y)"
+      - "四条件x=y、x=y-1、-x=y、-x=y-1及x属于{0,1}自项沿用已发表Type B dinv建议公式"
+      - "输入是直接原路径带号秩，不是中心闭包Type A向量或平衡字mu_B；绝对值逐项等于原面积向量"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第173.1—173.3节、定理173.1—173.2；当前正文：文档/定理/带号双对角Dinv端点障碍.md"
+    code: ["src/typeb/transport/signed_diagonal_dinv.py::rank_data", "src/typeb/transport/signed_diagonal_dinv.py::pair_profile", "src/typeb/transport/signed_diagonal_dinv.py::endpoint_certificate", "测试/只读带号双对角Dinv验证.py::rebuild"]
+    witnesses:
+      - path: "见证/运输/signed-diagonal-dinv.json"
+        sha256: "ab59814d5d7ab4a1c8ff2c8d7d741511d90c6e9bf901c53e01bf61b7ee9eb498"
+    depends_on: [T226]
+    boundary: "d(Z_n)=n^2；d(F_1)=1且n>=2时d(F_n)=4n-2；d(H_1)=1、d(H_2)=4且n>=3时d(H_n)=4n-5。17576条路径、17576次公式对照、2906个联合单元及50组证书只是有限复核。经典配对公式不主张首创，带号秩不冒充完整新坐标；未构造自然partner或识别实际个体第二指数。"
+
+  - id: T229
+    title: "带号双对角Dinv的原点自项障碍与逐阶排除"
+    type: arbitrary_order_obstruction_theorem
+    status: proved_full_path_positive_every_order_and_high_path_failure_from_order_two
+    orders: "满路径原点自项与排除适用于每个n>=1；高深一附加失败适用于每个n>=2；有限重放一至五十阶"
+    assumptions:
+      - "候选严格为T228的d(D)=bdinv(r(D))，所有配对项和自项均非负"
+      - "必要端点s(Z_n)=n^2、s(F_n)=0、s(H_n)=1只在构造完成后的隔离审计使用"
+      - "不读取保存目标，不调用求解器，不把有限符号／反序试验升级为一般定理"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第173.4节、定理173.3及推论173.4；当前正文：文档/定理/带号双对角Dinv端点障碍.md"
+    code: ["src/typeb/transport/signed_diagonal_dinv.py::necessary_endpoint_values", "src/typeb/transport/signed_diagonal_dinv.py::endpoint_certificate", "src/typeb/transport/signed_diagonal_dinv.py::build_analysis", "测试/只读带号双对角Dinv验证.py::endpoint_certificate"]
+    witnesses:
+      - path: "见证/运输/signed-diagonal-dinv.json"
+        sha256: "ab59814d5d7ab4a1c8ff2c8d7d741511d90c6e9bf901c53e01bf61b7ee9eb498"
+    depends_on: [T228, T120, T061]
+    boundary: "F_n首步从原点出发，秩0自项已贡献1，故d(F_n)>0在每个n>=1违反必要值0；精确值由T228给出。H_n在每个n>=2另违反必要值1。只排除该明确构造，不覆盖其他符号／反序、修改配对或自项、非线性、非局部或其他直接路径机制；未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。"
+
+  - id: T230
+    title: "根理想—补滤子混合三元链、零值精确分类与三端点公式"
+    type: arbitrary_order_theorem_and_direct_path_statistic
+    status: proved_mixed_cover_chain_regrouping_zero_classification_and_endpoint_formulas
+    orders: "定义、边界活动重分组、零值分类及三端点公式适用于任意n>=1；直接穷举一至七阶，端点公式有限重放一至五十阶"
+    assumptions:
+      - "T_n沿用原Type B路径根poset，I为路径根理想，F=T_n\\I；p覆盖q、q覆盖r且p∈I、q,r∈F的三元组均分别计数"
+      - "固定s_mc=|F|+M=n^2-area+M，不读取保存目标、不调用求解器或中心闭包"
+      - "端点必要值只用于后置解释，不参与统计量定义或零值证明"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第174.1—174.2节、引理174.1、定理174.2及推论174.3；当前正文：文档/定理/根理想滤子混合链障碍.md"
+    code: ["src/typeb/transport/mixed_filter_chain.py::analyze_path", "src/typeb/transport/mixed_filter_chain.py::endpoint_certificate", "src/typeb/transport/mixed_filter_chain.py::verify_order", "测试/只读混合滤子链验证.py::rebuild"]
+    witnesses:
+      - path: "见证/运输/mixed-filter-chain.json"
+        sha256: "5d2329ba03bba78e8f308aab148475922ba3df867600d5f57c13af3ba2354ff8"
+    depends_on: [T001, T061]
+    boundary: "M=sum_(q∈F)a(q)b(q)，共同终点经不同中间根到达时不得去重。极小根脊柱和唯一最大根迫使M=0恰在Z_n、F_n、H_n成立，一阶Z_1=H_1；故s_mc三端点值分别为n^2、0、1。端点相容不证明目标匹配，一至七阶4706条路径及50组端点证书只是有限复核；未构造自然partner或实际个体第二指数。"
+
+  - id: T231
+    title: "面积一单根理想上混合链数的完整任意阶闭式"
+    type: arbitrary_order_theorem_and_exact_area_one_fiber_formula
+    status: proved_complete_area_one_chain_census_and_uniform_statistic_lower_bound
+    orders: "面积一路径分类及c_(n,i)闭式适用于任意n>=2；分类路径与公式有限重放二至五十阶"
+    assumptions:
+      - "面积一路径完整分类沿用第105节引理105.1，其根理想统一为{m_i}，0<=i<n"
+      - "c_(n,i)按有序三元覆盖链计数，不按不同末根或不同链集合去重"
+      - "主公式不读取保存目标，有限重放不是任意阶证明的替代品"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第174.3节、定理174.4及推论174.5；当前正文：文档/定理/根理想滤子混合链障碍.md"
+    code: ["src/typeb/transport/mixed_filter_chain.py::area_one_word", "src/typeb/transport/mixed_filter_chain.py::area_one_chain_formula", "src/typeb/transport/mixed_filter_chain.py::area_one_certificate", "测试/只读混合滤子链验证.py::area_one_certificate"]
+    witnesses:
+      - path: "见证/运输/mixed-filter-chain.json"
+        sha256: "5d2329ba03bba78e8f308aab148475922ba3df867600d5f57c13af3ba2354ff8"
+    depends_on: [T230, T122]
+    boundary: "二阶链数列为(1,1)；n>=3时为(1,3,4,...,4,2)，其中4共n-3项，故s_mc=n^2-1+c_(n,i)且整个面积一纤维统一满足s_mc>=n^2。n>=3的值n^2、n^2+1、n^2+2、n^2+3分别出现1、1、1、n-3次。1274条分类面积一路径只是有限复核；该闭式不识别实际第二指数或构造partner。"
+
+  - id: T232
+    title: "混合链统计量的满面积与近满面积两条任意阶转置障碍"
+    type: arbitrary_order_obstruction_theorem
+    status: proved_not_area_partner_for_every_order_at_least_two_by_two_transpose_obstructions
+    orders: "两条排除均适用于每个n>=2；显式障碍公式有限重放二至五十阶，保存目标比较仅隔离覆盖一至四阶"
+    assumptions:
+      - "候选严格固定为T230的s_mc，并使用T231的面积一完整下界"
+      - "q,t对称性和唯一满面积、近满面积路径为一般结构条件，不假定C002"
+      - "保存目标文件只在一至四阶后置隔离专项读取，不进入主构造、见证或任意阶反证"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第174.4节、定理174.6—174.7及推论174.8；当前正文：文档/定理/根理想滤子混合链障碍.md"
+    code: ["src/typeb/transport/mixed_filter_chain.py::build_analysis", "测试/test_第168轮.py::Round168Tests.test_07_full_area_transpose_obstruction_every_order", "测试/test_第168轮.py::Round168Tests.test_08_near_full_transpose_obstruction_every_order", "测试/test_第168轮.py::Round168Tests.test_14_isolated_saved_target_audit"]
+    witnesses:
+      - path: "见证/运输/mixed-filter-chain.json"
+        sha256: "5d2329ba03bba78e8f308aab148475922ba3df867600d5f57c13af3ba2354ff8"
+    depends_on: [T230, T231, T061]
+    boundary: "W_n=NNEE(NE)^(n-2)贡献(1,n^2)，转置所需(n^2,1)因唯一满面积路径值为0而为空；H_n贡献(n^2-1,1)，转置所需(1,n^2-1)因面积一值均至少n^2而为空。故每个n>=2均失败。隔离审计中一阶吻合，二至四阶联合单元数分别为5/6、19/20、48/55（候选/目标），只作有限证伪。结论不覆盖其他链长、权重、非局部统计量或所有根poset机制，未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。"
+
+  - id: T233
+    title: "原路径栈匹配弦森林、祖先对三重计数与三端点公式"
+    type: arbitrary_order_theorem_and_direct_path_statistic
+    status: proved_noncrossing_parent_forest_three_regroupings_and_endpoint_formulas
+    orders: "定义、非交叉性、父弦刻画、三种计数及三端点公式适用于任意n>=1；直接穷举一至七阶，端点公式有限重放一至五十阶"
+    assumptions:
+      - "原N/E字保持y>=x；每个E与最近的尚未匹配N配对，未匹配N不形成弦"
+      - "弦按左端点排序，严格包含为a<c<d<b；父弦是唯一最短严格包含弦"
+      - "固定s_nf=n^2-area+rho，rho统计全部严格祖先—后代弦对，不只统计父子边"
+      - "主构造不读取保存目标，不调用求解器、中心闭包或zeta；端点必要值只用于后置解释"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第175.1—175.3节、引理175.1、定理175.2及推论175.3；当前正文：文档/定理/嵌套弦森林转置障碍.md"
+    code: ["src/typeb/transport/nesting_chord_forest.py::stack_matching", "src/typeb/transport/nesting_chord_forest.py::analyze_path", "src/typeb/transport/nesting_chord_forest.py::endpoint_certificate", "src/typeb/transport/nesting_chord_forest.py::verify_order", "测试/只读嵌套弦森林验证.py::rebuild"]
+    witnesses:
+      - path: "见证/运输/nesting-chord-forest.json"
+        sha256: "6dd3e6d6f157ef4d3027461f8676ccd5ffd210e837cdcb42f8c71f22a627269d"
+    depends_on: [T001, T061]
+    boundary: "栈匹配禁止交叉弦，rho同时等于直接包含对数、深度和及后代数和；s_nf(Z_n)=n^2、s_nf(F_n)=0、s_nf(H_n)=1。rho=0并非只在三端点出现，不作零值三分类。4706条路径、47302次非交叉检查及50组端点证书只是有限复核；经典栈匹配与森林序不主张首创，未构造自然partner或实际个体第二指数。"
+
+  - id: T234
+    title: "面积一路径的栈匹配弦森林与第二指数完整闭式"
+    type: arbitrary_order_theorem_and_exact_area_one_fiber_formula
+    status: proved_complete_area_one_nesting_census_and_statistic_values
+    orders: "面积一路径分类、rho及s_nf闭式适用于任意n>=2；分类路径与公式有限重放二至五十阶"
+    assumptions:
+      - "面积一路径完整分类沿用第105节引理105.1：A_(n,i)共n-1条，另有B_n"
+      - "A_(n,i)的中心NNEE按栈规则形成一内一外两条弦，前缀和末尾NE均为不交根弦"
+      - "B_n只有n-1条不交根弦，末尾两个N不匹配；主公式不读取保存目标"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第175.3节、定理175.4；当前正文：文档/定理/嵌套弦森林转置障碍.md"
+    code: ["src/typeb/transport/nesting_chord_forest.py::area_one_word", "src/typeb/transport/nesting_chord_forest.py::area_one_nesting_formula", "src/typeb/transport/nesting_chord_forest.py::area_one_certificate", "测试/只读嵌套弦森林验证.py::area_one_certificate"]
+    witnesses:
+      - path: "见证/运输/nesting-chord-forest.json"
+        sha256: "6dd3e6d6f157ef4d3027461f8676ccd5ffd210e837cdcb42f8c71f22a627269d"
+    depends_on: [T233, T122]
+    boundary: "rho(A_(n,i))=1且rho(B_n)=0，故面积一值列为n^2重复n-1次及n^2-1一次；最小值确为n^2-1，不同于第168轮全部至少n^2。1274条分类面积一路径只是有限复核；该闭式不识别实际第二指数或构造partner。"
+
+  - id: T235
+    title: "栈匹配弦森林统计量的满面积任意阶转置障碍"
+    type: arbitrary_order_obstruction_theorem
+    status: proved_not_area_partner_for_every_order_at_least_two_by_full_area_transpose
+    orders: "排除适用于每个n>=2；显式障碍公式有限重放二至五十阶，保存目标比较仅隔离覆盖一至四阶"
+    assumptions:
+      - "候选严格固定为T233的s_nf，并使用T234的面积一完整闭式"
+      - "q,t对称性和唯一满面积路径为一般结构条件，不假定C002"
+      - "保存目标文件只在一至四阶后置隔离专项读取，不进入主构造、见证或任意阶反证"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第175.4节、定理175.5及推论175.6；当前正文：文档/定理/嵌套弦森林转置障碍.md"
+    code: ["src/typeb/transport/nesting_chord_forest.py::build_analysis", "测试/test_第169轮.py::Round169Tests.test_07_full_area_transpose_obstruction_every_order", "测试/test_第169轮.py::Round169Tests.test_08_near_full_transpose_is_realized_not_an_obstruction", "测试/test_第169轮.py::Round169Tests.test_14_isolated_saved_target_audit"]
+    witnesses:
+      - path: "见证/运输/nesting-chord-forest.json"
+        sha256: "6dd3e6d6f157ef4d3027461f8676ccd5ffd210e837cdcb42f8c71f22a627269d"
+    depends_on: [T233, T234, T061]
+    boundary: "W_n=NNEE(NE)^(n-2)贡献(1,n^2)，转置所需(n^2,1)因唯一满面积路径F_n取值0而为空，故每个n>=2均失败。H_n与B_n分别实现(n^2-1,1)及其转置，本轮没有第二条近满面积障碍。隔离审计中一阶吻合，二至四阶联合单元数为6/6、16/20、39/55（候选/目标）；二阶仅缺(1,1)、多(1,4)，但不抵消任意阶反证。结论不覆盖其他弦或森林统计量、权重、端点修复及非局部机制；未构造自然partner、实际个体第二指数、完整目标分解或原问题解答。"
+
+  - id: T236
+    title: "Stump Type B 面积传输、NC／rev 口径与固定 Kreweras 对偶面积"
+    type: explicit_literature_reproduction_and_fixed_target_independent_statistic
+    status: reproduced_area_transport_and_defined_one_fixed_dual_area_candidate
+    orders: "定义适用于任意n>=1；群论与两种长度证书覆盖一至四阶，NC、Kreweras闭包及联合分布穷举覆盖一至六阶"
+    assumptions:
+      - "固定c=(1,2,...,n,-1)=[2,...,n,-1]，K(w)=c w^(-1)，phi_n的像为rev(NC(B_n,c))"
+      - "rev只逆序重排一行记法中的负数子序列；带号排列满足w(-i)=-w(i)"
+      - "l_S为简单反射长度并承担Stump面积传输，l_T为所有反射生成的长度并定义NC区间，二者不得混用"
+      - "唯一候选固定为s_kd(D)=l_S(rev(K(w(D))))，不读取保存目标、不调用求解器或中心闭包"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第176.1节及第176.7节；Stump Theorem 2.48、Proposition 2.58和Armstrong–Stump–Thomas为明确文献复现；当前正文：文档/定理/Kreweras对偶面积端点障碍.md"
+    code: ["src/typeb/transport/kreweras_dual_area.py::inverse", "src/typeb/transport/kreweras_dual_area.py::nc_record", "src/typeb/transport/kreweras_dual_area.py::group_certificate", "src/typeb/transport/kreweras_dual_area.py::verify_order", "测试/只读Kreweras对偶面积验证.py::length_t", "测试/只读Kreweras对偶面积验证.py::rebuild"]
+    witnesses:
+      - path: "见证/运输/kreweras-dual-area.json"
+        sha256: "b171400c1882e0362b37e18681670cc458783607c3d3490acae41468febe780f"
+    depends_on: [T001]
+    boundary: "主端l_T使用正循环对计数，独立端使用rank_Q(w-id)的有理矩阵秩；一至四阶442个带号排列、一至六阶50362次扫描、1274个NC元素、1274次Kreweras闭包及418个联合单元只是有限复核。对偶面积与原面积的一变量边际在一至六阶相同不是任意阶定理或partner证据，逐点并不相等。文献输入与固定复合不主张外部首创，未构造自然partner或实际个体第二指数。"
+
+  - id: T237
+    title: "固定 Kreweras—Stump 对偶面积的零、满面积端点闭式"
+    type: arbitrary_order_exact_endpoint_theorem
+    status: proved_zero_endpoint_n_and_full_endpoint_n_squared_minus_one
+    orders: "两个公式及证明适用于每个n>=1；另在一至五十阶有限重放"
+    assumptions:
+      - "候选严格固定为T236的s_kd，不改变Coxeter元、Kreweras次数或rev约定"
+      - "零面积根理想唯一为varnothing，满面积根理想唯一为Phi^+"
+      - "l_S的唯一零点为恒等元，唯一n^2长度元素为最长元w_0；必要端点值只用于后置资格解释"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第176.2—176.3节；当前正文：文档/定理/Kreweras对偶面积端点障碍.md"
+    code: ["src/typeb/transport/kreweras_dual_area.py::endpoint_permutations", "src/typeb/transport/kreweras_dual_area.py::endpoint_certificate", "测试/test_第170轮.py::Round170Tests.test_05_arbitrary_order_endpoint_formulas", "测试/test_第170轮.py::Round170Tests.test_07_exact_endpoint_length_computation"]
+    witnesses:
+      - path: "见证/运输/kreweras-dual-area.json"
+        sha256: "b171400c1882e0362b37e18681670cc458783607c3d3490acae41468febe780f"
+    depends_on: [T236]
+    boundary: "w(Z_n)=e，K(e)=c且rev(c)=c，故s_kd(Z_n)=n；w(F_n)=rev(w_0)=u_n，u_n自逆，K(u_n)=[1,-n,...,-2]，rev后为[1,-2,...,-n]，其l_S=n^2-1，故s_kd(F_n)=n^2-1。一至五十阶重放不替代一般证明；端点公式公开未检出不构成外部首创，也不需要计算H_n。"
+
+  - id: T238
+    title: "Kreweras 对偶面积的任意阶双端点排除与普通 rowmotion 边界"
+    type: arbitrary_order_obstruction_theorem
+    status: proved_not_area_partner_for_every_order_at_least_two_by_both_endpoints
+    orders: "双端点排除适用于每个n>=2；保存目标比较仅在固定构造和见证后隔离覆盖一至四阶"
+    assumptions:
+      - "候选与两个端点公式严格固定为T236—T237"
+      - "正确partner必须满足s(Z_n)=n^2、s(F_n)=0，这是零满面积唯一性和目标端点项的必要条件，不假定C002"
+      - "普通根poset rowmotion把满根理想Phi^+送到空理想，故其复合面积在满端为0"
+      - "保存目标文件只在一至四阶后置隔离专项读取，不进入主构造、正式见证或任意阶反证"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第176.4节、第176.6节及第176.8节；当前正文：文档/定理/Kreweras对偶面积端点障碍.md"
+    code: ["src/typeb/transport/kreweras_dual_area.py::build_analysis", "测试/test_第170轮.py::Round170Tests.test_06_full_ideal_is_not_ordinary_rowmotion_area", "测试/test_第170轮.py::Round170Tests.test_14_isolated_saved_target_audit"]
+    witnesses:
+      - path: "见证/运输/kreweras-dual-area.json"
+        sha256: "b171400c1882e0362b37e18681670cc458783607c3d3490acae41468febe780f"
+    depends_on: [T236, T237, T061]
+    boundary: "每个n>=2同时有n!=n^2和n^2-1!=0，故固定候选不是area partner；n=1的两端通过不改变一般排除。满端值n^2-1区别于普通rowmotion后面积0，但不否定Armstrong–Stump–Thomas的Kreweras—rowmotion等变关系。隔离审计中一阶一致，二至四阶候选/目标单元数为6/6、19/20、52/55，差异单元数为8、30、87；二阶八项完整差异只作有限证伪。结论不覆盖其他非交叉模型、双射、非局部统计量或自然partner的存在，未解决实际个体第二指数、完整目标分解或原问题。"
+
+
+  - id: T239
+    title: "自共轭 doubled 轨迹上 HLLL successor 闭包的完整分类"
+    type: arbitrary_order_classification_theorem_and_explicit_literature_reproduction
+    status: proved_self_conjugate_successor_sources_are_exactly_empty_and_even_pair_staircases
+    orders: "分类与拟合范围适用于任意m>=1及n>=1；实际路径穷举一至七阶，族公式在最小阶重放m<=50"
+    assumptions:
+      - "successor严格固定为nu(gamma)=(ell(gamma)+1,gamma_1-1,...,gamma_ell-1)，定义域gamma_1<=ell(gamma)+2，尾部零项删去"
+      - "实际路径使用gamma(D)=double(mu(D))、area(D)=n^2-|mu(D)|及第59轮互异分拆—路径双射"
+      - "文献size、dinv、deficit性质为明确复现；不读取保存目标、不调用求解器"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第177.1—177.3节、定理177.1—177.2；当前正文：文档/定理/自共轭successor链运输障碍.md"
+    code: ["src/typeb/transport/self_conjugate_successor.py::successor", "src/typeb/transport/self_conjugate_successor.py::even_pair_staircase", "src/typeb/transport/self_conjugate_successor.py::family_certificate", "src/typeb/transport/self_conjugate_successor.py::path_successor_record", "测试/只读自共轭successor验证.py::rebuild", "测试/test_第171轮.py::Round171Tests.test_02_small_partition_census_matches_complete_closure_classification"]
+    witnesses:
+      - path: "见证/运输/self-conjugate-successor.json"
+        sha256: "38b37ac4edebac6fa9e422c6f7b2de9e5099b2d8c43e3f01b0901263e00f46c8"
+    depends_on: [T059, T123]
+    boundary: "自共轭source的successor像仍自共轭当且仅当source为空图或E_m；像分别为(1)与O_m。E_m、O_m对应实际路径当且仅当n>=m+1。长度、共轭列递推和显式代入构成任意阶证明；4706条路径及大小至多24的普通分拆枚举只是有限复核。文献一般全局链分解仍为猜想，deficit至多11结果未扩大；分类公开未检出不构成外部首创。"
+
+  - id: T240
+    title: "paired-staircase successor 箭头的严格大小、面积奇偶性与固定阶计数"
+    type: arbitrary_order_exact_formula_and_area_compatibility_theorem
+    status: proved_area_drop_one_exactly_for_even_m_and_complete_fixed_order_census
+    orders: "大小、长度、dinv、deficit、拟合及计数公式适用于任意m,n；空箭头重放一至五十阶，paired族重放m<=50"
+    assumptions:
+      - "mu_m=upper(E_m)、rho_m=upper(O_m)，面积只用Type B公式n^2-|mu|，不混用Type A外部面积"
+      - "空图在每个n给出F_n到H_n；E_m族只在n>=m+1出现"
+      - "dinv闭式由Dyck向量(0,1)^(m+1)计数；不把raw dinv或deficit登记为partner"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第177.3—177.4节、定理177.3及公式177.10—177.20；当前正文：文档/定理/自共轭successor链运输障碍.md"
+    code: ["src/typeb/transport/self_conjugate_successor.py::expected_source_size", "src/typeb/transport/self_conjugate_successor.py::expected_target_size", "src/typeb/transport/self_conjugate_successor.py::alternating_dinv_formula", "src/typeb/transport/self_conjugate_successor.py::empty_arrow_certificate", "src/typeb/transport/self_conjugate_successor.py::verify_order", "测试/test_第171轮.py::Round171Tests.test_04_size_length_dinv_and_deficit_formulas", "测试/test_第171轮.py::Round171Tests.test_05_actual_minimal_paths_and_area_parity"]
+    witnesses:
+      - path: "见证/运输/self-conjugate-successor.json"
+        sha256: "38b37ac4edebac6fa9e422c6f7b2de9e5099b2d8c43e3f01b0901263e00f46c8"
+    depends_on: [T239, T059]
+    boundary: "|mu_m|=m(m+1)+ceil(m/2)，|rho_m|=m(m+1)+1+floor(m/2)，面积下降量1+floor(m/2)-ceil(m/2)，故偶数m降1、奇数m不变；空图总降1。固定阶箭头数、降一数、不变数分别为n、(n+1)//2、n//2。dinv(E_m)=3m(m+1)/2且successor后加1。普通图size增1不推出严格size增1，因为doubled图对角行数改变。有限重放不替代证明，未识别实际个体第二指数。"
+
+  - id: T241
+    title: "直接 successor 运输的任意阶无两步链障碍"
+    type: arbitrary_order_obstruction_theorem
+    status: proved_no_two_consecutive_transported_arrows_and_no_three_path_chain
+    orders: "排除适用于任意n>=1；一至七阶28条运输箭头逐一复核下一步均离开自共轭轨迹"
+    assumptions:
+      - "结论只覆盖T239—T240固定的直接successor运输，不覆盖修改映射或其他HLLL局部链操作"
+      - "两步链指两条首尾相接的运输箭头，即三条实际路径；并非只检查面积相容边"
+      - "本轮未提出新partner统计量，因此保存目标比较不运行且不进入见证"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第177.5节、定理177.4及第177.8节边界；当前正文：文档/定理/自共轭successor链运输障碍.md"
+    code: ["src/typeb/transport/self_conjugate_successor.py::build_analysis", "测试/test_第171轮.py::Round171Tests.test_09_no_second_arrow_and_no_partner_promotion", "测试/test_第171轮.py::Round171Tests.test_14_no_saved_target_or_solver_dependency"]
+    witnesses:
+      - path: "见证/运输/self-conjugate-successor.json"
+        sha256: "38b37ac4edebac6fa9e422c6f7b2de9e5099b2d8c43e3f01b0901263e00f46c8"
+    depends_on: [T239, T240]
+    boundary: "空图第一步的像(1)及E_m的像O_m都不属于允许再次闭包的源集{empty,E_k}，故没有两条首尾相接箭头；即使暂不要求面积下降也同样成立。有限数据中28条运输箭头、16条降一、12条不变、两步链0只作复核。结论不排除其他局部链操作、非successor连接、非局部构造或自然partner，未解决实际第二指数、完整目标分解、保存目标或原问题。"
+
+
+  - id: T242
+    title: "Stump 反向双倍 major 的一半等于反向字普通 EN-major"
+    type: arbitrary_order_identity_and_literature_reproduction
+    status: proved_reverse_identity_and_reproduced_gaussian_marginal
+    orders: "恒等式适用于任意n>=1及全部ballot字；Gaussian边际为明确文献复现；一至七阶逐路径复核"
+    assumptions:
+      - "固定m(D)=neg(D)+sum_(D_iD_(i+1)=EN)(2n-i)，位置从1开始，采用Stump的N<E约定"
+      - "反向字普通EN-major只计D^R中的EN位置；不机械倒序原字EN位置"
+      - "Gaussian二项式边际来自Stump学位论文Proposition 2.33，不归入arXiv扩展摘要"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第178.1—178.2节及第178.5节；当前正文：文档/定理/Stump反向major一次纤维障碍.md"
+    code: ["src/typeb/transport/stump_reverse_major.py::direct_statistic", "src/typeb/transport/stump_reverse_major.py::reverse_major", "src/typeb/transport/stump_reverse_major.py::gaussian_binomial", "测试/只读Stump反向major验证.py::balanced_gaussian_coefficients", "测试/test_第172轮.py::Round172Tests.test_01_fixed_definition_en_positions_and_reverse_major_identity"]
+    witnesses:
+      - path: "见证/运输/stump-reverse-major.json"
+        sha256: "cfc8149f170cbb0360acbc2d96fac2a466b41f3ccf9d88f60b2d17712cf0df8e"
+    depends_on: []
+    boundary: "反向字EN对应原字NE；以a_i=1_{D_i=N}作Abel求和，NE与EN加权和之差为#E，故m(D)=maj_EN(D^R)。形式变量替换给出sum_D x^{m(D)}=[2n choose n]_x。该边际是经典反向major分布，不是正确partner所需面积边际。4706次逐路径检查为有限复核；文献复现和公开未检出均不构成外部首创。"
+
+  - id: T243
+    title: "Stump 反向 major 的三端点、一次纤维唯一性与面积一完整闭式"
+    type: arbitrary_order_low_area_classification_theorem
+    status: proved_endpoints_statistic_one_uniqueness_and_area_one_formulas
+    orders: "端点、一次纤维唯一性和面积一公式适用于任意n；n=1端点退化单列；端点重放50阶，面积一闭式重放49阶"
+    assumptions:
+      - "Z_n=(NE)^n、F_n=N^(2n)、H_n=N^(2n-1)E；面积一分类沿用第105节完整分类"
+      - "A_(n,j)=(NE)^j N^2 E^2 (NE)^(n-j-2)，0<=j<=n-2；B_n=(NE)^(n-1)N^2"
+      - "主构造、正式见证和本轮专项均不读取保存目标"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第178.3—178.4节；当前正文：文档/定理/Stump反向major一次纤维障碍.md"
+    code: ["src/typeb/transport/stump_reverse_major.py::endpoint_certificate", "src/typeb/transport/stump_reverse_major.py::area_one_formula", "src/typeb/transport/stump_reverse_major.py::area_one_certificate", "测试/test_第172轮.py::Round172Tests.test_03_statistic_one_fiber_is_unique", "测试/test_第172轮.py::Round172Tests.test_04_complete_area_one_classification_and_closed_formulas"]
+    witnesses:
+      - path: "见证/运输/stump-reverse-major.json"
+        sha256: "cfc8149f170cbb0360acbc2d96fac2a466b41f3ccf9d88f60b2d17712cf0df8e"
+    depends_on: [T242]
+    boundary: "(area,m)(Z_n,F_n,H_n)分别为(0,n^2)、(n^2,0)、(n^2-1,1)，三端点通过但不构成partner证据。m(D)=1当且仅当D=H_n。面积一路径的m值为(n-1)^2+1+2j及n^2-1；B_n实现(1,n^2-1)，故第169轮近满转置单元为空的障碍不适用。一至七阶1274条面积一路径及有限阶公式重放不替代任意阶证明。"
+
+  - id: T244
+    title: "一次纤维基数在每个 n≥2 排除 Stump 反向 major 作为 area partner"
+    type: arbitrary_order_obstruction_theorem
+    status: proved_not_area_partner_for_every_n_at_least_two
+    orders: "排除适用于任意n>=2；一至七阶穷举仅复核实现、联合不对称和面积边际"
+    assumptions:
+      - "只使用q,t对称性、零面积与面积一纤维基数，不使用保存目标或C002"
+      - "若m是正确area partner，则Cat(B_n;1,t)=Cat(B_n;t,1)，故m边际必须等于area边际"
+      - "结论只排除T242固定统计量，不扫描或排除其他major变体"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第178.5节、定理178.5及第178.7节；当前正文：文档/定理/Stump反向major一次纤维障碍.md"
+    code: ["src/typeb/transport/stump_reverse_major.py::verify_order", "src/typeb/transport/stump_reverse_major.py::build_analysis", "测试/test_第172轮.py::Round172Tests.test_08_arbitrary_order_once_fiber_obstruction_without_saved_target", "测试/test_第172轮.py::Round172Tests.test_14_no_saved_target_or_solver_dependency"]
+    witnesses:
+      - path: "见证/运输/stump-reverse-major.json"
+        sha256: "cfc8149f170cbb0360acbc2d96fac2a466b41f3ccf9d88f60b2d17712cf0df8e"
+    depends_on: [T242, T243]
+    boundary: "每个n>=1均有#{m=1}=1，而每个n>=2均有#{area=1}=n，故必要一变量边际在t^1系数已经矛盾。二阶(area,m)=(1,2)系数1而转置(2,1)系数0；一至七阶仅一阶联合对称或面积边际匹配。结论不覆盖反转、补字、下降权重、端点修补或其他major变体，不构造实际个体第二指数、完整目标分解或原问题解答。"
+
+  - id: T245
+    title: "Reiner 块型 (1^{n-1}) 的完整 NC 纤维是 n 元素显式族"
+    type: arbitrary_order_exact_fiber_classification
+    status: proved_exact_n_element_noncrossing_block_type_fiber
+    orders: "分类与NC成员资格适用于任意n>=1；一至六阶穷举复核全部块型纤维"
+    assumptions:
+      - "固定c=(2,...,n,-1)、K(w)=cw^(-1)，NC由全反射长度l_T定义"
+      - "Reiner块型只记录每对非零块的一个大小，零块大小由2(n-|lambda|)恢复"
+      - "轨道支撑—块映射采用Cheng–Eu–Fu–Yao核对的同一Coxeter元约定"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第179.2—179.4节；当前正文：文档/定理/Reiner块型面积信息障碍.md"
+    code: ["src/typeb/transport/reiner_block_type_area.py::family_member_record", "src/typeb/transport/reiner_block_type_area.py::block_type", "src/typeb/transport/reiner_block_type_area.py::verify_order", "测试/test_第173轮.py::Round173Tests.test_04_distinguished_block_type_fiber_is_exactly_the_family"]
+    witnesses:
+      - path: "见证/运输/reiner-block-type-area.json"
+        sha256: "d94b5484f6f540e95fb309813a76c261ec5205111fb61eddc42cfd932beeaa37"
+    depends_on: []
+    boundary: "w_(n,j)只把恒等带号排列第j项换为-j；对偶正轨道与两个反射长度证明任意阶NC成员资格。该纤维恰有n个元素，Athanasiadis公式n只作独立计数复核。结论不枚举其他阶的块型，不构造partner，也不把一至六阶穷举当作任意阶证明。"
+
+  - id: T246
+    title: "同一 Reiner 块型纤维的 Stump 面积恰为 1,3,...,2n-1"
+    type: arbitrary_order_area_nonrecoverability_theorem
+    status: proved_area_is_not_a_function_of_reiner_block_type
+    orders: "不可恢复性适用于任意n>=2；n=1无碰撞；闭式族重放至五十阶，NC穷举至六阶"
+    assumptions:
+      - "面积接口固定为Stump的l_S(rev(w))，l_S是简单反射长度，不与NC的l_T混用"
+      - "rev只逆序负数子序列；本族只有一个负项，故rev(w_(n,j))=w_(n,j)"
+      - "Brenti一行公式中的逆序贡献j-1与负项贡献j分别计算"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第179.5节；当前正文：文档/定理/Reiner块型面积信息障碍.md"
+    code: ["src/typeb/transport/reiner_block_type_area.py::transported_area", "src/typeb/transport/reiner_block_type_area.py::family_member_record", "测试/只读Reiner块型面积验证.py::area", "测试/test_第173轮.py::Round173Tests.test_10_brenti_terms_are_forced_by_one_line_form"]
+    witnesses:
+      - path: "见证/运输/reiner-block-type-area.json"
+        sha256: "d94b5484f6f540e95fb309813a76c261ec5205111fb61eddc42cfd932beeaa37"
+    depends_on: [T245]
+    boundary: "n个族成员共享块型而面积两两不同，故面积不能由Reiner块型逐条恢复。纤维面积跨度2n-2；二阶另有无零块、一个大小2非零块对的面积1／4碰撞。有限计数、独立重放和面积边际对照不扩大为partner排除或任意阶计算证明。"
+
+  - id: T247
+    title: "同块型异面积碰撞不构成块型 area partner 的全类排除"
+    type: proof_scope_boundary
+    status: proved_information_loss_only_partner_exclusion_not_proved
+    orders: "逻辑边界适用于任意n；本轮未提出partner候选，未运行保存目标审计"
+    assumptions:
+      - "area partner只要求完整双变量和等于目标，不要求每个块型纤维分别q,t对称"
+      - "不同面积可以共享第二指数；同块型异面积也不自动改变一变量边际"
+      - "若要排除块型partner，必须另证必要条件、边际或联合分布矛盾"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第179.1、179.6及179.8节；当前正文：文档/定理/Reiner块型面积信息障碍.md"
+    code: ["src/typeb/transport/reiner_block_type_area.py::build_analysis", "测试/test_第173轮.py::Round173Tests.test_07_information_loss_is_arbitrary_order_but_not_partner_exclusion", "测试/test_第173轮.py::Round173Tests.test_14_no_saved_target_solver_or_candidate_side_file"]
+    witnesses:
+      - path: "见证/运输/reiner-block-type-area.json"
+        sha256: "d94b5484f6f540e95fb309813a76c261ec5205111fb61eddc42cfd932beeaa37"
+    depends_on: [T245, T246]
+    boundary: "块型函数的局部贡献为t^(s(lambda))(q+q^3+...+q^(2n-1))，其他纤维可提供转置补偿。因此本轮不登记‘所有块型统计量均非partner’，不扫描块权重、块能量或端点修补，不构造实际第二指数、完整目标分解或原问题解答。"
+
+
+  - id: T248
+    title: "NC 负项严格递减强制 Stump 面积的紧凑子序列公式"
+    type: arbitrary_order_area_transport_theorem
+    status: proved_compact_area_formula_on_all_noncrossing_elements
+    orders: "单调性与面积公式适用于任意n>=1的全部NC元素；一至六阶穷举仅复核实现"
+    assumptions:
+      - "固定c=(2,...,n,-1)、K(w)=cw^(-1)与NC的全反射长度定义"
+      - "Stump面积固定为l_S(rev(w))，rev只逆序负数子序列"
+      - "w_+是正值子序列；Brenti长度另加负项绝对值之和"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第180.3节、引理180.1及公式(180.4)；当前正文：文档/定理/Simion对角布尔面积闭式.md"
+    code: ["src/typeb/transport/simion_diagonal_boolean_area.py::compact_area", "src/typeb/transport/simion_diagonal_boolean_area.py::verify_order", "测试/只读Simion对角布尔面积验证.py::verify_order", "测试/test_第174轮.py::Round174Tests.test_01_compact_area_hand_examples_and_negative_descent"]
+    witnesses:
+      - path: "见证/运输/simion-diagonal-boolean-area.json"
+        sha256: "26d0a4fa74bca42787bb2ce566ede6bc8d20820804d8e3748eb04b05cb15d802"
+    depends_on: []
+    boundary: "同一轨道块至多一次由正点进入负点；不同块若负项绝对值递增则出现p<q<-v<-u交叉。rev后负—负逆序与正负逆序中的二项式项相消，得到inv(w_+)+sum_(p:w_p<0)(p-1-w_p)。这是原面积的任意阶运输公式，不是新第二统计量；一至六阶1274个NC元素不替代一般证明。"
+
+  - id: T249
+    title: "Simion 对角布尔块的面积、秩与稀疏联合生成函数"
+    type: arbitrary_order_boolean_piece_area_rank_theorem
+    status: proved_diagonal_area_rank_and_joint_generating_function
+    orders: "适用于任意n>=1及每个S子集；对角块穷举至十阶，代表公式重放至五十阶"
+    assumptions:
+      - "Simion等大小(L,R)编码及rk(eta(L,R))=n-|L|属于明确文献复现"
+      - "对角块为B(empty,empty)={eta(S,S)}，T=[n]\\S"
+      - "T非空时w在S上固定，在T=(t_1<...<t_m)上w(t_r)=t_(r+1)且w(t_m)=-t_1"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第180.4—180.5节、定理180.2—180.3及公式(180.7)、(180.10)；当前正文：文档/定理/Simion对角布尔面积闭式.md"
+    code: ["src/typeb/transport/simion_diagonal_boolean_area.py::diagonal_element", "src/typeb/transport/simion_diagonal_boolean_area.py::joint_formula_histogram", "src/typeb/transport/simion_diagonal_boolean_area.py::verify_diagonal_order", "测试/test_第174轮.py::Round174Tests.test_05_joint_generating_function_and_rank_marginals"]
+    witnesses:
+      - path: "见证/运输/simion-diagonal-boolean-area.json"
+        sha256: "26d0a4fa74bca42787bb2ce566ede6bc8d20820804d8e3748eb04b05cb15d802"
+    depends_on: [T248]
+    boundary: "T为空时面积0、秩0；非空时面积2max(T)-|T|、秩|T|。固定m=|T|和h=maxT有binom(h-1,m-1)个补集，故联合式为1+sum_m t^m sum_h binom(h-1,m-1)q^(2h-m)。该式只覆盖2^n个对角元素，不是完整binom(2n,n)目标，也不构造自然partner。"
+
+  - id: T250
+    title: "对角公共元素覆盖的面积差分可增可减且有任意阶闭式"
+    type: arbitrary_order_cover_transport_and_scope_theorem
+    status: proved_diagonal_cover_delta_general_parent_law_not_promoted
+    orders: "差分与顶端双号现象适用于任意n；一至十阶9217条对角覆盖边仅为有限验证"
+    assumptions:
+      - "差分方向固定为细eta(S∪{i},S∪{i})减粗eta(S,S)，其中i属于T=[n]\\S"
+      - "只讨论Simion公共元素覆盖在对角布尔块内的限制，不混同任意NC粗化"
+      - "一般直接父块局部律未完成全部退化证明，不进入本轮任意阶结论"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第180.1、180.6及180.8节，公式(180.11)—(180.12)；当前正文：文档/定理/Simion对角布尔面积闭式.md"
+    code: ["src/typeb/transport/simion_diagonal_boolean_area.py::diagonal_cover_delta", "src/typeb/transport/simion_diagonal_boolean_area.py::verify_formula_replay", "测试/test_第174轮.py::Round174Tests.test_04_cover_delta_cases_and_top_two_signs", "测试/test_第174轮.py::Round174Tests.test_09_scope_refinement_is_not_a_general_parent_theorem"]
+    witnesses:
+      - path: "见证/运输/simion-diagonal-boolean-area.json"
+        sha256: "26d0a4fa74bca42787bb2ce566ede6bc8d20820804d8e3748eb04b05cb15d802"
+    depends_on: [T249]
+    boundary: "T={i}时差分1-2i；i<maxT时为1；i=maxT且|T|>=2时为1-2(maxT-max(T\\{i}))。顶端T=[n]上，i<n增加1而i=n减少1，故每个n>=2均非恒定方向。一般父块七阶8433条探索边不升级为定理；未提出partner，不读取保存目标、不扫描Simion其他统计量或端点补丁，不开始第175轮。"
+
+
+  - id: T251
+    title: "Mamede 秩一纤维的 Stump 面积由三类根与根高度统一给出"
+    type: arbitrary_order_rank_one_area_height_theorem
+    status: proved_three_reflection_areas_height_identity_and_area_polynomial
+    orders: "三类面积、高度恒等式、面积多项式及总面积适用于任意n>=1；根穷举至十阶，完整秩一NC对照至五阶，公式重放至五十阶"
+    assumptions:
+      - "Mamede的Definition 3逐根固定单根反链；全部反射属于任意Coxeter NC区间"
+      - "固定r_1=e_1、r_i=e_i-e_(i-1)，正根分为e_i、e_i-e_j、e_i+e_j"
+      - "Stump面积固定为l_S(rev(w))，并使用第180节在全部NC元素上证明的紧凑面积公式"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第181.2—181.4节、定理181.1—181.3及公式(181.7)—(181.17)；当前正文：文档/定理/Mamede秩一面积根高度.md"
+    code: ["src/typeb/transport/mamede_rank_one_area.py::reflection", "src/typeb/transport/mamede_rank_one_area.py::area_formula", "src/typeb/transport/mamede_rank_one_area.py::area_from_height", "src/typeb/transport/mamede_rank_one_area.py::formula_histogram", "测试/只读Mamede秩一面积验证.py::recover_coordinates", "测试/test_第175轮.py::Round175Tests.test_03_height_floor_identity_and_formula_replay"]
+    witnesses:
+      - path: "见证/运输/mamede-rank-one-area.json"
+        sha256: "20eb6307381b30b863c5eee4ffcf36b263bc6fa75a9b769e1e685d72ad468e2b"
+    depends_on: [T248]
+    boundary: "短根与差根面积为2ht-1，和根为2ht-2，统一有floor(area/2)=ht-1。秩一多项式R_n(q)、R_n(1)=n^2、[q]R_n=n和总面积n(8n^2-3n+1)/6只描述n^2个秩一反射，不是完整NC集或路径集。Mamede接口为明确文献复现；项目内公式公开未检出，不构成外部首创，有限复核不替代任意阶证明。"
+
+  - id: T252
+    title: "Mamede 根序覆盖完整分为七类且面积严格增加"
+    type: arbitrary_order_root_poset_cover_transport_theorem
+    status: proved_complete_cover_classification_and_delta_one_two_law
+    orders: "覆盖分类、计数和增量律适用于任意n>=1；一至十阶615条覆盖穷举及一至五十阶82075条公式覆盖仅为有限验证"
+    assumptions:
+      - "根序由Mamede单根顺序的坐标逐分量比较给出，不混用其他反向编号"
+      - "根序按根高度分级，每条覆盖的高度恰增加1，故上下根之差为一条单根"
+      - "面积差分方向固定为上根反射面积减下根反射面积"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第181.5节、定理181.4及公式(181.18)—(181.20)；当前正文：文档/定理/Mamede秩一面积根高度.md"
+    code: ["src/typeb/transport/mamede_rank_one_area.py::formula_covers", "src/typeb/transport/mamede_rank_one_area.py::brute_covers", "src/typeb/transport/mamede_rank_one_area.py::cover_delta_formula", "测试/只读Mamede秩一面积验证.py::addition_covers", "测试/test_第175轮.py::Round175Tests.test_06_complete_cover_classification_and_delta_law"]
+    witnesses:
+      - path: "见证/运输/mamede-rank-one-area.json"
+        sha256: "20eb6307381b30b863c5eee4ffcf36b263bc6fa75a9b769e1e685d72ad468e2b"
+    depends_on: [T251]
+    boundary: "七类覆盖共(n-1)(2n-1)条；只有e_i到e_i+e_1的n-1条边增量1，其余2(n-1)^2条增量2，故每条边严格增面积。该结论只适用于Mamede根序，不与Simion公共元素覆盖的可增可减现象混同，也不外推到其他秩或根权重。"
+
+  - id: T253
+    title: "秩一面积运输不是自然 partner 或完整目标分解"
+    type: proof_scope_boundary
+    status: proved_local_transport_only_original_problem_unsolved
+    orders: "逻辑边界适用于任意n；本轮未提出partner候选，未运行保存目标审计"
+    assumptions:
+      - "单根反链纤维只有n^2个元素，而完整NC集有binom(2n,n)个元素"
+      - "面积—高度与覆盖定理不指定原路径上的第二整数统计量"
+      - "文献复现、任意阶证明和有限计算验证分别记账"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第181.1、181.6及181.7节；当前正文：文档/定理/Mamede秩一面积根高度.md"
+    code: ["src/typeb/transport/mamede_rank_one_area.py::build_analysis", "测试/test_第175轮.py::Round175Tests.test_09_exhaustive_census_and_summary_boundaries", "测试/test_第175轮.py::Round175Tests.test_10_scope_is_rank_one_not_a_partner", "测试/test_第175轮.py::Round175Tests.test_14_no_saved_target_solver_assert_or_candidate_side_file"]
+    witnesses:
+      - path: "见证/运输/mamede-rank-one-area.json"
+        sha256: "20eb6307381b30b863c5eee4ffcf36b263bc6fa75a9b769e1e685d72ad468e2b"
+    depends_on: [T251, T252]
+    boundary: "本轮只完成秩一局部面积运输，不把根高度、完整向量或既有面积换名包装成自然partner。不得无差别扫描其他秩、其他Mamede统计量、根权重或端点补丁；不读取保存目标、不调用求解器，不构造实际个体第二指数、任意阶实际保存目标、完整目标分解或原问题解答，不开始第176轮。"
