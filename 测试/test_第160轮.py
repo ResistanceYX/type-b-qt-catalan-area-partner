@@ -343,11 +343,11 @@ class Round160Tests(unittest.TestCase):
         for phrase in ("复合断言故障", "任意阶证明与新增预测", "唯一见证与独立复核",
                        "不自行开始第161轮", HASH):
             self.assertIn(phrase, log)
-        self.assertIn("当前正式成果到第160轮", (ROOT / "README.md").read_text(encoding="utf-8"))
-        self.assertIn("第 57—166 节分别记录第 51—160 轮",
+        self.assertIn("当前正式成果到第161轮", (ROOT / "README.md").read_text(encoding="utf-8"))
+        self.assertIn("第 57—167 节分别记录第 51—161 轮",
                       (ROOT / "成果.md").read_text(encoding="utf-8"))
         registry = (ROOT / "主张登记.yaml").read_text(encoding="utf-8")
-        for phrase in ("through_round: 160", "id: T214", "id: T215", HASH, "公开未检出"):
+        for phrase in ("through_round: 161", "id: T214", "id: T215", HASH, "公开未检出"):
             self.assertIn(phrase, registry)
         theorem_index = (ROOT / "文档" / "定理" / "README.md").read_text(encoding="utf-8")
         self.assertIn("| 166 | [联合相位忘却本原碰撞]", theorem_index)
@@ -368,21 +368,21 @@ class Round160Tests(unittest.TestCase):
 
     def test_12_quick_entry_counts_registry_and_final_hashes(self) -> None:
         quick = (ROOT / "测试" / "快速检查.py").read_text(encoding="utf-8")
-        self.assertIn("152、153、154、155、156、157、158、159、160轮", quick)
+        self.assertIn("152、153、154、155、156、157、158、159、160、161轮", quick)
         lines = [line.strip() for line in quick.splitlines()]
         counts = (sum(x.startswith('run("测试/只读') for x in lines),
                   sum('"--verify"' in x or '"--verify-audit"' in x for x in lines),
                   sum("typeb/core/research.py" in x for x in lines))
-        self.assertEqual(counts, (88, 108, 1))
+        self.assertEqual(counts, (89, 109, 1))
         self.assertIn('run("测试/只读联合相位忘却验证.py")', quick)
         self.assertIn('run("src/typeb/transport/astb_joint_phase_forgetting.py", "--verify")', quick)
         checked = subprocess.run([sys.executable, "测试/检查登记.py"], cwd=ROOT, text=True,
                                  stdout=subprocess.PIPE, stderr=subprocess.PIPE)
         self.assertEqual(checked.returncode, 0, checked.stderr)
         registry = json.loads(checked.stdout)
-        self.assertEqual(registry["claims_checked"], 229)
-        self.assertEqual(registry["witness_hash_records_checked"], 223)
-        self.assertEqual(registry["through_round"], 160)
+        self.assertEqual(registry["claims_checked"], 231)
+        self.assertEqual(registry["witness_hash_records_checked"], 225)
+        self.assertEqual(registry["through_round"], 161)
         self.assertFalse(registry["original_problem_solved"])
         self.assertEqual(digest(WITNESS), HASH)
         self.assertEqual(WITNESS.stat().st_size, 47317)

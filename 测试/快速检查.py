@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""快速验收：独立见证、篡改反例、主张登记和基础覆盖回归（含第110、111、112、113、114、115、116、117、118、119、120、121、122、123、124、125、126、127、128、129、130、131、132、133、134、135、136、137、138、139、140、141、142、143、144、145、146、147、148、149、150、151、152、153、154、155、156、157、158、159、160轮）。"""
+"""快速验收：独立见证、篡改反例、主张登记和基础覆盖回归（含第110、111、112、113、114、115、116、117、118、119、120、121、122、123、124、125、126、127、128、129、130、131、132、133、134、135、136、137、138、139、140、141、142、143、144、145、146、147、148、149、150、151、152、153、154、155、156、157、158、159、160、161、162、163、164、165、166、167、168、169、170、171、172、173、174、175轮）。"""
 
 from __future__ import annotations
 
@@ -221,6 +221,36 @@ def main() -> None:
     run("src/typeb/transport/astb_signed_height_orbit.py", "--verify")
     run("测试/只读联合相位忘却验证.py")
     run("src/typeb/transport/astb_joint_phase_forgetting.py", "--verify")
+    run("测试/只读首返峰谷递推验证.py")
+    run("src/typeb/transport/astb_first_return_peak_recursion.py", "--verify")
+    run("测试/只读零返回块障碍验证.py")
+    run("src/typeb/transport/astb_zero_return_block_obstruction.py", "--verify")
+    run("测试/只读零返回主指数边界验证.py")
+    run("src/typeb/transport/astb_zero_return_major_boundary.py", "--verify")
+    run("测试/只读零返回逆序成对验证.py")
+    run("src/typeb/transport/astb_zero_return_inversion_pairing.py", "--verify")
+    run("测试/只读零返回三字母耦合验证.py")
+    run("src/typeb/transport/astb_zero_return_three_pattern.py", "--verify")
+    run("测试/只读双对角面积秩验证.py")
+    run("src/typeb/transport/dual_diagonal_area_rank.py", "--verify")
+    run("测试/只读带号双对角Dinv验证.py")
+    run("src/typeb/transport/signed_diagonal_dinv.py", "--verify")
+    run("测试/只读混合滤子链验证.py")
+    run("src/typeb/transport/mixed_filter_chain.py", "--verify")
+    run("测试/只读嵌套弦森林验证.py")
+    run("src/typeb/transport/nesting_chord_forest.py", "--verify")
+    run("测试/只读Kreweras对偶面积验证.py")
+    run("src/typeb/transport/kreweras_dual_area.py", "--verify")
+    run("测试/只读自共轭successor验证.py")
+    run("src/typeb/transport/self_conjugate_successor.py", "--verify")
+    run("测试/只读Stump反向major验证.py")
+    run("src/typeb/transport/stump_reverse_major.py", "--verify")
+    run("测试/只读Reiner块型面积验证.py")
+    run("src/typeb/transport/reiner_block_type_area.py", "--verify")
+    run("测试/只读Simion对角布尔面积验证.py")
+    run("src/typeb/transport/simion_diagonal_boolean_area.py", "--verify")
+    run("测试/只读Mamede秩一面积验证.py")
+    run("src/typeb/transport/mamede_rank_one_area.py", "--verify")
     run("src/typeb/core/research.py", "covers", "--polynomials", "data/polynomials.json", "--n", "4")
     print("快速检查全部通过；完整历史回归仍见 文档/复现.md。")
 
