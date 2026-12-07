@@ -140,8 +140,8 @@ class Round167Tests(unittest.TestCase):
     def test_14_registry_and_documentation(self) -> None:
         import yaml
         registry = yaml.safe_load((ROOT / "主张登记.yaml").read_text())
-        self.assertEqual(registry["snapshot"]["through_round"], 175)
-        self.assertEqual(len(registry["claims"]), 267)
+        self.assertEqual(registry["snapshot"]["through_round"], 185)
+        self.assertEqual(len(registry["claims"]), 297)
         claims = {row["id"]: row for row in registry["claims"]}
         for identifier in ("T228", "T229"):
             self.assertFalse(claims[identifier]["reads_target_coefficients"])

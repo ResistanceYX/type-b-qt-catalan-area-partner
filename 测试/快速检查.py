@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""快速验收：独立见证、篡改反例、主张登记和基础覆盖回归（含第110、111、112、113、114、115、116、117、118、119、120、121、122、123、124、125、126、127、128、129、130、131、132、133、134、135、136、137、138、139、140、141、142、143、144、145、146、147、148、149、150、151、152、153、154、155、156、157、158、159、160、161、162、163、164、165、166、167、168、169、170、171、172、173、174、175轮）。"""
+"""快速验收：独立见证、篡改反例、主张登记和基础覆盖回归（含第110、111、112、113、114、115、116、117、118、119、120、121、122、123、124、125、126、127、128、129、130、131、132、133、134、135、136、137、138、139、140、141、142、143、144、145、146、147、148、149、150、151、152、153、154、155、156、157、158、159、160、161、162、163、164、165、166、167、168、169、170、171、172、173、174、175、176、177、178、179、180、181、182、183、184、185轮）。"""
 
 from __future__ import annotations
 
@@ -251,6 +251,26 @@ def main() -> None:
     run("src/typeb/transport/simion_diagonal_boolean_area.py", "--verify")
     run("测试/只读Mamede秩一面积验证.py")
     run("src/typeb/transport/mamede_rank_one_area.py", "--verify")
+    run("测试/只读Mamede秩二面积验证.py")
+    run("src/typeb/transport/mamede_rank_two_area.py", "--verify")
+    run("测试/只读Mamede秩三面积验证.py")
+    run("src/typeb/transport/mamede_rank_three_area.py", "--verify")
+    run("测试/只读Mamede任意秩面积验证.py")
+    run("src/typeb/transport/mamede_arbitrary_rank_area.py", "--verify")
+    run("测试/只读Mamede字面逆算法障碍验证.py")
+    run("src/typeb/transport/mamede_literal_inverse_obstruction.py", "--verify")
+    run("测试/只读Mamede循环变体闭环验证.py")
+    run("src/typeb/transport/mamede_cycle_variant_closure.py", "--verify")
+    run("测试/只读Mamede源文断言审计验证.py")
+    run("src/typeb/transport/mamede_source_assertion_audit.py", "--verify")
+    run("测试/只读MamedeRubeyStump独立双射验证.py")
+    run("src/typeb/transport/mamede_rubey_stump_bijection.py", "--verify")
+    run("测试/只读MamedeRubeyStump显式逆通道验证.py")
+    run("src/typeb/transport/mamede_rubey_stump_explicit_inverse.py", "--verify")
+    run("测试/只读RubeyStump统计量障碍验证.py")
+    run("src/typeb/transport/rubey_stump_statistic_partner_obstruction.py", "--verify")
+    run("测试/只读跨类型Zeta余面积障碍验证.py")
+    run("src/typeb/transport/cross_type_zeta_coarea_obstruction.py", "--verify")
     run("src/typeb/core/research.py", "covers", "--polynomials", "data/polynomials.json", "--n", "4")
     print("快速检查全部通过；完整历史回归仍见 文档/复现.md。")
 

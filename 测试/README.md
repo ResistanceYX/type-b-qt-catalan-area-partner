@@ -1,5 +1,23 @@
 # 测试与验证
 
+## 第181轮聚焦入口
+
+正式正文为[第187节：Mamede 源文逆证明断言审计](../文档/定理/Mamede源文逆证明断言审计.md)，主模块为 `src/typeb/transport/mamede_source_assertion_audit.py`，独立入口为 `只读Mamede源文断言审计验证.py`，专项为 `test_mamede_source_assertion_audit.py`。唯一正式见证为 `../见证/运输/mamede-source-assertion-audit.json`，10456字节，SHA-256 为 `3fdbb8b3d98e16ccea1144639ee0e7d56be7f6f82ce21e5624d98afe660633a4`。
+
+两版源文确认第179—180轮没有转置 \(t,\ell\)。对每个 \(n\ge7\)，合法 NC 固定点族的字面首项均为 \(2r_1+\cdots+2r_4=2e_4\)，不是正根，故所印逆构造的反链断言有任意阶反例。独立端只使用标准库，不导入 `typeb`，不读写文件，以欧氏根向量独立实现正向递推、NC、正循环、字面指标和形式向量。该结论不证伪正向双射、不影响面积定理，也不把局部坐标交换提升为修复。命令及真实验收结果见[复现记录](../文档/复现.md#第181轮聚焦验收记录)。
+
+## 第180轮聚焦入口
+
+正式正文为[第186节：Mamede 正循环变体任意阶闭环](../文档/定理/Mamede正循环变体任意阶闭环.md)，主模块为 `src/typeb/transport/mamede_cycle_variant_closure.py`，独立入口为 `只读Mamede循环变体闭环验证.py`，专项为 `test_mamede_cycle_variant_closure.py`。唯一正式见证为 `../见证/运输/mamede-cycle-variant-closure.json`，12129字节，SHA-256 为 `38e131bf6ea0a0326cef9d2985a02b9a1e69b43a5528926db88a1b38eeac92c5`。
+
+主端与独立端均不读取保存目标、不调用求解器；独立端只使用标准库，不导入 `typeb`，不读写文件，以欧氏根向量独立实现循环代表／旋转、并列排序、反射乘积、字面逆规则和固定点族。七阶12种代表／旋转展开为16种有序变体及4种去重根序列，正确逆输出为0；通用尾部不动点引理把结论提升到每个 \(n\ge7\)。合法和根但输出非 NN 的分支不是修复；本结论不证伪正向双射、不影响面积定理。命令及真实验收结果见[复现记录](../文档/复现.md#第180轮聚焦验收记录)。
+
+## 第179轮聚焦入口
+
+正式正文为[第185节：Mamede 字面逆算法任意阶障碍](../文档/定理/Mamede字面逆算法任意阶障碍.md)，主模块为 `src/typeb/transport/mamede_literal_inverse_obstruction.py`，独立入口为 `只读Mamede字面逆算法障碍验证.py`，专项为 `test_mamede_literal_inverse_obstruction.py`。唯一正式见证为 `../见证/运输/mamede-literal-inverse-obstruction.json`，7552字节，SHA-256 为 `0b4291f1a17301c51af55137a2eb897eb922666ddc965c3ef7580b0ff4f5e2a4`。
+
+主端与独立端均不读取保存目标、不调用求解器；独立端只使用标准库，不导入 `typeb`，不读写文件，以欧氏根向量独立实现正向递推、NC、正循环、字面逆规则和固定点族。完整有限回取覆盖一至七阶4706条 NN 反链，4705条成功，唯一失败为七阶 \((4,3)\) 实例；每个 \(n\ge7\) 的失效由不动点嵌入证明，而不是由有限重放推出。该现象不是面积反例，也不证伪 Mamede 正向双射。命令及真实验收结果见[复现记录](../文档/复现.md#第179轮聚焦验收记录)。
+
 ## 快速检查
 
 安装固定依赖后，在仓库根目录运行：

@@ -180,7 +180,7 @@ class Round166Tests(unittest.TestCase):
 
     def test_09_registration_theorem_and_navigation(self) -> None:
         registry = yaml.safe_load((ROOT / "主张登记.yaml").read_text(encoding="utf-8"))
-        self.assertEqual(registry["snapshot"]["through_round"], 175)
+        self.assertEqual(registry["snapshot"]["through_round"], 185)
         self.assertFalse(registry["snapshot"]["original_problem_solved"])
         self.assertFalse(registry["snapshot"]["natural_target_independent_partner_found"])
         claims = {claim["id"]: claim for claim in registry["claims"]}

@@ -261,8 +261,8 @@ class Round175Tests(unittest.TestCase):
     def test_15_registry_documentation_quick_entry_and_old_witnesses(self) -> None:
         import yaml
         registry = yaml.safe_load((ROOT / "主张登记.yaml").read_text())
-        self.assertEqual(registry["snapshot"]["through_round"], 175)
-        self.assertEqual(len(registry["claims"]), 267)
+        self.assertEqual(registry["snapshot"]["through_round"], 185)
+        self.assertEqual(len(registry["claims"]), 297)
         claims = {row["id"]: row for row in registry["claims"]}
         for identifier in ("T251", "T252", "T253"):
             self.assertFalse(claims[identifier]["reads_target_coefficients"])

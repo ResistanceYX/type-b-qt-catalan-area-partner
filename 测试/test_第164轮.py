@@ -176,11 +176,11 @@ class Round164Tests(unittest.TestCase):
 
     def test_09_registry_and_navigation_boundaries(self) -> None:
         registry = yaml.safe_load((ROOT / "主张登记.yaml").read_text(encoding="utf-8"))
-        self.assertEqual(registry["snapshot"]["through_round"], 175)
+        self.assertEqual(registry["snapshot"]["through_round"], 185)
         self.assertFalse(registry["snapshot"]["original_problem_solved"])
         self.assertFalse(registry["snapshot"]["natural_target_independent_partner_found"])
         claims = {claim["id"]: claim for claim in registry["claims"]}
-        self.assertEqual(len(claims), 267)
+        self.assertEqual(len(claims), 297)
         self.assertEqual(claims["T222"]["depends_on"], ["T218", "T207"])
         self.assertEqual(claims["T223"]["depends_on"], ["T222", "T219", "T221", "T207"])
         for identifier in ("T222", "T223"):
