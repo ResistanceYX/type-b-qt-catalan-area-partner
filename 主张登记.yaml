@@ -1,6 +1,6 @@
 schema_version: 1
 snapshot:
-  through_round: 185
+  through_round: 186
   segment: null
   updated_on: "2026-12-07"
   original_problem_solved: false
@@ -8,6 +8,7 @@ snapshot:
   complete_stable_zone_proved: false
   complete_path_decomposition_for_general_n_proved: false
 notes:
+  - '第186轮新增T284—T286及第192节；审计Graham Hawkes的arXiv:2609.21403v4经典部分area–dinv对合及rational章节边界。中心闭包半长2n，M_n=binom(2n,2)，gamma=double(mu)，满足defc_H=M_n-A-J=|gamma|-J及A=2area_B(D)+len(mu)-n，故Type A面积不是Type B面积换名。对H_n=N^(2n-1)E有(A,J,defc)=(M_n-1,1,0)，任何交换都像被迫为(1,M_n-1,0)；自共轭面积一图由最大楼梯删去唯一对角角格得到，唯一实现为B_n=(NE)^(n-1)NN的中心闭包，其实际J=M_n-n、defc=n-1。因此每个n>=2的Hawkes像均不在Type B中心闭包轨迹，同型deficit零直接限制全部排除。rational第6.1节只给固定deficit面积计数的中间区间平坦性，不构造对合或逐路径第二指数。唯一正式见证19376字节，SHA-256为d52d0133943aeccbe2cd6bfedd9a66acedd4793fdf3ac8d192167f9282308f41；主端与标准库独立端普通／优化模式逐字节一致。一至六阶1274条Type B路径、1578条普通Type A路径、其中98条自共轭路径及22条公式重放仅为有限复核。不读取保存目标、不调用求解器；结论不覆盖新折叠、投影、修改对合、其他嵌入或未来独立构造。自然partner、实际个体第二指数、任意阶实际保存目标、完整目标分解与原问题仍未解决。不打包、不上传、不集中执行全仓测试、不开始第187轮。'
   - '第185轮新增T281—T283及第191节；固定Phi_CB=zeta_C o zeta_B^(-1)，只审计其原始面积和由零、满端点强制留下的余面积读数。显式源字证明两个运输均固定Z_n与F_n，故原始面积在每个n>=1被端点排除；对W_n=(EN)^(n-2)E^2N^2，两个n mod 4分支均给zeta_B(W_n)=H_n、zeta_C(W_n)=N^(n-1)EN^n，后者面积n^2-n-1，故近满唯一纤维上的余面积为n+1而非必要的1，每个n>=2均排除固定余面积复合。唯一正式见证28608字节，SHA-256为b55e75a6d8dabd532ff562d49f002be7ed9926c4f8cef53d799dcfdff768b77d；主端与标准库独立端普通／优化模式逐字节一致。一至六阶1274个复合、463个联合单元及35条族记录仅为有限复核。不读取保存目标、不调用求解器、不扫描相反方向、权重、补量族或端点补丁；结论不覆盖相反方向、所有zeta复合、非线性泛函或未来独立构造。自然partner、实际个体第二指数、任意阶实际保存目标、完整目标分解与原问题仍未解决。本轮完成后只制作并逐字节核验第176—185轮更新包，不上传、不集中执行全仓测试、不开始第186轮。'
   - '第184轮新增T278—T280及第190节；只审计第183轮直接提供的反射秩与源文固定NC nesting／NN crossing，不扫描权重、补量、秩修正或端点补丁。唯一零、满及n>=2时唯一近满面积路径由q,t对称性迫使任意partner取值n^2、0、1。零面积NC代表为恒等元，其RS分割只有非零单点块对，故rank=ne_NC=0而必要值为n^2，遂对每个n>=1排除秩与nesting；显式逆后NN crossing等于同一nesting，也同样失败。秩k纤维数为binom(n,k)^2，若秩为partner则对称性迫使秩边际等于面积边际，但t^1系数分别为n^2与n，故每个n>=2另有矛盾。满面积NC代表(-n,...,-1)的混合弧为(i,i-(n+1))，rank=ceil(n/2)，ne_NC在偶数阶为0、奇数阶为(n-1)/2；近满代表(1,-n,...,-2)的标签弧为(i,i-n)而位置差为n+2，rank=floor(n/2)，ne_NC在奇数阶为0、偶数阶为(n-2)/2。两类混合弧彼此不嵌套，零块正侧对计入、负侧几何对由短弧规则排除。唯一正式见证31954字节，SHA-256为e6c38a493339405595f2d64df3f2c5421d3312e7264c2d6b0febfbcd9075c903；主端与不复制根解码的标准库独立端普通／优化模式逐字节一致。一至六阶1274个NC对象、50362条带号排列扫描及35条闭式族记录只是有限复核，不替代任意阶证明。未读取保存目标、未调用求解器、未调用或修复所印g；结论不排除完整配置的其他函数或未来独立机制。自然partner、实际个体第二指数、任意阶实际保存目标、完整目标分解与原问题仍未解决。第185轮为打包点，本轮不打包、不上传、不集中执行全仓测试、不开始第185轮。'
   - '第183轮新增T275—T277及第189节；把RS配置按正closer升序接最小合法活跃opener，剩余奇数 opener 的最小者接零块、偶数余项反向配成混合弧，再在RS侧解码Athanasiadis根并经Q^(-1)回送Mamede坐标。正closer段不嵌套，且已用 opener 均小于最终余项；剩余段交错不嵌套，配置唯一性闭合任意阶NN重建。由Mamede前向引理、块三元组与RS配置保持及NC／NN唯一性证明f(I(w))=w和I(f(alpha))=alpha，即I=f^(-1)；不调用、不修复所印g。保持O、C、delta、m及rank=|C|+m+delta；精确方向为ne_NC(pi)=cr_NN(H(pi))与cr_NC(pi)=0=ne_NN(H(pi))，源文五阶图例校准3个nestings。第181轮任意阶反例族由新通道精确回取原反链，七阶返回(e4+e3,e5-e1,e6-e2,e7-e3)，面积仍33。一至六阶1274个完整NC对象、双向回取、根解码、配置、块型、秩、统计量与面积运输全过；50362条带号排列扫描；反例族7、8、50阶与全opener公式1、2、3、4、5、20、50阶重放均不替代任意阶证明。唯一正式见证16893字节，SHA-256为6f8f2c1649a3aa7e062870a469cd87f61424f727d255307f6ffe3e949185d2e9；主端与标准库独立端普通／优化模式逐字节一致。未读取保存目标、未调用求解器；自然partner、实际个体第二指数、任意阶实际保存目标、完整目标分解与原问题仍未解决。第185轮为打包点，本轮不打包、不上传、不开始第184轮。'
@@ -5730,3 +5731,74 @@ claims:
         sha256: b55e75a6d8dabd532ff562d49f002be7ed9926c4f8cef53d799dcfdff768b77d
     depends_on: [T281, T282]
     boundary: 结论只覆盖固定Phi_CB的原始面积与余面积读数，不覆盖相反方向、所有zeta复合、非线性泛函或未来独立机制。未读取保存目标、未调用求解器；自然area partner、实际个体第二指数、任意阶实际保存目标、完整目标分解和原问题仍未解决。第185轮完成后只制作并逐字节核验第176—185轮更新包，不上传、不集中执行全仓测试、不开始第186轮
+
+
+  - id: T284
+    title: 中心闭包的 Hawkes 坐标、面积运输恒等式与 H/B 显式公式
+    type: central_closure_area_dinv_coordinate_identity_and_explicit_families
+    status: 任意阶坐标恒等式与显式公式已证明并独立有限复核
+    orders: 坐标恒等式与B_n适用于每个整数n>=1；H_n适用于每个整数n>=2；二至十、二十、五十阶仅为公式重放
+    assumptions:
+      - 中心闭包Sigma(D)=D rho(D)是半长2n的经典Dyck路径，M_n=binom(2n,2)
+      - gamma=double(mu)、area_B(D)=n^2-|mu|沿用T123；自共轭及doubled图长度口径与T239一致
+      - Hawkes的A为面积向量总和，J计数i<j且a_i-a_j属于{0,1}，defc_H=M_n-A-J
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第192.2—192.4节。由|gamma|=M_n-A、|gamma|=2|mu|-len(mu)及area_B=n^2-|mu|，得defc_H=|gamma|-J与A=2area_B+len(mu)-n，故Type A面积不是Type B面积换名。H_n=N^(2n-1)E的中心闭包面积向量为(0,1,...,2n-2,2n-2)，gamma=(1)，(A,J,defc)=(M_n-1,1,0)，Type B面积n^2-1；B_n=(NE)^(n-1)NN的面积向量只在零基指标n处为1，Type B面积为1
+    code:
+      - src/typeb/transport/hawkes_self_conjugate_obstruction.py::closure_record
+      - src/typeb/transport/hawkes_self_conjugate_obstruction.py::closed_form_values
+      - src/typeb/transport/hawkes_self_conjugate_obstruction.py::family_replay
+      - 测试/只读Hawkes自共轭障碍验证.py
+      - 测试/test_hawkes_self_conjugate_obstruction.py
+    witnesses:
+      - path: 见证/运输/hawkes-self-conjugate-obstruction.json
+        sha256: d52d0133943aeccbe2cd6bfedd9a66acedd4793fdf3ac8d192167f9282308f41
+    depends_on: [T123, T239]
+    boundary: 坐标与两族公式不构成第二指数或partner；22条族记录只校准实现，任意阶结论不来自有限重放。主构造不读取保存目标、不调用求解器，不重实现Hawkes插入算法
+
+  - id: T285
+    title: 自共轭 Type A 面积一路径的楼梯删角唯一性及 dinv 闭式
+    type: self_conjugate_area_one_uniqueness_and_dinv_formula
+    status: 任意阶唯一性与闭式已证明并独立有限复核
+    orders: 每个整数n>=1；普通Type A全集仅覆盖半长2、4、6、8，Type B全集仅覆盖一至六阶
+    assumptions:
+      - Type A面积一等价于Dyck图大小为M_n-1，即从最大楼梯Delta_n=(2n-1,...,1)删除一格
+      - 中心闭包像恰为自共轭Dyck路径；dinv采用T284的固定坐标
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第192.4节。删除后仍为分拆迫使删格为楼梯角格，删除后仍自共轭迫使该角格在对角线上；唯一对角角格为零基(n-1,n-1)。该图由Sigma(B_n)唯一实现。其面积向量只有零基指标n为1，零—零对贡献binom(2n-1,2)，该1与后面n-1个零各贡献1，故J=binom(2n-1,2)+n-1=M_n-n，defc_H=n-1
+    code:
+      - src/typeb/transport/hawkes_self_conjugate_obstruction.py::punctured_staircase
+      - src/typeb/transport/hawkes_self_conjugate_obstruction.py::verify_type_b_order
+      - src/typeb/transport/hawkes_self_conjugate_obstruction.py::verify_type_a_order
+      - 测试/只读Hawkes自共轭障碍验证.py
+      - 测试/test_hawkes_self_conjugate_obstruction.py
+    witnesses:
+      - path: 见证/运输/hawkes-self-conjugate-obstruction.json
+        sha256: d52d0133943aeccbe2cd6bfedd9a66acedd4793fdf3ac8d192167f9282308f41
+    depends_on: [T123, T284]
+    boundary: 一至四阶1578条普通Type A路径、其中98条自共轭路径及一至六阶1274条Type B路径只复核唯一性和公式；任意阶证明来自楼梯删角与显式配对计数，不把有限穷举写成证明
+
+  - id: T286
+    title: Hawkes deficit 零对合不能直接限制到 Type B 中心闭包的任意阶障碍
+    type: hawkes_self_conjugate_direct_restriction_obstruction
+    status: 任意阶直接接口排除已证明，证据边界固定且原问题未解决
+    orders: 每个整数n>=2
+    assumptions:
+      - Hawkes的经典对合在defc<=min(A,J)区域交换A、J并保持deficit，所有deficit零路径属于定义域
+      - 只审计现有中心闭包／自共轭Dyck路径／doubled strict diagram接口上的直接限制
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第192.3—192.5节。Sigma(H_n)的(A,J,defc)为(M_n-1,1,0)，任何area–dinv交换都像被迫为(1,M_n-1,0)。若像仍是Type B中心闭包，T285迫使它等于唯一的Sigma(B_n)，但实际为(1,M_n-n,n-1)。每个n>=2均有M_n-n不等于M_n-1且n-1不等于0，故I(Sigma(H_n))不在中心闭包轨迹中，同型deficit零直接限制也不能存在。二阶仅显影为(5,1,0)要求(1,5,0)，而唯一候选实际为(1,4,1)
+    code:
+      - src/typeb/transport/hawkes_self_conjugate_obstruction.py::arbitrary_order_theorem
+      - src/typeb/transport/hawkes_self_conjugate_obstruction.py::build_analysis
+      - src/typeb/transport/hawkes_self_conjugate_obstruction.py::verify_witness
+      - 测试/只读Hawkes自共轭障碍验证.py
+      - 测试/test_hawkes_self_conjugate_obstruction.py
+    witnesses:
+      - path: 见证/运输/hawkes-self-conjugate-obstruction.json
+        sha256: d52d0133943aeccbe2cd6bfedd9a66acedd4793fdf3ac8d192167f9282308f41
+    depends_on: [T284, T285]
+    boundary: 不排除对Hawkes输出另造折叠、投影或修改后的对合，不覆盖其他嵌入、所有非线性接口或未来独立构造。论文rational第6.1节只证明固定deficit面积计数在中间区间平坦，不构造rational对合或逐路径第二指数。未读取保存目标、未调用求解器；自然area partner、实际个体第二指数、任意阶实际保存目标、完整目标分解和原问题仍未解决。不打包、不上传、不集中执行全仓测试、不开始第187轮

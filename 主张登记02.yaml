@@ -1,0 +1,668 @@
+schema_version: 1
+snapshot:
+  through_round: 195
+  segment: 2
+  base_volume: 主张登记.yaml
+  base_through_round: 186
+  updated_on: "2026-12-07"
+  original_problem_solved: false
+  natural_target_independent_partner_found: false
+  complete_stable_zone_proved: false
+  complete_path_decomposition_for_general_n_proved: false
+notes:
+  - '第二卷从第187轮开始；第一卷主张登记.yaml固定覆盖第1—186轮、300条主张，原检查器继续按该封版口径运行。第二卷登记T287—T312，依赖检查时合并两卷编号，不把第一卷快照机械推进到195。'
+  - '第187轮固定d(D)=len(mu(D))^2，即gamma(D)=double(mu(D))的Durfee方阵面积；另证明len(mu)=#E并给出ballot边际。单部件一次纤维有2n-1条，面积一纤维有n条；面积一中n-1条A_(n,j)具有(1,n^2)，而唯一满面积F_n具有(n^2,0)，故两个独立任意阶证书均排除每个n>=2。'
+  - 'Durfee主构造、正式见证和独立验证不读取保存目标、不调用求解器。前期方向筛选曾读取低阶目标结构以排除普通rational捷径，但未用于选择构造、幂次、证明或反例。'
+  - '第187轮唯一正式见证30304字节，SHA-256为773f08f52e3ce4d541ac3c9e2843f9dbfe075f7c83be32c88bd7caeb4a0c6c77；一至六阶1274条路径和120条显式族记录只是有限复核。第187轮完成后未自动开始第188轮；本轮由用户另行明确授权。'
+  - '第188轮固定整个二行形状标量类s(D)=f(n,#E(D))，允许每个(n,e)任意独立取整数值。等价地，统计量只通过二行SYT形状或(n,len(mu))因子化。Z_n与n-1条面积一路径A_(n,j)同属平衡形状(n,n)；唯一最长弦端点条件与联合对称性故迫使(n^2,1)至少有n-1重，但唯一满面积F_n的第二指数为0，故每个n>=2均排除整个类。'
+  - '第188轮一阶例外精确：f(1,1)=1、f(1,0)=0给出q+t。唯一正式见证50341字节，SHA-256为6106ee51ea0b294bb4f774af12b1f234c87fcbf7c0a48192c34572027e0c210a；一至六阶1274条路径和176条显式族记录只作有限复核。主构造、证明、见证和独立验证不读保存目标、不用求解器。自然area partner、实际个体第二指数、任意阶实际保存目标、完整目标分解与原问题仍未解决。第188轮完成后未自动开始第189轮；本轮由用户另行明确授权。'
+  - '第189轮固定整个面积—二行形状联合标量类s(D)=f(n,area(D),#E(D))，每个(n,a,e)可独立取任意整数。面积二双删角按e=n与e=n-1分为大小C(n-1,2)和n-1的两组；唯一最长弦与q,t对称性强制(2,n^2-2)系数为1，但该系数只能是上述组大小的非负子集和。每个n>=4两组大小均大于1，故整个类被无目标、任意阶排除。主见证58058字节，SHA-256为de8aedae77304f2bee85a94e275d2b91c13d7ca554511650afd28254b3df388d；1274条路径、286条双删角记录及高阶算术均只作有限复核。'
+  - '第189轮一至三阶实际目标由隔离审计处理：一、二阶存在精确赋值，三阶两条面积一平衡形状路径被迫共享标签，产生重数至少2，而保存目标面积一行qt^4+qt^6+qt^8的系数均为1，故三阶不存在。审计见证7128字节，SHA-256为009e9ccfecc6d971103b945dec970d1c5fcc72447d08d8251e2498d33fe6e454；T294明确reads_target_coefficients=true。合并后实际分类为一、二阶存在、每个n>=3不存在，但三阶证据不是无目标证明。不打包、不上传、不集中执行全仓测试、不自动开始第190轮。'
+  - '第190轮固定更大的面积—二行形状—递降数联合类s(D)=f(n,area(D),#E(D),des(T(D)))，每个(n,a,e,d)可独立取任意整数。面积一A族n-1条均有(e,d)=(n,n-1)，B_n单例有(n-1,n-1)。最长弦与第二强制弦及严格分拆计数、q,t对称性无目标地强制面积一单元(1,n^2-1)、(1,n^2-3)各有系数1；n>=3时大组不能命中，单例被迫同时承担两个不同标签，故整类排除。忘记形状还排除每个n>=2的面积—递降数类；忘记递降数使第189轮三阶否定结论升级为无目标证明，但不删除或改写旧审计。'
+  - '第190轮一、二阶显示赋值精确生成q+t及t^4+qt+qt^3+q^2t^2+q^3t+q^4；两阶强制弦均覆盖全部路径，所以低阶例外也不读保存目标。唯一正式见证49720字节，SHA-256为d771678e8a8599b1676bfbfbcf0a3f74c0f3edc125898dff0a3396665a7aa6fa；1274条路径、21条面积一路径、148条显式族记录及高阶算术均只作有限复核。结论不覆盖完整递降集、递降位置、major、具体表内填入数或完整严格图。第二卷现11条主张，两卷合计311条；不打包、不上传、不集中执行全仓测试、不自动开始第191轮。'
+  - '第191轮固定K(D)=(area(D),DesT(D))，Des为完整递降位置集合。NE悬置保持面积、把旧递降平移2并新增递降1，严格图首添2n+1。面积0、1、2在每个n均有显式签名：面积一由唯一偶数递降或无偶数递降区分，面积二双删角由一或两个偶数递降恢复(i,j)。一至四阶全局单射仅是有限穷举事实；五阶252条路径恰有249个键、三类二路径碰撞，并传播到每个n>=5。不宣称更高阶只有这些碰撞，也不宣称面积3任意阶完备。'
+  - '第191轮唯一正式见证777463字节，SHA-256为7cc2897a609fb904f2c95fcdcdef6f4dcc6e3447c33170bfb9b1842a7809f565；保存1274条悬置复核、14条面积零、148条面积一、1701条面积二闭式记录及33条碰撞传播记录。主端与独立端普通／优化模式逐字节一致，均不读保存目标、不用求解器。完备性不是partner存在或不存在的充要条件，本轮不构造或排除partner。第二卷现14条主张，两卷合计314条；不打包、不上传、不集中执行全仓测试、不自动开始第192轮。'
+  - '第192轮完整分类面积3为C(n,3)个三删角与n-1个相邻(2,1)删减重族，总数C(n,3)+n-1。任意单删角集合的极大run字块给出偶数递降{2r+2:r属于S且r<n-1}；三删角由二或三个偶数递降恢复(i,j,k)，相邻重族无偶数递降并由首个奇数缺口2i+1恢复i，两族自动隔离。因此面积0、1、2、3在每个n均任意阶完备，全局五阶首次碰撞及n>=5非单射不变。'
+  - '第192轮唯一正式见证907423字节，SHA-256为19c2f9899b5d78c2573676b536cfe55bf1c61feb5301644d17dd245b77b430f3；一至八阶枚举17576条全路径和154条面积三路径，另含1940条闭式记录、510条一般run记录及14条高阶显式代表。主端与独立端普通／优化模式逐字节一致，不读保存目标、不用求解器。面积3完备性不是partner存在或不存在证明。第二卷现17条主张，两卷合计317条；不打包、不上传、不集中执行全仓测试、不自动开始第193轮。'
+  - '第193轮完整分类面积4为四删角、(2,1,1)、(1,2,1)及终端(3,1)四类，总数C(n,4)+2C(n-1,2)+1_(n>=2)。B族奇数位置码的唯一等式为00101：i=n-5时距离1与终端距离3碰撞。每个n>=5面积4恰一个二路径碰撞类，n<=4无碰撞，键数再减1_(n>=5)；其余路径和全部跨族情形可逆。'
+  - '第193轮唯一正式见证2783564字节，SHA-256为5d6e63a8859535fc282c4791ef86839507ec107b4ae8154f2064bf462f341a46；一至八阶枚举17576条全路径和245条面积四路径，另含6926条闭式记录、22条碰撞对记录和28条高阶代表。主端与独立端逐字节一致，不读保存目标、不用求解器。面积4精确分类不是全局碰撞清单，也不证明或排除partner。第二卷现20条主张，两卷合计320条；不打包、不上传、不集中执行全仓测试、不自动开始第194轮。'
+  - '第194轮完整分类面积5为五删角、双删—三单删、(2,2,1)及终端三删—单删四类，总数C(n,5)+3C(n-1,3)+2(n-2)。统一EN换NE字块和奇数缺失行集合穷尽H族内部移动对、末端扫掠、末端例外三类碰撞；另有唯一H—T混合碰撞，即第191轮面积5基例及其NE悬置。所有碰撞类大小均为2：五阶恰1个，n>=6恰2n-8个；面积0—3任意阶完备不变，面积4、5属于精确分类而非完备。'
+  - '第194轮唯一正式见证10486517字节，SHA-256为7f1e660783fe247841c09dc166429549786678d50b871f0d2f950c05ea1519bd；一至八阶枚举17576条全路径和336条面积五路径，有限碰撞类19个；另含21758条闭式记录、103个闭式碰撞类及40条高阶代表。主端与独立端普通／优化模式逐字节一致，不读保存目标、不用求解器。面积5精确分类不是全局碰撞清单，也不证明或排除partner。第二卷现23条主张，两卷合计323条；不打包、不上传、不集中执行全仓测试、不自动开始第195轮。'
+  - '第195轮完整分类面积6为六删角Q、双删加三单删H、(2,2,1)加外单删D、两个分离(2,1)重块S、连续(3,2,1)的A、终端(3,1)加两单删T及终端(2,3,1)的U，总数C(n,6)+4C(n-1,4)+(n-2)^2+2C(n-2,2)+1_(n>=3)。统一run字块和奇偶签名证明：n<=8没有非二元碰撞，每个n>=9恰有一个HHH三元类，且无四元或更高纤维；唯一参数为S={n-9,n-6,n-3}、h=n-8,n-5,n-2。'
+  - '第195轮另穷尽H—T交叉碰撞：终端桥接族每阶1个、终端扫掠族每阶n-5个，n>=6合计n-4个。唯一正式见证9426804字节，SHA-256为d1f7b2e368d9fe7030564841cc4acb9a73e7c91fff83a0f66b034fe4a9990390；一至九阶66196条全路径、883条面积6路径和67个有限碰撞类，另含19456条闭式记录、478个闭式碰撞类、47个H—T类及44条高阶代表。预写合计11749、444经实际构建纠正为19456、478。第二卷现26条主张，两卷合计326条；本轮完成后按授权打包第186至195轮，不上传、不集中执行全仓测试、不自动开始第196轮。'
+claims:
+  - id: T287
+    title: doubled 严格图的 Durfee 边长、E 步数恒等式与完整 ballot 边际
+    type: durfee_side_east_count_identity_and_ballot_marginal
+    status: 任意阶恒等式与完整单变量边际已证明并独立有限复核
+    orders: 每个整数n>=1；完整穷举仅覆盖一至六阶，显式族重放另覆盖一至十二、二十、五十阶
+    assumptions:
+      - mu(D)装入delta_n=(2n-1,2n-3,...,1)，gamma(D)=double(mu(D))，area(D)=n^2-|mu(D)|
+      - d(D)=len(mu(D))^2为固定目标无关统计量，不扫描幂次、权重或端点补丁
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第193.2—193.3节。r<len(mu)时每个更早移位行都含(i,r)，反射格连同(r,r)迫使gamma_r>=r+1；r=len(mu)时没有新移位行，所有反射格列指标均小于r，故gamma_r<=r，Durfee边长恰为len(mu)。令e=#E、r=2n-e；根滤子N行的格要求i<x_j<=e，终端行在0<=i<e时至少提供(i,r)，而i>=e时终端行和N行均不可能，故严格图恰有e个非空行。固定e的路径数由反射原理为binom(2n,e)-binom(2n,e-1)，所以sum_Dt^d=sum_e(binom(2n,e)-binom(2n,e-1))t^(e^2)
+    code:
+      - src/typeb/transport/durfee_square_fiber_obstruction.py::ordinary_durfee_side
+      - src/typeb/transport/durfee_square_fiber_obstruction.py::path_record
+      - src/typeb/transport/durfee_square_fiber_obstruction.py::ballot_count
+      - src/typeb/transport/durfee_square_fiber_obstruction.py::arbitrary_order_theorem
+      - 测试/只读Durfee方阵纤维障碍验证.py
+      - 测试/test_durfee_square_fiber_obstruction.py
+    witnesses:
+      - path: 见证/运输/durfee-square-fiber-obstruction.json
+        sha256: 773f08f52e3ce4d541ac3c9e2843f9dbfe075f7c83be32c88bd7caeb4a0c6c77
+    depends_on: [T123, T239]
+    boundary: Durfee概念与ballot计数是经典工具，不宣称外部首创。完整边际只描述固定d自身，不是partner证据；有限穷举和公式重放不替代任意阶根滤子证明
+
+  - id: T288
+    title: Durfee 一次纤维的单部件分类与面积一纤维的移位楼梯删角分类
+    type: durfee_one_part_and_area_one_corner_classification
+    status: 两个一次纤维的任意阶完整分类已证明并独立有限复核
+    orders: 每个整数n>=1；A_(n,j)支仅对n>=2出现，n=1由B_1=NN退化实现
+    assumptions:
+      - d=1当且仅当mu为单部件严格分拆；面积一当且仅当|mu|=n^2-1
+      - 根滤子与path_from_partition互逆，显式字的严格图由该既有任意阶双射确定
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第193.4—193.5节。单部件恰为(k)，1<=k<=2n-1，对应P_(n,k)=N^(2n-k)EN^(k-1)，面积n^2-k、d=1，所以d=1纤维有2n-1条。面积一的mu由delta_n删除一个合法角格：0<=j<=n-2时第j行减一，仍有n行，对应A_(n,j)=(NE)^jNNEE(NE)^(n-j-2)且d=n^2；删末行1得到B_n=(NE)^(n-1)NN，有n-1行且d=(n-1)^2。因此面积一纤维有n条，包含n=1退化情形
+    code:
+      - src/typeb/transport/durfee_square_fiber_obstruction.py::one_part_word
+      - src/typeb/transport/durfee_square_fiber_obstruction.py::area_one_a_word
+      - src/typeb/transport/durfee_square_fiber_obstruction.py::area_one_b_word
+      - src/typeb/transport/durfee_square_fiber_obstruction.py::family_replay
+      - src/typeb/transport/durfee_square_fiber_obstruction.py::verify_order
+      - 测试/只读Durfee方阵纤维障碍验证.py
+      - 测试/test_durfee_square_fiber_obstruction.py
+    witnesses:
+      - path: 见证/运输/durfee-square-fiber-obstruction.json
+        sha256: 773f08f52e3ce4d541ac3c9e2843f9dbfe075f7c83be32c88bd7caeb4a0c6c77
+    depends_on: [T123, T287]
+    boundary: 面积一显式字与旧第178节相同，但本轮新增的是严格图长度、Durfee值和两个一次纤维的分类，不是重新登记Stump major。端点值n^2、0、1相容不构成partner证据
+
+  - id: T289
+    title: 固定 Durfee 方阵统计量的两个任意阶 area-partner 排除
+    type: durfee_square_one_fiber_and_joint_cell_obstruction
+    status: 每个n>=2均以两个独立任意阶证书排除，证据边界固定且原问题未解决
+    orders: 每个整数n>=2；n=1联合多项式对称但不产生一般构造
+    assumptions:
+      - 若d是area partner，则(area,d)联合分布对称，且q=1时d边际等于area边际
+      - 唯一满面积路径F_n=N^(2n)具有d=0；面积一及d=1纤维采用T288分类
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第193.6—193.7节。比较t^1系数迫使2n-1=n，对每个n>=2矛盾。另一证明使用面积一中的n-1条A_(n,j)：它们给出(1,n^2)，对称性要求(n^2,1)也有重数n-1，但唯一满面积F_n实际为(n^2,0)，故该单元为空。二阶显影为(1,4)存在而(4,1)为空。两个证明均不读取保存目标、不依赖C002或有限趋势
+    code:
+      - src/typeb/transport/durfee_square_fiber_obstruction.py::verify_order
+      - src/typeb/transport/durfee_square_fiber_obstruction.py::arbitrary_order_theorem
+      - src/typeb/transport/durfee_square_fiber_obstruction.py::build_analysis
+      - src/typeb/transport/durfee_square_fiber_obstruction.py::verify_witness
+      - 测试/只读Durfee方阵纤维障碍验证.py
+      - 测试/test_durfee_square_fiber_obstruction.py
+    witnesses:
+      - path: 见证/运输/durfee-square-fiber-obstruction.json
+        sha256: 773f08f52e3ce4d541ac3c9e2843f9dbfe075f7c83be32c88bd7caeb4a0c6c77
+    depends_on: [T287, T288]
+    boundary: 只排除固定d=len(mu)^2=(#E)^2，不覆盖其他幂次、加权变体、端点补丁或所有由mu派生的统计量，这些对象未被扫描。自然area partner、实际个体第二指数、任意阶实际保存目标、完整目标分解和原问题仍未解决。不打包、不上传、不集中执行全仓测试、不开始第188轮
+
+
+  - id: T290
+    title: 二行形状、E 步数与严格图长度的等价因子化及平衡形状碰撞
+    type: two_row_shape_factorization_and_balanced_collision
+    status: 任意阶坐标恒等式与显式碰撞族已证明并独立有限复核
+    orders: 形状坐标适用于每个n>=1；平衡面积一碰撞族适用于每个n>=2
+    assumptions:
+      - N/E位置给出二行标准表T(D)，若e=#E(D)，则其形状为(2n-e,e)
+      - 采用T287的len(mu(D))=#E(D)及T288的面积一显式族A_(n,j)
+      - 唯一最长SL2-string与q,t对称性给出任何实际partner的端点值s(Z_n)=n^2、s(F_n)=0；不由单变量边际单独推断端点
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第194.1—194.2节。二行表形状与(n,e)相互唯一确定，故形状标量恰为s(D)=f(n,e(D))，也恰为只读取(n,len(mu))的统计量。Z_n=(NE)^n及所有A_(n,j)=(NE)^jNNEE(NE)^(n-j-2)都有e=n、形状(n,n)；后者n-1条面积均为1且互不相同。平衡纤维另有Catalan计数C_n，但排除证明不需要该计数
+    code:
+      - src/typeb/transport/two_row_shape_partner_obstruction.py::path_record
+      - src/typeb/transport/two_row_shape_partner_obstruction.py::expected_family
+      - src/typeb/transport/two_row_shape_partner_obstruction.py::closed_form_family_replays
+      - 测试/只读二行形状partner障碍验证.py
+      - 测试/test_two_row_shape_partner_obstruction.py
+    witnesses:
+      - path: 见证/运输/two-row-shape-partner-obstruction.json
+        sha256: 6106ee51ea0b294bb4f774af12b1f234c87fcbf7c0a48192c34572027e0c210a
+    depends_on: [T021, T059, T061, T287, T288]
+    boundary: 形状坐标和平衡碰撞不是partner构造，也不识别非端点形状的实际指数。只固定因子化输入，不扫描幂次、权重、补量或端点补丁；有限重放不替代任意阶证明
+
+  - id: T291
+    title: 任意非均匀二行形状标量的任意阶 area-partner 排除与一阶锐利性
+    type: two_row_shape_only_joint_symmetry_obstruction
+    status: 每个n>=2排除整个形状标量类；n=1存在精确形状partner反例式例外
+    orders: 排除适用于每个整数n>=2；n=1的q+t对称性单独证明
+    assumptions:
+      - f(n,e)在每个(n,e)上可任意取整数值，不要求跨阶或跨形状统一公式
+      - 若s=f(n,#E)是partner，则T290给出f(n,n)=n^2、f(n,0)=0，且(area,s)联合分布对称
+      - 唯一满面积路径F_n=N^(2n)具有e=0
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第194.3—194.4节。反设s为partner，则n-1条A_(n,j)均满足(area,s)=(1,n^2)，故[qt^(n^2)]P_s>=n-1；对称性迫使[q^(n^2)t]P_s>=n-1。可是满面积只有F_n且s(F_n)=0，该系数实际为0，与n-1>0矛盾。n=1时NE、NN形状分别为(1,1)、(2,0)，赋值1、0得到q+t，故排除范围锐利
+    code:
+      - src/typeb/transport/two_row_shape_partner_obstruction.py::forced_shape_value_if_partner
+      - src/typeb/transport/two_row_shape_partner_obstruction.py::verify_order
+      - src/typeb/transport/two_row_shape_partner_obstruction.py::arbitrary_order_theorem
+      - src/typeb/transport/two_row_shape_partner_obstruction.py::verify_witness
+      - 测试/只读二行形状partner障碍验证.py
+      - 测试/test_two_row_shape_partner_obstruction.py
+    witnesses:
+      - path: 见证/运输/two-row-shape-partner-obstruction.json
+        sha256: 6106ee51ea0b294bb4f774af12b1f234c87fcbf7c0a48192c34572027e0c210a
+    depends_on: [T290]
+    boundary: 只排除通过二行形状、(n,#E)或(n,len(mu))因子化的统计量；不覆盖读取表内填入数、路径位置、完整严格图、面积联合数据或其他非形状信息的统计量。d=e^2只是一个成员，本定理推广第193节联合单元证明但不替代其独立一次纤维计数。未构造自然partner、实际个体第二指数、任意阶实际保存目标或完整目标分解，原问题仍未解决
+
+
+  - id: T292
+    title: 面积二双删角的二行形状分裂与唯一最长弦强制单元
+    type: area_two_double_corner_shape_split_and_forced_cell
+    status: 任意阶完整分类、组大小与目标无关必要系数已证明并独立有限复核
+    orders: 每个整数n>=2；有限穷举仅覆盖一至六阶，双删角公式重放另覆盖二至十二阶
+    assumptions:
+      - mu(D)装入delta_n且area(D)=n^2-|mu(D)|，严格图长度等于#E(D)
+      - 面积二等价于|mu|=n^2-2，采用T063的双删角完整分类
+      - 唯一最长SL2-string含q^(n^2-2)t^2，且目标具有q,t对称性；不把该必要条件当作保存目标查表
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第195.1—195.3节。以零基行对0<=i<j<n标记两个删角。j<n-1时严格图仍有n行，对应e=n、形状(n,n)，有C(n-1,2)条；j=n-1时末行部分1消失，对应e=n-1、形状(n+1,n-1)，有n-1条。两组合计C(n,2)条。面积n^2-2只有严格分拆(2)对应的一条路径，唯一最长弦与对称性故强制[q^2t^(n^2-2)]=1
+    code:
+      - src/typeb/transport/area_shape_partner_obstruction.py::path_record
+      - src/typeb/transport/area_shape_partner_obstruction.py::double_corner_partition
+      - src/typeb/transport/area_shape_partner_obstruction.py::double_corner_record
+      - src/typeb/transport/area_shape_partner_obstruction.py::area_two_group_sizes
+      - src/typeb/transport/area_shape_partner_obstruction.py::verify_order
+      - 测试/只读面积形状partner障碍验证.py
+      - 测试/test_area_shape_partner_obstruction.py
+    witnesses:
+      - path: 见证/运输/area-shape-partner-obstruction.json
+        sha256: de8aedae77304f2bee85a94e275d2b91c13d7ca554511650afd28254b3df388d
+    depends_on: [T021, T059, T063, T287, T290]
+    boundary: 双删角分类与强制系数不是partner构造，也不确定各路径的实际第二指数；有限路径与公式重放不替代任意阶证明。主模块不读取保存目标、不调用低阶审计或求解器
+
+  - id: T293
+    title: 任意非均匀面积—二行形状联合标量的任意阶 area-partner 排除
+    type: area_two_shape_fiber_subset_sum_obstruction
+    status: 每个n>=4排除整个面积—形状联合因子化类，四阶为最小显影
+    orders: 排除适用于每个整数n>=4；二、三阶不被这条面积二论证排除
+    assumptions:
+      - f(n,a,e)在每个实际(n,a,e)纤维上可任意取整数值，不要求跨纤维或跨阶统一公式
+      - 若s(D)=f(n,area(D),#E(D))是partner，则联合多项式满足T292的强制单元系数1
+      - 两条面积二形状纤维分别采用T292的组大小C(n-1,2)与n-1
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第195.3—195.4节。每条形状纤维的公共标签要么等于n^2-2、要么不等于；前者使全组贡献到(2,n^2-2)，后者贡献0。因此该单元系数只能是C(n-1,2)与n-1的非负子集和。n>=4时两个组大小均大于1，任何子集和都不为1，与必要系数矛盾。二阶可能系数为{0,1}，三阶为{0,1,2,3}，四阶为{0,3,6}，故四阶首次排除
+    code:
+      - src/typeb/transport/area_shape_partner_obstruction.py::possible_forced_coefficients_from_sizes
+      - src/typeb/transport/area_shape_partner_obstruction.py::arithmetic_replay
+      - src/typeb/transport/area_shape_partner_obstruction.py::arbitrary_order_theorem
+      - src/typeb/transport/area_shape_partner_obstruction.py::verify_witness
+      - 测试/只读面积形状partner障碍验证.py
+      - 测试/test_area_shape_partner_obstruction.py
+    witnesses:
+      - path: 见证/运输/area-shape-partner-obstruction.json
+        sha256: de8aedae77304f2bee85a94e275d2b91c13d7ca554511650afd28254b3df388d
+    depends_on: [T292]
+    boundary: 只排除面积与#E、二行形状或严格图长度的联合因子化；不覆盖读取表内填入数、精确步位置、完整严格图或其他附加信息的统计量。未构造自然partner、实际个体第二指数、任意阶实际保存目标或完整目标分解，原问题仍未解决
+
+  - id: T294
+    title: 面积—二行形状联合标量在一至三阶的隔离保存目标审计
+    type: area_shape_low_order_saved_target_audit
+    status: 一、二阶精确赋值存在，三阶由面积一二重平衡纤维排除；证据明确限于保存目标
+    orders: 仅n=1,2,3；不把三阶有限反证提升为无目标或任意阶定理
+    assumptions:
+      - 明确读取data/polynomials.json的一至三阶保存目标，并与所有实际路径逐纤维比较
+      - 一、二阶采用正文显示的有限纤维赋值；三阶面积一路径为NENENN、NENNEE、NNEENE
+      - 三阶后两条路径均有e=3、形状(3,3)，在任何联合因子化赋值下共享整数标签
+    reads_target_coefficients: true
+    conditional_target: false
+    proof: 第195.5节。一阶赋值给出q+t，二阶六项赋值给出t^4+qt+qt^3+q^2t^2+q^3t+q^4，均与保存目标完全一致。三阶保存目标面积一行恰为qt^4+qt^6+qt^8且系数全为1；两条平衡面积一路径无论公共标签为何，都在一个单元至少贡献2，目标相应系数为1或0，单条路径不能抵消，故不存在赋值。结合T293可得实际目标上一、二阶存在、每个n>=3不存在，但三阶证据仍属本有限审计
+    code:
+      - src/typeb/transport/area_shape_low_order_target_audit.py::exact_assignment_audit
+      - src/typeb/transport/area_shape_low_order_target_audit.py::third_order_area_one_obstruction
+      - src/typeb/transport/area_shape_low_order_target_audit.py::build_analysis
+      - src/typeb/transport/area_shape_low_order_target_audit.py::verify_witness
+      - 测试/test_area_shape_partner_obstruction.py
+    witnesses:
+      - path: 见证/运输/area-shape-low-order-target-audit.json
+        sha256: 009e9ccfecc6d971103b945dec970d1c5fcc72447d08d8251e2498d33fe6e454
+    depends_on: [T292]
+    boundary: 本主张读取保存目标；两个成功赋值是有限目标引导见证，不是自然或跨阶统一公式。审计不处理四阶及以上，不调用求解器，也不被目标无关主模块调用。自然partner与原问题仍未解决
+
+
+  - id: T295
+    title: 面积一路径的二行形状—递降数完整分类
+    type: area_one_shape_descent_number_classification
+    status: 任意阶完整路径、E 数、递降数与两条联合纤维已证明并独立有限复核
+    orders: 每个整数n>=1；完整穷举仅覆盖一至六阶，显式族重放另覆盖一至十二、二十、五十阶
+    assumptions:
+      - N/E位置给出二行标准表T(D)，des(T)为第一行i且第二行i+1的位置数，等于路径相邻NE子字数
+      - 面积一采用T288的A_(n,j)=(NE)^jNNEE(NE)^(n-j-2)与B_n=(NE)^(n-1)NN完整分类
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第196.1—196.2节。每条A_(n,j)含n个E，其NE相邻子字来自前缀j个、中央NNEE一个及后缀n-j-2个，故des=j+1+(n-j-2)=n-1；B_n有n-1个E和n-1个NE，故des也为n-1。面积一按(a,e,des)恰分为大小n-1的A族与大小1的B族，一阶A族为空。显式字、实际路径、二行表和递降位置由主端与独立端分别重建
+    code:
+      - src/typeb/transport/area_shape_descent_partner_obstruction.py::path_record
+      - src/typeb/transport/area_shape_descent_partner_obstruction.py::area_one_family_records
+      - src/typeb/transport/area_shape_descent_partner_obstruction.py::verify_order
+      - 测试/只读面积形状递降partner障碍验证.py
+      - 测试/test_area_shape_descent_partner_obstruction.py
+    witnesses:
+      - path: 见证/运输/area-shape-descent-partner-obstruction.json
+        sha256: d771678e8a8599b1676bfbfbcf0a3f74c0f3edc125898dff0a3396665a7aa6fa
+    depends_on: [T021, T288]
+    boundary: 只分类形状与递降数量；完整递降集、递降位置和major未被化为同一纤维，也不被排除。有限路径与公式重放不替代任意阶分段计数证明
+
+  - id: T296
+    title: 最长弦与第二强制弦产生的两个面积一单位系数单元
+    type: two_forced_strings_area_one_unit_cells
+    status: 每个n>=2的两个必要目标系数均由任意阶无目标论证确定
+    orders: 每个整数n>=2；一至六阶弦证书另作有限复核，任意阶结论不依赖该复核
+    assumptions:
+      - 目标含唯一最长弦[N+1]与一条第二强制弦qt[N-3]，后者使用T078而非保存目标或求解器
+      - 根滤子—严格分拆双射给出area=n^2-|mu|，目标具有q,t对称性
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第196.3节。大小1的严格分拆只有(1)，故面积N-1唯一，最长弦项q^(N-1)t占满该纤维；大小3的严格分拆只有(3),(2,1)，故面积N-3恰两条，最长弦q^(N-3)t^3与第二弦q^(N-3)t已经占满。对称反射后得到[q t^(N-1)]=[q t^(N-3)]=1，即面积一单元(1,N-1)、(1,N-3)各有精确系数1
+    code:
+      - src/typeb/transport/area_shape_descent_partner_obstruction.py::forced_string_polynomial
+      - src/typeb/transport/area_shape_descent_partner_obstruction.py::forced_area_one_certificate
+      - 测试/只读面积形状递降partner障碍验证.py
+      - 测试/test_area_shape_descent_partner_obstruction.py
+    witnesses:
+      - path: 见证/运输/area-shape-descent-partner-obstruction.json
+        sha256: d771678e8a8599b1676bfbfbcf0a3f74c0f3edc125898dff0a3396665a7aa6fa
+    depends_on: [T059, T061, T078]
+    boundary: 只确定这两个对称单元，不识别承担它们的实际路径，也不把强制弦局部覆盖误写为完整目标分解；不使用C002、保存目标或有限趋势
+
+  - id: T297
+    title: 面积—形状—递降数联合标量的整类排除、弱化推论与低阶锐利性
+    type: area_shape_descent_two_label_obstruction_and_sharp_exceptions
+    status: 每个n>=3排除整个联合类，每个n>=2排除面积—递降数子类；一、二阶精确例外完整给出
+    orders: 联合类排除适用于每个整数n>=3；面积—递降数排除适用于每个n>=2；精确存在性为n=1,2
+    assumptions:
+      - f(n,a,e,d)在每个实际联合键上可独立取任意整数，不要求跨纤维或跨阶统一公式
+      - 面积一两条联合纤维采用T295，两个单位系数单元采用T296
+      - partner生成多项式的各项贡献非负，不能在不同路径之间抵消
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第196.4—196.5节。反设联合类存在partner，令A族公共标签为x、B_n标签为y。n>=3时A族大小n-1>1，故x不能等于N-1或N-3，否则相应单位系数至少为n-1；两个单元都只能由单例B_n提供，迫使N-1=y=N-3，矛盾。忘记形状后面积一n条路径共享标签，必需单元系数只能为0或n，故n>=2排除。忘记des则把第189轮面积—形状类的三阶否定升级为无目标结论。一阶赋值(0,1,1)->1、(1,0,0)->0；二阶(0,2,2)->4、(1,2,1)->3、(1,1,1)->1、(2,1,1)->2、(3,1,1)->1、(4,0,0)->0，分别生成q+t与t^4+qt+qt^3+q^2t^2+q^3t+q^4，强制弦覆盖全部路径，不读保存目标
+    code:
+      - src/typeb/transport/area_shape_descent_partner_obstruction.py::obstruction_arithmetic
+      - src/typeb/transport/area_shape_descent_partner_obstruction.py::exact_low_order_record
+      - src/typeb/transport/area_shape_descent_partner_obstruction.py::arbitrary_order_theorem
+      - src/typeb/transport/area_shape_descent_partner_obstruction.py::verify_witness
+      - 测试/只读面积形状递降partner障碍验证.py
+      - 测试/test_area_shape_descent_partner_obstruction.py
+    witnesses:
+      - path: 见证/运输/area-shape-descent-partner-obstruction.json
+        sha256: d771678e8a8599b1676bfbfbcf0a3f74c0f3edc125898dff0a3396665a7aa6fa
+    depends_on: [T295, T296]
+    boundary: 只排除面积与二行形状、#E或严格图长度及递降数量的联合因子化；不覆盖完整递降集、递降位置、major、具体表内填入数、完整严格图、加权或端点修补。与T293的关系是加强三阶证据边界，不删除其面积二独立证明或T294旧审计。未构造自然partner、实际个体第二指数、任意阶实际保存目标或完整目标分解，原问题仍未解决；不开始第191轮
+
+
+  - id: T298
+    title: NE 悬置的面积、严格图与完整递降集三坐标公式
+    type: ne_suspension_area_strict_partition_descent_set_formula
+    status: 任意阶坐标恒等式已证明，并在一至六阶全部1274条路径上独立复核
+    orders: 每个整数n>=1；有限悬置复核仅覆盖一至六阶
+    assumptions:
+      - Sigma(D)=NE D属于下一阶移位ballot路径集，Des保留全部相邻NE起点位置
+      - 根滤子与装入移位楼梯的严格分拆互逆，且area(D)=n^2-|mu(D)|
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第197.2节。前置NE在第1步产生新递降，原递降d全部平移到d+2；严格图首行新增长度2n+1的部分而其余行不变，故mu(Sigma(D))=(2n+1,mu(D))。面积于是由(n+1)^2-(2n+1+|mu|)=n^2-|mu|保持。迭代k次得Des((NE)^kD)=O(1,2k-1)并(Des(D)+2k)
+    code:
+      - src/typeb/transport/area_descent_set_completeness.py::suspension_coordinates
+      - src/typeb/transport/area_descent_set_completeness.py::expected_suspended_descents
+      - 测试/只读面积递降集完备性验证.py
+      - 测试/test_area_descent_set_completeness.py
+    witnesses:
+      - path: 见证/运输/area-descent-set-completeness.json
+        sha256: 7cc2897a609fb904f2c95fcdcdef6f4dcc6e3447c33170bfb9b1842a7809f565
+    depends_on: [T021, T059]
+    boundary: 面积保持已有旧NDN有限复核，本主张新增其与完整递降集和严格图首部的联合公式。1274条悬置记录不是任意阶穷举证明，也不识别实际第二指数
+
+  - id: T299
+    title: 面积0、1、2的完整递降集任意阶签名与反解码
+    type: low_area_full_descent_set_signature_inverse
+    status: 三个低面积纤维在每个阶均逐路径可分，显式公式和逆映射已证明并独立重放
+    orders: 面积0、1适用于每个n>=1；面积2适用于每个n>=2；公式重放覆盖一至十二、二十、五十阶
+    assumptions:
+      - 面积一采用T288的A_(n,j)与B_n完整分类，面积二采用T292的双删角C_(n,i,j)完整分类
+      - O(u,v)表示闭区间内全部奇数位置，空区间为空；Des不是递降数量或major
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第197.3—197.4节。Z_n的Des为O(1,2n-1)。A_(n,j)的Des为O(1,2j-1)并{2j+2}并O(2j+5,2n-1)，唯一偶数递降恢复j；B_n为O(1,2n-3)，无偶数递降。双删角字按相邻／分离及是否末行删角分成显式字块，逐块数NE得Des(C_(n,i,j))=O(1,2i-1)并{2i+2}并O(2i+5,2j-1)并epsilon_j并O(2j+5,2n-1)，其中j<n-1时epsilon_j={2j+2}，否则为空。首个偶数恢复i，第二个偶数恢复j；只有一个偶数时j=n-1
+    code:
+      - src/typeb/transport/area_descent_set_completeness.py::area_one_signature_records
+      - src/typeb/transport/area_descent_set_completeness.py::area_two_signature
+      - src/typeb/transport/area_descent_set_completeness.py::inverse_area_two_signature
+      - src/typeb/transport/area_descent_set_completeness.py::low_area_signature_replay
+      - 测试/只读面积递降集完备性验证.py
+      - 测试/test_area_descent_set_completeness.py
+    witnesses:
+      - path: 见证/运输/area-descent-set-completeness.json
+        sha256: 7cc2897a609fb904f2c95fcdcdef6f4dcc6e3447c33170bfb9b1842a7809f565
+    depends_on: [T288, T292]
+    boundary: 只证明面积0—2的键完备性，不宣称面积3或更高固定面积任意阶完备。14条面积零、148条面积一、1701条面积二记录是有限重放；单射只说明可逐路径赋标签，不证明自然partner存在
+
+  - id: T300
+    title: 面积—完整递降集键的五阶首次碰撞、精确清单与跨阶传播
+    type: area_descent_set_first_collision_and_suspension_propagation
+    status: 全局单射最低失败阶为5；一至四阶单射和五、六阶精确census为有限事实，每个n>=5非单射为任意阶定理
+    orders: 有限全局穷举覆盖一至六阶；三族显式碰撞传播适用于每个n>=5，另重放五至十二、二十、五十、一千阶
+    assumptions:
+      - 键K(D)=(area(D),DesT(D))，五阶基例采用第197.5节三组字与共同递降集
+      - 跨阶传播使用T298；不假设悬置像穷尽更高阶碰撞
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第197.5—197.6节。一至六阶路径数、键数、碰撞类数、碰撞路径数和最大纤维分别为(2,2,0,0,1)、(6,6,0,0,1)、(20,20,0,0,1)、(70,70,0,0,1)、(252,249,3,6,2)、(924,900,24,48,2)。五阶三类位于面积4、5、8，共同Des分别为[2,5,9]、[2,5]、[3,6]。任一基例前置k=n-5个NE后两字仍不同，面积不变，共同Des为O(1,2k-1)并(Des_base+2k)，故每个n>=5均非单射
+    code:
+      - src/typeb/transport/area_descent_set_completeness.py::census_order
+      - src/typeb/transport/area_descent_set_completeness.py::collision_propagation_record
+      - src/typeb/transport/area_descent_set_completeness.py::arbitrary_order_theorem
+      - src/typeb/transport/area_descent_set_completeness.py::verify_witness
+      - 测试/只读面积递降集完备性验证.py
+      - 测试/test_area_descent_set_completeness.py
+    witnesses:
+      - path: 见证/运输/area-descent-set-completeness.json
+        sha256: 7cc2897a609fb904f2c95fcdcdef6f4dcc6e3447c33170bfb9b1842a7809f565
+    depends_on: [T298]
+    boundary: 五阶恰好三类、六阶24类只属相应有限阶；不断言更高阶精确碰撞数。碰撞只限制反解码和因子化证明，不单独产生目标单位系数矛盾，故不是partner排除定理。未构造自然partner、实际个体第二指数、任意阶实际保存目标或完整目标分解，原问题仍未解决；不开始第192轮
+
+
+  - id: T301
+    title: 面积三严格图与路径的三删角—相邻二一完整分类
+    type: area_three_strict_diagram_and_path_complete_classification
+    status: 两族的任意阶无遗漏分类与精确计数已证明，并在一至八阶完整路径 census 中逐字段复核
+    orders: 每个整数n>=1；完整路径穷举仅覆盖一至八阶，闭式重放另覆盖一至十二、二十阶及高阶显式代表
+    assumptions:
+      - mu装入delta_n=(2n-1,2n-3,...,1)，area=n^2-|mu|，缺失尾部部分按0处理
+      - 总删减量beta_i=delta_(n,i)-mu_i满足sum(beta_i)=3，删后仍须严格下降且部分非负
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第198.1节。组成(3)在非终端行使该部分小于下一未删部分，在终端行产生负数；(1,2)中删2格的行若为非终端则等于下一未删部分，若为终端则为负；(2,1)只有相邻行i,i+1合法，分离时删2格的行等于中间未删行。三个不同行各删1格始终合法，终端0部分删去。故恰有C(n,3)个三删角和n-1个相邻二一图，经根滤子—严格分拆双射得到相同路径分类与总数C(n,3)+n-1
+    code:
+      - src/typeb/transport/area_three_descent_set_completeness.py::staircase
+      - src/typeb/transport/area_three_descent_set_completeness.py::triple_corner_partition
+      - src/typeb/transport/area_three_descent_set_completeness.py::adjacent_two_one_partition
+      - src/typeb/transport/area_three_descent_set_completeness.py::area_three_records
+      - src/typeb/transport/area_three_descent_set_completeness.py::census_order
+      - 测试/只读面积三递降集完备性验证.py
+      - 测试/test_area_three_descent_set_completeness.py
+    witnesses:
+      - path: 见证/运输/area-three-descent-set-completeness.json
+        sha256: 19c2f9899b5d78c2573676b536cfe55bf1c61feb5301644d17dd245b77b430f3
+    depends_on: [T059, T129]
+    boundary: 第112.1节已有面积三目标计数，本主张补充当前逐路径构造所需的全局两族显式分类；不是只枚举三删角，也不识别实际第二指数。有限census不替代删减组成的任意阶证明
+
+  - id: T302
+    title: 任意删角 run 字块、偶数递降公式与面积三两族反解码
+    type: corner_run_even_descents_and_area_three_signature_inverses
+    status: 任意阶字块和两条显式逆映射已证明，并由不导入项目模块的标准库端独立重放
+    orders: 任意删角run引理适用于每个n和任意单删角集合；三删角适用于n>=3，相邻二一适用于n>=2
+    assumptions:
+      - Des保留全部NE起点位置，O(u,v)表示闭区间全部奇数位置
+      - 任意非空单删角集合S分为极大连续run(a,r)，首个间隙为a-pos，后续间隙为a-pos-1
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第198.2—198.4节。非终端run核心为NN(EN)^(r-1)EE，终端run省去EE；核心的NE给出偶数位置2r+2，终端行不贡献，连接段只贡献奇数递降。三删角在非终端k时有三个偶数递降，终端k=n-1时有两个，分别恢复(i,j,k)。相邻二一字为(NE)^iNNNEEE(NE)^(n-i-3)或终端(NE)^(n-2)NNNE，Des=O(1,2i-1)并{2i+3}并O(2i+7,2n-1)，无偶数递降且首个奇数缺口为2i+1。逆映射重建完整签名并拒绝不相等输入
+    code:
+      - src/typeb/transport/area_three_descent_set_completeness.py::maximal_runs
+      - src/typeb/transport/area_three_descent_set_completeness.py::corner_word
+      - src/typeb/transport/area_three_descent_set_completeness.py::expected_even_descents
+      - src/typeb/transport/area_three_descent_set_completeness.py::adjacent_two_one_signature
+      - src/typeb/transport/area_three_descent_set_completeness.py::inverse_area_three_signature
+      - 测试/只读面积三递降集完备性验证.py
+      - 测试/test_area_three_descent_set_completeness.py
+    witnesses:
+      - path: 见证/运输/area-three-descent-set-completeness.json
+        sha256: 19c2f9899b5d78c2573676b536cfe55bf1c61feb5301644d17dd245b77b430f3
+    depends_on: [T059, T301]
+    boundary: 510条run记录（含空集）、1940条面积三闭式记录和14条高阶代表只作有限复核；不把分离run的首间隙误写成后续间隙，也不把终端行虚算为偶数递降。签名可逆不是目标系数或自然partner公式
+
+  - id: T303
+    title: 面积三的完整递降集任意阶完备性与全局边界不变
+    type: area_three_full_descent_set_completeness_and_global_boundary
+    status: 面积0、1、2、3逐路径任意阶完备已证明；全局五阶起非单射不变，partner结论保持未决
+    orders: 面积三完备性适用于每个n>=1；有限完整census覆盖一至八阶，全局非单射沿用T300的每个n>=5
+    assumptions:
+      - 面积三完整分类采用T301，两族签名与逆映射采用T302，面积0—2采用T299
+      - 全局碰撞和传播采用T300；不假设面积三完备会消除其他面积的碰撞
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第198.5节。T301穷尽面积三；T302分别恢复三删角和相邻二一族的内部参数。三删角总有二或三个偶数递降，相邻二一没有偶数递降，故跨族也无碰撞。于是面积三键纤维在每个n均为单例，与T299合并得到面积0、1、2、3任意阶完备。T300的五阶碰撞位于面积4、5、8并经NE悬置传播，故全局最低失败阶仍为5
+    code:
+      - src/typeb/transport/area_three_descent_set_completeness.py::arbitrary_order_theorem
+      - src/typeb/transport/area_three_descent_set_completeness.py::build_analysis
+      - src/typeb/transport/area_three_descent_set_completeness.py::verify_witness
+      - 测试/只读面积三递降集完备性验证.py
+      - 测试/test_area_three_descent_set_completeness.py
+    witnesses:
+      - path: 见证/运输/area-three-descent-set-completeness.json
+        sha256: 19c2f9899b5d78c2573676b536cfe55bf1c61feb5301644d17dd245b77b430f3
+    depends_on: [T299, T300, T301, T302]
+    boundary: 不宣称全局单射、面积4或更高固定面积完备、更高阶精确碰撞数或目标分解。面积三完备只说明可逐路径赋标签，不构造或排除自然area partner；自然partner、实际个体第二指数、任意阶实际保存目标和原问题仍未解决；不开始第193轮
+
+
+  - id: T304
+    title: 面积四严格图与路径的四类删减组成完整分类
+    type: area_four_strict_diagram_and_path_complete_classification
+    status: 四删角、两类三重删减重族及终端全删边界的任意阶无遗漏分类与精确计数已证明
+    orders: 每个整数n>=1；完整路径穷举仅覆盖一至八阶，闭式重放另覆盖一至十二、二十阶及高阶显式代表
+    assumptions:
+      - mu装入delta_n=(2n-1,2n-3,...,1)，缺失尾部按0处理，area=n^2-|mu|
+      - 总删减量beta_i=delta_(n,i)-mu_i满足sum(beta_i)=4，删后保持严格下降、正性与零尾部条件
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第199.1节。相邻非零尾部接口等价于beta_i<=beta_(i+1)+1。组成(4)、(1,3)、(2,2)、(1,1,2)均破坏严格性或正性；(3,1)只有末两行同时删成零尾部合法；(2,1,1)要求重块后的首个1相邻，参数为i,i+1,k且k>=i+2；(1,2,1)要求重块后的1相邻，参数为i,j,j+1且i<j<=n-2；四个不同行各删1格任意。根滤子—严格分拆双射给出相同路径分类和总数C(n,4)+2C(n-1,2)+1_(n>=2)
+    code:
+      - src/typeb/transport/area_four_descent_set_collisions.py::partition_from_losses
+      - src/typeb/transport/area_four_descent_set_collisions.py::a_partition
+      - src/typeb/transport/area_four_descent_set_collisions.py::b_partition
+      - src/typeb/transport/area_four_descent_set_collisions.py::terminal_partition
+      - src/typeb/transport/area_four_descent_set_collisions.py::area_four_records
+      - 测试/只读面积四递降集碰撞验证.py
+      - 测试/test_area_four_descent_set_collisions.py
+    witnesses:
+      - path: 见证/运输/area-four-descent-set-collisions.json
+        sha256: 5d6e63a8859535fc282c4791ef86839507ec107b4ae8154f2064bf462f341a46
+    depends_on: [T059, T302]
+    boundary: 四类及计数是当前完整递降集问题所需的全局路径分类，不与旧面积四目标递归、cohort或残余流混同。有限census和6926条闭式记录不替代删减组成的任意阶证明
+
+  - id: T305
+    title: 面积四显式签名、B族奇数位置码与00101唯一二义性
+    type: area_four_signature_blocks_and_binary_code_collision_lemma
+    status: A、B、T字块和签名公式已证明；B族只有非终端距离1与终端距离3在码长5时产生同一00101
+    orders: 四类字块和签名适用于每个合法n；唯一B族二义性适用于每个n>=5，i=n-5
+    assumptions:
+      - Des保留全部NE起点位置；O(u,v)表示闭区间全部奇数位置
+      - B族令L=n-i、d=j-i，并在p_r=2i+2r+1（0<=r<L）记录签名成员的0—1码
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第199.2—199.5节。A签名为O(1,2i-1)并{2i+3}并O(2i+7,2k-1)并E_k并O(2k+5,2n-1)，非终端E_k={2k+2}，终端为空；偶数位置与首个奇数缺口恢复参数。B签名为O(1,2i-1)并{2i+2}并O(2i+5,2j-1)并{2j+3}并O(2j+7,2n-1)。B码前两位00，非终端由最大零位d+2恢复；终端—非终端等式先迫使d'=L-4，再由零位数排除d'>=2，故只剩L=5、d'=1、终端d=3，码字均00101。T_n=(NE)^(n-2)NNNN，Des=O(1,2n-5)。Q由run引理恢复；偶数数量及奇数缺口排除全部跨族碰撞
+    code:
+      - src/typeb/transport/area_four_descent_set_collisions.py::a_word
+      - src/typeb/transport/area_four_descent_set_collisions.py::b_word
+      - src/typeb/transport/area_four_descent_set_collisions.py::terminal_word
+      - src/typeb/transport/area_four_descent_set_collisions.py::code_from_length_distance
+      - src/typeb/transport/area_four_descent_set_collisions.py::decode_area_four_signature
+      - 测试/只读面积四递降集碰撞验证.py
+      - 测试/test_area_four_descent_set_collisions.py
+    witnesses:
+      - path: 见证/运输/area-four-descent-set-collisions.json
+        sha256: 5d6e63a8859535fc282c4791ef86839507ec107b4ae8154f2064bf462f341a46
+    depends_on: [T302, T304]
+    boundary: 00101等式由字块和奇偶位置直接证明，不由五至九十九阶重放外推。终端T字不是面积1的NNEE；独立端只作有限复核，解码器拒绝非法、缺项或多项输入
+
+  - id: T306
+    title: 面积四完整递降集键的任意阶唯一碰撞类与精确键数
+    type: area_four_full_descent_set_exact_collision_classification
+    status: 每个n>=5恰有一个面积4二路径碰撞类，n<=4无碰撞；其他面积4路径均唯一反解码，全局边界不变
+    orders: 任意阶定理适用于每个n>=1；有限完整census覆盖一至八阶，闭式碰撞重放覆盖五至十二、二十、五十、一千阶
+    assumptions:
+      - 面积4完整分类采用T304，显式签名、00101判据和跨族排除采用T305
+      - 全局五阶首次碰撞与其他面积的传播沿用T300，不假设面积4分类穷尽全局碰撞
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第199.6节。每个n>=5令i=n-5，则B_(n,i,i+1)与B_(n,i,n-2)两字分别为(NE)^(n-5)NNENNEEENE和(NE)^(n-5)NNEENENNNE，共同Des为O(1,2i-1)并{2i+2,2i+5,2i+9}。T304无遗漏，T305证明此外无族内或跨族碰撞，故n>=5恰一个大小2的碰撞类，n<=4无碰撞。键数为C(n,4)+2C(n-1,2)+1_(n>=2)-1_(n>=5)
+    code:
+      - src/typeb/transport/area_four_descent_set_collisions.py::collision_pair_record
+      - src/typeb/transport/area_four_descent_set_collisions.py::area_four_key_count
+      - src/typeb/transport/area_four_descent_set_collisions.py::arbitrary_order_theorem
+      - src/typeb/transport/area_four_descent_set_collisions.py::verify_witness
+      - 测试/只读面积四递降集碰撞验证.py
+      - 测试/test_area_four_descent_set_collisions.py
+    witnesses:
+      - path: 见证/运输/area-four-descent-set-collisions.json
+        sha256: 5d6e63a8859535fc282c4791ef86839507ec107b4ae8154f2064bf462f341a46
+    depends_on: [T300, T303, T304, T305]
+    boundary: 不宣称全局单射、全局碰撞精确清单或面积5及更高的完整分类。面积4碰撞不排除自然partner，其余路径可逆也不构造自然partner、实际个体第二指数、任意阶实际保存目标或完整目标分解；原问题仍未解决，不开始第194轮
+
+  - id: T307
+    title: 面积五严格图与路径的四类删减组成完整分类
+    type: area_five_strict_diagram_and_path_complete_classification
+    status: 五删角、双删—三单删、连续(2,2,1)及终端三删—单删的任意阶无遗漏分类与精确计数已证明
+    orders: 每个整数n>=1；完整路径穷举仅覆盖一至八阶，闭式重放另覆盖一至十二、二十阶及高阶显式代表
+    assumptions:
+      - mu装入delta_n=(2n-1,2n-3,...,1)，缺失尾部按0处理，area=n^2-|mu|
+      - 总删减量beta_i=delta_(n,i)-mu_i满足sum(beta_i)=5，删后保持严格下降、正性与零尾部条件
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第200.1节。相邻非零尾部接口等价于beta_i<=beta_(i+1)+1。删减量至少4会迫使后续总删减量超过5或产生非法内部零部分；非终端三删不能形成合法(3,2)，故三删只能是末两行全删。每个删2格的行要求下一原始行正删减，因而(2,2,1)必须连续，(2,1,1,1)中一个1必须紧随2。剩余五删角任意；双删—三单删由h及另两个普通单删角S参数化。根滤子—严格分拆双射给出相同路径分类和总数C(n,5)+3C(n-1,3)+2(n-2)
+    code:
+      - src/typeb/transport/area_five_descent_set_collisions.py::partition_from_losses
+      - src/typeb/transport/area_five_descent_set_collisions.py::area_five_records
+      - src/typeb/transport/area_five_descent_set_collisions.py::area_five_path_count
+      - 测试/只读面积五递降集碰撞验证.py
+      - 测试/test_area_five_descent_set_collisions.py
+    witnesses:
+      - path: 见证/运输/area-five-descent-set-collisions.json
+        sha256: 7f1e660783fe247841c09dc166429549786678d50b871f0d2f950c05ea1519bd
+    depends_on: [T302, T304]
+    boundary: 四类及计数是当前完整递降集问题所需的全局路径分类，不与其他面积的cohort或残余流混同。有限census、21758条闭式记录和高阶代表不替代删减组成的任意阶证明
+
+  - id: T308
+    title: 面积五统一替换字块、奇数缺失集与全部局部碰撞机制
+    type: area_five_signature_blocks_and_complete_collision_mechanisms
+    status: 四类显式字和签名已证明；H族内部三类碰撞及唯一H—T混合碰撞均由局部参数等式穷尽
+    orders: 四类字块和签名适用于每个合法n；移动对与末端扫掠各有n-5个，末端例外在n>=6有一个，混合碰撞在n>=5有一个
+    assumptions:
+      - Des保留全部NE起点位置；奇数位置2r+1用行指标r记录，偶数递降为2r+2
+      - H族在零基偏移2h+2把EN换成NE；D族连续作两次替换；T族把末尾EN改为NN
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第200.2—200.5节。任意单删角run核心为NN(EN)^(l-1)EE，终端省去末尾EE。H替换消去偶数递降2h+2、2h+4并恢复奇数位置2h+3；D无偶数递降，T只保留2k+2。固定S后H族偶数递降恢复S，同键等价于U_(n,h;S)=U_(n,h';S)。run后继只能属于{h+2,s+1,t+1}，支撑不交性迫使h=s+1或h=t+1，展开后只剩移动对、末端扫掠、末端例外。跨族由偶数递降数先隔离Q、D，再比较H与T的零集，唯一解为T_(n,n-5)与H_(n,n-4;{n-5,n-1})，即第191轮面积5基例及NE悬置
+    code:
+      - src/typeb/transport/area_five_descent_set_collisions.py::heavy_word
+      - src/typeb/transport/area_five_descent_set_collisions.py::double_word
+      - src/typeb/transport/area_five_descent_set_collisions.py::terminal_word
+      - src/typeb/transport/area_five_descent_set_collisions.py::odd_zero_rows
+      - src/typeb/transport/area_five_descent_set_collisions.py::expected_collision_specs
+      - src/typeb/transport/area_five_descent_set_collisions.py::decode_area_five_signature
+      - 测试/只读面积五递降集碰撞验证.py
+      - 测试/test_area_five_descent_set_collisions.py
+    witnesses:
+      - path: 见证/运输/area-five-descent-set-collisions.json
+        sha256: 7f1e660783fe247841c09dc166429549786678d50b871f0d2f950c05ea1519bd
+    depends_on: [T302, T307]
+    boundary: 三类H族碰撞和唯一混合碰撞由字块、奇偶位置及集合等式直接证明，不由有限阶重放外推。六阶起新增碰撞不都属于第191轮悬置族；解码器拒绝非法、缺项或多项输入
+
+  - id: T309
+    title: 面积五完整递降集键的任意阶精确碰撞类数与键数
+    type: area_five_full_descent_set_exact_collision_classification
+    status: 所有面积五碰撞类均为二元类；五阶恰1个，n>=6恰2n-8个，其余面积五路径均唯一反解码，全局边界不变
+    orders: 任意阶定理适用于每个n>=1；有限完整census覆盖一至八阶，闭式碰撞重放覆盖五至十二、二十、五十、一千阶代表
+    assumptions:
+      - 面积5完整分类采用T307，显式签名、三类H族碰撞和唯一混合碰撞采用T308
+      - 全局五阶首次碰撞与其他面积的传播沿用T300，不假设面积5分类穷尽全局碰撞
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第200.6节。T307无遗漏，T308证明全部族内及跨族碰撞恰为上述参数族，且各参数给出不同键。故碰撞类数c_n在n<=4为0、n=5为1、n>=6为2n-8，全部大小为2。不同键数为C(n,5)+3C(n-1,3)+2(n-2)-c_n（n>=3）；n>=6时化简为C(n,5)+3C(n-1,3)+4。五至八阶键数18、40、85、165，三、四阶为2、7；50阶和1000阶的算术键数分别为2174036、8250788255701
+    code:
+      - src/typeb/transport/area_five_descent_set_collisions.py::area_five_collision_class_count
+      - src/typeb/transport/area_five_descent_set_collisions.py::area_five_key_count
+      - src/typeb/transport/area_five_descent_set_collisions.py::expected_collision_pairs
+      - src/typeb/transport/area_five_descent_set_collisions.py::verify_witness
+      - 测试/只读面积五递降集碰撞验证.py
+      - 测试/test_area_five_descent_set_collisions.py
+    witnesses:
+      - path: 见证/运输/area-five-descent-set-collisions.json
+        sha256: 7f1e660783fe247841c09dc166429549786678d50b871f0d2f950c05ea1519bd
+    depends_on: [T300, T307, T308]
+    boundary: 不宣称全局单射、全局碰撞精确清单或面积6及更高的完整分类。面积5碰撞不排除自然partner，其余路径可逆也不构造自然partner、实际个体第二指数、任意阶实际保存目标或完整目标分解；原问题仍未解决，不开始第195轮
+
+
+  - id: T310
+    title: 面积六七族严格图、路径计数与统一奇偶签名
+    type: area_six_seven_family_classification_and_parity_signatures
+    status: 七族无遗漏分类、显式路径字和任意阶签名公式已证明并独立有限复核
+    orders: 每个整数n>=1；各族仅在参数合法时出现，有限完整census覆盖一至九阶，闭式重放另覆盖一至十二、十六阶
+    assumptions:
+      - beta_i=delta_(n,i)-mu_i且总删减量6，相邻非零尾部接口为beta_i<=beta_(i+1)+1
+      - Q(R)为非终端极大run的后继行集合，奇数位置2r+1以行r记录缺失，偶数递降记为2r+2
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第201.1—201.2节。删减量至少4超过合法后继预算；含3的合法类型只有连续(3,2,1)、终端(3,1)加两个单删角及终端(2,3,1)。最大为2时，一个2给H，两个2给D或两个分离(2,1)块S，三个2无合法后继；六个1给Q。统一run核心NN(EN)^(l-1)EE和局部EN换NE给出七族显式字。A在所有合法起点均有偶数递降2i+4，U的零集恰为{n-3,n-1}，不得沿用早期终端误判
+    code:
+      - src/typeb/transport/area_six_descent_set_nonbinary.py::partition_from_losses
+      - src/typeb/transport/area_six_descent_set_nonbinary.py::corner_word
+      - src/typeb/transport/area_six_descent_set_nonbinary.py::area_six_records
+      - src/typeb/transport/area_six_descent_set_nonbinary.py::area_six_path_count
+      - 测试/只读面积六非二元碰撞验证.py
+      - 测试/test_area_six_descent_set_nonbinary.py
+    witnesses:
+      - path: 见证/运输/area-six-descent-set-nonbinary.json
+        sha256: d1f7b2e368d9fe7030564841cc4acb9a73e7c91fff83a0f66b034fe4a9990390
+    depends_on: [T302, T307]
+    boundary: 七族是面积6固定纤维的完整分类，不是全局严格图分类。有限census、19456条闭式记录和50、1000阶代表不替代删减组成与run字块的任意阶证明
+
+  - id: T311
+    title: 非H族重数界、H缺口引理与唯一HHH三路径族
+    type: area_six_heavy_gap_lemma_and_unique_triple
+    status: H族同一签名至多三路径，唯一三元从九阶起每阶一个；四路径及更高H纤维被排除
+    orders: 重数界适用于所有合法n；唯一三元适用于每个n>=9，n<=8不存在，50与1000阶只保存显式代表
+    assumptions:
+      - 面积6七族及奇偶签名采用T310；H族固定普通单删角S后令U_h={h}并集Q({h,h+1}并S)
+      - 同签名先由偶数递降恢复S，再比较不同合法重块起点h的U_h
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第201.3—201.4节。Q、A、T内部单射，D和S分别由较小起点必须等于k+1或h+2而至多二元。H缺口引理指出h=s+1且h小于另一同键起点时，另一起点只能为s+3或S必须含s+3。三个起点h1<h2<h3迫使h1-1、h2-1属于S；合法性及额外后继b+3排除第二前驱较大情形，得到h1=a+1、h2=a+4及a,a+3属于S。最大起点还必须属于U_(h1)，排除h3=a+6并迫使第三单删角为a+6、h3=a+7。第三路径多出a+9除非终端，故a=n-9，唯一参数为S={n-9,n-6,n-3}、h=n-8,n-5,n-2；任取四路径会产生不同的所谓唯一三元子集，矛盾
+    code:
+      - src/typeb/transport/area_six_descent_set_nonbinary.py::heavy_components
+      - src/typeb/transport/area_six_descent_set_nonbinary.py::unique_triple_readings
+      - src/typeb/transport/area_six_descent_set_nonbinary.py::unique_nonbinary_collision_record
+      - src/typeb/transport/area_six_descent_set_nonbinary.py::decode_area_six_signature
+      - 测试/只读面积六非二元碰撞验证.py
+      - 测试/test_area_six_descent_set_nonbinary.py
+    witnesses:
+      - path: 见证/运输/area-six-descent-set-nonbinary.json
+        sha256: d1f7b2e368d9fe7030564841cc4acb9a73e7c91fff83a0f66b034fe4a9990390
+    depends_on: [T310]
+    boundary: 只确定H族三元的必要与充分参数，不列出H族全部二元碰撞。九阶共同递降集(2,5,8,11,14,17)及NE悬置是显式证书，不把有限重放当作任意阶证明
+
+  - id: T312
+    title: 面积六H—T交叉碰撞与全部非二元纤维的任意阶分类
+    type: area_six_all_nonbinary_and_mixed_h_t_classification
+    status: 每个n>=9恰一个非二元类且均为三元，无四元或更高纤维；H—T交叉类在n>=6恰n-4个
+    orders: 任意阶结论适用于每个n>=1；有限完整census一至九阶，H—T闭式记录覆盖六至十二、十六阶，高阶仅显式代表
+    assumptions:
+      - 七族分类与签名采用T310，非H族重数界和唯一HHH族采用T311
+      - 全局键最低失败阶等背景采用T300，面积5混合碰撞机制采用T307，但不把面积5清单外推到面积6
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第201.5—201.6节。H—T同键迫使H普通单删角为{k,l,n-1}，重块起点只能是k+1或l+1。前者经l=n-3及相邻run合并只给终端桥接T_(n,n-6,n-3)=H_(n,n-5;{n-6,n-3,n-1})；后者只给l=n-5、h=n-4，k=0,...,n-6的终端扫掠。每个T至多接纳一个H，排除两条H加一条T。结合T311及其余跨族排除，唯一HHH族就是全部非二元纤维，且无四元或更高纤维
+    code:
+      - src/typeb/transport/area_six_descent_set_nonbinary.py::expected_mixed_specs
+      - src/typeb/transport/area_six_descent_set_nonbinary.py::mixed_h_t_pair_record
+      - src/typeb/transport/area_six_descent_set_nonbinary.py::expected_nonbinary_collision_classes
+      - src/typeb/transport/area_six_descent_set_nonbinary.py::verify_witness
+      - 测试/只读面积六非二元碰撞验证.py
+      - 测试/test_area_six_descent_set_nonbinary.py
+    witnesses:
+      - path: 见证/运输/area-six-descent-set-nonbinary.json
+        sha256: d1f7b2e368d9fe7030564841cc4acb9a73e7c91fff83a0f66b034fe4a9990390
+    depends_on: [T300, T307, T310, T311]
+    boundary: 不宣称面积6全部二元碰撞已分类，不给出任意阶面积6总键数公式，不处理面积7。唯一三元不是partner不存在证明，其他路径的可解码性也不构造partner；自然partner、实际个体第二指数、任意阶实际保存目标、完整目标分解与原问题仍未解决，不开始第196轮
