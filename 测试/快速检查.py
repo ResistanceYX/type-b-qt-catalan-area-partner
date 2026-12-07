@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""快速验收：独立见证、篡改反例、主张登记和基础覆盖回归（含第110、111、112、113、114、115、116、117、118、119、120、121、122、123、124、125、126、127、128、129、130、131、132、133、134、135、136、137、138、139、140、141、142、143、144、145、146、147、148、149、150、151、152、153、154、155、156、157、158、159、160、161、162、163、164、165、166、167、168、169、170、171、172、173、174、175、176、177、178、179、180、181、182、183、184、185轮）。"""
+"""快速验收：独立见证、篡改反例、主张登记和基础覆盖回归（含第110、111、112、113、114、115、116、117、118、119、120、121、122、123、124、125、126、127、128、129、130、131、132、133、134、135、136、137、138、139、140、141、142、143、144、145、146、147、148、149、150、151、152、153、154、155、156、157、158、159、160、161、162、163、164、165、166、167、168、169、170、171、172、173、174、175、176、177、178、179、180、181、182、183、184、185、186、187、188、189、190、191、192、193、194、195轮）。"""
 
 from __future__ import annotations
 
@@ -271,6 +271,28 @@ def main() -> None:
     run("src/typeb/transport/rubey_stump_statistic_partner_obstruction.py", "--verify")
     run("测试/只读跨类型Zeta余面积障碍验证.py")
     run("src/typeb/transport/cross_type_zeta_coarea_obstruction.py", "--verify")
+    run("测试/只读Hawkes自共轭障碍验证.py")
+    run("src/typeb/transport/hawkes_self_conjugate_obstruction.py", "--verify")
+    run("测试/只读Durfee方阵纤维障碍验证.py")
+    run("src/typeb/transport/durfee_square_fiber_obstruction.py", "--verify")
+    run("测试/只读二行形状partner障碍验证.py")
+    run("src/typeb/transport/two_row_shape_partner_obstruction.py", "--verify")
+    run("测试/只读面积形状partner障碍验证.py")
+    run("src/typeb/transport/area_shape_partner_obstruction.py", "--verify")
+    run("src/typeb/transport/area_shape_low_order_target_audit.py", "--verify")
+    run("测试/只读面积形状递降partner障碍验证.py")
+    run("src/typeb/transport/area_shape_descent_partner_obstruction.py", "--verify")
+    run("测试/只读面积递降集完备性验证.py")
+    run("src/typeb/transport/area_descent_set_completeness.py", "--verify")
+    run("测试/只读面积三递降集完备性验证.py")
+    run("src/typeb/transport/area_three_descent_set_completeness.py", "--verify")
+    run("测试/只读面积四递降集碰撞验证.py")
+    run("src/typeb/transport/area_four_descent_set_collisions.py", "--verify")
+    run("测试/只读面积五递降集碰撞验证.py")
+    run("src/typeb/transport/area_five_descent_set_collisions.py", "--verify")
+    run("测试/只读面积六非二元碰撞验证.py")
+    run("src/typeb/transport/area_six_descent_set_nonbinary.py", "--verify")
+    run("测试/检查登记02.py")
     run("src/typeb/core/research.py", "covers", "--polynomials", "data/polynomials.json", "--n", "4")
     print("快速检查全部通过；完整历史回归仍见 文档/复现.md。")
 

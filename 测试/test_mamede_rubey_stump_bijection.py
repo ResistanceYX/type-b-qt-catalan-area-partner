@@ -191,8 +191,8 @@ class Round182RubeyStumpBijectionTests(unittest.TestCase):
     def test_10_registry_documentation_quick_entry_and_no_target(self) -> None:
         registry = yaml.safe_load((ROOT / "主张登记.yaml").read_text(encoding="utf-8"))
         claims = {claim["id"]: claim for claim in registry["claims"]}
-        self.assertEqual(registry["snapshot"]["through_round"], 185)
-        self.assertEqual(len(claims), 297)
+        self.assertEqual(registry["snapshot"]["through_round"], 186)
+        self.assertEqual(len(claims), 300)
         for claim_id in ("T272", "T273", "T274"):
             claim = claims[claim_id]
             self.assertFalse(claim["reads_target_coefficients"])
