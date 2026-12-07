@@ -1,13 +1,23 @@
 schema_version: 1
 snapshot:
-  through_round: 175
+  through_round: 185
   segment: null
-  updated_on: "2026-12-06"
+  updated_on: "2026-12-07"
   original_problem_solved: false
   natural_target_independent_partner_found: false
   complete_stable_zone_proved: false
   complete_path_decomposition_for_general_n_proved: false
 notes:
+  - '第185轮新增T281—T283及第191节；固定Phi_CB=zeta_C o zeta_B^(-1)，只审计其原始面积和由零、满端点强制留下的余面积读数。显式源字证明两个运输均固定Z_n与F_n，故原始面积在每个n>=1被端点排除；对W_n=(EN)^(n-2)E^2N^2，两个n mod 4分支均给zeta_B(W_n)=H_n、zeta_C(W_n)=N^(n-1)EN^n，后者面积n^2-n-1，故近满唯一纤维上的余面积为n+1而非必要的1，每个n>=2均排除固定余面积复合。唯一正式见证28608字节，SHA-256为b55e75a6d8dabd532ff562d49f002be7ed9926c4f8cef53d799dcfdff768b77d；主端与标准库独立端普通／优化模式逐字节一致。一至六阶1274个复合、463个联合单元及35条族记录仅为有限复核。不读取保存目标、不调用求解器、不扫描相反方向、权重、补量族或端点补丁；结论不覆盖相反方向、所有zeta复合、非线性泛函或未来独立构造。自然partner、实际个体第二指数、任意阶实际保存目标、完整目标分解与原问题仍未解决。本轮完成后只制作并逐字节核验第176—185轮更新包，不上传、不集中执行全仓测试、不开始第186轮。'
+  - '第184轮新增T278—T280及第190节；只审计第183轮直接提供的反射秩与源文固定NC nesting／NN crossing，不扫描权重、补量、秩修正或端点补丁。唯一零、满及n>=2时唯一近满面积路径由q,t对称性迫使任意partner取值n^2、0、1。零面积NC代表为恒等元，其RS分割只有非零单点块对，故rank=ne_NC=0而必要值为n^2，遂对每个n>=1排除秩与nesting；显式逆后NN crossing等于同一nesting，也同样失败。秩k纤维数为binom(n,k)^2，若秩为partner则对称性迫使秩边际等于面积边际，但t^1系数分别为n^2与n，故每个n>=2另有矛盾。满面积NC代表(-n,...,-1)的混合弧为(i,i-(n+1))，rank=ceil(n/2)，ne_NC在偶数阶为0、奇数阶为(n-1)/2；近满代表(1,-n,...,-2)的标签弧为(i,i-n)而位置差为n+2，rank=floor(n/2)，ne_NC在奇数阶为0、偶数阶为(n-2)/2。两类混合弧彼此不嵌套，零块正侧对计入、负侧几何对由短弧规则排除。唯一正式见证31954字节，SHA-256为e6c38a493339405595f2d64df3f2c5421d3312e7264c2d6b0febfbcd9075c903；主端与不复制根解码的标准库独立端普通／优化模式逐字节一致。一至六阶1274个NC对象、50362条带号排列扫描及35条闭式族记录只是有限复核，不替代任意阶证明。未读取保存目标、未调用求解器、未调用或修复所印g；结论不排除完整配置的其他函数或未来独立机制。自然partner、实际个体第二指数、任意阶实际保存目标、完整目标分解与原问题仍未解决。第185轮为打包点，本轮不打包、不上传、不集中执行全仓测试、不开始第185轮。'
+  - '第183轮新增T275—T277及第189节；把RS配置按正closer升序接最小合法活跃opener，剩余奇数 opener 的最小者接零块、偶数余项反向配成混合弧，再在RS侧解码Athanasiadis根并经Q^(-1)回送Mamede坐标。正closer段不嵌套，且已用 opener 均小于最终余项；剩余段交错不嵌套，配置唯一性闭合任意阶NN重建。由Mamede前向引理、块三元组与RS配置保持及NC／NN唯一性证明f(I(w))=w和I(f(alpha))=alpha，即I=f^(-1)；不调用、不修复所印g。保持O、C、delta、m及rank=|C|+m+delta；精确方向为ne_NC(pi)=cr_NN(H(pi))与cr_NC(pi)=0=ne_NN(H(pi))，源文五阶图例校准3个nestings。第181轮任意阶反例族由新通道精确回取原反链，七阶返回(e4+e3,e5-e1,e6-e2,e7-e3)，面积仍33。一至六阶1274个完整NC对象、双向回取、根解码、配置、块型、秩、统计量与面积运输全过；50362条带号排列扫描；反例族7、8、50阶与全opener公式1、2、3、4、5、20、50阶重放均不替代任意阶证明。唯一正式见证16893字节，SHA-256为6f8f2c1649a3aa7e062870a469cd87f61424f727d255307f6ffe3e949185d2e9；主端与标准库独立端普通／优化模式逐字节一致。未读取保存目标、未调用求解器；自然partner、实际个体第二指数、任意阶实际保存目标、完整目标分解与原问题仍未解决。第185轮为打包点，本轮不打包、不上传、不开始第184轮。'
+  - '第182轮新增T272—T274及第188节；以R(i)=n+1-i、rho(i)=-R(i)、rho(-i)=R(i)及Q(e_i)=e_R(i)显式接通Mamede与Athanasiadis／Rubey–Stump根序和图示坐标，并证明R(op_RS(rho pi))=(cl_M-op_M)∪tr_M、R(cl_RS(rho pi))=(op_M-cl_M)∪tr_M。由Mamede独立前向NC封闭与三元组保持、Rubey–Stump每个合法配置的唯一NN／NC分割，分别用NN唯一性证明单射、NC唯一性证明满射，并得rho f rho^(-1)=Phi_RS|NN；不调用或修复所印g。三阶朴素标签失配只否定不变标签接口，不证伪共轭一致性。第178轮逐输入面积等式只需前向引理，不需要全域双射。一至六阶1274条反链与完整NC集、配置唯一性及共轭映射全部通过；未变换失配合计574，1、2、3、6、20阶根序全对重放共161394对，均不替代任意阶证明。唯一正式见证11441字节，SHA-256为0000943549a9c029273df5de7eab6d26258c8c77741757ac71b031d66c2bb643；主端与欧氏根向量标准库独立端普通／优化模式逐字节一致。第181轮逆构造反例继续有效；不读取保存目标、不调用求解器，未构造逆修复、自然partner、实际个体第二指数、任意阶实际保存目标或完整目标分解。原问题仍未解决；第185轮为打包点，本轮不打包、不上传、不开始第183轮。'
+  - '第181轮新增T269—T271及第187节；先审计Mamede和根指标方向，源文e_i+e_j=2r_1+...+2r_j+r_(j+1)+...+r_i及输出公式均把t_i作为双倍前缀末端、l_i作为末区间末端，并由降序T与升序L_st配对，因此第179—180轮没有转置坐标，(4,3)不是实现接口错位。进一步对每个n>=7的合法NC输入w_n=(5,3,4,2,1,-7,-6,8,...,n)，由T={4}、F_st={2,3,4}、L_st={3,5,6,7}得到首项2r_1+2r_2+2r_3+2r_4=2e_4；其末区间为空且2e_4不是正根，故源文所印“输出为根序反链”断言具有任意阶字面反例，逆证明缺口被精确定位。局部交换为(3,4)虽可恢复e_4+e_3，却不是源文规则，不推广为修复。该结论不证伪正向双射、三元组保持或第178轮不依赖逆映射的面积定理，也不是面积、NC成员资格或像碰撞反例。两版源文直接对照；定向公开检索未定位正式更正，但不证明不存在勘误。唯一正式见证10456字节，SHA-256为3fdbb8b3d98e16ccea1144639ee0e7d56be7f6f82ce21e5624d98afe660633a4；主端与欧氏根向量标准库独立端普通／优化模式逐字节一致。不读取保存目标、不调用求解器，未构造逆修复、自然partner、实际个体第二指数、任意阶实际保存目标或完整目标分解。原问题仍未解决；第185轮为打包点，本轮不打包、不上传、不开始第182轮。'
+  - '第180轮新增T266—T268及第186节；审定Mamede正循环代表、旋转、正号前缀形式和least positive element并列排序的全部原有自由度。第179轮七阶见证有12种代表／旋转组合、16种有序展开和4种去重根序列，每种根序列出现4次；标准序列请求非法和根指标(4,3)，一种非标准并列次序虽请求合法(3,4)却输出可比根e6-e2与e7-e2，另外两种序列的反射乘积不是输入，成功恢复正确原反链者0。通用尾部不动点函子性引理适用于所有NC元素，新增正单点循环不增加对换或根并保持全部排序、乘积、Gamma轨迹及NN判定，故结论对每个n>=7成立；七、八、五十阶仅为闭式族重放。唯一正式见证12129字节，SHA-256为38e131bf6ea0a0326cef9d2985a02b9a1e69b43a5528926db88a1b38eeac92c5；主端与欧氏根向量标准库独立端普通／优化模式逐字节一致。不宣称Mamede正向双射被证伪，不影响第178轮不依赖逆映射的面积定理及第179轮标准接口障碍；未读取保存目标、未调用求解器，未构造逆修复、自然partner、实际个体第二指数、任意阶实际保存目标或完整目标分解。原问题仍未解决；第185轮为打包点，本轮不打包、不上传、不开始第181轮。'
+  - '第179轮新增T263—T265及第185节；不再把Stump双major对角线公式包装为候选，只裁决Mamede Theorem 3.4／扩展版Theorem 4.12的字面逆接口。七阶四根输入(e4+e3,e5-e1,e6-e2,e7-e3)的正向像为w=(5,3,4,2,1,-7,-6)，字面规则得到T={4}、F_st={2,3,4}、L_st={3,5,6,7}及非法首对(t,l)=(4,3)。对任意n>=7，以w_n=(5,3,4,2,1,-7,-6,8,...,n)作不动点嵌入；新增点只产生单点正循环，正向递推、根序列、Gamma分组和指标集合均保持七阶值，因此字面g对每个n>=7都不是良定义逆算法。完整回取一至七阶4706条NN反链，4705条成功，唯一失败为七阶该实例；七阶3432条输入仅此一条失败，故七阶是有限扫描中的首次失效阶。七、八、五十阶闭式族重放只是有限验证，不替代不动点任意阶证明。输入与输出面积均为33，正向像为NC且反射秩4，故不是面积反例、NC成员资格反例或像碰撞；不宣称Mamede正向双射被证伪，不影响第178轮不依赖逆映射的面积定理，也不构造逆算法修复、新partner、第二指数或目标分解。唯一正式见证7552字节，SHA-256为0b4291f1a17301c51af55137a2eb897eb922666ddc965c3ef7580b0ff4f5e2a4；主端与欧氏根向量标准库独立端普通／优化模式逐字节一致。未读取保存目标、未调用求解器。自然partner、实际个体第二指数、任意阶实际保存目标、完整目标分解和原问题仍未解决；第185轮为打包点，本轮不打包、不上传、不开始第180轮。'
+  - "第178轮新增T260—T262及第184节；对任意n>=1、任意秩0<=k<=n和任意k根NN反链，证明area(f(alpha))=sum_j A(alpha_j)=2sum_j ht(alpha_j)-k-delta，其中delta为和根个数，空反链与恒等元也成立。证明定义共同opener／closer／transient泛函Phi=2(sum cl-sum op)-|tr|-|cl\\op|，分别在NN端以连续弧伸缩识别为输入单根面积和、在NC端以正循环根面积及显式正逆序／负项弧计数识别为Stump面积，再用Mamede三元组保持连接两端；不使用逆映射。正循环面积引理由此合法提升为任意秩，逆映射指标重配引理不提升：七阶四根字面轨迹仍给T={4}、F_st={2,3,4}、L_st={3,5,6,7}，第一对(t,l)=(4,3)非法，但正向像为NC且面积33等于输入面积和，不是面积反例或论文双射证伪。有限计算穷尽一至七阶4706条反链并与各阶完整NC集相等，扫描695482个带号排列；直接、紧凑、双端块泛函、三元组、输入输出单根面积和及根型高度检查全通过，九阶论文示例面积65，一至五十阶计数重放仅为有限验证。唯一正式见证12517字节，SHA-256为f30fd333293f3503cdd88cb66261cdc07439edf5e4aeb4c1f7b04fbce18a5c0f；主端与欧氏根向量标准库独立端普通／优化模式逐字节一致，首次写入且未覆盖旧见证。未读取保存目标、未调用求解器、未构造或扫描partner及第二指数。自然partner、实际个体第二指数、任意阶实际保存目标、完整目标分解和原问题仍未解决；第185轮为打包点，本轮不打包、不上传、不开始第179轮。"
+  - "第177轮新增T257—T259及第183节；完整复原Mamede一般递推、正循环反射序列与独立逆映射，修复普通交误用精确支持而造成的六阶假碰撞：普通交使用左侧底层支持，d-交才使用D_alpha。对任意n>=3和任意三根NN反链，NC像的Stump面积等于输入三根单根面积之和，故area(f(alpha))=sum_j A(alpha_j)=2sum_j ht(alpha_j)-3-delta，其中delta为和根个数。统一证明由正循环面积引理与逆映射指标重配恒等式组成，不依赖三根逐型分类；另给出opener／closer／transient交叉公式。Mamede双射及递推为明确文献复现，项目内面积引理与指标恒等式公开未检出，不构成外部首创。三至七阶1742条反链、1742个互异NC像及逆映射回取均通过；三至六阶扫描50352个带号排列、1266个NC元素并完整匹配517个秩三NC元素；812条旧秩二回归、六阶两条支持碰撞及九阶五根论文示例均通过。唯一正式见证11425字节，SHA-256为2938acd0c99718611f6aca505607efe5861e382cff411799f109f7969f1cc973；独立标准库端以欧氏根向量重建，普通与优化模式逐字节一致。七阶一条四根案例的正向像为NC且面积33与输入面积和一致，但当前逆映射接口尝试构造非法sum_root(4,3)，故只登记为接口未闭合而非面积反例，不升级任意秩定理。未读取保存目标、未调用求解器、未构造或扫描partner及第二指数。自然partner、实际个体第二指数、任意阶实际保存目标、完整目标分解和原问题仍未解决；第185轮为打包点，本轮不打包、不上传、不开始第178轮。"
+  - "第176轮新增T254—T256及第182节；完整复原Mamede二根反链映射，断开支线逐根相乘，连通反链恰分短—差并交、差—差并交、和—短pi_0、和—差l-link、和—差u-link与和—和恒等六族。对任意n>=2，NC像的Stump面积等于输入两根单根面积之和，也等于输出两根单根面积之和，故area(f(alpha,beta))=2(ht(alpha)+ht(beta))-2-delta，其中delta为和根个数；面积只依赖根型与高度，连通性、l/u-link和共享端点接缝只影响像的写法。四类共享端点恒等式单独证明，连通、断开与总数分别为4C(n,4)+3C(n,3)、sum_(d=1)^(n-1)d^2+2C(n,4)+C(n,3)及C(n,2)^2。Mamede双射及Definition 3为明确文献复现；七分支展开、面积可加律和计数推导为项目内分析，公开未检出不构成外部首创。二至十阶4917条反链、连通2838条及断开2079条均核对NC秩二像、互不重复、直接与紧凑面积及根型高度公式；二至五阶4280个带号排列、348个NC元素和146个秩二NC元素完整对照；二至五十阶343个计数单元仅为有限重放。唯一正式见证26768字节，SHA-256为1de3e0d9dffd43e6f7344bd4a417682adff2209432aa675eb2eeb8aae0b21a06；独立标准库端按一般支持集与链接规则重建，普通与优化模式逐字节一致。秩二定理不得升级为高秩定理；未扫描秩三、未读取保存目标、未调用求解器、未构造partner。自然partner、实际个体第二指数、任意阶保存目标、完整目标分解和原问题仍未解决；不打包、不上传、不开始第177轮。"
   - "第175轮新增T251—T253及第181节；独立引入Ricardo Mamede的Type A/B NN—NC双射，Definition 3明确单根反链逐根固定，故秩一像恰为全部n^2个NC反射，而非由根数与反射数相同反推。固定r_1=e_1、r_i=e_i-e_(i-1)，三类正根e_i、e_i-e_j、e_i+e_j的Stump面积分别为2i-1、2(i-j)-1、2(i+j-1)，高度分别为i、i-j、i+j；因此短根和差根面积为2ht-1，和根为2ht-2，统一有floor(area/2)=ht-1。秩一面积多项式、一次系数n及总面积n(8n^2-3n+1)/6均有任意阶证明。根序按高度分级使每条覆盖只增加一条单根；七类覆盖共(n-1)(2n-1)条，其中n-1条短根到和根的边增量1，其余2(n-1)^2条增量2，故面积沿每条Mamede根序覆盖严格增加。Mamede双射、单根固定、根系与根序为明确文献复现；面积—高度公式、面积多项式、覆盖分类及增量分布公开未检出，不构成外部首创。一至十阶385个正根与615条覆盖、一至五阶4282个带号排列和350个NC元素、完整55个秩一NC对照，以及一至五十阶42925个根单元和82075条公式覆盖均为有限复核。唯一正式见证15997字节，SHA-256为20eb6307381b30b863c5eee4ffcf36b263bc6fa75a9b769e1e685d72ad468e2b；独立标准库端从欧氏向量恢复坐标、以超平面反射生成带号排列，普通与优化模式逐字节一致。未构造partner候选，不读取保存目标、不调用求解器、不运行保存目标审计。自然partner、实际个体第二指数、任意阶实际保存目标、完整目标分解和原问题仍未解决；不打包、不上传、不开始第176轮。"
   - "第174轮新增T248—T250及第180节；独立引入Rodica Simion的Type B非交叉分拆(L,R)编码、秩rk=n-|L|、公共元素删除及对称布尔分解，正式问题收窄到基本对角布尔块B(empty,empty)={eta(S,S)}。任意阶证明NC一行记法负项绝对值随位置严格递减，从而Stump面积l_S(rev(w))化为inv(w_+)+sum_(w_p<0)(p-1-w_p)。令T=[n]\\S，则T为空时面积、秩均为0；T非空时面积2max(T)-|T|、秩|T|，联合多项式为1+sum_(m=1)^n t^m sum_(h=m)^n binom(h-1,m-1)q^(2h-m)。公共元素覆盖的细减粗面积差：T={i}时1-2i；i<maxT时为1；i=maxT且|T|>=2时为1-2(maxT-max(T\\{i}))。从S=empty顶端出发，i<n时差分+1而i=n时差分-1，故任意n>=2面积沿同类覆盖可增可减。Simion定义与Stump接口为明确文献复现；紧凑公式、对角闭式及覆盖差分公开未检出，不构成外部首创。一般直接父块局部律虽在一至七阶8433条探索边上成立，但两点块、中心对称及双负退化未纳入本轮一般证明，故不登记为任意阶定理。一至六阶扫描50362个带号排列、检查1274个NC元素及1274个(L,R)对；对角块穷举一至十阶2046个元素和9217条覆盖边；一至五十阶22100个代表单元和1275条顶端边均为有限复核。唯一正式见证12466字节，SHA-256为26d0a4fa74bca42787bb2ce566ede6bc8d20820804d8e3748eb04b05cb15d802；独立端不导入typeb，以Reiner外层块删除反取(L,R)，普通与优化模式逐字节一致。未构造partner候选，不读取保存目标、不调用求解器、不运行保存目标审计。自然partner、实际个体第二指数、完整目标分解和原问题仍未解决；不打包、不上传、不开始第175轮。"
   - "第173轮新增T245—T247及第179节；独立引入Reiner的Type B非交叉分拆、Athanasiadis块型计数、Kim的整数分拆类型及Cheng–Eu–Fu–Yao的轨道支撑映射，固定c=(2,...,n,-1)、K(w)=cw^(-1)与Stump原面积l_S(rev(w))。显式族w_(n,j)=(1,...,j-1,-j,j+1,...,n)是对合；K(w_(n,j))的正轨道为(1,...,j,-(j+1),...,-n)，故l_T(w)=1、l_T(K(w))=n-1，任意阶均属于NC。其Reiner块型均为一个大小2零块和n-1对非零单点块，即lambda=(1^(n-1))；由零块大小2(n-|lambda|)恢复及轨道—块双射，完整纤维恰为这n个元素。rev不改变该族，Brenti公式给出面积(j-1)+j=2j-1，故同一纤维面积恰为1,3,...,2n-1，每个n>=2均有同块型异面积碰撞，跨度2n-2。该定理只证明面积不是Reiner块型的函数，不排除任何块型函数成为area partner：局部贡献t^(s(lambda))(q+q^3+...+q^(2n-1))不必独自对称，其他纤维可能补偿；不得把碰撞升级为全类排除。Reiner定义、Athanasiadis计数和轨道—块映射为明确文献复现；显式族、面积闭式与不可恢复性公开未检出，不构成外部首创。一至六阶共扫描50362个带号排列、1274个NC元素、74个块型纤维，62个块型存在面积碰撞，全部纤维大小符合计数公式；一至五十阶1275个闭式族成员及独立ballot面积边际均为有限复核。唯一正式见证116441字节，SHA-256为d94b5484f6f540e95fb309813a76c261ec5205111fb61eddc42cfd932beeaa37；独立标准库端普通与优化模式输出一致。未构造partner候选，不读取保存目标、不调用求解器、不运行保存目标审计。自然partner、实际个体第二指数、完整目标分解和原问题仍未解决。第175轮仅为暂定打包点，本轮不打包、不上传、不开始第174轮。"
@@ -5029,3 +5039,694 @@ claims:
         sha256: "20eb6307381b30b863c5eee4ffcf36b263bc6fa75a9b769e1e685d72ad468e2b"
     depends_on: [T251, T252]
     boundary: "本轮只完成秩一局部面积运输，不把根高度、完整向量或既有面积换名包装成自然partner。不得无差别扫描其他秩、其他Mamede统计量、根权重或端点补丁；不读取保存目标、不调用求解器，不构造实际个体第二指数、任意阶实际保存目标、完整目标分解或原问题解答，不开始第176轮。"
+  - id: T254
+    title: Mamede秩二反链映射具有断开支线与六个连通分支的完备分类
+    type: theorem
+    status: 文献规则复现加任意阶分类证明
+    orders: n>=2
+    assumptions:
+      - 固定Type B正根、根偏序及第181节的Mamede接口
+      - 二根反链按末单根指标严格递增排列
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第182.2—182.3节；断开支线逐根相乘，连通支依次使用并交、pi_0、l-link、u-link或恒等规则；首末指标及双重根条件排除其余根型
+    code:
+      - src/typeb/transport/mamede_rank_two_area.py::mamede_pair
+      - 测试/只读Mamede秩二面积验证.py
+      - 测试/test_第176轮.py
+    witnesses:
+      - path: 见证/运输/mamede-rank-two-area.json
+        sha256: 1de3e0d9dffd43e6f7344bd4a417682adff2209432aa675eb2eeb8aae0b21a06
+    depends_on: [T251]
+    boundary: Mamede双射和Definition 3属于明确文献复现；七分支端点展开属于项目内分析；只覆盖秩二，不声明高秩递归或partner
+  - id: T255
+    title: 秩二Mamede像的Stump面积逐根可加且只由根型与高度决定
+    type: theorem
+    status: 任意阶证明
+    orders: n>=2
+    assumptions:
+      - 固定Stump面积area(w)=l_S(rev(w))
+      - A(e_i)=2i-1、A(e_i-e_j)=2(i-j)-1、A(e_i+e_j)=2(i+j-1)
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第182.4节；对七分支逐一计算输入输出单根面积，并单独证明三类断开共享端点接缝及u-link等号接缝；两根求和得到2(ht(alpha)+ht(beta))-2-delta
+    code:
+      - src/typeb/transport/mamede_rank_two_area.py::type_height_area
+      - src/typeb/transport/mamede_rank_two_area.py::verify_order
+      - 测试/只读Mamede秩二面积验证.py
+      - 测试/test_第176轮.py
+    witnesses:
+      - path: 见证/运输/mamede-rank-two-area.json
+        sha256: 1de3e0d9dffd43e6f7344bd4a417682adff2209432aa675eb2eeb8aae0b21a06
+    depends_on: [T252, T254]
+    boundary: 仅证明二根NN反链的面积运输；不证明秩三或任意秩可加性，不识别路径统计量、自然area partner或第二指数
+  - id: T256
+    title: 秩二反链的连通、断开及总数具有任意阶闭式
+    type: theorem
+    status: 任意阶证明
+    orders: n>=2
+    assumptions:
+      - 使用第182.3节七分支完备分类
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第182.5节；连通总数4C(n,4)+3C(n,3)，断开总数sum_(d=1)^(n-1)d^2+2C(n,4)+C(n,3)，两者相加得到C(n,2)^2
+    code:
+      - src/typeb/transport/mamede_rank_two_area.py::branch_count
+      - src/typeb/transport/mamede_rank_two_area.py::verify_count_formula_replay
+      - 测试/只读Mamede秩二面积验证.py
+      - 测试/test_第176轮.py
+    witnesses:
+      - path: 见证/运输/mamede-rank-two-area.json
+        sha256: 1de3e0d9dffd43e6f7344bd4a417682adff2209432aa675eb2eeb8aae0b21a06
+    depends_on: [T254]
+    boundary: 计数证明不依赖有限枚举；二至五十阶公式重放不代替任意阶证明，也不推出面积统计量的高秩延拓
+
+
+  - id: T257
+    title: Mamede普通交与d-交接口及秩三NC正循环面积分解
+    type: literature_reproduction_and_arbitrary_order_rank_three_lemma
+    status: 接口修复加任意阶秩三正循环面积引理
+    orders: 正循环面积引理适用于任意n上的秩三NC元素；映射双射重放为有限验证
+    assumptions:
+      - 固定第181节根系、Mamede的Definition 2与Definition 3及Stump面积area(w)=l_S(rev(w))
+      - 普通交使用左侧底层支持；d-交使用D_alpha={r_2,...,r_t}；反射乘积保持论文顺序
+      - 零循环负—负弧是中心对称伴随，不重复生成反射
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第183.2—183.3节；普通交与d-交按原始定义分离，逐类正循环计算反射根面积和，并以opener／closer／transient公式独立交叉核对
+    code:
+      - src/typeb/transport/mamede_rank_three_area.py::ordinary_intersection
+      - src/typeb/transport/mamede_rank_three_area.py::d_intersection
+      - src/typeb/transport/mamede_rank_three_area.py::canonical_nc_roots
+      - src/typeb/transport/mamede_rank_three_area.py::diagram_area
+      - 测试/只读Mamede秩三面积验证.py
+      - 测试/test_mamede_rank_three_area.py
+    witnesses:
+      - path: 见证/运输/mamede-rank-three-area.json
+        sha256: 2938acd0c99718611f6aca505607efe5861e382cff411799f109f7969f1cc973
+    depends_on: [T251, T254]
+    boundary: Mamede双射和递推属于明确文献复现；普通交修复不是数学反例。六阶两个旧假碰撞分别得到正确面积26、22；任意阶引理只覆盖秩三NC正循环，不登记任意秩逆映射闭合
+  - id: T258
+    title: Mamede秩三像的Stump面积逐根可加且由根型与高度决定
+    type: arbitrary_order_rank_three_area_additivity_theorem
+    status: 任意阶统一证明
+    orders: n>=3；三至七阶1742条反链仅为有限计算验证
+    assumptions:
+      - alpha是任意三根NN反链，f是Mamede双射，g=f^{-1}
+      - A(e_i)=2i-1、A(e_i-e_j)=2(i-j)-1、A(e_i+e_j)=2(i+j-1)
+      - 使用第183.3节正循环面积引理与Theorem 3.4的逆映射指标定义
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第183.4—183.5节；逆映射满足|T|=d、|F_st|=u、|L_st|=d+u及多重集恒等式L_st⊎T=last(Gamma)⊎last(Gamma_d)⊎lastdouble(Gamma_d)，逐连通正循环得到输出输入单根面积总和相等，再对NC块求和
+    code:
+      - src/typeb/transport/mamede_rank_three_area.py::inverse_component
+      - src/typeb/transport/mamede_rank_three_area.py::inverse_rank_three
+      - src/typeb/transport/mamede_rank_three_area.py::height_area
+      - src/typeb/transport/mamede_rank_three_area.py::verify_order
+      - 测试/只读Mamede秩三面积验证.py
+      - 测试/test_mamede_rank_three_area.py
+    witnesses:
+      - path: 见证/运输/mamede-rank-three-area.json
+        sha256: 2938acd0c99718611f6aca505607efe5861e382cff411799f109f7969f1cc973
+    depends_on: [T255, T257]
+    boundary: 对任意n>=3有area(f(alpha))=sum_j A(alpha_j)=2sum_j ht(alpha_j)-3-delta，delta为和根个数；证明不依赖三根逐型分类。不得升级为四根或任意秩定理，有限穷举不替代证明
+  - id: T259
+    title: 秩三面积运输的任意秩接口边界与原问题边界
+    type: proof_scope_boundary
+    status: 秩三定理成立但任意秩实现定理和原问题未解决
+    orders: 逻辑边界适用于任意n；七阶四根现象只是当前接口未闭合的精确定位
+    assumptions:
+      - 任意阶证明、有限计算、映射接口故障和面积反例分账
+      - 七阶案例的正向像为NC且面积33等于输入面积和33；逆映射尝试构造非法sum_root(4,3)
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第183.6—183.7节；正式见证保持arbitrary_rank_area_additivity_proved=false，七阶现象不进入秩三面积定理的反例账
+    code:
+      - src/typeb/transport/mamede_rank_three_area.py::build_analysis
+      - src/typeb/transport/mamede_rank_three_area.py::interface_regressions
+      - src/typeb/transport/mamede_rank_three_area.py::verify_pair_regression
+      - 测试/test_mamede_rank_three_area.py
+    witnesses:
+      - path: 见证/运输/mamede-rank-three-area.json
+        sha256: 2938acd0c99718611f6aca505607efe5861e382cff411799f109f7969f1cc973
+    depends_on: [T257, T258]
+    boundary: 不构造自然area partner、实际个体第二指数、任意阶实际保存目标或完整目标分解；不读取保存目标、不调用求解器、不扫描第二指数。第185轮为打包点，本轮不打包、不上传、不开始第178轮
+
+
+
+  - id: T260
+    title: Mamede共同块泛函在NN端给出单根面积和并在NC端给出Stump面积
+    type: arbitrary_order_arbitrary_rank_common_block_area_lemmas
+    status: 任意阶任意秩双端引理
+    orders: 任意n>=1及任意反射秩；一至七阶4706条反链仅为有限计算验证
+    assumptions:
+      - 固定第181—183节根系、Mamede根—弧约定、正循环结构和Stump面积area(w)=l_S(rev(w))
+      - Phi(pi)=2(sum cl-sum op)-|tr|-|cl\setminus op|，其中单点正块的opener与closer相同
+      - NC紧凑面积使用第180节已对全部NC元素证明的inv(w_+)+sum_(p:w_p<0)(p-1-w_p)
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第184.2—184.4节；NN端正块、非零混合块对和零块的连续弧面积分别伸缩为2(b-a)-k+1、2(c1+c2)-k、2c-k；NC端正循环根面积及显式全局正逆序／负项弧计数给出同三式
+    code:
+      - src/typeb/transport/mamede_arbitrary_rank_area.py::definitions
+      - src/typeb/transport/mamede_arbitrary_rank_area.py::verify_order
+      - 测试/只读Mamede任意秩面积验证.py
+      - 测试/test_mamede_arbitrary_rank_area.py
+    witnesses:
+      - path: 见证/运输/mamede-arbitrary-rank-area.json
+        sha256: f30fd333293f3503cdd88cb66261cdc07439edf5e4aeb4c1f7b04fbce18a5c0f
+    depends_on: [T248, T251]
+    boundary: Mamede根—弧与正循环接口属于明确文献复现；共同块泛函和双端面积识别为项目内分析。NC正逆序份额按连续弧归属并包含嵌套块交叉项，不误称为块内私有逆序；有限穷举不替代任意阶证明
+
+  - id: T261
+    title: Mamede任意秩像的Stump面积逐根可加且由根型与高度决定
+    type: arbitrary_order_arbitrary_rank_area_additivity_theorem
+    status: 任意阶任意秩统一证明
+    orders: 任意n>=1、任意0<=k<=n及任意k根NN反链；包含空反链和恒等元
+    assumptions:
+      - f是Mamede的Type B NN—NC双射，A(beta)=area(s_beta)
+      - Mamede双射保持opener、closer、transient三元组，属于明确文献复现
+      - 短根和差根面积为2ht-1，和根面积为2ht-2；delta为输入和根个数
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第184.5节；area(f(alpha))=Phi(f(alpha))=Phi(alpha)=sum_j A(alpha_j)=2sum_j ht(alpha_j)-k-delta。证明只使用正向双射的三元组保持，不构造或调用逆映射
+    code:
+      - src/typeb/transport/mamede_arbitrary_rank_area.py::mamede_map
+      - src/typeb/transport/mamede_arbitrary_rank_area.py::arbitrary_order_results
+      - src/typeb/transport/mamede_arbitrary_rank_area.py::verify_order
+      - 测试/只读Mamede任意秩面积验证.py
+      - 测试/test_mamede_arbitrary_rank_area.py
+    witnesses:
+      - path: 见证/运输/mamede-arbitrary-rank-area.json
+        sha256: f30fd333293f3503cdd88cb66261cdc07439edf5e4aeb4c1f7b04fbce18a5c0f
+    depends_on: [T260]
+    boundary: 统一包含第175—177轮秩一至三面积定理，但不构造路径统计量、自然area partner或实际个体第二指数，不证明保存目标分解；一至七阶4706条反链、695482个带号排列和九阶示例均为有限验证
+
+  - id: T262
+    title: 任意秩面积定理与七阶字面逆映射接口及原问题严格分账
+    type: proof_scope_and_inverse_interface_boundary
+    status: 面积定理成立但字面逆接口未闭合且原问题未解决
+    orders: 面积与接口逻辑边界适用于任意n；七阶四根轨迹只是当前字面接口的精确异常
+    assumptions:
+      - 任意阶证明、有限计算、字面接口异常和面积反例分账
+      - 七阶输入为(e4+e3,e5-e1,e6-e2,e7-e3)，正向像w=(5,3,4,2,1,-7,-6)
+      - DMTCS正式版与arXiv源码在最右包含根规则上的措辞相同，不把异常归因于版本差异
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第184.6—184.8节；字面规则得到T={4}、F_st={2,3,4}、L_st={3,5,6,7}及非法首对(t,l)=(4,3)，但w为NC且面积33等于输入面积和。正循环面积引理可提升任意秩，指标重配引理不提升；新证明经共同块泛函绕开该接口
+    code:
+      - src/typeb/transport/mamede_arbitrary_rank_area.py::literal_inverse_seam
+      - src/typeb/transport/mamede_arbitrary_rank_area.py::build_analysis
+      - src/typeb/transport/mamede_arbitrary_rank_area.py::verify_witness
+      - 测试/只读Mamede任意秩面积验证.py
+      - 测试/test_mamede_arbitrary_rank_area.py
+    witnesses:
+      - path: 见证/运输/mamede-arbitrary-rank-area.json
+        sha256: f30fd333293f3503cdd88cb66261cdc07439edf5e4aeb4c1f7b04fbce18a5c0f
+    depends_on: [T257, T259, T260, T261]
+    boundary: 不宣称论文双射定理被证伪，不把七阶现象写成面积反例，不覆盖第175—177轮旧见证。未读取保存目标、未调用求解器，不构造自然area partner、实际个体第二指数、任意阶实际保存目标或完整目标分解；第185轮为打包点，本轮不打包、不上传、不开始第179轮
+
+  - id: T263
+    title: Mamede字面逆规则经七阶不动点嵌入后对每个n>=7均非良定义
+    type: arbitrary_order_literal_inverse_obstruction_theorem
+    status: 任意阶负向接口定理
+    orders: 每个n>=7；七、八、五十阶仅为闭式族有限重放
+    assumptions:
+      - 固定Mamede正式版Theorem 3.4与2011扩展版Theorem 4.12共有的正循环对换排序和T,F_st,L_st字面规则
+      - 和根e_l+e_t必须满足1<=t<l<=n
+      - 嵌入排列w_n=(5,3,4,2,1,-7,-6,8,...,n)，新增点全为不动点
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第185.2—185.3节；七阶轨迹给T={4}、F_st={2,3,4}、L_st={3,5,6,7}及首对(t,l)=(4,3)。新增不动点不增加对换，正向递推只读取既有根的支撑、首末指标、末双指标和简单根坐标，故全部Gamma分组、指标集合及非法首对逐字保持
+    code:
+      - src/typeb/transport/mamede_literal_inverse_obstruction.py::embedded_antichain
+      - src/typeb/transport/mamede_literal_inverse_obstruction.py::embedded_permutation
+      - src/typeb/transport/mamede_literal_inverse_obstruction.py::literal_index_data
+      - src/typeb/transport/mamede_literal_inverse_obstruction.py::arbitrary_order_theorem
+      - 测试/只读Mamede字面逆算法障碍验证.py
+      - 测试/test_mamede_literal_inverse_obstruction.py
+    witnesses:
+      - path: 见证/运输/mamede-literal-inverse-obstruction.json
+        sha256: 0b4291f1a17301c51af55137a2eb897eb922666ddc965c3ef7580b0ff4f5e2a4
+    depends_on: [T257, T259, T262]
+    boundary: 只否定论文字面规则直接作为任意阶算法的接口，不宣称正向双射被证伪，不构造或宣称逆算法修复；任意阶结论来自不动点嵌入证明而非有限阶重放
+
+  - id: T264
+    title: 一至七阶完整NN回取扫描确定七阶首次失效且该阶唯一失败
+    type: finite_literal_inverse_roundtrip_census
+    status: 有限完整计算验证
+    orders: 一至七阶共4706条反链；每阶每秩binom(n,k)^2条
+    assumptions:
+      - 对每条NN反链先取Mamede正向像，再调用固定字面g；成功时要求精确恢复原反链且再次正向映射得到同一像
+      - 同时检查正向像为NC、反射秩等于输入秩、同阶像互不重复
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第185.4节；各阶输入2,6,20,70,252,924,3432条，成功2,6,20,70,252,924,3431条；合计4705次成功和1次非法字面输出，唯一异常精确对应七阶w=(5,3,4,2,1,-7,-6)及(4,3)
+    code:
+      - src/typeb/transport/mamede_literal_inverse_obstruction.py::verify_roundtrip_order
+      - src/typeb/transport/mamede_literal_inverse_obstruction.py::build_analysis
+      - 测试/只读Mamede字面逆算法障碍验证.py
+      - 测试/test_mamede_literal_inverse_obstruction.py
+    witnesses:
+      - path: 见证/运输/mamede-literal-inverse-obstruction.json
+        sha256: 0b4291f1a17301c51af55137a2eb897eb922666ddc965c3ef7580b0ff4f5e2a4
+    depends_on: [T263]
+    boundary: 这是NN到NC再回取的有限扫描，不是新的完整NC census，不替代任意阶证明，也不证明所有替代排序或修复均失败
+
+  - id: T265
+    title: 字面逆障碍与Mamede正向双射、任意秩面积定理及原问题严格分账
+    type: literal_inverse_scope_boundary
+    status: 字面接口裁决完成但双射未证伪且原问题未解决
+    orders: 逻辑边界适用于任意n；面积33和有限计数仅为指定实例及扫描结果
+    assumptions:
+      - 第178轮面积证明只使用共同块泛函和正向三元组保持，不使用逆映射
+      - 七阶输入面积和12+7+7+7=33，正向像也是NC、反射秩4且面积33
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第185.5—185.7节；字面g的非法输出不推出正向f非双射，也不是面积、NC成员资格或像碰撞反例。第177轮秩三旧证明的逆映射接缝由第178轮更强的不依赖逆映射定理无条件覆盖
+    code:
+      - src/typeb/transport/mamede_literal_inverse_obstruction.py::embedded_family_replay
+      - src/typeb/transport/mamede_literal_inverse_obstruction.py::metadata
+      - src/typeb/transport/mamede_arbitrary_rank_area.py::literal_inverse_seam
+      - 测试/test_mamede_literal_inverse_obstruction.py
+    witnesses:
+      - path: 见证/运输/mamede-literal-inverse-obstruction.json
+        sha256: 0b4291f1a17301c51af55137a2eb897eb922666ddc965c3ef7580b0ff4f5e2a4
+    depends_on: [T261, T262, T263, T264]
+    boundary: 不覆盖或改写第175—178轮旧见证，不读取保存目标、不调用求解器，不构造自然area partner、实际个体第二指数、任意阶实际保存目标或完整目标分解；第185轮为打包点，本轮不打包、不上传、不开始第180轮
+
+  - id: T266
+    title: 标准正循环典范性及通用尾部不动点函子性
+    type: standard_cycle_normal_form_and_general_fixed_point_functoriality
+    status: 任意阶结构性引理
+    orders: 标准典范性适用于所有NC元素；尾部不动点嵌入适用于任意B_m中的NC元素及任意n>=m
+    assumptions:
+      - 固定Mamede正循环对换拆分、正号前缀形式及least positive element排序接口
+      - 尾部嵌入新增点全为正单点循环，既有根支撑不接触新增指标
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第186.1及186.4节；标准最小正元素代表使正循环旋转唯一且普通正排序键无并列。一般嵌入只增加空对换积，不增加根，不改变既有代表、旋转、排序键、并列关系、反射乘积、Gamma分组、T,F_st,L_st、字面输出及NN可比性
+    code:
+      - src/typeb/transport/mamede_cycle_variant_closure.py::admissible_rotations
+      - src/typeb/transport/mamede_cycle_variant_closure.py::tied_key_orders
+      - src/typeb/transport/mamede_cycle_variant_closure.py::arbitrary_order_theorem
+      - 测试/只读Mamede循环变体闭环验证.py
+      - 测试/test_mamede_cycle_variant_closure.py
+    witnesses:
+      - path: 见证/运输/mamede-cycle-variant-closure.json
+        sha256: 38e131bf6ea0a0326cef9d2985a02b9a1e69b43a5528926db88a1b38eeac92c5
+    depends_on: [T257, T263]
+    boundary: 标准记法没有本轮所审计的旋转自由度；额外代表、旋转及并列枚举是为排除非标准写法，不把它们冒充为论文指定的修复步骤
+
+  - id: T267
+    title: 四种根序列在正循环写法自由度内对每个n>=7均无正确逆输出
+    type: arbitrary_order_cycle_variant_no_repair_closure
+    status: 任意阶完备枚举与无修复闭环
+    orders: 每个n>=7；七阶四行表为有限精确基例，七、八、五十阶重放只核对闭式族
+    assumptions:
+      - 第179轮输入的正向像嵌入为w_n=(5,3,4,2,1,-7,-6,8,...,n)
+      - 穷举正号前缀代表、所有旋转、带号对换置左及每个least positive element并列键的全部排列
+      - 正确逆输出必须同时保持输入反射乘积、通过字面规则并恢复正确NN原反链
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第186.2—186.5节；12种代表／旋转展开为16种有序变体，去重得4种根序列且每种出现4次。标准R0乘积为w但请求非法(4,3)；R2a乘积为w且请求合法(3,4)，却输出可比根e6-e2<e7-e2，因而不是NN反链；R1与R2b乘积为(5,4,2,3,1,-7,-6,8,...,n)而非输入。由T266的一般不动点引理提升，成功恢复正确原反链者恒为0
+    code:
+      - src/typeb/transport/mamede_cycle_variant_closure.py::enumerate_root_sequences
+      - src/typeb/transport/mamede_cycle_variant_closure.py::classify_root_sequence
+      - src/typeb/transport/mamede_cycle_variant_closure.py::family_replay
+      - 测试/只读Mamede循环变体闭环验证.py
+      - 测试/test_mamede_cycle_variant_closure.py
+    witnesses:
+      - path: 见证/运输/mamede-cycle-variant-closure.json
+        sha256: 38e131bf6ea0a0326cef9d2985a02b9a1e69b43a5528926db88a1b38eeac92c5
+    depends_on: [T263, T266]
+    boundary: 只闭合所审定的论文写法自由度，不证明不存在其他逆算法；合法局部指标不升级为逆修复，有限重放不替代通用引理与七阶精确基例
+
+  - id: T268
+    title: 正循环变体闭环与双射、面积定理、其他逆算法及原问题的证据边界
+    type: cycle_variant_closure_scope_boundary
+    status: 局部接口裁决完成但正向双射未证伪且原问题未解决
+    orders: 逻辑边界适用于任意n；面积33和12／16／4计数仅为指定族及完备局部枚举结果
+    assumptions:
+      - 第178轮面积证明只使用共同块泛函和正向三元组保持，不调用逆映射
+      - 第179轮标准接口障碍仍成立；本轮额外审计非标准代表、旋转和真实并列排序
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第186.6—186.7节；字面逆读法的所有审定写法均失败，不推出正向f非双射。见证像仍为NC、反射秩4且Stump面积33等于输入面积和，故不是面积反例；R2a输出非NN只作为失败分支登记
+    code:
+      - src/typeb/transport/mamede_cycle_variant_closure.py::metadata
+      - src/typeb/transport/mamede_cycle_variant_closure.py::build_analysis
+      - src/typeb/transport/mamede_arbitrary_rank_area.py::literal_inverse_seam
+      - 测试/test_mamede_cycle_variant_closure.py
+    witnesses:
+      - path: 见证/运输/mamede-cycle-variant-closure.json
+        sha256: 38e131bf6ea0a0326cef9d2985a02b9a1e69b43a5528926db88a1b38eeac92c5
+    depends_on: [T261, T265, T267]
+    boundary: 不宣称Mamede正向双射被证伪，不影响第178轮面积定理或第179轮障碍；不读取保存目标、不调用求解器，不构造逆修复、自然area partner、实际个体第二指数、任意阶实际保存目标或完整目标分解；第185轮为打包点，本轮不打包、不上传、不开始第181轮
+
+  - id: T269
+    title: Mamede和根指标方向与两版源文一致且首项形式值为非根2e4
+    type: source_coordinate_orientation_and_formal_root_audit
+    status: 源文接口审计及七阶形式反例完成
+    orders: 坐标方向适用于任意n；形式值在七阶基例直接计算并由T270提升
+    assumptions:
+      - 固定r_1=e_1、r_i=e_i-e_(i-1)及源文e_i+e_j的简单根展开
+      - 采用源文降序T、升序L_st及逐项(t_i,l_i)配对
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第187.1—187.3节；t_i是双倍前缀末端而l_i是末区间末端，前两轮没有转置。七阶合法NC输入使(t_1,l_1)=(4,3)，末区间为空，首项为2r_1+...+2r_4=2e_4；Type B正根的欧氏坐标形式排除了2e_4。源文f_i／可能的t_i不等式排版问题不用于建立反例
+    code:
+      - src/typeb/transport/mamede_source_assertion_audit.py::formal_sum_coordinates
+      - src/typeb/transport/mamede_source_assertion_audit.py::coordinate_orientation_audit
+      - src/typeb/transport/mamede_source_assertion_audit.py::family_replay
+      - 测试/只读Mamede源文断言审计验证.py
+      - 测试/test_mamede_source_assertion_audit.py
+    witnesses:
+      - path: 见证/运输/mamede-source-assertion-audit.json
+        sha256: 3fdbb8b3d98e16ccea1144639ee0e7d56be7f6f82ce21e5624d98afe660633a4
+    depends_on: [T263, T267]
+    boundary: 局部交换(4,3)为(3,4)可恢复e_4+e_3但不是源文规则，不据此宣称一般修复；坐标审计本身不处理正向双射或partner
+
+  - id: T270
+    title: 所印逆构造的反链断言在每个n>=7均有合法NC输入反例
+    type: arbitrary_order_printed_inverse_assertion_counterexample
+    status: 任意阶源文断言级反例
+    orders: 每个n>=7；七、八、五十阶仅为闭式族重放
+    assumptions:
+      - 第179轮七阶正向像w为NC、反射秩4且标准正循环根序列及Gamma轨迹正确
+      - 第180轮通用尾部不动点函子性：新增点只增加正单点循环，不增加对换或根
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第187.3节；对w_n=(5,3,4,2,1,-7,-6,8,...,n)，全部根支撑、Gamma集合、T,F_st,L_st与七阶相同，故首项恒为2e_4而非正根，源文关于g(pi)为根序反链的全称断言不能按字面成立。一般性来自不动点证明而非有限外推
+    code:
+      - src/typeb/transport/mamede_source_assertion_audit.py::family_replay
+      - src/typeb/transport/mamede_source_assertion_audit.py::arbitrary_order_theorem
+      - 测试/只读Mamede源文断言审计验证.py
+      - 测试/test_mamede_source_assertion_audit.py
+    witnesses:
+      - path: 见证/运输/mamede-source-assertion-audit.json
+        sha256: 3fdbb8b3d98e16ccea1144639ee0e7d56be7f6f82ce21e5624d98afe660633a4
+    depends_on: [T266, T269]
+    boundary: 只否定所印字面逆证明的良定义与反链断言，不证明不存在其他逆算法，不构造修复，不把七、八、五十阶重放冒充任意阶计算证明
+
+  - id: T271
+    title: 源文逆证明缺口与正向双射、面积定理、勘误检索及原问题严格分账
+    type: printed_inverse_proof_gap_scope_boundary
+    status: 证明缺口已定位但正向双射未证伪且原问题未解决
+    orders: 逻辑边界适用于任意n；面积33及两版对照、定向检索各按其明确范围
+    assumptions:
+      - 第178轮面积证明只使用共同块泛函和正向三元组保持，不调用逆映射
+      - 本例正向像为NC、反射秩4且输入与输出面积均为33
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第187.4—187.7节；逆证明断言的反例不给出正向像碰撞、越出NC、面积或三元组反例，故不证伪正向双射命题。2009会议版与2011扩展版的相关构造直接一致；截至2026-12-07定向检索未定位正式更正，但这不是不存在性定理
+    code:
+      - src/typeb/transport/mamede_source_assertion_audit.py::metadata
+      - src/typeb/transport/mamede_source_assertion_audit.py::build_analysis
+      - 测试/test_mamede_source_assertion_audit.py
+    witnesses:
+      - path: 见证/运输/mamede-source-assertion-audit.json
+        sha256: 3fdbb8b3d98e16ccea1144639ee0e7d56be7f6f82ce21e5624d98afe660633a4
+    depends_on: [T261, T265, T268, T270]
+    boundary: 不宣称Mamede正向双射被证伪，不影响第178轮面积定理或第179—180轮坐标方向结论；不宣称不存在勘误，不读取保存目标、不调用求解器，不构造逆修复、自然area partner、实际个体第二指数、任意阶实际保存目标或完整目标分解；第185轮为打包点，本轮不打包、不上传、不开始第182轮
+
+  - id: T272
+    title: 显式 rho/Q 坐标同构与 Mamede 三元组—RS 配置块级恒等式
+    type: coordinate_and_block_statistic_interface
+    status: 任意阶坐标与统计量接口已证明
+    orders: 每个n>=1；一至六阶穷举和一至二十阶选定阶公式重放只是有限复核
+    assumptions:
+      - Mamede简单根r_1=e_1、r_i=e_i-e_(i-1)与Athanasiadis／Rubey–Stump标准简单根采用各自文献约定
+      - Type B分割中心对称，零块在RS图中加入0且0不计入openers或closers
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第188.2—188.3节；Q把简单根链反转编号，故为根序同构。rho把NN图示顺序送到RS顺序，Q把NC顺序送到RS顺序的反向。按纯正块、非零混合块对和零块逐型计算，得R(op_RS(rho pi))=(cl_M-op_M)∪tr_M及R(cl_RS(rho pi))=(op_M-cl_M)∪tr_M；混合块内部正元素的非极小角色已计入
+    code:
+      - src/typeb/transport/mamede_rubey_stump_bijection.py::rho_label
+      - src/typeb/transport/mamede_rubey_stump_bijection.py::athanasiadis_root
+      - src/typeb/transport/mamede_rubey_stump_bijection.py::triple_predicted_rs_configuration
+      - src/typeb/transport/mamede_rubey_stump_bijection.py::coordinate_formula_replay
+      - 测试/只读MamedeRubeyStump独立双射验证.py
+      - 测试/test_mamede_rubey_stump_bijection.py
+    witnesses:
+      - path: 见证/运输/mamede-rubey-stump-bijection.json
+        sha256: 0000943549a9c029273df5de7eab6d26258c8c77741757ac71b031d66c2bb643
+    depends_on: [T251, T257]
+    boundary: 坐标共轭一致不等于朴素带号标签不变；有限重放不替代符号证明，不把文献原构造登记为项目首创
+
+  - id: T273
+    title: Rubey–Stump 配置唯一性独立证明 Mamede 任意阶双射与共轭一致性
+    type: uniqueness_based_arbitrary_order_bijection
+    status: 任意阶双射及共轭一致性已独立证明
+    orders: 每个n>=1；一至六阶1274条反链只作逐对象复核
+    assumptions:
+      - Mamede 2009 Lemma B／2011 Lemma 4.9独立证明前向NC封闭与三元组保持，不调用g
+      - Rubey–Stump Corollary 4.3对每个合法配置分别给出唯一NN与唯一NC分割
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第188.4节；前向三元组保持经T272转为rho像的RS配置保持。若正向像相同，则输入具有相同配置，由NN唯一性得单射。任给NC对象，取其配置的唯一NN原像，再由NC唯一性得满射。同一唯一性还给出rho f rho^(-1)=Phi_RS|NN
+    code:
+      - src/typeb/transport/mamede_rubey_stump_bijection.py::arbitrary_order_theorem
+      - src/typeb/transport/mamede_rubey_stump_bijection.py::verify_order
+      - 测试/只读MamedeRubeyStump独立双射验证.py
+      - 测试/test_mamede_rubey_stump_bijection.py
+    witnesses:
+      - path: 见证/运输/mamede-rubey-stump-bijection.json
+        sha256: 0000943549a9c029273df5de7eab6d26258c8c77741757ac71b031d66c2bb643
+    depends_on: [T272]
+    boundary: 不调用、不修复所印g，不撤销第181轮源文逆断言反例；穷举通过不是任意阶证明的替代品，不构造area partner或第二指数
+
+  - id: T274
+    title: 独立双射、朴素标签警示、第178轮面积前提与原问题的证据边界
+    type: independent_bijection_area_dependency_and_scope_boundary
+    status: 文献接口与面积依赖分账完成且原问题未解决
+    orders: 逻辑边界适用于任意n；三阶警示、一至六阶计数及选定阶根序重放各按明确范围
+    assumptions:
+      - 第178轮面积等式使用共同块泛函、前向NC封闭和三元组保持
+      - 三阶实例的不变标签配置失配与rho共轭后的配置保持均已直接计算
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第188.5—188.8节；三阶输入(e2,e3-e1)的不变标签配置由({1,2},{3})变为({1,3},{2})，rho后两端均为({1,2},{3})，故只否定朴素接口。第178轮逐输入面积等式只需前向NC封闭和三元组保持，不需要全域单射、满射或g。本轮双射证明不改变面积公式，第181轮反例继续有效
+    code:
+      - src/typeb/transport/mamede_rubey_stump_bijection.py::literal_coordinate_warning
+      - src/typeb/transport/mamede_rubey_stump_bijection.py::build_analysis
+      - 测试/test_mamede_rubey_stump_bijection.py
+    witnesses:
+      - path: 见证/运输/mamede-rubey-stump-bijection.json
+        sha256: 0000943549a9c029273df5de7eab6d26258c8c77741757ac71b031d66c2bb643
+    depends_on: [T261, T271, T273]
+    boundary: 不把坐标接口或全局覆盖升级为自然area partner、实际个体第二指数、任意阶实际保存目标或完整目标分解；不读取保存目标、不调用求解器，第185轮为打包点，本轮不打包、不上传、不开始第183轮
+
+
+  - id: T275
+    title: Rubey–Stump 配置重建、根反链解码与 Mamede 任意阶显式逆
+    type: arbitrary_order_explicit_inverse
+    status: 已证明并独立有限复核
+    orders: 任意整数 n>=1
+    assumptions:
+      - Mamede 独立前向引理给出 NC 封闭及 opener／closer／transient 三元组保持
+      - 第182轮块级恒等式把三元组保持译为 RS 配置保持
+      - Rubey–Stump Corollary 4.3 给出每个合法配置的唯一 NN 与唯一 NC 分割
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第189.2—189.5节。按正 closer 升序选择最小合法活跃 opener；剩余奇数 opener 的最小者接零块，偶数余项反向配成混合弧。最小选择证明正 closer 段无嵌套且已用 opener 小于最终余项，反向配对交错而非嵌套，故输出为同配置 NN；配置唯一性闭合重建。RS 正—正、正—负、正—零弧分别解码为 Athanasiadis 差根、和根、短根，中心对称重复只计一次，再经 Q^(-1) 回送 Mamede 坐标。记复合为 I，则 NC 唯一性给出 f(I(w))=w，NN 唯一性给出 I(f(alpha))=alpha，故 I=f^(-1)
+    code:
+      - src/typeb/transport/mamede_rubey_stump_explicit_inverse.py::reconstruct_nn
+      - src/typeb/transport/mamede_rubey_stump_explicit_inverse.py::rs_nn_partition_to_antichain
+      - src/typeb/transport/mamede_rubey_stump_explicit_inverse.py::explicit_inverse_from_nc
+      - src/typeb/transport/mamede_rubey_stump_explicit_inverse.py::arbitrary_order_theorem
+      - 测试/只读MamedeRubeyStump显式逆通道验证.py
+      - 测试/test_mamede_rubey_stump_explicit_inverse.py
+    witnesses:
+      - path: 见证/运输/mamede-rubey-stump-explicit-inverse.json
+        sha256: 6f8f2c1649a3aa7e062870a469cd87f61424f727d255307f6ffe3e949185d2e9
+    depends_on: [T261, T272, T273]
+    boundary: 任意阶证明不依赖有限穷举，也不调用或修复所印g；新逆算法不撤销第181轮字面反例，不构造自然area partner或实际个体第二指数
+
+  - id: T276
+    title: 显式逆通道的配置、块型、秩、crossing／nesting 与面积运输
+    type: inverse_configuration_statistic_and_area_transport
+    status: 已证明并按源文精确方向复核
+    orders: 任意整数 n>=1；源文五阶图例单独校准
+    assumptions:
+      - H 是第189节的 NC→NN 配置重建，I 是其根反链坐标复合
+      - crossing／nesting 使用 Rubey–Stump Type B 图示定义及特殊排除
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第189.7节。H 保持 O、C 及其补集；令 m 为非零混合块对数、delta 为零块指示，则 |O|-|C|=2m+delta，故 delta、m 和 rank=|C|+m+delta=|C|+(|O|-|C|+delta)/2 均保持。源文 Type B 方向为 ne_NC(pi)=cr_NN(H(pi))，另一方向只是 cr_NC(pi)=0=ne_NN(H(pi))；反向相应为 cr_NN(tau)=ne_NC(H^(-1)(tau)) 及 ne_NN(tau)=0=cr_NC(H^(-1)(tau))。crossing 图删去0并闭合约剩余非零链，短弧排除只能由真正的正 opener—负 closer 弧提供。第178轮面积等式可写为 area(w)=sum_j A(I(w)_j)，但不产生新路径统计量
+    code:
+      - src/typeb/transport/mamede_rubey_stump_explicit_inverse.py::block_invariants
+      - src/typeb/transport/mamede_rubey_stump_explicit_inverse.py::crossings_and_nestings
+      - src/typeb/transport/mamede_rubey_stump_explicit_inverse.py::statistic_transport
+      - src/typeb/transport/mamede_rubey_stump_explicit_inverse.py::source_figure_five_calibration
+      - 测试/test_mamede_rubey_stump_explicit_inverse.py
+    witnesses:
+      - path: 见证/运输/mamede-rubey-stump-explicit-inverse.json
+        sha256: 6f8f2c1649a3aa7e062870a469cd87f61424f727d255307f6ffe3e949185d2e9
+    depends_on: [T261, T274, T275]
+    boundary: 只在NC／NN限制上合称交换，不宣称任意Type B分割上的双向强化；源文五阶图例恰有3个nestings；面积逆读法不是自然area partner、第二指数或目标分解
+
+  - id: T277
+    title: 第181轮反例族的实际回取与第183轮证据边界
+    type: counterexample_family_replay_and_scope_boundary
+    status: 任意阶回取由逆定理覆盖且选定阶独立复核
+    orders: 回取定理覆盖每个整数 n>=7；程序重放7、8、50阶，完整穷举一至六阶
+    assumptions:
+      - 第181轮固定反链 alpha=(e4+e3,e5-e1,e6-e2,e7-e3) 与 w_n=(5,3,4,2,1,-7,-6,8,...,n)
+      - 第189节定理189.2的任意阶双向逆等式
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第189.6、189.8—189.9节。七阶配置为 O={1,2,3,4,5}、C={5,6,7}，正 closer 弧为(1,5),(2,6),(3,7)，余项{4,5}反向配成{4,-5},{5,-4}，根解码精确返回 alpha 且面积为33；新增不动点只增加单点块，故任意阶回取由定理189.2覆盖。所印g仍在该族请求非法(t,l)=(4,3)，新通道不修复它。一至六阶1274个完整NC对象与双向回取、根解码、配置、块型、秩、统计量和面积运输全部通过，扫描50362条带号排列；有限结果不替代任意阶证明
+    code:
+      - src/typeb/transport/mamede_rubey_stump_explicit_inverse.py::family_replay
+      - src/typeb/transport/mamede_rubey_stump_explicit_inverse.py::verify_order
+      - src/typeb/transport/mamede_rubey_stump_explicit_inverse.py::build_analysis
+      - 测试/只读MamedeRubeyStump显式逆通道验证.py
+      - 测试/test_mamede_rubey_stump_explicit_inverse.py
+    witnesses:
+      - path: 见证/运输/mamede-rubey-stump-explicit-inverse.json
+        sha256: 6f8f2c1649a3aa7e062870a469cd87f61424f727d255307f6ffe3e949185d2e9
+    depends_on: [T271, T274, T275, T276]
+    boundary: 不读取保存目标、不调用求解器；自然area partner、实际个体第二指数、任意阶实际保存目标、完整目标分解和原问题仍未解决；第185轮为打包点，本轮不打包、不上传、不集中执行全仓测试、不开始第184轮
+
+  - id: T278
+    title: 零面积端点对反射秩、NC nesting 与 NN crossing 的任意阶排除
+    type: source_fixed_statistic_zero_endpoint_obstruction
+    status: 任意阶排除已证明并独立有限复核
+    orders: 每个整数 n>=1
+    assumptions:
+      - 唯一零面积路径及 q,t 对称性迫使任何 area partner 在该路径上取值 n^2
+      - 零面积 NC 代表为恒等元，其 RS 分割只有非零单点块对
+      - 第189节在 NC／NN 限制上给出 ne_NC(pi)=cr_NN(H(pi))
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第190.2—190.3节。恒等元的反射秩为0，RS 分割无 opener、closer、混合弧或零块，故 NC nesting 为0；必要值却为 n^2>0。经显式逆通道读到的 NN crossing 等于同一 NC nesting，因而也为0。三个固定读法在每个 n>=1 均失败，证明不使用有限穷举或所印g
+    code:
+      - src/typeb/transport/rubey_stump_statistic_partner_obstruction.py::endpoint_permutation
+      - src/typeb/transport/rubey_stump_statistic_partner_obstruction.py::family_replay
+      - src/typeb/transport/rubey_stump_statistic_partner_obstruction.py::arbitrary_order_theorem
+      - 测试/只读RubeyStump统计量障碍验证.py
+      - 测试/test_rubey_stump_statistic_partner_obstruction.py
+    witnesses:
+      - path: 见证/运输/rubey-stump-statistic-partner-obstruction.json
+        sha256: e6c38a493339405595f2d64df3f2c5421d3312e7264c2d6b0febfbcd9075c903
+    depends_on: [T236, T261, T276]
+    boundary: 只排除反射秩和源文固定 nesting／NN crossing，不排除完整RS配置的其他函数、非线性泛函或未来独立构造；不读取保存目标、不调用求解器、不扫描补丁
+
+  - id: T279
+    title: 反射秩的二项式平方边际与一阶纤维障碍
+    type: rank_marginal_area_one_fiber_obstruction
+    status: 任意阶边际排除已证明
+    orders: 每个整数 n>=2；一阶端点例外仍由T278排除
+    assumptions:
+      - Athanasiadis 秩分层 NN 反链数与第182—183轮双射共同给出秩k计数 binom(n,k)^2
+      - 面积一纤维恰有n条路径，partner 的 q,t 对称性迫使秩边际等于面积边际
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第190.4节。秩边际为 R_n(t)=sum_k binom(n,k)^2 t^k，故 t^1 系数为 n^2；面积边际的 t^1 系数为n。若秩为 area partner，则每个 n>=2 都必须有 n^2=n，矛盾。一阶时边际相同不构成反例，因为零面积必要端点仍失败
+    code:
+      - src/typeb/transport/rubey_stump_statistic_partner_obstruction.py::verify_order
+      - src/typeb/transport/rubey_stump_statistic_partner_obstruction.py::first_asymmetry
+      - src/typeb/transport/rubey_stump_statistic_partner_obstruction.py::arbitrary_order_theorem
+      - 测试/test_rubey_stump_statistic_partner_obstruction.py
+    witnesses:
+      - path: 见证/运输/rubey-stump-statistic-partner-obstruction.json
+        sha256: e6c38a493339405595f2d64df3f2c5421d3312e7264c2d6b0febfbcd9075c903
+    depends_on: [T251, T273, T278]
+    boundary: 一至六阶计数只复核闭式与联合非对称性，不承担任意阶证明；不把固定秩障碍扩张为所有配置函数均失败
+
+  - id: T280
+    title: 满面积与近满面积 RS 弧闭式、短弧排除及第184轮证据边界
+    type: endpoint_arc_closed_forms_and_scope_boundary
+    status: 任意阶闭式证书与实现校准完成且原问题未解决
+    orders: 满族每个 n>=1；近满族每个 n>=2；一至十、二十、五十阶仅为公式重放
+    assumptions:
+      - Rubey–Stump nesting 序、零块增广及真正短弧特殊排除采用第189节固定口径
+      - 满代表为(-n,...,-1)，近满代表为(1,-n,...,-2)
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第190.5—190.8节。满族混合弧为(i,i-(n+1))，rank=ceil(n/2)，n偶数时ne=0、奇数时ne=(n-1)/2；近满族标签弧为(i,i-n)而位置差为n+2，rank=floor(n/2)，n奇数时ne=0、偶数时ne=(n-2)/2。混合弧彼此不嵌套；零块正侧对计入，负侧几何对由短弧条件排除。独立端不复制Mamede根解码；一至六阶1274个NC对象、50362条带号排列扫描与35条族记录均只是有限复核
+    code:
+      - src/typeb/transport/rubey_stump_statistic_partner_obstruction.py::arc_structure
+      - src/typeb/transport/rubey_stump_statistic_partner_obstruction.py::family_replay
+      - src/typeb/transport/rubey_stump_statistic_partner_obstruction.py::build_analysis
+      - 测试/只读RubeyStump统计量障碍验证.py
+      - 测试/test_rubey_stump_statistic_partner_obstruction.py
+    witnesses:
+      - path: 见证/运输/rubey-stump-statistic-partner-obstruction.json
+        sha256: e6c38a493339405595f2d64df3f2c5421d3312e7264c2d6b0febfbcd9075c903
+    depends_on: [T261, T276, T278, T279]
+    boundary: 闭式不是统计量修复或新候选；不读取保存目标、不调用求解器、不调用或修复所印g。自然area partner、实际个体第二指数、任意阶实际保存目标、完整目标分解和原问题仍未解决；第185轮为打包点，本轮不打包、不上传、不集中执行全仓测试、不开始第185轮
+
+
+  - id: T281
+    title: 固定跨类型 zeta 运输的零、满端点与面积方向排除
+    type: fixed_cross_type_zeta_raw_area_endpoint_obstruction
+    status: 任意阶端点排除已证明并独立有限复核
+    orders: 每个整数 n>=1
+    assumptions:
+      - Sulzgruber–Thiel 的 zeta_B、zeta_C 是平衡字到移位 ballot 路径的双射
+      - 固定 Phi_CB=zeta_C o zeta_B^(-1)，不扫描相反方向或权重、补量族、端点补丁
+      - 唯一零、满面积路径及 q,t 对称性迫使任何 area partner 分别取值 n^2、0
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第191.2—191.4节。源字N^nE^n在两种zeta下均输出(NE)^n，源字(EN)^n在两种zeta下均输出N^(2n)；Type B末项的两种n mod 4分支均已覆盖。因此Phi_CB固定Z_n和F_n，原始面积读数在两端为0、n^2，与必要值n^2、0相反，每个n>=1均失败。对该固定运输，唯一同时通过两端的面积／余面积方向为s_CB=n^2-area(Phi_CB(D))
+    code:
+      - src/typeb/transport/cross_type_zeta_coarea_obstruction.py::source_word
+      - src/typeb/transport/cross_type_zeta_coarea_obstruction.py::expected_mu_b
+      - src/typeb/transport/cross_type_zeta_coarea_obstruction.py::family_replay
+      - 测试/只读跨类型Zeta余面积障碍验证.py
+      - 测试/test_cross_type_zeta_coarea_obstruction.py
+    witnesses:
+      - path: 见证/运输/cross-type-zeta-coarea-obstruction.json
+        sha256: b55e75a6d8dabd532ff562d49f002be7ed9926c4f8cef53d799dcfdff768b77d
+    depends_on: [R001, T278]
+    boundary: 只排除固定方向的原始面积读数并强制唯一余面积方向，不排除相反方向、所有zeta复合、非线性泛函或未来独立构造；证明不读取保存目标、不调用求解器、不依赖有限穷举
+
+  - id: T282
+    title: 近满端点的跨类型显式源字、同余分支与面积闭式
+    type: cross_type_zeta_near_full_explicit_transport_and_area_formula
+    status: 任意阶显式运输与面积公式已证明并独立有限复核
+    orders: 每个整数 n>=2；一至十、二十、五十阶仅为公式重放
+    assumptions:
+      - 唯一近满面积路径为H_n=N^(2n-1)E，源字固定为W_n=(EN)^(n-2)E^2N^2
+      - Type B面积向量末项按n mod 4分为普通与特殊分支，Type C向量采用a_i=i-e_i
+      - 原路径面积采用逐N步容量规则
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第191.3—191.4节。W_n的e向量为(1,2,...,n-2,n,n)，故mu_B在普通末项分支为(0^(n-2),1,0)，特殊分支为(0^(n-2),1,1)；逐段拼字均给zeta_B(W_n)=H_n。Type C向量为(0^(n-2),-1,0)，外层i=1的N不得遗漏，拼字给zeta_C(W_n)=N^(n-1)EN^n。其面积向量为(0,...,n-2,n-2,n-1,n-2,...,1)，求和为(n-1)(n-2)+2n-3=n^2-n-1，故余面积为n+1
+    code:
+      - src/typeb/transport/cross_type_zeta_coarea_obstruction.py::expected_lambda
+      - src/typeb/transport/cross_type_zeta_coarea_obstruction.py::expected_mu_b
+      - src/typeb/transport/cross_type_zeta_coarea_obstruction.py::near_full_area_certificate
+      - src/typeb/transport/cross_type_zeta_coarea_obstruction.py::family_replay
+      - 测试/只读跨类型Zeta余面积障碍验证.py
+      - 测试/test_cross_type_zeta_coarea_obstruction.py
+    witnesses:
+      - path: 见证/运输/cross-type-zeta-coarea-obstruction.json
+        sha256: b55e75a6d8dabd532ff562d49f002be7ed9926c4f8cef53d799dcfdff768b77d
+    depends_on: [R001, T281]
+    boundary: 任意阶证明来自显式源字、两套源文拼字规则和面积求和；35条三族记录只校准实现。该闭式不是新partner或端点补丁，也不扩展到未审计的运输方向
+
+  - id: T283
+    title: 固定跨类型 zeta 余面积的任意阶近满纤维排除与证据边界
+    type: cross_type_zeta_coarea_unique_near_full_fiber_obstruction
+    status: 任意阶排除已证明，有限联合分布复核完成且原问题未解决
+    orders: 每个整数 n>=2；完整穷举仅覆盖一至六阶
+    assumptions:
+      - H_n是面积n^2-1的唯一路径，任何partner由q,t对称性必须在H_n上取值1
+      - 候选严格固定为T281的s_CB，端点运输和面积由T282给出
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第191.5节。s_CB(H_n)=n^2-(n^2-n-1)=n+1，而必要值为1；对每个n>=2均有n+1>1，故固定余面积复合不是area partner。一至六阶分别穷尽2、6、20、70、252、924个平衡字和同数路径，共1274个复合；余面积联合单元为2、6、18、51、120、266，共463个，只有一阶对称。二至六阶实际近满单元(n^2-1,n+1)重数为1，必要单元(n^2-1,1)为空；首个非对称单元依次为[1,3,1,0]、[1,7,1,0]、[1,14,1,0]、[1,23,1,0]、[1,34,1,0]，均只是有限复核
+    code:
+      - src/typeb/transport/cross_type_zeta_coarea_obstruction.py::verify_order
+      - src/typeb/transport/cross_type_zeta_coarea_obstruction.py::first_asymmetry
+      - src/typeb/transport/cross_type_zeta_coarea_obstruction.py::arbitrary_order_theorem
+      - src/typeb/transport/cross_type_zeta_coarea_obstruction.py::build_analysis
+      - 测试/只读跨类型Zeta余面积障碍验证.py
+      - 测试/test_cross_type_zeta_coarea_obstruction.py
+    witnesses:
+      - path: 见证/运输/cross-type-zeta-coarea-obstruction.json
+        sha256: b55e75a6d8dabd532ff562d49f002be7ed9926c4f8cef53d799dcfdff768b77d
+    depends_on: [T281, T282]
+    boundary: 结论只覆盖固定Phi_CB的原始面积与余面积读数，不覆盖相反方向、所有zeta复合、非线性泛函或未来独立机制。未读取保存目标、未调用求解器；自然area partner、实际个体第二指数、任意阶实际保存目标、完整目标分解和原问题仍未解决。第185轮完成后只制作并逐字节核验第176—185轮更新包，不上传、不集中执行全仓测试、不开始第186轮
