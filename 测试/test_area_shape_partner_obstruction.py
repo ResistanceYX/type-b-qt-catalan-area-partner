@@ -185,9 +185,10 @@ class Round189AreaShapePartnerObstructionTests(unittest.TestCase):
         registry = yaml.safe_load((ROOT / "主张登记02.yaml").read_text(encoding="utf-8"))
         self.assertEqual(base["snapshot"]["through_round"], 186)
         self.assertEqual(len(base["claims"]), 300)
-        self.assertEqual(registry["snapshot"]["through_round"], 193)
+        current_round = registry["snapshot"]["through_round"]
+        self.assertGreaterEqual(current_round, 193)
         self.assertEqual(registry["snapshot"]["base_through_round"], 186)
-        self.assertEqual([claim["id"] for claim in registry["claims"]],
+        self.assertEqual([claim["id"] for claim in registry["claims"][:20]],
                          [f"T{number}" for number in range(287, 307)])
         for claim in registry["claims"][:5]:
             self.assertFalse(claim["reads_target_coefficients"])
@@ -206,8 +207,13 @@ class Round189AreaShapePartnerObstructionTests(unittest.TestCase):
         checked = run_python("测试/检查登记02.py")
         self.assertEqual(checked.returncode, 0, checked.stderr.decode())
         report = json.loads(checked.stdout)
-        self.assertEqual((report["combined_claims"],
-                          report["segment_witness_hash_records_checked"]), (320, 20))
+        expected_segment_witnesses = sum(
+            len(claim["witnesses"]) for claim in registry["claims"])
+        self.assertEqual(report["through_round"], current_round)
+        self.assertEqual(
+            (report["combined_claims"],
+             report["segment_witness_hash_records_checked"]),
+            (len(base["claims"]) + len(registry["claims"]), expected_segment_witnesses))
         base_checked = run_python("测试/检查登记.py")
         self.assertEqual(base_checked.returncode, 0, base_checked.stderr.decode())
         base_report = json.loads(base_checked.stdout)
@@ -226,11 +232,13 @@ class Round189AreaShapePartnerObstructionTests(unittest.TestCase):
         self.assertIn('run("测试/只读面积形状partner障碍验证.py")', quick)
         self.assertIn('run("src/typeb/transport/area_shape_partner_obstruction.py", "--verify")', quick)
         self.assertIn('run("src/typeb/transport/area_shape_low_order_target_audit.py", "--verify")', quick)
+        current_round = yaml.safe_load(
+            (ROOT / "主张登记02.yaml").read_text(encoding="utf-8"))["snapshot"]["through_round"]
         for path, text in (
-            (ROOT / "README.md", "当前正式成果到第193轮"),
+            (ROOT / "README.md", f"当前正式成果到第{current_round}轮"),
             (ROOT / "README.md", "当前正式成果到第186轮"),
             (ROOT / "成果02.md", "第189轮"),
-            (ROOT / "文档/路线图02.md", "当前全局路线裁决（第193轮）"),
+            (ROOT / "文档/路线图02.md", f"当前全局路线裁决（第{current_round}轮）"),
             (ROOT / "文档/定理/README02.md", "面积形状联合统计量障碍.md"),
             (ROOT / "文档/复现02.md", "第189轮聚焦验收记录"),
             (ROOT / "思维过程/第189轮-2026-12-07.md", "第189轮"),

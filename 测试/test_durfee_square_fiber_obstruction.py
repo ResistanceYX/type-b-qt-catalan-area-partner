@@ -196,11 +196,12 @@ class Round187DurfeeSquareFiberObstructionTests(unittest.TestCase):
         self.assertEqual(base["snapshot"]["through_round"], 186)
         self.assertIsNone(base["snapshot"]["segment"])
         self.assertEqual(len(base["claims"]), 300)
-        self.assertEqual(registry["snapshot"]["through_round"], 193)
+        current_round = registry["snapshot"]["through_round"]
+        self.assertGreaterEqual(current_round, 193)
         self.assertEqual(registry["snapshot"]["segment"], 2)
         self.assertEqual(registry["snapshot"]["base_through_round"], 186)
         self.assertFalse(registry["snapshot"]["original_problem_solved"])
-        self.assertEqual([claim["id"] for claim in registry["claims"]],
+        self.assertEqual([claim["id"] for claim in registry["claims"][:20]],
                          [f"T{number}" for number in range(287, 307)])
         for claim in registry["claims"][:3]:
             self.assertFalse(claim["reads_target_coefficients"])
@@ -212,8 +213,13 @@ class Round187DurfeeSquareFiberObstructionTests(unittest.TestCase):
         checked = run_python("测试/检查登记02.py")
         self.assertEqual(checked.returncode, 0, checked.stderr.decode())
         report = json.loads(checked.stdout)
-        self.assertEqual((report["combined_claims"],
-                          report["segment_witness_hash_records_checked"]), (320, 20))
+        expected_segment_witnesses = sum(
+            len(claim["witnesses"]) for claim in registry["claims"])
+        self.assertEqual(report["through_round"], current_round)
+        self.assertEqual(
+            (report["combined_claims"],
+             report["segment_witness_hash_records_checked"]),
+            (len(base["claims"]) + len(registry["claims"]), expected_segment_witnesses))
         base_checked = run_python("测试/检查登记.py")
         self.assertEqual(base_checked.returncode, 0, base_checked.stderr.decode())
         base_report = json.loads(base_checked.stdout)
@@ -230,12 +236,14 @@ class Round187DurfeeSquareFiberObstructionTests(unittest.TestCase):
         self.assertIn('run("测试/只读Durfee方阵纤维障碍验证.py")', quick)
         self.assertIn('run("src/typeb/transport/durfee_square_fiber_obstruction.py", "--verify")', quick)
         self.assertIn('run("测试/检查登记02.py")', quick)
+        current_round = yaml.safe_load(
+            (ROOT / "主张登记02.yaml").read_text(encoding="utf-8"))["snapshot"]["through_round"]
         for path, text in (
-            (ROOT / "README.md", "当前正式成果到第193轮"),
+            (ROOT / "README.md", f"当前正式成果到第{current_round}轮"),
             (ROOT / "README.md", "当前正式成果到第186轮"),
             (ROOT / "README.md", "成果02.md"),
             (ROOT / "成果02.md", "第187轮"),
-            (ROOT / "文档/路线图02.md", "当前全局路线裁决（第193轮）"),
+            (ROOT / "文档/路线图02.md", f"当前全局路线裁决（第{current_round}轮）"),
             (ROOT / "文档/定理/README02.md", "Durfee方阵一次纤维障碍.md"),
             (ROOT / "文档/复现02.md", "第187轮聚焦验收记录"),
             (ROOT / "思维过程/第187轮-2026-12-07.md", "第187轮"),

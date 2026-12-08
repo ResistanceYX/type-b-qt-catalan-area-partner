@@ -324,6 +324,8 @@ def rebuild() -> dict:
             "natural_area_partner_constructed": False,
             "individual_second_exponent_identified": False,
             "original_problem_solved": False,
+            # Keep the historical witness bytes unchanged. Citation erratum:
+            # the definition is the paragraph before Example 2.31, not Definition 2.31.
             "literature_boundary": (
                 "Stump's Definition 2.31 and Proposition 2.33 are explicit literature "
                 "reproduction: the doubled type-B path major has Gaussian marginal in "
