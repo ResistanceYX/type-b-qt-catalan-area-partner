@@ -4,7 +4,7 @@
 
 本节只处理第172轮固定的问题：Christian Stump 的 Type B 路径双倍 major 的一半能否作为 area partner，以及低面积纤维如何强制失败。不扫描反转、补字、下降权重、端点修补或其他 major 变体。
 
-文献来源是 Christian Stump, *q,t-Fuß-Catalan numbers for finite reflection groups* 的学位论文版本，Definition 2.31 与 Proposition 2.33。公开定位为[学位论文 PDF](https://www.mat.univie.ac.at/~schlosse/pdf/ChristianStumpDissertation.pdf)、[CORE 备份入口](https://core.ac.uk/download/pdf/11582521.pdf)和[维也纳大学论文记录](https://utheses.univie.ac.at/thesis/829)。arXiv:0806.2936 的扩展摘要提供 Type B 面积与一般 \(q,t\)-Fuß-Catalan 背景，但本次读取的 HTML 不含上述两个完整段落，故 major 定义和 Gaussian 命题不归到扩展摘要。
+文献来源是 Christian Stump, *q,t-Fuß-Catalan numbers for finite reflection groups* 的学位论文版本，正确定位为 **Example 2.31 前的定义段及 Proposition 2.33**；早期正文误标为“Definition 2.31”，现按[评估审议修正记录](../评估审议修正记录.md)更正，数学公式本身不变。公开定位为[学位论文 PDF](https://www.mat.univie.ac.at/~schlosse/pdf/ChristianStumpDissertation.pdf)、[CORE 备份入口](https://core.ac.uk/download/pdf/11582521.pdf)和[维也纳大学论文记录](https://utheses.univie.ac.at/thesis/829)。arXiv:0806.2936 的扩展摘要提供 Type B 面积与一般 \(q,t\)-Fuß-Catalan 背景，但本次读取的 HTML 不含上述两个完整段落，故 major 定义和 Gaussian 命题不归到扩展摘要。
 
 对长度为 \(2n\) 的 ballot 字 \(D\)，令 \(\operatorname{neg}(D)\) 为 E 步数，并按 Stump 的 \(N<E\) 约定记
 \[
@@ -185,7 +185,7 @@ SHA-256 cfc8149f170cbb0360acbc2d96fac2a466b41f3ccf9d88f60b2d17712cf0df8e
 
 ## 178.7　证据边界与停止裁决
 
-Stump Definition 2.31 和 Proposition 2.33 属于**明确文献复现**。反向恒等式、统计量一纤维唯一性、面积一闭式及其作为 area-partner 障碍的使用是项目内分析；针对其组合表述的公开检索只记为**公开未检出**，**不构成外部首创**或优先权声明。仓库不保存第三方 PDF 或全文，只保留书目信息、定义要点和链接。
+Stump 学位论文 Example 2.31 前的定义段和 Proposition 2.33 属于**明确文献复现**。反向恒等式、统计量一纤维唯一性、面积一闭式及其作为 area-partner 障碍的使用是项目内分析；针对其组合表述的公开检索只记为**公开未检出**，**不构成外部首创**或优先权声明。仓库不保存第三方 PDF 或全文，只保留书目信息、定义要点和链接。
 
 失败的本质不是三个端点未通过，也不是第169轮近满转置单元仍为空，而是固定 major 的单变量分布被锁定为 Gaussian 二项式，其一次纤维过小；对称性所要求的面积一次纤维却有 \(n\) 条路径。端点筛选因此不足以识别 partner。
 

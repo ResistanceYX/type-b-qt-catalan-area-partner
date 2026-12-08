@@ -4,7 +4,7 @@
 
 第185轮排除了固定跨类型 zeta 运输的原始面积和余面积读数。本轮只裁决一个新问题：Graham Hawkes 的经典部分 area–dinv 对合，能否通过既有 Type B 中心闭包接口直接限制为自共轭 Dyck 路径上的同类对合，并进一步提供跨阶第二指数机制。
 
-文献输入为 Hawkes 的 *An involution on Dyck paths in the region \(\defc\le\min(\area,\dinv)\) that interchanges area and dinv*，[arXiv:2609.21403v4](https://arxiv.org/abs/2609.21403)。对半长 \(m\) 的经典 Dyck 面积向量 \(a=(a_1,\ldots,a_m)\)，记
+文献输入为 Hawkes 的 *An involution on Dyck paths in the region \(\defc\le\min(\area,\dinv)\) that interchanges area and dinv*，[arXiv:2609.21403v4](https://arxiv.org/abs/2609.21403)。后续完整对合论文 *A combinatorial proof of area and dinv symmetry on Dyck paths*（[arXiv:2611.40274](https://arxiv.org/abs/2611.40274)）仍属普通 Dyck 路径／Type A 背景；它不被冒充为本节已经重实现的输入，也不消除下述固定 Type B 中心闭包接口障碍。对半长 \(m\) 的经典 Dyck 面积向量 \(a=(a_1,\ldots,a_m)\)，记
 \[
 A(a)=\sum_i a_i,\qquad
 J(a)=\#\{i<j:a_i-a_j\in\{0,1\}\},\qquad
