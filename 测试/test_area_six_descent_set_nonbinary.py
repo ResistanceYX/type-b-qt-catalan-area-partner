@@ -242,10 +242,10 @@ class Round195AreaSixNonbinaryTests(unittest.TestCase):
         registry = yaml.safe_load((ROOT / "主张登记02.yaml").read_text(encoding="utf-8"))
         self.assertEqual(base["snapshot"]["through_round"], 186)
         self.assertEqual(len(base["claims"]), 300)
-        self.assertEqual(registry["snapshot"]["through_round"], 195)
+        self.assertEqual(registry["snapshot"]["through_round"], 205)
         self.assertEqual(registry["snapshot"]["base_through_round"], 186)
         self.assertEqual([claim["id"] for claim in registry["claims"]],
-                         [f"T{number}" for number in range(287, 313)])
+                         [f"T{number}" for number in range(287, 347)])
         self.assertTrue(all(not claim["conditional_target"] for claim in registry["claims"]))
         for index, claim in enumerate(registry["claims"]):
             self.assertEqual(claim["reads_target_coefficients"], index == 7)
@@ -260,7 +260,7 @@ class Round195AreaSixNonbinaryTests(unittest.TestCase):
         self.assertEqual(checked.returncode, 0, checked.stderr.decode())
         report = json.loads(checked.stdout)
         self.assertEqual((report["combined_claims"],
-                          report["segment_witness_hash_records_checked"]), (326, 26))
+                          report["segment_witness_hash_records_checked"]), (360, 60))
         base_checked = run_python("测试/检查登记.py")
         self.assertEqual(base_checked.returncode, 0, base_checked.stderr.decode())
         base_report = json.loads(base_checked.stdout)
@@ -278,10 +278,10 @@ class Round195AreaSixNonbinaryTests(unittest.TestCase):
         self.assertIn('run("测试/只读面积六非二元碰撞验证.py")', quick)
         self.assertIn('run("src/typeb/transport/area_six_descent_set_nonbinary.py", "--verify")', quick)
         for path, text in (
-            (ROOT / "README.md", "当前正式成果到第195轮"),
+            (ROOT / "README.md", "当前正式成果到第205轮"),
             (ROOT / "README.md", "当前正式成果到第186轮"),
             (ROOT / "成果02.md", "第195轮"),
-            (ROOT / "文档/路线图02.md", "当前全局路线裁决（第195轮）"),
+            (ROOT / "文档/路线图02.md", "当前全局路线裁决（第205轮）"),
             (ROOT / "文档/定理/README02.md", "面积六非二元碰撞分类.md"),
             (ROOT / "文档/复现02.md", "第195轮聚焦验收记录"),
             (ROOT / "思维过程/第195轮-2026-12-07.md", "第195轮"),

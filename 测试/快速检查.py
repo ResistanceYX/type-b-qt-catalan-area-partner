@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""快速验收：独立见证、篡改反例、主张登记和基础覆盖回归（含第110、111、112、113、114、115、116、117、118、119、120、121、122、123、124、125、126、127、128、129、130、131、132、133、134、135、136、137、138、139、140、141、142、143、144、145、146、147、148、149、150、151、152、153、154、155、156、157、158、159、160、161、162、163、164、165、166、167、168、169、170、171、172、173、174、175、176、177、178、179、180、181、182、183、184、185、186、187、188、189、190、191、192、193、194、195轮）。"""
+"""快速验收：独立见证、篡改反例、主张登记和基础覆盖回归（含第110、111、112、113、114、115、116、117、118、119、120、121、122、123、124、125、126、127、128、129、130、131、132、133、134、135、136、137、138、139、140、141、142、143、144、145、146、147、148、149、150、151、152、153、154、155、156、157、158、159、160、161、162、163、164、165、166、167、168、169、170、171、172、173、174、175、176、177、178、179、180、181、182、183、184、185、186、187、188、189、190、191、192、193、194、195、196、197、198、199、200、201、202轮）。"""
 
 from __future__ import annotations
 
@@ -292,6 +292,27 @@ def main() -> None:
     run("src/typeb/transport/area_five_descent_set_collisions.py", "--verify")
     run("测试/只读面积六非二元碰撞验证.py")
     run("src/typeb/transport/area_six_descent_set_nonbinary.py", "--verify")
+    run("测试/只读面积六递降集碰撞验证.py")
+    run("src/typeb/transport/area_six_descent_set_collisions.py", "--verify")
+    run("测试/只读惰性删角碰撞传播验证.py")
+    run("src/typeb/transport/inert_corner_collision_propagation.py", "--verify")
+    run("测试/只读非二元惰性纤维传播验证.py")
+    run("-m", "typeb.transport.nonbinary_inert_fiber_propagation", "--verify")
+    run("测试/只读非惰性核心汇流验证.py")
+    run("-m", "typeb.transport.noninert_core_confluence", "--verify")
+    run("测试/只读混合基数核心汇流验证.py")
+    run("-m", "typeb.transport.mixed_cardinality_core_confluence", "--verify")
+    run("测试/只读多键偶数递降闸门汇流验证.py")
+    run("-m", "typeb.transport.multikey_even_gate_confluence", "--verify")
+    run("测试/只读剩余六元核心汇流验证.py")
+    run("-m", "typeb.transport.residual_sextuple_core_confluence", "--verify")
+    run("测试/只读六元入图源键输运验证.py")
+    run("-m", "typeb.transport.sextuple_incoming_graph_transport", "--verify")
+    run("测试/只读sk17块对纤维验证.py")
+    run("-m", "typeb.transport.sk17_block_pair_fiber", "--verify")
+    run("测试/只读其他目标纤维输运验证.py")
+    run("-m", "typeb.transport.other_target_fiber_transport", "--verify")
+    # 第205轮完整专项入口：PYTHONPATH=src python3 -W error -u 测试/test_other_target_fiber_transport.py
     run("测试/检查登记02.py")
     run("src/typeb/core/research.py", "covers", "--polynomials", "data/polynomials.json", "--n", "4")
     print("快速检查全部通过；完整历史回归仍见 文档/复现.md。")
