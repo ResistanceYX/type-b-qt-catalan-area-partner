@@ -1,16 +1,16 @@
 schema_version: 1
 snapshot:
-  through_round: 195
+  through_round: 205
   segment: 2
   base_volume: 主张登记.yaml
   base_through_round: 186
-  updated_on: "2026-12-07"
+  updated_on: "2026-12-08"
   original_problem_solved: false
   natural_target_independent_partner_found: false
   complete_stable_zone_proved: false
   complete_path_decomposition_for_general_n_proved: false
 notes:
-  - '第二卷从第187轮开始；第一卷主张登记.yaml固定覆盖第1—186轮、300条主张，原检查器继续按该封版口径运行。第二卷登记T287—T312，依赖检查时合并两卷编号，不把第一卷快照机械推进到195。'
+  - '第二卷从第187轮开始；第一卷主张登记.yaml固定覆盖第1—186轮、300条主张，原检查器继续按该封版口径运行。第二卷登记T287—T346，依赖检查时合并两卷编号，不把第一卷快照机械推进到205。'
   - '第187轮固定d(D)=len(mu(D))^2，即gamma(D)=double(mu(D))的Durfee方阵面积；另证明len(mu)=#E并给出ballot边际。单部件一次纤维有2n-1条，面积一纤维有n条；面积一中n-1条A_(n,j)具有(1,n^2)，而唯一满面积F_n具有(n^2,0)，故两个独立任意阶证书均排除每个n>=2。'
   - 'Durfee主构造、正式见证和独立验证不读取保存目标、不调用求解器。前期方向筛选曾读取低阶目标结构以排除普通rational捷径，但未用于选择构造、幂次、证明或反例。'
   - '第187轮唯一正式见证30304字节，SHA-256为773f08f52e3ce4d541ac3c9e2843f9dbfe075f7c83be32c88bd7caeb4a0c6c77；一至六阶1274条路径和120条显式族记录只是有限复核。第187轮完成后未自动开始第188轮；本轮由用户另行明确授权。'
@@ -30,6 +30,33 @@ notes:
   - '第194轮唯一正式见证10486517字节，SHA-256为7f1e660783fe247841c09dc166429549786678d50b871f0d2f950c05ea1519bd；一至八阶枚举17576条全路径和336条面积五路径，有限碰撞类19个；另含21758条闭式记录、103个闭式碰撞类及40条高阶代表。主端与独立端普通／优化模式逐字节一致，不读保存目标、不用求解器。面积5精确分类不是全局碰撞清单，也不证明或排除partner。第二卷现23条主张，两卷合计323条；不打包、不上传、不集中执行全仓测试、不自动开始第195轮。'
   - '第195轮完整分类面积6为六删角Q、双删加三单删H、(2,2,1)加外单删D、两个分离(2,1)重块S、连续(3,2,1)的A、终端(3,1)加两单删T及终端(2,3,1)的U，总数C(n,6)+4C(n-1,4)+(n-2)^2+2C(n-2,2)+1_(n>=3)。统一run字块和奇偶签名证明：n<=8没有非二元碰撞，每个n>=9恰有一个HHH三元类，且无四元或更高纤维；唯一参数为S={n-9,n-6,n-3}、h=n-8,n-5,n-2。'
   - '第195轮另穷尽H—T交叉碰撞：终端桥接族每阶1个、终端扫掠族每阶n-5个，n>=6合计n-4个。唯一正式见证9426804字节，SHA-256为d1f7b2e368d9fe7030564841cc4acb9a73e7c91fff83a0f66b034fe4a9990390；一至九阶66196条全路径、883条面积6路径和67个有限碰撞类，另含19456条闭式记录、478个闭式碰撞类、47个H—T类及44条高阶代表。预写合计11749、444经实际构建纠正为19456、478。第二卷现26条主张，两卷合计326条；本轮完成后按授权打包第186至195轮，不上传、不集中执行全仓测试、不自动开始第196轮。'
+  - '第196轮完整分类面积6全部二元碰撞：D—D与S—S各有一个NE悬置族，H—H有立即延续、第二重块终端、三段链立即延续、三段链终端吸收、第三单删角触发五类，H—T沿用第195轮n-4个交叉类。H3、H4、H5在九阶起各剔除一个属于唯一HHH三元的参数，其三组两两子集不得重复计入二元清单。二元类数B6(n)在n<=5为0，六至八阶为3、11、21，n>=9为(3n^2-25n+44)/2；全部碰撞类数再加1_(n>=9)。'
+  - '第196轮不同键数为K6(n)=P6(n)-B6(n)-2*1_(n>=9)，其中P6(n)沿用七族路径总数及低阶安全族计数约定。唯一正式见证10587569字节，SHA-256为1f61479f28e024384e25d46364dbc8b620a6d3f9e3a012787fbb25d56d61be6b；一至九阶66196条全路径、883条面积6记录和66个有限二元类，一至十二、十六阶19456条闭式记录、473个二元类、5个三元重放及946条二元成员记录。第二卷现29条主张，两卷合计329条；这是最后一个逐面积清单轮，不进入面积7、不打包、不上传、不集中执行全仓测试、不自动开始第197轮。'
+  - '第197轮转向任意面积统一机制。对支撑行集R和重删行集A，损失为beta_r=1_R(r)+1_A(r)，奇数缺失行集Z=(R-(A+1))并sigma_n(R)，偶数递降来自R-(A并(A+1))的非终端行。共同合法孤立普通单删角使两侧Z恰增{r,r+1}、E恰增{2r+2}，保持不同路径的同键碰撞并使面积加1；合法增广是不可省略的假设。'
+  - '第197轮以面积4的00101基例作非相邻填充，证明每个a>=4、n>=2a-3时c_a(n)>=C(n-a-1,a-4)，并有P_a(n)-K_a(n)同一下界。不同F由偶数递降恢复，故构造键互异；实际纤维可能更大，不宣称恰为二元。固定n覆盖4<=a<=floor((n+3)/2)，带外不宣称单射。新下界与面积4、5、6旧精确公式相容但不替代它们。'
+  - '第197轮唯一正式见证546958字节，SHA-256为e77e0ca58edc3babfb0d89872c32880a92b1def5cbfc9b6d8c37b9b417438f25；含736条合法装饰（其中246条无重删、490条有重删）、88个非相邻填充构造对、17个最小阶构造对、13个高阶选定构造对及42行旧公式相容性记录。高阶不展开完整纤维，也不重放严格图逆。第二卷现32条主张，两卷合计332条；面积7及更高面积未完整分类，不开始第198轮，打包延后至第205轮完成后独立说明。'
+  - '第198轮把二元惰性传播提升为任意有限同键族的共同传播，并作用于第195轮唯一面积6 HHH三元。对两两不相邻的F含于{0,...,n-11}，三个支撑均为F并{h,h+1}并S、重删均为h，成员数保持为3、面积均为6+|F|；共同Z、E公式在第204.2节给出。传播只证明实际纤维至少含这些成员，不宣称实际纤维恰为三元。'
+  - '第198轮由非相邻子集计数得到t_a(n)=C(n-a-3,a-6)，其中a>=6且n>=2a-3；不同F可由不超过2n-20的偶数递降恢复。第197轮二元构造键maxE=2n-8，三元构造键maxE=2n-4，故两批键严格分离。由纤维划分恒等式得到c_a>=b_a+t_a、c_a^(3+)>=t_a及P_a-K_a>=b_a+2t_a；面积6旧精确公式只作相容性对照。'
+  - '第198轮唯一正式见证448811字节，SHA-256为27ee559a6c6a285422ac81062355f32e06d20ff300ce9f83a9fe81002dc187e3；含88个HHH填充三元、15个最小阶三元、11个高阶代表、25个混合单元及12行面积6相容记录。混合单元共核对530个二元构造键与88个三元构造键；三节合计114条分节记录、342条成员路径记录，其中309条成员执行严格图互逆。第二卷现35条主张，两卷合计335条；面积7及更高面积未完整分类，不排除四元或更高纤维，不开始第199轮，打包延后至第205轮完成后独立说明。'
+  - '第199轮发现非惰性公共删角使两个不同二元构造键汇成一个四元构造键。固定n>=10、k=n-10、x=k+1或k+3、y=k+6或k+8，种子支撑为F并{k+5,x,x+1,y,y+1}、重删为{x,y}；共同加入k后四成员同键。公共行对near种子与支撑相邻，不属于第197—198轮惰性传播；构造亏缺由4-2=2升为4-1=3。'
+  - '第199轮由非相邻子集计数得到q_a(n)=C(n-a-2,a-8)，其中a>=8且n>=2a-6。二元与四元键虽同有maxE=2n-8，但同面积偶数递降数分别为m+5和m+2；三元maxE=2n-4。三批构造键两两不交，故c_a^(4+)>=q_a、c_a>=b_a+t_a+q_a及P_a-K_a>=b_a+2t_a+3q_a。'
+  - '第199轮唯一正式见证997751字节，SHA-256为36cb42c49c6b1efc7a575df82c55d45e21faf7a9a33fc120207f054eafe25012；含54条有限汇流、13条最小阶、11条高阶代表及20个混合单元，合计78条分节记录、624条成员路径记录，其中536条成员执行严格图互逆。十阶184756条全路径的独立面积7、8普查证明两个种子全局纤维恰为二元、汇流全局纤维恰为四元，但不得外推。第二卷现38条主张，两卷合计338条；不开始第200轮，打包延后至第205轮完成后独立说明。'
+  - '第201轮证明共同普通行增广的偶数递降闸门：非终端行只给E加入同一个2r+2，终端行不改变E，所以不同旧键若能经同一固定行汇流，旧E必须相同。s个不同种子键共M条路径汇为一键时，构造亏缺由M-s升为M-1。该判据不排除不同增广行、多行操作或其他种子族。'
+  - '第201轮建立双重删四选二核心的3+3到6汇流，得到v_a(n)=C(n-a-3,a-10)，其中a>=10且n>=2a-7。五族输出键的E两两不同；五元与六元虽同有|e|=a-6及maxE=2n-4，但前者总含2n-20而后者总不含，故P_a-K_a>=b_a+2t_a+3q_a+4u_a+5v_a。'
+  - '第201轮唯一正式见证1454800字节，SHA-256为ed3a272f31851f762c57437409b23743b7a955841294d9ca253dd985d784bc22；含54条有限汇流、11条最小阶、11条高阶代表及20个混合单元，合计76条分节记录、912条成员路径记录，其中780条成员执行严格图互逆。十三阶10400600条全路径目标普查证明两个种子恰为三元、汇流键恰为六元，但不外推。第二卷现44条主张，两卷合计344条；不开始第202轮，打包延后至第205轮完成后独立说明。'
+  - '第202轮解码十三阶面积10剩余两个六元实际纤维。三重删简单形的near三元组(3,5,9),(3,7,9),(3,7,11)与far三元组(5,7,9),(5,7,11),(5,9,11)形成两个不同三元种子键，共同加入普通行k+2后非惰性汇流3+3到6；终端压缩严格损失向量允许真实损失3，删去共同普通行后形成一个二元种子键和一个四元种子键，增广后非惰性汇流2+4到6。两者构造亏缺均由4升至5。'
+  - '第202轮两个新族各有v_a(n)=C(n-a-3,a-10)个任意阶构造键，范围a>=10且n>=2a-7，范围外为0。三重删、终端压缩与旧两重删六元族的偶数递降基数分别为a-9、a-7、a-6，故七族构造键两两不交；c_a^(6+)>=3v_a，c_a>=b_a+t_a+q_a+u_a+3v_a，且P_a-K_a>=b_a+2t_a+3q_a+4u_a+15v_a。一般阶只证明至少六元，不排除七元或更大实际纤维。'
+  - '第202轮唯一正式见证3062665字节，SHA-256为ad17beaa5b6c546912eb906a546477535c3ea7e9501fd46fa9341204ec1c73b7；含54条双核心有限汇流、11条最小阶、11个高阶代表及20个混合单元，三节合计76条分节记录、1824条成员路径记录，其中1560条成员执行严格图互逆。十三阶10400600条全路径普查证明面积10有24147条路径、19892个键、键亏缺4255、最大实际纤维6，三个六元纤维恰为旧两重删和本轮两个新核心；四个新种子也在该基例饱和。有限饱和与无七元结论不得外推，面积9未完整分类。第二卷现47条主张，两卷合计347条；不开始第203轮，打包延后至第205轮完成后独立说明。'
+  - '第203轮统一解码三个六元核心的全部单行进边。十三阶18个目标成员共有92条入边、92个不同源字和40个源键，普通、二重、三重边为50、39、3；一般阶固定m行填充时有92+18m条入边和40+3m个源键，没有跨核心共享源字或源签名。删填充源键恰为旧输出键，不带来新全局下界。'
+  - '第203轮40个核心源键含34个真正新键和6个旧种子键，其中29个为构造碰撞键，92条构造源字贡献亏缺52；符号化(O,C,H14,H2)表对任意n,m,F,G分离旧输出和旧种子。令w_a=v_(a+1)，则c_a>=b_a+t_a+q_a+u_a+3v_a+29v_(a+1)，P_a-K_a>=b_a+2t_a+3q_a+4u_a+15v_a+52v_(a+1)。'
+  - '第203轮唯一正式见证1519933字节，SHA-256为1d086975edd2a1aad7d5475fbeb540359641c779988bb405fcec2f271367c90c；含54个提升入图单元、11个最小阶、11个高阶代表、54个旧键分离单元和51条下界重放。十三阶10400600条全路径普查给出面积9有17025条路径、14669个键、最大实际纤维5；40个源键含94条实际源字，39个构造饱和、1个反饱和。94条源字共有837条正向边，92条入三目标、745条入其他键，额外两条源字的16条边全部绕开三目标。有限结论不得外推。第二卷现52条主张，两卷合计352条；不开始第204轮，打包延后至第205轮完成后独立说明。'
+  - '第204轮把第203轮唯一反饱和键sk17的两条额外实际源字统一为四行二重删角块系统。四个候选行{3,6,8,10}的六种两两组合均合法，并与一条终端三重删字组成七字三键：sk15两字、sk17四字和新卫星单字，即2+4+1。三键具有任意n>=13及任意合法低行填充的显式奇偶签名；sk17实际纤维至少为4，卫星键由(O,C,H14)=(7,2,空)与全部旧输出和旧种子任意阶分离。'
+  - '第204轮每字出度为基例出度加k-m，七字总出度为59+7(k-m)；恰四条旧边进入18个构造六元目标，两条额外sk17字及卫星单字的所有出边均绕开这些构造目标。每填充单元的实际键亏缺至少增加2，卫星净贡献0，故c_a下界碰撞系数29不变，P_a-K_a下界源项由52v_(a+1)加强为54v_(a+1)。十三阶面积9构造下界为32个碰撞键和64的亏缺。'
+  - '第204轮唯一正式见证1267741字节，SHA-256为eec0c4cc48f8544979220724c1592c15339ba9431b7e3a3982394b70d05b6b96；含54个提升单元、12个最小阶、12个高阶代表、52条下界重放及5369个旧键批次比较。十三阶10400600条完整路径普查单独证明三个实际纤维恰为2、4、1且七字恰好饱和其并集，不得外推一般阶。第二卷现56条主张，两卷合计356条；不开始第205轮，打包延后至第205轮完成后独立说明。'
+  - '第205轮完整重建七字系统55条非构造目标出边：四条旧构造字贡献30边、三条新字贡献25边，命中54个不同构造目标字并形成33个目标键。入边数1、2、3、4的键数为19、8、4、2；ot14两边命中同一字，故边数不得当作路径数。55条核心出边可任意阶提升，一般阶新增低行出边仍未分类。'
+  - '第205轮十三阶10400600条全路径普查给出面积10有24147条路径、19892个键、键亏缺4255、最大实际纤维6。33个目标键共有57条实际字，大小1、2、3、4的键数为19、6、6、2，故实际碰撞键14个、键亏缺24；54个构造字均在相应实际纤维内，另有3条未被55边命中的实际字。57字统一任意阶提升，每填充单元至少保持上述33键、14碰撞键、57字和24亏缺，但不宣称一般阶饱和。'
+  - '第205轮两组符号证书分离全部已计数旧键：32个目标键首轮无旧族候选，ot13对quadruple_output由旧族强制偶数偏移8而目标H2=[6,12,18]排除；同面积41个既有源键经填充错位筛选只剩ot31、ot32、ot33五组候选，均由目标2k+2与源侧填充偏移范围排除。下界加强为c_a>=b_a+t_a+q_a+u_a+17v_a+29v_(a+1)，P_a-K_a>=b_a+2t_a+3q_a+4u_a+39v_a+54v_(a+1)。十三阶面积10完整构造下界由4、19提高为18、43，面积9仍32、64。'
+  - '第205轮唯一正式见证4970079字节，SHA-256为8f922c829e2214b554d8caf3a815878a1d30a03607a54fec70a8d7633444f750；含54个常规提升单元、12个最小阶、12个高阶代表和52条下界重放。66个严格逆目标单元共重放3630条核心边、3762条实际代表，并比较3319个旧键批次、172个交叉源填充单元和7052个交叉源签名。第二卷现60条主张，两卷合计360条；不开始第206轮，打包在本轮完成后独立说明。'
 claims:
   - id: T287
     title: doubled 严格图的 Durfee 边长、E 步数恒等式与完整 ballot 边际
@@ -666,3 +693,871 @@ claims:
         sha256: d1f7b2e368d9fe7030564841cc4acb9a73e7c91fff83a0f66b034fe4a9990390
     depends_on: [T300, T307, T310, T311]
     boundary: 不宣称面积6全部二元碰撞已分类，不给出任意阶面积6总键数公式，不处理面积7。唯一三元不是partner不存在证明，其他路径的可解码性也不构造partner；自然partner、实际个体第二指数、任意阶实际保存目标、完整目标分解与原问题仍未解决，不开始第196轮
+
+
+  - id: T313
+    title: 面积六D—D与S—S唯一二元族及终端吸收
+    type: area_six_double_and_separated_binary_terminal_absorption
+    status: D族从七阶起恰一个二元类，S族从六阶起恰一个二元类，均为低阶基例的NE悬置
+    orders: D—D适用于每个n>=7，S—S适用于每个n>=6；低阶无相应族内碰撞
+    assumptions:
+      - 面积六七族及奇偶签名采用T310，D族i=k+1与S族j=h+2的重数界采用T311
+      - Q(R)仍为非终端极大run后继行集合，终端run不产生额外后继
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第202.1节。D族较小起点i=k+1使支撑成为run k,...,k+3，较大固定零行只能是k+4；第二条路径若再产生后继即不等，故三行块k+4,k+5,k+6终端，唯一为D(n-6,n-7)=D(n-3,n-7)。S族较小第二起点j=h+2使支撑成为run h,...,h+3，较大第二起点只能是h+4；第二重块h+4,h+5必须终端，唯一为S(n-6,n-4)=S(n-6,n-2)。共同零集分别为{n-7,n-6,n-3}与{n-6,n-4,n-2}
+    code:
+      - src/typeb/transport/area_six_descent_set_collisions.py::expected_binary_specs
+      - src/typeb/transport/area_six_descent_set_collisions.py::binary_pair_from_spec
+      - 测试/只读面积六递降集碰撞验证.py
+      - 测试/test_area_six_descent_set_collisions.py
+    witnesses:
+      - path: 见证/运输/area-six-descent-set-collisions.json
+        sha256: 1f61479f28e024384e25d46364dbc8b620a6d3f9e3a012787fbb25d56d61be6b
+    depends_on: [T310, T311]
+    boundary: 只封闭D族和S族内部二元碰撞，不替代H族五类、H—T交叉类或唯一HHH三元。有限基例和悬置字比较不替代任意阶终端吸收证明
+
+  - id: T314
+    title: 面积六H—H五类二元等式、HHH子集剔除与精确计数
+    type: area_six_heavy_binary_five_family_classification
+    status: H族全部二元等式恰为H1—H5五类；九阶起各剔除一个HHH参数后签名互异，H—H二元类数有分段二次公式
+    orders: 五类原始参数均从七阶出现；n<=6无二元H—H类，七、八阶分别6、15个，n>=9为(3n^2-27n+48)/2
+    assumptions:
+      - 固定普通单删角S后令U_h={h}并集Q({h,h+1}并S)，同键等价于U_h相等
+      - H缺口引理、唯一HHH三元和无四元采用T311，所有相邻run合并与终端吸收均单独比较
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第202.2—202.4节。h小于另一同键起点迫使a=h-1属于S；缺口引理分为h'=a+3或a+3属于S。前者只由立即单删角a+5或第二重块终端消除额外后继，给H1、H2。后者写S={a,a+3,d}，另一重块只能为a+4或d+1；分别由d=a+6、终端吸收及d=n-3封闭为H3、H4、H5。原始计数H1为(n-5)(n-6)，H2为C(n-5,2)，H3—H5各n-6。九阶起H3的a=n-9、H4的d=n-9、H5的a=n-9恰为唯一HHH三组两两子集，必须各删一个，其余签名互异
+    code:
+      - src/typeb/transport/area_six_descent_set_collisions.py::expected_binary_specs
+      - src/typeb/transport/area_six_descent_set_collisions.py::area_six_heavy_binary_class_count
+      - src/typeb/transport/area_six_descent_set_collisions.py::expected_binary_pairs
+      - 测试/只读面积六递降集碰撞验证.py
+      - 测试/test_area_six_descent_set_collisions.py
+    witnesses:
+      - path: 见证/运输/area-six-descent-set-collisions.json
+        sha256: 1f61479f28e024384e25d46364dbc8b620a6d3f9e3a012787fbb25d56d61be6b
+    depends_on: [T310, T311]
+    boundary: 原始参数族不等于二元类清单；九阶起三个HHH参数不得重复登记。有限五至十六阶集合一致不是无遗漏证明，不扩展到面积7或全局碰撞
+
+  - id: T315
+    title: 面积六全部二元碰撞、全部碰撞类数与不同键数的任意阶公式
+    type: area_six_full_descent_set_exact_collision_and_key_classification
+    status: 面积6全部碰撞已精确分类；二元类数分段给出，九阶起另有一个三元类，任意阶不同键数公式成立
+    orders: 任意阶定理适用于每个n>=1；有限完整census一至九阶，闭式重放一至十二、十六阶，五十和一千阶仅显式代表与算术公式
+    assumptions:
+      - 七族、唯一HHH及H—T分类采用T310—T312，D／S与H族二元清单采用T313—T314
+      - P6(n)沿用T310的七族路径总数及低阶安全族计数约定，B6(n)为二元碰撞类数
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第202.5节。全部二元来源只有H—H、H—T、D—D、S—S；其余族内与跨族可能已由T310—T312排除。B6(n)在n<=5为0，六至八阶为3、11、21，n>=9为(3n^2-25n+44)/2。全部碰撞类数C6(n)=B6(n)+1_(n>=9)。每个二元类使不同键数比路径数少1，唯一三元类使其少2，故K6(n)=P6(n)-B6(n)-2*1_(n>=9)。一至十六阶二元类数为0,0,0,0,0,3,11,21,31,47,66,88,113,141,172,206，键数为0,0,2,7,20,47,102,214,423,786,1388,2345,3813,5997,9161,13639
+    code:
+      - src/typeb/transport/area_six_descent_set_collisions.py::area_six_binary_collision_class_count
+      - src/typeb/transport/area_six_descent_set_collisions.py::area_six_collision_class_count
+      - src/typeb/transport/area_six_descent_set_collisions.py::area_six_key_count
+      - src/typeb/transport/area_six_descent_set_collisions.py::verify_witness
+      - 测试/只读面积六递降集碰撞验证.py
+      - 测试/test_area_six_descent_set_collisions.py
+    witnesses:
+      - path: 见证/运输/area-six-descent-set-collisions.json
+        sha256: 1f61479f28e024384e25d46364dbc8b620a6d3f9e3a012787fbb25d56d61be6b
+    depends_on: [T310, T311, T312, T313, T314]
+    boundary: 只完成面积6固定键的精确分类，不宣称面积6完备、全局单射、全局碰撞清单或面积7结论。碰撞不排除自然partner，其余路径可逆也不构造partner、实际个体第二指数、任意阶实际保存目标或完整目标分解；这是最后一个逐面积清单轮，不自动开始第197轮
+
+
+  - id: T316
+    title: 偶重删装饰统一奇偶签名与共同惰性单删角传播
+    type: arbitrary_area_even_heavy_decoration_and_inert_corner_propagation
+    status: 任意合法装饰的Z、E公式成立；共同合法孤立单删角保持碰撞并严格增加面积1
+    orders: 任意阶定理适用于所有满足合法性、孤立性及可增广性的装饰与行；有限参数盒仅覆盖二至七阶、面积不超过7
+    assumptions:
+      - 任意删角run字块采用T302，面积四B族局部字与完整递降集采用T305
+      - 固定非空支撑R、重删集A含于R，损失beta_r=1_R(r)+1_A(r)，且删减后严格图合法
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第203.1—203.2节。极大run先给普通删角字，再在每个h属于A的固定位置执行EN到NE替换。Z=(R-(A+1))并sigma_n(R)，E={2r+2:r属于R、r<n-1、r不属于A且r-1不属于A}；一个重删同时删去本行及后继支撑行的偶数递降，故不可只写R-A。若r与双方支撑距离至少2、r<n-1且共同增广仍合法，则两侧Z恰增{r,r+1}、E恰增{2r+2}，新字仍不同且完整递降集相同
+    code:
+      - src/typeb/transport/inert_corner_collision_propagation.py::decorated_components
+      - src/typeb/transport/inert_corner_collision_propagation.py::decorated_record
+      - src/typeb/transport/inert_corner_collision_propagation.py::propagate_decorated_pair
+      - 测试/只读惰性删角碰撞传播验证.py
+      - 测试/test_inert_corner_collision_propagation.py
+    witnesses:
+      - path: 见证/运输/inert-corner-collision-propagation.json
+        sha256: e77e0ca58edc3babfb0d89872c32880a92b1def5cbfc9b6d8c37b9b417438f25
+    depends_on: [T302, T305]
+    boundary: 合法增广不可省略，孤立条件本身不排除零尾部等全局限制；连续传播须逐步复检。736条装饰是限定参数盒，不是完整路径census，也不构成面积7或更高面积分类
+
+  - id: T317
+    title: 面积四00101基例的非相邻惰性填充构造族
+    type: arbitrary_area_nonconsecutive_padding_collision_family
+    status: 任意合法非相邻填充均给出不同显式路径的相同完整递降集键，面积逐项增加
+    orders: 每个n>=5及每个非相邻F含于{0,...,n-7}；五至十三阶至多4个填充共88对有限重放，高阶仅选定显式对
+    assumptions:
+      - 面积4唯一00101碰撞采用T306，装饰签名与共同传播采用T316
+      - 核心i=n-5，左支撑{i,i+1,i+2}、重删i+1；右支撑{i,n-2,n-1}、重删n-2
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第203.3节。把F中每行作为普通单删角共同加入两侧支撑。两路径均合法且不同，面积均为4+|F|，共同Z(F)=F并(F+1)并{n-5,n-4,n-2}，共同E(F)={2r+2:r属于F}并{2n-8}。不同F可由E(F)中除核心2n-8外的项恢复，故构造键互异
+    code:
+      - src/typeb/transport/inert_corner_collision_propagation.py::padding_choices
+      - src/typeb/transport/inert_corner_collision_propagation.py::padding_pair
+      - src/typeb/transport/inert_corner_collision_propagation.py::padding_replays
+      - 测试/只读惰性删角碰撞传播验证.py
+      - 测试/test_inert_corner_collision_propagation.py
+    witnesses:
+      - path: 见证/运输/inert-corner-collision-propagation.json
+        sha256: e77e0ca58edc3babfb0d89872c32880a92b1def5cbfc9b6d8c37b9b417438f25
+    depends_on: [T306, T316]
+    boundary: 记录的是构造对和构造键，不宣称实际全局纤维恰为二元或已被穷尽；88、17、13分属不同证据节，不得相加解释为互不重复的全局碰撞类数
+
+  - id: T318
+    title: 任意面积碰撞存在性、二项式统一下界及低面积旧公式相容性
+    type: arbitrary_area_collision_key_and_deficit_binomial_lower_bound
+    status: 每个a>=4且n>=2a-3均有显式碰撞，碰撞键数与键亏量均有非相邻子集二项式下界
+    orders: 任意a>=4、n>=2a-3；最小阶面积4至20共17对，五十和一千阶13个选定对只验证显式字、合法损失、面积与签名
+    assumptions:
+      - 非相邻填充族采用T317；面积4、5、6旧精确公式分别采用T306、T309、T315
+      - c_a(n)计实际纤维大小至少2的不同DesT键数，不预设这些纤维恰为二元
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第203.4—203.5节。大小m=a-4的非相邻子集F经星条计数为C(n-a-1,a-4)，且不同F给出不同键，故c_a(n)及P_a(n)-K_a(n)均至少为该数。最小阶n=2a-3时唯一F={0,2,...,2(a-4)-2}；固定n时覆盖4<=a<=floor((n+3)/2)。面积4下界与旧精确值同为1；面积5旧值减下界为n-2；面积6在n>=9差为(n-6)(n+1)，均非负
+    code:
+      - src/typeb/transport/inert_corner_collision_propagation.py::padding_bound
+      - src/typeb/transport/inert_corner_collision_propagation.py::minimal_area_replays
+      - src/typeb/transport/inert_corner_collision_propagation.py::high_order_replays
+      - src/typeb/transport/inert_corner_collision_propagation.py::low_order_consistency_checks
+      - src/typeb/transport/inert_corner_collision_propagation.py::verify_witness
+      - 测试/只读惰性删角碰撞传播验证.py
+      - 测试/test_inert_corner_collision_propagation.py
+    witnesses:
+      - path: 见证/运输/inert-corner-collision-propagation.json
+        sha256: e77e0ca58edc3babfb0d89872c32880a92b1def5cbfc9b6d8c37b9b417438f25
+    depends_on: [T306, T309, T315, T317]
+    boundary: 只是非单射的充分覆盖带和统一下界，不断言带外单射，不替代面积4、5、6精确分类，不给出面积7或更高面积精确公式。高阶不展开完整面积纤维；不构造或排除自然partner，原问题未解决，不开始第198轮
+
+
+  - id: T319
+    title: 任意有限同键族惰性传播与HHH三元非相邻填充
+    type: finite_family_inert_propagation_and_hhh_padding
+    status: 任意有限同键族可共同惰性增广并保持成员数；唯一面积6 HHH三元产生任意阶显式三元构造族
+    orders: 任意满足孤立和合法增广条件的有限族；HHH填充适用于n>=9及两两不相邻F含于{0,...,n-11}
+    assumptions:
+      - 唯一面积6 HHH三元采用T311，偶重删装饰签名和孤立传播采用T316
+      - 三个重删选择为h=n-8,n-5,n-2，公共单删行S={n-9,n-6,n-3}，填充行均非终端且与核心孤立
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第204.1—204.2节。共同加入普通孤立行r使每个Z恰增{r,r+1}、每个E恰增{2r+2}，不同损失向量保持不同，面积同步加1。HHH核心三个h具有共同签名；对R_h(F)=F并{h,h+1}并S、A={h}重复传播，得到面积6+|F|的三条不同同键路径。共同Z_3(F)=F并(F+1)并{n-9,n-8,n-6,n-5,n-3,n-2}，E_3(F)={2r+2:r属于F}并{2n-16,2n-10,2n-4}
+    code:
+      - src/typeb/transport/nonbinary_inert_fiber_propagation.py::hhh_components
+      - src/typeb/transport/nonbinary_inert_fiber_propagation.py::padding_triple
+      - src/typeb/transport/nonbinary_inert_fiber_propagation.py::triple_padding_replays
+      - 测试/只读非二元惰性纤维传播验证.py
+      - 测试/test_nonbinary_inert_fiber_propagation.py
+    witnesses:
+      - path: 见证/运输/nonbinary-inert-fiber-propagation.json
+        sha256: 27ee559a6c6a285422ac81062355f32e06d20ff300ce9f83a9fe81002dc187e3
+    depends_on: [T311, T316]
+    boundary: 传播的是构造族和实际纤维大小下界，不是实际全局纤维完整清单。88个有限填充三元不构成面积7或更高面积分类，不排除其他路径进入同一键，也不把面积6无四元结论外推
+
+  - id: T320
+    title: HHH三元构造键的非相邻子集计数与任意面积下界
+    type: hhh_ternary_constructed_key_binomial_bound
+    status: 不同三元填充给出不同构造键；实际至少三元键数具有显式二项式下界
+    orders: 任意a>=6且n>=2a-3；面积6至20共15个最小阶三元，五十和一千阶11个选定三元只作显式字与算术核验
+    assumptions:
+      - HHH填充族采用T319，非相邻子集星条计数接口采用T318
+      - t_a(n)只计本节构造键，c_a^(3+)(n)计实际纤维大小至少3的不同键
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第204.3节。候选区间有L=n-10个位置，大小m=a-6的非相邻子集数为C(L-m+1,m)=C(n-a-3,a-6)。填充偶数递降至多2n-20，核心项从2n-16开始，故E_3(F)可恢复F，不同填充不会合并。最小阶n=2a-3唯一F={0,2,...,2(a-6)-2}；固定n覆盖6<=a<=floor((n+3)/2)，故c_a^(3+)(n)>=t_a(n)
+    code:
+      - src/typeb/transport/nonbinary_inert_fiber_propagation.py::triple_padding_choices
+      - src/typeb/transport/nonbinary_inert_fiber_propagation.py::triple_bound
+      - src/typeb/transport/nonbinary_inert_fiber_propagation.py::minimal_area_replays
+      - src/typeb/transport/nonbinary_inert_fiber_propagation.py::high_order_replays
+      - 测试/只读非二元惰性纤维传播验证.py
+      - 测试/test_nonbinary_inert_fiber_propagation.py
+    witnesses:
+      - path: 见证/运输/nonbinary-inert-fiber-propagation.json
+        sha256: 27ee559a6c6a285422ac81062355f32e06d20ff300ce9f83a9fe81002dc187e3
+    depends_on: [T318, T319]
+    boundary: 二项式是三元构造键的精确计数和实际至少三元键数的下界，不是实际全部非二元键的精确公式。高阶不展开完整纤维，不宣称带外单射或不存在四元及更高纤维
+
+  - id: T321
+    title: 二元三元构造键分离与基数加权键亏缺下界
+    type: binary_ternary_key_separation_and_cardinality_weighted_deficit
+    status: 二元与三元构造键严格不交；碰撞键下界加强为按最小实际纤维基数加权的路径数减键数下界
+    orders: 任意a>=6且n>=2a-3；25个有限混合单元核对530个二元构造键和88个三元构造键，面积6相容记录覆盖九至二十阶
+    assumptions:
+      - 二元填充签名采用T317、二元构造计数采用T318，HHH构造及计数采用T319—T320
+      - 面积6旧精确碰撞类数和键亏缺采用T315，f_kappa始终指实际全局纤维大小
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第204.4—204.5节。二元构造maxE_b=2n-8而三元构造maxE_3=2n-4，所以两批键不交。纤维划分给P_a-K_a=sum_kappa(f_kappa-1)；每个二元构造键至少贡献1，每个不重叠的三元构造键至少贡献2，故c_a>=b_a+t_a且P_a-K_a>=b_a+2t_a。面积6时b_6=C(n-7,2)、t_6=1，新两项下界与旧精确值之差均为B_6-C(n-7,2)=(n-6)(n+1)
+    code:
+      - src/typeb/transport/nonbinary_inert_fiber_propagation.py::mixed_cell_separation
+      - src/typeb/transport/nonbinary_inert_fiber_propagation.py::area_six_consistency_checks
+      - src/typeb/transport/nonbinary_inert_fiber_propagation.py::arbitrary_order_theorem
+      - src/typeb/transport/nonbinary_inert_fiber_propagation.py::verify_witness
+      - 测试/只读非二元惰性纤维传播验证.py
+      - 测试/test_nonbinary_inert_fiber_propagation.py
+    witnesses:
+      - path: 见证/运输/nonbinary-inert-fiber-propagation.json
+        sha256: 27ee559a6c6a285422ac81062355f32e06d20ff300ce9f83a9fe81002dc187e3
+    depends_on: [T315, T317, T318, T319, T320]
+    boundary: 下界不假设构造纤维恰为二元或三元，也不替代面积6旧精确公式。不给出面积7或更高面积分类，不构造或排除自然partner、实际个体第二指数、任意阶实际保存目标或完整目标分解；原问题未解决，不开始第199轮
+
+
+
+  - id: T322
+    title: 非惰性公共删角使两个二元构造键汇流为四元构造键
+    type: noninert_common_corner_two_plus_two_to_four_confluence
+    status: 任意阶显式2+2至4汇流已证明；十阶两个种子及一个汇流全局纤维另由完整普查证明恰为2、2、4
+    orders: 任意n>=10及两两不相邻F含于{0,...,n-12}；精确全局饱和只限十阶面积7、8
+    assumptions:
+      - 偶重删装饰及完整奇偶签名采用T316，NE悬置采用T298，低行孤立填充采用T319
+      - k=n-10，x=k+1或k+3，y=k+6或k+8；公共增广行k对near种子不是孤立行
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第205.1—205.2、205.5节。种子R^-_xy(F)=F并{k+5,x,x+1,y,y+1}、A_xy={x,y}，面积7+|F|。固定x的两个y选择同键，near与far的Z^-恰在k+1上不同，故为两个不同二元构造键。共同加入k后，near的Z只增k、far增k和k+1，双方E都增2k+2，四成员得到共同Z_4=C(F)并{k,k+1,k+3,k+5,k+6,k+8}和E_4={2r+2:r属于F}并{2k+2,2k+12}，面积8+|F|。四条路径由两个键变为一个键，构造亏缺由2升至3。十阶184756条全路径的独立面积7、8普查给出有限精确饱和
+    code:
+      - src/typeb/transport/noninert_core_confluence.py::seed_components
+      - src/typeb/transport/noninert_core_confluence.py::confluence_record
+      - src/typeb/transport/noninert_core_confluence.py::order_ten_exact_census
+      - 测试/只读非惰性核心汇流验证.py
+      - 测试/test_noninert_core_confluence.py
+    witnesses:
+      - path: 见证/运输/noninert-core-confluence.json
+        sha256: 36cb42c49c6b1efc7a575df82c55d45e21faf7a9a33fc120207f054eafe25012
+    depends_on: [T123, T298, T316, T319]
+    boundary: 汇流不是定理203.2或204.1的惰性传播。一般阶只证明四条显式路径同键，不宣称实际全局纤维恰为四元；十阶恰为二元、四元的结论不外推，不排除其他阶的五元或更大纤维
+
+  - id: T323
+    title: 四元汇流构造键的二项式计数及三族键严格分离
+    type: quadruple_confluence_binomial_count_and_three_family_separation
+    status: 不同四元填充键互异且与旧二元、三元构造键两两不交；实际至少四元键数具有显式下界
+    orders: 任意a>=8且n>=2a-6；20个混合单元核对155个二元、51个三元和54个四元构造键
+    assumptions:
+      - 四元汇流族采用T322，旧二元及三元构造和计数采用T317—T320
+      - q_a(n)只计本节构造键，c_a^(4+)(n)计实际纤维大小至少4的不同键
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第205.3—205.4节。候选区间有n-11个位置，大小m=a-8的非相邻子集数为C(n-a-2,a-8)。填充偶数递降至多2n-22，核心项为2n-18和2n-8，故E_4恢复F，q_a(n)=C(n-a-2,a-8)。同面积a=8+m时，二元键有m+5个偶数递降而四元键有m+2个，尽管maxE均为2n-8仍必不同；三元maxE=2n-4也不同于四元，旧二元与三元已由T321分离。因此c_a^(4+)>=q_a且三族构造键两两不交
+    code:
+      - src/typeb/transport/noninert_core_confluence.py::confluence_padding_choices
+      - src/typeb/transport/noninert_core_confluence.py::quadruple_bound
+      - src/typeb/transport/noninert_core_confluence.py::mixed_cell_separation
+      - 测试/只读非惰性核心汇流验证.py
+      - 测试/test_noninert_core_confluence.py
+    witnesses:
+      - path: 见证/运输/noninert-core-confluence.json
+        sha256: 36cb42c49c6b1efc7a575df82c55d45e21faf7a9a33fc120207f054eafe25012
+    depends_on: [T317, T318, T320, T321, T322]
+    boundary: 二项式是所选四元构造键的精确计数和实际至少四元键数下界，不是全部四元或更高纤维的精确公式。最小阶n=2a-6及固定阶面积带不表示带外单射；高阶不展开完整面积纤维
+
+  - id: T324
+    title: 四元汇流贡献三项的基数加权键亏缺下界
+    type: binary_ternary_quadruple_cardinality_weighted_key_deficit
+    status: 碰撞键与键亏缺下界加入互不重叠的四元汇流项；每键至少贡献3个路径数减键数
+    orders: 任意a>=8且n>=2a-6；b_a、t_a在各自构造范围外按0处理
+    assumptions:
+      - 旧二元、三元分离与加权恒等式采用T321，四元构造采用T322，三族分离及q_a采用T323
+      - f_kappa始终指实际全局纤维大小，构造键只提供各f_kappa的下界
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第205.4节。纤维划分给P_a-K_a=sum_kappa(f_kappa-1)。三族构造键两两不交，每个二元、三元、四元构造键分别至少贡献1、2、3，所以c_a>=b_a+t_a+q_a且P_a-K_a>=b_a+2t_a+3q_a。非惰性汇流本身的四个显式成员由两个种子键变为一个增广键，使相应构造亏缺由4-2=2升为4-1=3
+    code:
+      - src/typeb/transport/noninert_core_confluence.py::arbitrary_order_theorem
+      - src/typeb/transport/noninert_core_confluence.py::build_analysis
+      - src/typeb/transport/noninert_core_confluence.py::verify_witness
+      - 测试/只读非惰性核心汇流验证.py
+      - 测试/test_noninert_core_confluence.py
+    witnesses:
+      - path: 见证/运输/noninert-core-confluence.json
+        sha256: 36cb42c49c6b1efc7a575df82c55d45e21faf7a9a33fc120207f054eafe25012
+    depends_on: [T321, T322, T323]
+    boundary: 下界不要求一般构造纤维恰为二元、三元或四元，额外成员只会加强实际亏缺。不给出面积7、8或更高面积的任意阶完整分类，不构造或排除自然partner、实际个体第二指数、任意阶实际保存目标或完整目标分解；原问题未解决，不开始第200轮
+  - id: T325
+    title: 三元与二元种子的非惰性3+2到5核心汇流
+    type: mixed_cardinality_noninert_core_confluence
+    status: 五条种子路径由两个不同构造键经共同普通删角增广汇为一个至少五元构造键；构造亏缺由3升至4
+    orders: 任意n>=11，两两不相邻填充F的每个合法选择；有限精确饱和与反饱和另按阶和面积限定
+    assumptions:
+    - 合法装饰、面积及严格图互逆采用T123、T298、T316、T319
+    - 非惰性汇流与构造亏缺口径沿用T322，但本轮种子为三元与二元，不是上一轮两个二元种子
+    - 四个有限案例的精确全局纤维只来自十一至十三阶完整路径普查
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第206.1、206.2、206.5节。near三条路径和far两条路径的种子键由k+1是否属于Z严格区分；共同加入普通行k后，near的Z只新增k，far新增k,k+1，两者E都新增2k+2，于是五条路径同键。行k到near与far支撑的距离分别为1、3，不是共同惰性行。一般两键汇流使构造亏缺净增1。完整普查证明四个选定汇流键恰为五元；十三阶F={0}的near种子另有两条实际成员且已含行k=2，故不属于共同增广输入
+    code:
+    - src/typeb/transport/mixed_cardinality_core_confluence.py::confluence_record
+    - src/typeb/transport/mixed_cardinality_core_confluence.py::exact_path_censuses
+    - src/typeb/transport/mixed_cardinality_core_confluence.py::arbitrary_order_theorem
+    - 测试/只读混合基数核心汇流验证.py
+    - 测试/test_mixed_cardinality_core_confluence.py
+    witnesses:
+    - path: 见证/运输/mixed-cardinality-core-confluence.json
+      sha256: fdba20f6bdc3208d2abeffe99c24b11cb1ce277e2faa3d72a5bbe2697bb5057c
+    depends_on:
+    - T123
+    - T298
+    - T316
+    - T319
+    - T322
+    boundary: 一般阶只证明至少五元，不宣称实际全局纤维恰为五元，不排除六元或更大纤维。有限汇流饱和不推出种子饱和；构造亏缺增益不是不同面积实际全局亏缺的单调性。未完成面积8、9、10或更高面积的任意阶分类，不开始第201轮
+  - id: T326
+    title: 五元构造键的二项式计数及四族递降签名分离
+    type: binary_ternary_quadruple_quintuple_key_count_and_separation
+    status: 非相邻填充给出u_a(n)=binomial(n-a-2,a-9)个不同至少五元键；二元、三元、四元、五元四族构造键两两不交
+    orders: 任意a>=9且n>=2a-7；范围外u_a(n)=0；固定n>=11覆盖9<=a<=floor((n+7)/2)
+    assumptions:
+    - 五元汇流采用T325，旧三族构造与分离采用T317、T318、T320、T321、T323
+    - 不同键由完整递降签名区分，不依赖实际全局纤维饱和
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第206.3、206.4节。候选低行集合的两两不相邻m子集数为binomial(n-m-11,m)，代入m=a-9得u_a(n)。填充偶数递降至多2n-24，核心项为2n-20,2n-10,2n-4，故E唯一恢复F。同面积a=9+m时，二元、三元键有m+6个偶数递降，四元、五元键有m+3个；四元与五元的最大偶数递降分别为2n-8和2n-4，所以四族两两分离
+    code:
+    - src/typeb/transport/mixed_cardinality_core_confluence.py::quintuple_bound
+    - src/typeb/transport/mixed_cardinality_core_confluence.py::mixed_cell_separation
+    - src/typeb/transport/mixed_cardinality_core_confluence.py::arbitrary_order_theorem
+    - 测试/只读混合基数核心汇流验证.py
+    - 测试/test_mixed_cardinality_core_confluence.py
+    witnesses:
+    - path: 见证/运输/mixed-cardinality-core-confluence.json
+      sha256: fdba20f6bdc3208d2abeffe99c24b11cb1ce277e2faa3d72a5bbe2697bb5057c
+    depends_on:
+    - T317
+    - T318
+    - T320
+    - T321
+    - T323
+    - T325
+    boundary: u_a(n)只计数显式构造的不同至少五元键，不是实际全部至少五元键数，也不是完整碰撞键分类。二十个混合单元的266个键分离只是有限重放，任意阶结论来自签名证明
+  - id: T327
+    title: 五元汇流贡献四项的基数加权键亏缺下界
+    type: binary_ternary_quadruple_quintuple_cardinality_weighted_key_deficit
+    status: 碰撞键与键亏缺下界加入互不重叠的五元汇流项；每键至少贡献4个路径数减键数
+    orders: 四族各自构造范围内；范围外相应计数按0处理
+    assumptions:
+    - 旧二元、三元分离与加权恒等式采用T321，四元项采用T324，五元构造及四族分离采用T325、T326
+    - f_kappa始终指实际全局纤维大小，构造键只提供各f_kappa的下界
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第206.4节及纤维划分恒等式。P_a-K_a=sum_kappa(f_kappa-1)。四族构造键两两不交，每个二元、三元、四元、五元构造键分别至少贡献1、2、3、4，所以c_a>=b_a+t_a+q_a+u_a且P_a-K_a>=b_a+2t_a+3q_a+4u_a。非惰性汇流本身的五个显式成员由两个种子键变为一个增广键，使相应构造亏缺由5-2=3升为5-1=4
+    code:
+    - src/typeb/transport/mixed_cardinality_core_confluence.py::arbitrary_order_theorem
+    - src/typeb/transport/mixed_cardinality_core_confluence.py::build_analysis
+    - src/typeb/transport/mixed_cardinality_core_confluence.py::verify_witness
+    - 测试/只读混合基数核心汇流验证.py
+    - 测试/test_mixed_cardinality_core_confluence.py
+    witnesses:
+    - path: 见证/运输/mixed-cardinality-core-confluence.json
+      sha256: fdba20f6bdc3208d2abeffe99c24b11cb1ce277e2faa3d72a5bbe2697bb5057c
+    depends_on:
+    - T321
+    - T324
+    - T325
+    - T326
+    boundary: 下界不要求一般实际纤维恰为二元、三元、四元或五元，额外成员只会加强实际亏缺。不给出面积8或更高面积的任意阶完整分类，不构造或排除自然partner、实际个体第二指数、任意阶实际保存目标或完整目标分解；原问题未解决，不开始第201轮
+
+  - id: T328
+    title: 共同普通行的偶数递降闸门与多键构造亏缺增益
+    type: common_ordinary_row_even_descent_gate_and_multikey_deficit
+    status: 同一固定普通行若要合并不同旧键，旧偶数递降集必须相同；s个种子键汇为一键使构造亏缺净增s-1
+    orders: 任意合法装饰及任意可共同合法加入的普通行；与保存目标无关
+    assumptions:
+    - 合法装饰、完整递降签名和普通行损失口径采用T298、T316、T319
+    - 只比较同一批构造输入在同一固定增广前后的键数，不比较无关实际全局纤维
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第207.1节。加入普通行r不改变旧支撑或重删状态；r非终端时E只新增2r+2，且该值因r不在旧支撑而不属于旧E，r为终端行时E不变。因此增广后E相等迫使旧E相等。固定行增广可由删去r逆转，所以s个不同种子键共M条互异路径汇为一键时，亏缺由M-s升为M-1
+    code:
+    - src/typeb/transport/multikey_even_gate_confluence.py::ordinary_row_even_increment
+    - src/typeb/transport/multikey_even_gate_confluence.py::arbitrary_order_theorem
+    - 测试/只读多键偶数递降闸门汇流验证.py
+    - 测试/test_multikey_even_gate_confluence.py
+    witnesses:
+    - path: 见证/运输/multikey-even-gate-confluence.json
+      sha256: ed3a272f31851f762c57437409b23743b7a955841294d9ca253dd985d784bc22
+    depends_on:
+    - T298
+    - T316
+    - T319
+    - T322
+    - T325
+    boundary: 闸门只针对同一固定普通行，不排除不同增广行、多行复合、其他种子族或非装饰路径产生新汇流。构造亏缺增益不是不同面积实际全局亏缺的单调性，也不提供实际第二指数或自然partner
+  - id: T329
+    title: 双重删四选二三三汇流、六元计数及五族偶数分离
+    type: two_heavy_three_plus_three_confluence_and_five_family_even_separation
+    status: 两个不同三元种子键经非惰性公共增广汇成至少六元键；v_a(n)=binomial(n-a-3,a-10)，五族输出偶数集两两不同
+    orders: 任意a>=10且n>=2a-7；范围外v_a(n)=0；固定n>=13覆盖10<=a<=floor((n+7)/2)
+    assumptions:
+    - 共同普通行闸门与亏缺口径采用T328，旧四族构造和分离采用T317、T318、T320、T321、T323、T326
+    - 十三阶三个目标纤维的精确饱和只来自10400600条全路径的完整有限枚举
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第207.2—207.5节。六个双重删种子按是否含最小重删行k+2分成两个三元键，二者E相同而Z仅在k+2上不同；共同加入k+1后六路径同键，构造亏缺由4升至5。非相邻m子集计数为binomial(n-m-13,m)，代入m=a-10得v_a(n)，核心与填充偶数项阈值保证不同填充的E不同。五族由|E|、maxE及五元特有而六元必缺的标记2n-20两两分离，因此任意两个不同输出构造键不能通过同一普通行的偶数闸门。十三阶目标普查证明两个种子恰为三元、汇流键恰为六元
+    code:
+    - src/typeb/transport/multikey_even_gate_confluence.py::confluence_record
+    - src/typeb/transport/multikey_even_gate_confluence.py::sextuple_bound
+    - src/typeb/transport/multikey_even_gate_confluence.py::mixed_cell_separation
+    - src/typeb/transport/multikey_even_gate_confluence.py::exact_order_thirteen_targeted_census
+    - 测试/只读多键偶数递降闸门汇流验证.py
+    - 测试/test_multikey_even_gate_confluence.py
+    witnesses:
+    - path: 见证/运输/multikey-even-gate-confluence.json
+      sha256: ed3a272f31851f762c57437409b23743b7a955841294d9ca253dd985d784bc22
+    depends_on:
+    - T317
+    - T318
+    - T320
+    - T321
+    - T323
+    - T326
+    - T328
+    boundary: 一般阶只证明至少六元，不宣称实际全局纤维恰为六元，不排除七元或更大纤维。五族输出阻断只限同一固定普通行，不是任意实际键的普遍不可组合定理。十三阶只分类三个目标纤维，未完成面积9、10或更高面积的任意阶分类
+  - id: T330
+    title: 六元汇流贡献五项的基数加权键亏缺下界
+    type: binary_ternary_quadruple_quintuple_sextuple_cardinality_weighted_key_deficit
+    status: 碰撞键与键亏缺下界加入互不重叠的六元汇流项；每键至少贡献5个路径数减键数
+    orders: 五族各自构造范围内；范围外相应计数按0处理
+    assumptions:
+    - 旧二元、三元加权采用T321，四元项采用T324，五元项采用T327，六元构造及五族偶数分离采用T328、T329
+    - f_kappa始终指实际全局纤维大小，构造键只提供各f_kappa的下界
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第207.4节及纤维划分恒等式。P_a-K_a=sum_kappa(f_kappa-1)。五族构造键两两不交，每个二元、三元、四元、五元、六元构造键分别至少贡献1、2、3、4、5，所以c_a>=b_a+t_a+q_a+u_a+v_a且P_a-K_a>=b_a+2t_a+3q_a+4u_a+5v_a。三三汇流的六个显式成员由两个种子键变为一个增广键，使相应构造亏缺由6-2=4升为6-1=5
+    code:
+    - src/typeb/transport/multikey_even_gate_confluence.py::arbitrary_order_theorem
+    - src/typeb/transport/multikey_even_gate_confluence.py::build_analysis
+    - src/typeb/transport/multikey_even_gate_confluence.py::verify_witness
+    - 测试/只读多键偶数递降闸门汇流验证.py
+    - 测试/test_multikey_even_gate_confluence.py
+    witnesses:
+    - path: 见证/运输/multikey-even-gate-confluence.json
+      sha256: ed3a272f31851f762c57437409b23743b7a955841294d9ca253dd985d784bc22
+    depends_on:
+    - T321
+    - T324
+    - T327
+    - T328
+    - T329
+    boundary: 下界不要求一般实际纤维恰为二元、三元、四元、五元或六元，额外成员只会加强实际亏缺。不给出面积9、10或更高面积的任意阶完整分类，不构造或排除自然partner、实际个体第二指数、任意阶实际保存目标或完整目标分解；原问题未解决，不开始第202轮
+
+  - id: T331
+    title: 三重删简单形的非惰性三三汇流与六元构造键计数
+    type: three_heavy_simplex_three_plus_three_confluence_and_residual_count
+    status: 两个不同三元种子键经共同普通行汇成至少六元键；每族新六元构造键数为v_a(n)=binomial(n-a-3,a-10)
+    orders: 任意n>=13的核心悬置与低行非相邻填充；任意a>=10且n>=2a-7时v_a(n)=binomial(n-a-3,a-10)，范围外为0
+    assumptions:
+    - 共同普通行偶数递降闸门与多键构造亏缺增益采用T328
+    - 严格损失向量在十三阶由正性、严格递降及根滤子互逆认证；一般阶使用NE悬置和低行非相邻孤立填充
+    - 十三阶种子与汇流的精确饱和另属T333，不作为任意阶构造证明的输入
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第208.1、208.2、208.4节。near三元组(3,5,9),(3,7,9),(3,7,11)和far三元组(5,7,9),(5,7,11),(5,9,11)整体平移k=n-13；每个三元组在组内三行损失2、后继三行损失1，删去公共行后面积为9。两组E均为填充E集，Z仅由k+3区分；共同加入k+2后六路径同键，E新增2k+6，公共行到两组最近支撑距离为1和3，故3+3到6非惰性且构造亏缺由4升至5。大小m的非相邻填充有binomial(n-m-13,m)个，代入m=a-10得v_a(n)，填充E至多2n-28而核心项为2n-20，故不同填充键不同
+    code:
+    - src/typeb/transport/residual_sextuple_core_confluence.py::simple_losses
+    - src/typeb/transport/residual_sextuple_core_confluence.py::core_record
+    - src/typeb/transport/residual_sextuple_core_confluence.py::residual_bound
+    - src/typeb/transport/residual_sextuple_core_confluence.py::arbitrary_order_theorem
+    - 测试/只读剩余六元核心汇流验证.py
+    - 测试/test_residual_sextuple_core_confluence.py
+    witnesses:
+    - path: 见证/运输/residual-sextuple-core-confluence.json
+      sha256: ad17beaa5b6c546912eb906a546477535c3ea7e9501fd46fa9341204ec1c73b7
+    depends_on:
+    - T298
+    - T316
+    - T319
+    - T328
+    boundary: 这是第二个独立的三重删3+3到6构造机制，不是第201轮两重删核心的换名。一般阶只证明至少六元，不宣称实际全局纤维恰为六元，不排除额外成员或七元及更大纤维；有限饱和只由T333给出
+  - id: T332
+    title: 真实三重损失终端压缩汇流、七族分离与十五倍残差加权下界
+    type: terminal_compression_two_plus_four_confluence_seven_family_weighted_deficit
+    status: 一个二元种子键与一个四元种子键非惰性汇成至少六元键；七族构造键两两不交，三个六元族合计贡献15v_a(n)
+    orders: 任意n>=13的核心悬置与低行非相邻填充；七族各自构造范围内，范围外相应计数按0处理
+    assumptions:
+    - 终端压缩六个显式严格损失向量允许基阶行9或11损失3，不强制转换为旧普通支撑／两重删模型
+    - 旧四族加权采用T321、T324、T327，旧两重删六元族采用T329，新三重删族采用T331
+    - f_kappa始终指实际全局纤维大小，构造键只提供各f_kappa的下界
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第208.3—208.4节。六个面积10严格损失向量删去共同普通行2后形成near二元与far四元种子键；两组E均为E_F并{2k+12,2k+22}，Z仅由k+3区分。共同加入k+2后得到Z_c与E_c=E_F并{2k+6,2k+12,2k+22}，形成2+4到6非惰性汇流。终端压缩族也有v_a(n)个不同构造键。同面积七族的|E|分别为a-3,a-3,a-6,a-6,a-6,a-9,a-7；三个六元族基数两两不同，旧五族沿用T329分离，故c_a^(6+)>=3v_a，c_a>=b_a+t_a+q_a+u_a+3v_a且P_a-K_a>=b_a+2t_a+3q_a+4u_a+15v_a
+    code:
+    - src/typeb/transport/residual_sextuple_core_confluence.py::strict_partition_from_losses
+    - src/typeb/transport/residual_sextuple_core_confluence.py::dual_confluence_record
+    - src/typeb/transport/residual_sextuple_core_confluence.py::seven_family_cell_separation
+    - src/typeb/transport/residual_sextuple_core_confluence.py::arbitrary_order_theorem
+    - 测试/只读剩余六元核心汇流验证.py
+    - 测试/test_residual_sextuple_core_confluence.py
+    witnesses:
+    - path: 见证/运输/residual-sextuple-core-confluence.json
+      sha256: ad17beaa5b6c546912eb906a546477535c3ea7e9501fd46fa9341204ec1c73b7
+    depends_on:
+    - T321
+    - T324
+    - T327
+    - T329
+    - T331
+    boundary: 下界不要求一般实际纤维恰为二元、三元、四元、五元或六元，额外实际成员只会加强实际亏缺。真实损失3只说明该核心超出旧两重删表示，不推出任意阶完整分类；不构造或排除自然partner、实际个体第二指数、任意阶实际保存目标或完整目标分解
+  - id: T333
+    title: 十三阶面积10完整纤维普查与三个六元实际纤维的有限分类
+    type: order_thirteen_area_ten_complete_fiber_census_and_three_sextuple_classification
+    status: 十三阶面积10全部19892个键已统计，最大实际纤维为6且三个六元纤维全部对应旧两重删与本轮两个新核心；四个新种子亦有限饱和
+    orders: 仅十三阶；面积10执行完整键基数普查，面积9只跟踪四个新种子签名
+    assumptions:
+    - 完整枚举十三阶全部10400600条移位ballot字并逐条直接计算面积，面积10逐键统计实际路径数
+    - 三个六元构造输出分别采用T329、T331、T332；实际字集与构造字集逐字比较
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第208.5节及完整有限枚举。面积10有24147条路径、19892个不同键、键亏缺4255；纤维大小1至6的键数依次为16390,2906,474,90,29,3，没有大小7或更大纤维。三个六元实际键与两重删、三重删和终端压缩输出的签名完全相同。四个新种子实际大小分别为3,3,2,4，三个六元输出实际大小均为6，七个目标的actual_words均与constructed_words完全相等
+    code:
+    - src/typeb/transport/residual_sextuple_core_confluence.py::census_targets
+    - src/typeb/transport/residual_sextuple_core_confluence.py::exact_order_thirteen_census
+    - src/typeb/transport/residual_sextuple_core_confluence.py::verify_witness
+    - 测试/只读剩余六元核心汇流验证.py
+    - 测试/test_residual_sextuple_core_confluence.py
+    witnesses:
+    - path: 见证/运输/residual-sextuple-core-confluence.json
+      sha256: ad17beaa5b6c546912eb906a546477535c3ea7e9501fd46fa9341204ec1c73b7
+    depends_on:
+    - T329
+    - T331
+    - T332
+    boundary: 只限十三阶及相应面积，不外推一般阶饱和、最大纤维6或无七元结论；面积9没有完整分类，面积10及更高面积没有任意阶完整分类。原问题未解决，不开始第203轮，打包延后至第205轮完成后独立说明
+
+  - id: T334
+    title: 三个六元核心的完整单行进图与一般阶精确入度
+    type: sextuple_complete_single_row_incoming_graph_and_lifted_indegrees
+    status: 十三阶18个目标成员共有92条入边、92个不同源字和40个源键；一般阶每单元有92+18m条入边和40+3m个源键
+    orders: 基例为十三阶；任意n>=13及两两不相邻低行填充F，m=|F|
+    assumptions:
+    - 三个六元输出构造分别采用T329、T331、T332，严格损失、NE悬置和低行填充沿用T331
+    - 入图穷尽性只指固定构造目标字的全部单行面积减1逆边，不指未知实际同键目标纤维完整分类
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第209.1—209.2节。严格分拆中面积减1只能作p到p+e_r，并要求正性、严格递降和楼梯拟合；正向p到p-e_r逐边互逆，目标损失1、2、3分别给出普通、二重、三重增广。基例逐行穷尽得到普通50、二重39、三重3，共92条入边和40个源键，跨族共享源字与源签名均为0。一般阶92条核心边全部提升，每个填充行给18个目标各添一条普通入边，故普通、二重、三重边为50+18m、39、3，源键为40+3m；各目标入度为基例入度加m
+    code:
+    - src/typeb/transport/sextuple_incoming_graph_transport.py::reduced_loss_word
+    - src/typeb/transport/sextuple_incoming_graph_transport.py::augmented_loss_word
+    - src/typeb/transport/sextuple_incoming_graph_transport.py::base_incoming_graph
+    - src/typeb/transport/sextuple_incoming_graph_transport.py::lifted_incoming_edges
+    - src/typeb/transport/sextuple_incoming_graph_transport.py::incoming_replay
+    - 测试/只读六元入图源键输运验证.py
+    - 测试/test_sextuple_incoming_graph_transport.py
+    witnesses:
+    - path: 见证/运输/sextuple-incoming-graph-transport.json
+      sha256: 1d086975edd2a1aad7d5475fbeb540359641c779988bb405fcec2f271367c90c
+    depends_on:
+    - T329
+    - T331
+    - T332
+    boundary: 精确入度不排除同一实际目标纤维中存在不经单行源字连接的额外成员，也不证明一般阶实际源纤维或目标纤维饱和；多行操作、不同面积复合增广和完整全局增广图未分类
+  - id: T335
+    title: 四十个核心源键的构造分账、删填充归旧与符号化旧键分离
+    type: core_source_key_ledger_padding_reduction_and_symbolic_old_key_separation
+    status: 40个核心源键含34个真正新键和6个旧种子键，29个为构造碰撞键，92条构造源字贡献亏缺52；删填充新增量为0
+    orders: 任意源面积a=9+m、n>=13、k=n-13及合法非相邻填充；符号分离对任意n,m,F,G成立
+    assumptions:
+    - 旧输出和旧六元种子键由T329、T331、T332及其前置构造给出
+    - 构造单元素键不计入实际碰撞键数；构造纤维之外允许存在额外实际成员
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第209.2—209.3节。核心源签名的低偶数递降{2r+2:r属于F}不超过2k-2，可唯一恢复F。删去填充r所得六条源字和签名恰为同族旧输出在F去掉r下的构造，跨输出填充必须全局去重且只有可扩展的小填充出现，故新增量为0。40键分账为34个新键、74条源字、23个碰撞键、亏缺40，以及6个旧种子键、18条源字、6个碰撞键、亏缺12。定义O为奇数递降数减k加2m、C为偶数递降数减m，H14和H2分别把高于2k+14、2k+2的偶数项下移2k；有限符号表先比较(O,C,H14)，再以H2排除全部幸存候选，证明40键不与旧输出重叠，34个新键不与旧输出或旧种子重叠
+    code:
+    - src/typeb/transport/sextuple_incoming_graph_transport.py::source_padding_from_signature
+    - src/typeb/transport/sextuple_incoming_graph_transport.py::signature_invariants
+    - src/typeb/transport/sextuple_incoming_graph_transport.py::symbolic_separation_certificate
+    - src/typeb/transport/sextuple_incoming_graph_transport.py::old_key_separation_replays
+    - 测试/只读六元入图源键输运验证.py
+    - 测试/test_sextuple_incoming_graph_transport.py
+    witnesses:
+    - path: 见证/运输/sextuple-incoming-graph-transport.json
+      sha256: 1d086975edd2a1aad7d5475fbeb540359641c779988bb405fcec2f271367c90c
+    depends_on:
+    - T329
+    - T331
+    - T332
+    - T334
+    boundary: 34是真正不属于旧输出或旧种子的键，40是本轮可统一计入源键包的键，29才是已证明的构造碰撞键；不得把11个构造单元素键直接计为实际碰撞，也不得把删填充键按m重复计数
+  - id: T336
+    title: 六元入图源键带来的二十九倍碰撞与五十二倍键亏缺下界
+    type: sextuple_incoming_source_twenty_nine_collision_and_fifty_two_deficit_bounds
+    status: 任意阶下界新增29v_(a+1)个实际碰撞键和52v_(a+1)的基数加权键亏缺，删填充不再增加项
+    orders: 源面积a>=9；w_a(n)=v_(a+1)(n)=binomial(n-a-4,a-9)且n>=2a-5，范围外为0；旧项各在自身构造范围外为0
+    assumptions:
+    - 40键的跨填充与跨旧族不重复性采用T335，旧输出下界采用T321、T324、T327、T330、T332
+    - f_kappa为实际全局纤维大小，额外实际成员只会增加实际键亏缺
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第209.4节。每个由w_a=v_(a+1)计数的输出单元提供40个核心源键，其中29个至少含两条不同构造源字，92条构造源字在40键内的sum(size-1)为52。不同输出填充由低偶数递降恢复，与旧输出的重叠由符号表排除；6个旧种子键虽非新出现，却未被旧输出下界计入，可与34个新键合并为不重复源键包。因此c_a>=b_a+t_a+q_a+u_a+3v_a+29v_(a+1)，P_a-K_a>=b_a+2t_a+3q_a+4u_a+15v_a+52v_(a+1)。删填充键已由3v_a及15v_a计入，新增量为0
+    code:
+    - src/typeb/transport/sextuple_incoming_graph_transport.py::source_bound
+    - src/typeb/transport/sextuple_incoming_graph_transport.py::old_output_bounds
+    - src/typeb/transport/sextuple_incoming_graph_transport.py::improved_lower_bound
+    - src/typeb/transport/sextuple_incoming_graph_transport.py::lower_bound_replays
+    - 测试/只读六元入图源键输运验证.py
+    - 测试/test_sextuple_incoming_graph_transport.py
+    witnesses:
+    - path: 见证/运输/sextuple-incoming-graph-transport.json
+      sha256: 1d086975edd2a1aad7d5475fbeb540359641c779988bb405fcec2f271367c90c
+    depends_on:
+    - T321
+    - T324
+    - T327
+    - T330
+    - T332
+    - T335
+    boundary: 这是构造下界而非实际碰撞键或亏缺的精确公式，不证明一般阶源纤维饱和、目标纤维饱和、最大实际纤维或任意面积完整分类；不构造或排除自然partner、实际个体第二指数或任意阶实际保存目标
+  - id: T337
+    title: 十三阶面积9完整普查与四十个源键的实际纤维饱和账目
+    type: order_thirteen_area_nine_complete_census_and_forty_source_fiber_saturation
+    status: 面积9有17025条路径、14669个键、最大实际纤维5；40个源键含94条实际源字，39个构造饱和、1个反饱和
+    orders: 仅十三阶；完整统计面积9全部键并复核面积10全部键
+    assumptions:
+    - 完整枚举十三阶全部10400600条移位ballot字，逐条计算面积和完整递降签名
+    - 40个源键及92条选中构造源字采用T334，实际字集按签名完整提取并逐键比较
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第209.5节及完整有限枚举。面积9键亏缺2356，纤维大小1至5的键数为12621、1784、226、32、6；面积10重新确认24147条路径、19892个键及大小1至6的键数16390、2906、474、90、29、3。40个源键共有94条实际源字，39个键与构造源字集完全相等；唯一反饱和键sk17属于终端压缩族，签名[1,3,6,9,12,15,19,23]，仅有普通入边，构造2条而实际4条。15个含非普通入边的源键在该阶全部饱和
+    code:
+    - src/typeb/transport/sextuple_incoming_graph_transport.py::exact_order_thirteen_source_census
+    - src/typeb/transport/sextuple_incoming_graph_transport.py::build_analysis
+    - src/typeb/transport/sextuple_incoming_graph_transport.py::verify_witness
+    - 测试/只读六元入图源键输运验证.py
+    - 测试/test_sextuple_incoming_graph_transport.py
+    witnesses:
+    - path: 见证/运输/sextuple-incoming-graph-transport.json
+      sha256: 1d086975edd2a1aad7d5475fbeb540359641c779988bb405fcec2f271367c90c
+    depends_on:
+    - T333
+    - T334
+    boundary: 只限十三阶相应面积，不能外推任意阶实际饱和、最大纤维5或面积9完整分类；面积10的复核也不构成任意阶分类，一般阶不排除更大实际纤维
+  - id: T338
+    title: 九十四条实际源字的完整正向影子与额外源字绕开六元目标
+    type: complete_actual_source_forward_shadow_and_extra_words_avoid_sextuple_targets
+    status: 94条实际源字有837条合法出边，92条入三个六元目标、745条入其他键；唯一反饱和键的额外两条字共16条边全部绕开三目标
+    orders: 仅十三阶面积9至10的单行正向增广；反向92条边与源侧正向目标边逐三元组相等
+    assumptions:
+    - 94条实际源字来自T337的完整面积9枚举，正向合法性由T334的严格分拆局部规则逐行判定
+    - 三个六元目标的18个成员及签名采用T334，其他面积10目标按完整递降键分类
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第209.5节。对94条实际源字逐行作p到p-e_r并保留合法结果，共得837条正向边；进入18个六元目标成员的(source,target,row)集合恰为92条逆边的反向集合。其余745条边进入421个其他目标键和742个其他目标字。sk17额外两条实际源字有16条合法出边，全部属于其他键。分族正向边为336、210、291，入本族目标边为36、24、32；阻断行65+320=385，与94乘13减837一致
+    code:
+    - src/typeb/transport/sextuple_incoming_graph_transport.py::augmented_loss_word
+    - src/typeb/transport/sextuple_incoming_graph_transport.py::exact_order_thirteen_source_census
+    - src/typeb/transport/sextuple_incoming_graph_transport.py::arbitrary_order_theorem
+    - 测试/只读六元入图源键输运验证.py
+    - 测试/test_sextuple_incoming_graph_transport.py
+    witnesses:
+    - path: 见证/运输/sextuple-incoming-graph-transport.json
+      sha256: 1d086975edd2a1aad7d5475fbeb540359641c779988bb405fcec2f271367c90c
+    depends_on:
+    - T334
+    - T337
+    boundary: 完整入图大于92条选中构造边，但本基例没有隐藏新的六元目标成员；源纤维内部出度一致及7、8、9、10直方图只是十三阶观察，不上升为一般定理。原问题未解决，不开始第204轮，打包延后至第205轮完成后独立说明
+
+
+  - id: T339
+    title: 四行二重删角块与终端三重删字的七字三键任意阶系统
+    type: double_heavy_pair_and_terminal_triple_seven_word_three_key_transport
+    status: 六种二重删角组合与一条终端三重删字组成2+4+1三键；sk17实际纤维至少为4，新卫星键与全部旧键任意阶分离
+    orders: 任意n>=13、k=n-13及两两不相邻低行填充F，m=|F|；基例为十三阶面积9
+    assumptions:
+    - 第203轮40个核心源键、sk15与sk17构造字集及单行局部规则采用T334，旧族符号分离接口采用T335
+    - 构造字属于相应实际全局纤维，但除明确的至少成员数外不预设实际饱和
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第210.1—210.2节。对A含于{3,6,8,10}且|A|=2，取R_A={2,5,12}并A并(A+1)、H_A=A，面积均为9；六种组合与终端三重删字均经正严格分拆及其逆字认证。pair(3,6)和终端字构成sk15，pair(3,8),(6,8),(6,10),(8,10)构成sk17，pair(3,10)为卫星单键。提升后E={2r+2:r属于F}并{2k+6,2k+12}，Z=F并(F+1)并(k+Z0)，三个Z0依次为{2,3,5,6,8,12}、{2,3,5,6,8,10,12}、{2,3,5,6,10,12}，故三键互异且低偶数项恢复F。卫星基例(O,C,H14)=(7,2,空)没有旧族候选，故与全部旧输出和旧种子分离
+    code:
+    - src/typeb/transport/sk17_block_pair_fiber.py::pair_support
+    - src/typeb/transport/sk17_block_pair_fiber.py::member_specs
+    - src/typeb/transport/sk17_block_pair_fiber.py::expected_components
+    - src/typeb/transport/sk17_block_pair_fiber.py::block_replay
+    - src/typeb/transport/sk17_block_pair_fiber.py::base_block_system
+    - 测试/只读sk17块对纤维验证.py
+    - 测试/test_sk17_block_pair_fiber.py
+    witnesses:
+    - path: 见证/运输/sk17-block-pair-fiber.json
+      sha256: eec0c4cc48f8544979220724c1592c15339ba9431b7e3a3982394b70d05b6b96
+    depends_on:
+    - T334
+    - T335
+    boundary: 七字是任意阶构造来源，sk17至少四元和卫星单键不是实际纤维精确大小；没有证明一般阶sk15、sk17或卫星饱和，也不把六种组合的有限基例检查冒充完整面积9分类
+  - id: T340
+    title: 七字统一出度公式与三条新字对构造六元目标的任意阶绕行
+    type: seven_word_uniform_outdegree_and_constructed_sextuple_target_avoidance
+    status: 每字出度为基例出度加k-m，七字总出度59+7(k-m)；恰四条旧边入18个构造六元目标，三条新字全部绕开
+    orders: 任意n>=13及合法填充F；基例出度为sk15两字9、sk17四字8、卫星单字9
+    assumptions:
+    - 单行正向增广及逆边穷尽性采用T334，七字构造和状态分账采用T339
+    - 入靶只指进入第203轮18个构造六元目标字，不指未知实际同键目标纤维
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第210.3节。核心行操作与十三阶一一对应；NE悬置新增k个低行，非填充低行减少楼梯部1仍严格合法，每个填充行再减1则与后继部相等而阻断，故净增k-m。基例总出度59，七字总出度即为59+7(k-m)=7n-7m-32。核心行入靶在基例只有四条旧边；非填充低行出边在F之外增加损失，不等于任何构造目标字，填充行又被阻断，所以入靶数恒为4，其他出边为59+7(k-m)-4
+    code:
+    - src/typeb/transport/sk17_block_pair_fiber.py::block_replay
+    - src/typeb/transport/sk17_block_pair_fiber.py::arbitrary_order_theorem
+    - 测试/只读sk17块对纤维验证.py
+    - 测试/test_sk17_block_pair_fiber.py
+    witnesses:
+    - path: 见证/运输/sk17-block-pair-fiber.json
+      sha256: eec0c4cc48f8544979220724c1592c15339ba9431b7e3a3982394b70d05b6b96
+    depends_on:
+    - T334
+    - T339
+    boundary: 三条新字的其他目标键未分类，绕开构造目标不等于绕开未知实际目标纤维；不证明一般阶实际目标饱和或完整增广图分类
+  - id: T341
+    title: 额外sk17实际成员推动的五十四倍源键亏缺下界
+    type: extra_sk17_actual_members_fifty_four_source_deficit_lower_bound
+    status: 碰撞键系数29保持不变，键亏缺源项系数由52提高为54；十三阶面积9构造下界为32和64
+    orders: 源面积a>=9；w_a(n)=v_(a+1)(n)=binomial(n-a-4,a-9)且n>=2a-5，范围外为0；旧项各在自身范围外为0
+    assumptions:
+    - 第203轮29倍碰撞键和52倍亏缺下界采用T336，sk17至少四条实际字及卫星分离采用T339
+    - f_kappa为实际全局纤维大小，额外实际成员只会增加实际键亏缺
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第210.4节。每个w_a=v_(a+1)填充单元中，两条额外实际字进入已经存在的sk17键，使sum(f-1)至少增加2；卫星同时增加一条路径和一个键，在P_a-K_a中净贡献0且不增加碰撞键数。因此c_a>=b_a+t_a+q_a+u_a+3v_a+29v_(a+1)不变，而P_a-K_a>=b_a+2t_a+3q_a+4u_a+15v_a+54v_(a+1)。十三阶面积9的旧62仅替换为64，碰撞键下界32不变
+    code:
+    - src/typeb/transport/sk17_block_pair_fiber.py::improved_lower_bound
+    - src/typeb/transport/sk17_block_pair_fiber.py::lower_bound_replays
+    - src/typeb/transport/sk17_block_pair_fiber.py::arbitrary_order_theorem
+    - 测试/只读sk17块对纤维验证.py
+    - 测试/test_sk17_block_pair_fiber.py
+    witnesses:
+    - path: 见证/运输/sk17-block-pair-fiber.json
+      sha256: eec0c4cc48f8544979220724c1592c15339ba9431b7e3a3982394b70d05b6b96
+    depends_on:
+    - T336
+    - T339
+    boundary: 32和64均为构造下界而非实际完整总数；不给出任意阶实际亏缺精确公式、实际纤维饱和、面积9或面积10完整分类，也不构造或排除自然partner
+  - id: T342
+    title: 十三阶七字三键实际纤维的完整有限普查
+    type: order_thirteen_exact_two_four_one_actual_fibers_and_seven_word_union
+    status: 十三阶sk15、sk17和卫星实际纤维恰为2、4、1，七条构造字恰好等于三个实际纤维的并集
+    orders: 仅十三阶面积9；完整枚举10400600条移位ballot字并复核全部面积9键直方图
+    assumptions:
+    - 七条构造字及三个签名采用T339，十三阶面积9全局路径与键计数采用T337并独立重算
+    - 实际字集由完整枚举按签名提取，与构造字集逐字比较
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第210.5节。面积9共有17025条路径、14669个键、键亏缺2356、最大实际纤维5，大小1至5的键数为12621、1784、226、32、6。三个指定签名提取出的实际字集分别恰含2、4、1条，与七字构造分组完全相等，既无缺失构造字也无额外实际字，故七字并集在十三阶精确饱和
+    code:
+    - src/typeb/transport/sk17_block_pair_fiber.py::exact_order_thirteen_block_census
+    - src/typeb/transport/sk17_block_pair_fiber.py::build_analysis
+    - src/typeb/transport/sk17_block_pair_fiber.py::verify_witness
+    - 测试/只读sk17块对纤维验证.py
+    - 测试/test_sk17_block_pair_fiber.py
+    witnesses:
+    - path: 见证/运输/sk17-block-pair-fiber.json
+      sha256: eec0c4cc48f8544979220724c1592c15339ba9431b7e3a3982394b70d05b6b96
+    depends_on:
+    - T337
+    - T339
+    boundary: 只限十三阶，不能外推任意阶实际饱和、最大纤维5或面积9完整分类；原问题未解决，不开始第205轮，打包延后至第205轮完成后独立说明
+  - id: T343
+    title: 七字五十五条其他目标出边的五十四字三十三键分组与核心提升
+    type: fifty_five_other_target_edges_fifty_four_words_thirty_three_key_transport
+    status: 55条边命中54个不同构造目标字并形成33键；ot14唯一两边同字，55条核心边及目标分组可任意阶提升
+    orders: 十三阶基例及任意n>=13、k=n-13与两两不相邻低行填充F；只分类55条核心提升出边
+    assumptions:
+    - 七字三键系统、59条基例出边和4条构造六元入靶边采用T339、T340
+    - 严格分拆增广、NE悬置和低行填充字与签名提升沿用T334、T339
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第211.1、211.3节。逐边重放并排除4条构造入靶边后，四条旧构造字贡献30边、三条新字贡献25边；按完整递降签名分组得33键，入边数1、2、3、4的键数为19、8、4、2。ot14的pair_08_10行9与terminal_triple_08_09_10行12命中同一目标字，故不同目标字为54。核心行操作随NE悬置平移，目标字和签名同步提升，低偶数项恢复填充
+    code:
+    - src/typeb/transport/other_target_fiber_transport.py::base_other_target_system
+    - src/typeb/transport/other_target_fiber_transport.py::target_replay
+    - src/typeb/transport/other_target_fiber_transport.py::lifted_replays
+    - 测试/只读其他目标纤维输运验证.py
+    - 测试/test_other_target_fiber_transport.py
+    witnesses:
+    - path: 见证/运输/other-target-fiber-transport.json
+      sha256: 8f922c829e2214b554d8caf3a815878a1d30a03607a54fec70a8d7633444f750
+    depends_on:
+    - T334
+    - T339
+    - T340
+    boundary: 入边数不是实际路径数；只分类55条核心提升出边，一般阶新增低行出边未分类，也不据此主张实际全局纤维饱和
+  - id: T344
+    title: 三十三目标键对旧输出种子与四十一源键的两组任意阶分离
+    type: thirty_three_target_keys_old_family_and_shifted_source_symbolic_separation
+    status: 33键全部排除旧输出和旧种子；同面积下亦全部排除第203轮40源键与第204轮卫星源键
+    orders: 任意n>=13及合法目标、源填充；目标填充数t与源填充数t+1按同面积错位比较
+    assumptions:
+    - 旧族符号化(O,C,H14,H2)接口和不变量采用T335，41个源签名采用T334、T339及T343
+    - 十三阶交叉源填充为0时不以有限空比较充当证明，十五阶非空单元仅作复核
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第211.4—211.5节。32键首轮(O,C,H14)无旧候选；ot13唯一候选quadruple_output必含相对k的偶数偏移8、18且可变填充偏移至多4，而目标H2=[6,12,18]无8。源键同面积比较须O_s=O_t+2、C_s=C_t-1且H14、H2相同，只剩ot31、ot32对sk15、satellite_singleton及ot33对sk14、sk17；目标基例偶数2提升为2k+2，候选源侧不含且其可变填充偶数位置至多2k-2，故全部排除
+    code:
+    - src/typeb/transport/other_target_fiber_transport.py::other_source_keys_41
+    - src/typeb/transport/other_target_fiber_transport.py::old_target_key_certificates
+    - src/typeb/transport/other_target_fiber_transport.py::cross_source_key_certificates
+    - 测试/只读其他目标纤维输运验证.py
+    - 测试/test_other_target_fiber_transport.py
+    witnesses:
+    - path: 见证/运输/other-target-fiber-transport.json
+      sha256: 8f922c829e2214b554d8caf3a815878a1d30a03607a54fec70a8d7633444f750
+    depends_on:
+    - T334
+    - T335
+    - T339
+    - T343
+    boundary: 分离只覆盖登记中的旧输出、旧种子和41个既有源键，不排除未知新来源，也不构成面积9或面积10完整分类
+  - id: T345
+    title: 五十七实际代表提升与十七倍碰撞键三十九倍键亏缺下界
+    type: fifty_seven_actual_representatives_seventeen_thirty_nine_lower_bounds
+    status: 每个目标填充单元至少33个新实际键、14个新碰撞键、57条实际路径和24份新亏缺；v_a系数提高为17和39
+    orders: 任意a、n；v_a(n)=binomial(n-a-3,a-10)于a>=10且n>=2a-7，范围外为0，其余旧项各按原范围
+    assumptions:
+    - 第204轮下界采用T341，33键核心提升及两组分离采用T343、T344，57个基例实际代表采用T346
+    - 实际纤维可能含更多未知成员，故只将显式代表提升解释为实际下界
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第211.3、211.6节。57条互异实际代表经NE悬置和非相邻低行填充后仍按33键分组，低偶数递降恢复F，单元数为v_a。与旧项及41源键分离后，在旧3v_a碰撞键和15v_a亏缺上分别新增14v_a、24v_a，得到c_a>=b_a+t_a+q_a+u_a+17v_a+29v_(a+1)及P_a-K_a>=b_a+2t_a+3q_a+4u_a+39v_a+54v_(a+1)。十三阶面积10有u=v=1、v_(a+1)=0，故旧4、19改进为18、43；面积9仍32、64
+    code:
+    - src/typeb/transport/other_target_fiber_transport.py::target_canonical_padding_rows
+    - src/typeb/transport/other_target_fiber_transport.py::improved_lower_bound
+    - src/typeb/transport/other_target_fiber_transport.py::lower_bound_replays
+    - src/typeb/transport/other_target_fiber_transport.py::arbitrary_order_theorem
+    - 测试/只读其他目标纤维输运验证.py
+    - 测试/test_other_target_fiber_transport.py
+    witnesses:
+    - path: 见证/运输/other-target-fiber-transport.json
+      sha256: 8f922c829e2214b554d8caf3a815878a1d30a03607a54fec70a8d7633444f750
+    depends_on:
+    - T336
+    - T341
+    - T343
+    - T344
+    - T346
+    boundary: 17和39是v_a系数而非十三阶单元总数；18、43、32、64均为构造下界，不是实际精确总数，不证明一般阶实际饱和或面积10任意阶完整分类
+  - id: T346
+    title: 十三阶三十三目标键的五十七字完整实际纤维有限普查
+    type: order_thirteen_complete_thirty_three_target_fibers_fifty_seven_actual_words
+    status: 33个目标实际纤维共57字，大小1、2、3、4为19、6、6、2键，14个碰撞键、24亏缺；54构造字之外另有3实际字
+    orders: 仅十三阶面积10；完整枚举10400600条移位ballot字并复核全部面积10键直方图
+    assumptions:
+    - 33个目标签名和54个构造目标字采用T343，十三阶面积10全局路径与键计数采用T333并独立重算
+    - 实际字集由完整枚举按签名提取，与构造目标字集逐字比较
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第211.2节。面积10共有24147条路径、19892个键、键亏缺4255、最大实际纤维6，大小1至6的键数为16390、2906、474、90、29、3。提取33个指定签名得到57条实际字及19、6、6、2直方图，所有54个构造字均属于相应实际纤维；差集恰为NENENNEENENENNNEEENENNNENN、NENENNEENENENNNEENNEENNEEE、NENENNENNEEENENENNNEENNEEE三字
+    code:
+    - src/typeb/transport/other_target_fiber_transport.py::exact_order_thirteen_other_target_census
+    - src/typeb/transport/other_target_fiber_transport.py::base_target_fiber_system
+    - src/typeb/transport/other_target_fiber_transport.py::build_analysis
+    - 测试/只读其他目标纤维输运验证.py
+    - 测试/test_other_target_fiber_transport.py
+    witnesses:
+    - path: 见证/运输/other-target-fiber-transport.json
+      sha256: 8f922c829e2214b554d8caf3a815878a1d30a03607a54fec70a8d7633444f750
+    depends_on:
+    - T333
+    - T343
+    boundary: 只限十三阶；57字、19／6／6／2、最大实际纤维6和4255不得外推为任意阶精确结论，也不构成面积10完整结构分类；不开始第206轮，打包在第205轮完成后独立说明
