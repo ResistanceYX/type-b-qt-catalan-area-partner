@@ -1,5 +1,13 @@
 # 测试与验证
 
+## 第220轮聚焦入口
+
+正式正文为[第226节：面积七全部碰撞](../文档/定理/面积七全部碰撞.md)，主模块为 `src/typeb/transport/area_seven_descent_set_all_fibers.py`，独立入口为 `只读面积七全部碰撞验证.py`，专项为 `test_area_seven_descent_set_all_fibers.py`。唯一正式见证为 `../见证/运输/area-seven-descent-set-all-fibers.json`，2100107字节，SHA-256 为 `e652184ec9204aa97268bb08def68d96d59c55d220a45c43eef8e4e868532ea1`。
+
+主端与独立端均不读取保存目标、不调用求解器；独立端只使用标准库，不导入 `typeb`，正常运行不读写文件。任意阶分类覆盖面积7全部二元碰撞；有限正式普查逐签名覆盖一至十六阶75102条路径、3323个二元键和123个非二元键。精确键亏缺与总键数只是 \(K(D)=(\operatorname{area}(D),\operatorname{Des}(T(D)))\) 的信息损失账目，不是构造下界或自然 partner；一般面积及其他固定面积仍未闭包，原问题仍未解决。命令及验收记录见[复现记录](../文档/复现02.md)。
+
+第220轮完整十一项最终为 `Ran 11 tests in 56.705s`、`OK`，第219轮十一项直接前序回归为 `Ran 11 tests in 487.241s`、`OK`。登记实测300／121／421条主张、125条第二卷见证哈希记录，快照220且原问题未解决。定向静态复扫和九项冻结哈希均通过；组合快速脚本只静态增补入口，未完整运行，不集中执行全仓测试。
+
 ## 第181轮聚焦入口
 
 正式正文为[第187节：Mamede 源文逆证明断言审计](../文档/定理/Mamede源文逆证明断言审计.md)，主模块为 `src/typeb/transport/mamede_source_assertion_audit.py`，独立入口为 `只读Mamede源文断言审计验证.py`，专项为 `test_mamede_source_assertion_audit.py`。唯一正式见证为 `../见证/运输/mamede-source-assertion-audit.json`，10456字节，SHA-256 为 `3fdbb8b3d98e16ccea1144639ee0e7d56be7f6f82ce21e5624d98afe660633a4`。

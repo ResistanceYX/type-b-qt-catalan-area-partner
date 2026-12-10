@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""快速验收：独立见证、篡改反例、主张登记和基础覆盖回归（含第110、111、112、113、114、115、116、117、118、119、120、121、122、123、124、125、126、127、128、129、130、131、132、133、134、135、136、137、138、139、140、141、142、143、144、145、146、147、148、149、150、151、152、153、154、155、156、157、158、159、160、161、162、163、164、165、166、167、168、169、170、171、172、173、174、175、176、177、178、179、180、181、182、183、184、185、186、187、188、189、190、191、192、193、194、195、196、197、198、199、200、201、202轮）。"""
+"""快速验收：独立见证、篡改反例、主张登记和基础覆盖回归（含第110、111、112、113、114、115、116、117、118、119、120、121、122、123、124、125、126、127、128、129、130、131、132、133、134、135、136、137、138、139、140、141、142、143、144、145、146、147、148、149、150、151、152、153、154、155、156、157、158、159、160、161、162、163、164、165、166、167、168、169、170、171、172、173、174、175、176、177、178、179、180、181、182、183、184、185、186、187、188、189、190、191、192、193、194、195、196、197、198、199、200、201、202、203、204、205、206、207、208、209、210、211、212、213、214、215、216、217、218、219、220轮）。"""
 
 from __future__ import annotations
 
@@ -313,6 +313,51 @@ def main() -> None:
     run("测试/只读其他目标纤维输运验证.py")
     run("-m", "typeb.transport.other_target_fiber_transport", "--verify")
     # 第205轮完整专项入口：PYTHONPATH=src python3 -W error -u 测试/test_other_target_fiber_transport.py
+    run("测试/只读低行广义填充验证.py")
+    run("-m", "typeb.transport.low_row_generalized_padding", "--verify")
+    # 第206轮完整专项入口：PYTHONPATH=src python3 -W error -u 测试/test_low_row_generalized_padding.py
+    run("测试/只读额外目标逆向输运验证.py")
+    run("-m", "typeb.transport.extra_target_reverse_transport", "--verify")
+    # 第207轮完整专项入口：PYTHONPATH=src python3 -W error -u 测试/test_extra_target_reverse_transport.py
+    run("测试/只读面积八源纤维逆向输运验证.py")
+    run("-m", "typeb.transport.area_eight_source_reverse_transport", "--verify")
+    # 第208轮完整专项入口：PYTHONPATH=src python3 -W error -u 测试/test_area_eight_source_reverse_transport.py
+    run("测试/只读面积七源纤维逆向输运验证.py")
+    run("-m", "typeb.transport.area_seven_source_reverse_transport", "--verify")
+    # 第209轮完整专项入口：PYTHONPATH=src python3 -W error -u 测试/test_area_seven_source_reverse_transport.py
+    run("测试/只读面积六源纤维逆向输运验证.py")
+    run("-m", "typeb.transport.area_six_source_reverse_transport", "--verify")
+    # 第210轮完整专项入口：PYTHONPATH=src python3 -W error -u 测试/test_area_six_source_reverse_transport.py
+    run("测试/只读面积五源纤维逆向输运验证.py")
+    run("-m", "typeb.transport.area_five_source_reverse_transport", "--verify")
+    # 第211轮完整专项入口：PYTHONPATH=src python3 -W error -u 测试/test_area_five_source_reverse_transport.py
+    run("测试/只读面积四源纤维逆向输运验证.py")
+    run("-m", "typeb.transport.area_four_source_reverse_transport", "--verify")
+    # 第212轮完整专项入口：PYTHONPATH=src python3 -W error -u 测试/test_area_four_source_reverse_transport.py
+    run("测试/只读面积三源纤维逆向输运验证.py")
+    run("-m", "typeb.transport.area_three_source_reverse_transport", "--verify")
+    # 第213轮完整专项入口：PYTHONPATH=src python3 -W error -u 测试/test_area_three_source_reverse_transport.py
+    run("测试/只读面积三源纤维单填充饱和验证.py")
+    run("-m", "typeb.transport.area_three_single_padding_saturation", "--verify")
+    # 第214轮完整专项入口：PYTHONPATH=src python3 -W error -u 测试/test_area_three_single_padding_saturation.py
+    run("测试/只读面积三源纤维双填充饱和验证.py")
+    run("-m", "typeb.transport.area_three_double_padding_saturation", "--verify")
+    # 第215轮完整专项入口：PYTHONPATH=src python3 -W error -u 测试/test_area_three_double_padding_saturation.py
+    run("测试/只读面积三源纤维三填充饱和验证.py")
+    run("-m", "typeb.transport.area_three_triple_padding_saturation", "--verify")
+    # 第216轮完整专项入口：PYTHONPATH=src python3 -W error -u 测试/test_area_three_triple_padding_saturation.py
+    run("测试/只读面积三源纤维四填充饱和验证.py")
+    run("-m", "typeb.transport.area_three_quadruple_padding_saturation", "--verify")
+    # 第217轮完整专项入口：PYTHONPATH=src python3 -W error -u 测试/test_area_three_quadruple_padding_saturation.py
+    run("测试/只读面积七损失族完备性验证.py")
+    run("-m", "typeb.transport.area_seven_loss_family_completeness", "--verify")
+    # 第218轮完整专项入口：PYTHONPATH=src python3 -W error -u 测试/test_area_seven_loss_family_completeness.py
+    run("测试/只读面积七非二元碰撞验证.py")
+    run("-m", "typeb.transport.area_seven_descent_set_nonbinary", "--verify")
+    # 第219轮完整专项入口：PYTHONPATH=src python3 -W error -u 测试/test_area_seven_descent_set_nonbinary.py
+    run("测试/只读面积七全部碰撞验证.py")
+    run("-m", "typeb.transport.area_seven_descent_set_all_fibers", "--verify")
+    # 第220轮完整专项入口：PYTHONPATH=src python3 -W error -u 测试/test_area_seven_descent_set_all_fibers.py
     run("测试/检查登记02.py")
     run("src/typeb/core/research.py", "covers", "--polynomials", "data/polynomials.json", "--n", "4")
     print("快速检查全部通过；完整历史回归仍见 文档/复现.md。")

@@ -302,11 +302,11 @@ class Round205OtherTargetFiberTests(unittest.TestCase):
         report = json.loads(done.stdout)
         self.assertEqual((report["base_claims_checked"], report["segment_claims_checked"],
                           report["combined_claims"], report["through_round"]),
-                         (300, 60, 360, 205))
+                         (300, 64, 364, 206))
         raw = yaml.safe_load((ROOT / "主张登记02.yaml").read_text(encoding="utf-8"))
-        self.assertEqual(raw["snapshot"]["through_round"], 205)
+        self.assertEqual(raw["snapshot"]["through_round"], 206)
         claims = {claim["id"]: claim for claim in raw["claims"]}
-        self.assertEqual([claim["id"] for claim in raw["claims"][-4:]],
+        self.assertEqual([claim["id"] for claim in raw["claims"][-8:-4]],
                          ["T343", "T344", "T345", "T346"])
         for identifier in ("T343", "T344", "T345", "T346"):
             self.assertFalse(claims[identifier]["reads_target_coefficients"])
@@ -322,12 +322,12 @@ class Round205OtherTargetFiberTests(unittest.TestCase):
         theorem = (ROOT / "文档/定理/其他目标纤维输运.md").read_text(encoding="utf-8")
         log = (ROOT / "思维过程/第205轮-2026-12-08.md").read_text(encoding="utf-8")
         quick = (ROOT / "测试/快速检查.py").read_text(encoding="utf-8")
-        self.assertIn("当前正式成果到第205轮", readme)
+        self.assertIn("当前正式成果到第206轮", readme)
         self.assertIn("other-target-fiber-transport.json", readme)
         self.assertIn(EXPECTED_SHA256, readme)
         self.assertIn("T343—T346", outcomes)
         self.assertIn("两卷合计360条", outcomes)
-        self.assertIn("当前全局路线裁决（第205轮）", roadmap)
+        self.assertIn("当前全局路线裁决（第206轮）", roadmap)
         self.assertIn("不自动开始第206轮", roadmap)
         self.assertIn("| 211 |", theorem_index)
         self.assertIn("第205轮-2026-12-08.md", theorem_index)
