@@ -28,16 +28,16 @@ def main() -> None:
     require(base["snapshot"].get("segment") is None, "第一卷不得设置分段标记")
     require(len(base["claims"]) == 300, "第一卷必须保留300条主张")
     require(raw["schema_version"] == 1, "登记 schema 错误")
-    require(raw["snapshot"]["through_round"] == 220, "第二卷快照应覆盖至220轮")
+    require(raw["snapshot"]["through_round"] == 222, "第二卷快照应覆盖至222轮")
     require(raw["snapshot"]["segment"] == 2, "第二卷分段标记错误")
     require(raw["snapshot"]["base_volume"] == "主张登记.yaml", "基卷路径错误")
     require(raw["snapshot"]["base_through_round"] == 186, "基卷轮数错误")
     require(raw["snapshot"]["original_problem_solved"] is False, "不得登记原问题已解决")
     claims = raw["claims"]
-    require(len(claims) == 121, "第二卷应有121条主张")
+    require(len(claims) == 129, "第二卷应有129条主张")
     require([claim["id"] for claim in claims] ==
-            [f"T{number}" for number in range(287, 408)],
-            "第二卷只应登记T287—T407")
+            [f"T{number}" for number in range(287, 416)],
+            "第二卷只应登记T287—T415")
     base_ids = [claim["id"] for claim in base["claims"]]
     new_ids = [claim["id"] for claim in claims]
     require(len(base_ids) == len(set(base_ids)), "第一卷编号重复")
@@ -67,7 +67,7 @@ def main() -> None:
         "segment_claims_checked": len(claims),
         "combined_claims": len(base_ids) + len(claims),
         "segment_witness_hash_records_checked": witness_records,
-        "through_round": 220,
+        "through_round": 222,
         "segment": 2,
         "original_problem_solved": False,
     }, ensure_ascii=False, indent=2))

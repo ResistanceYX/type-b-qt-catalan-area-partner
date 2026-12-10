@@ -275,8 +275,8 @@ class Round220AreaSevenAllFiberTests(unittest.TestCase):
 
     def test_10_registry_navigation_theorem_log_and_reproduction(self) -> None:
         registry = yaml.safe_load((ROOT / "主张登记02.yaml").read_text(encoding="utf-8"))
-        self.assertEqual(registry["snapshot"]["through_round"], 220)
-        self.assertEqual(len(registry["claims"]), 121)
+        self.assertEqual(registry["snapshot"]["through_round"], 222)
+        self.assertEqual(len(registry["claims"]), 129)
         claims = {row["id"]: row for row in registry["claims"]}
         for number in range(403, 408):
             claim = claims[f"T{number}"]
@@ -284,9 +284,9 @@ class Round220AreaSevenAllFiberTests(unittest.TestCase):
             self.assertFalse(claim["reads_target_coefficients"])
             self.assertFalse(claim["conditional_target"])
             self.assertEqual(claim["witnesses"][0]["sha256"], EXPECTED_SHA256)
-        self.assertEqual(registry["claims"][-1]["id"], "T407")
+        self.assertEqual(registry["claims"][-1]["id"], "T415")
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
-        for text in ("第220轮", "面积7", "421", "全部二元", "K_7"):
+        for text in ("第220轮", "面积7", "429", "全部二元", "K_7"):
             self.assertIn(text, readme)
         for relative in ("成果02.md", "文档/路线图02.md", "文档/定理/README02.md",
                          "文档/复现02.md", "文档/定理/面积七全部碰撞.md",
