@@ -1,6 +1,6 @@
 schema_version: 1
 snapshot:
-  through_round: 220
+  through_round: 222
   segment: 2
   base_volume: 主张登记.yaml
   base_through_round: 186
@@ -10,7 +10,11 @@ snapshot:
   complete_stable_zone_proved: false
   complete_path_decomposition_for_general_n_proved: false
 notes:
-  - '第二卷从第187轮开始；第一卷主张登记.yaml固定覆盖第1—186轮、300条主张，原检查器继续按该封版口径运行。第二卷登记T287—T407，共121条，两卷合计421条；依赖检查时合并两卷编号，不把第一卷快照机械推进到220。'
+  - '第二卷从第187轮开始；第一卷主张登记.yaml固定覆盖第1—186轮、300条主张，原检查器继续按该封版口径运行。第二卷登记T287—T415，共129条，两卷合计429条；依赖检查时合并两卷编号，不把第一卷快照机械推进到222。'
+  - '第222轮把面积7终端gap 5残差推广为任意面积、任意阶完整二元实际纤维。原语分量面积—偶峰引理排除a-e=2，并迫使a-e=3的重删路径为无普通终端行的H型；共同零行和偶递降集唯一恢复H(n-4;O),H(n-2;O)，没有第三实际成员。每面积a的键数为binomial(n-5,a-4)，面积生成函数为x^4(1+x)^(n-5)。'
+  - '第222轮唯一正式见证165898字节，SHA-256为22812a9e4fee5299c2eb488e08be2e65d5dea897db654a8f77f7a203da3970ba。一至八阶全路径17576条、原语分量22254个；27个固定面积完整普查单元共22899条实际路径，126个目标纤维均为二元，额外实际成员0；四端逐规范字节一致。有限计算不替代任意阶证明。原问题未解决，不开始第223轮，不制作更新包。'
+  - '第221轮把面积7旧下界的五类来源逐项归因到完整实际纤维。十三阶基词的任意阶损失提升、旧二元／三元统一reading、52键固定模板和第211轮xs014的s-r=3迁移充要条件共同证明：碰撞键下界仍为L_C，完整实际亏缺归因加强为L_D+max(n-17,0)+1_(n>=12)。'
+  - '第221轮完全未触及残差满足R_C=C_7-L_C、R_D=R_B+2R_N=Delta_7-(L_D+h+H_4)。Delta_7-L_D还含已触及键上的h+H_4，不能整体称为未解释亏缺。唯一四元纤维已触及，未触及非二元键全部为三元。唯一正式见证3236629字节，SHA-256为fc77f1a1ac077254007101b0c6f19a007e1a608bc5b6d89d6339e971cfd452f0；四端逐规范字节一致，十一至二十阶完整来源重放3056条实际成员并全部严格互逆。原问题未解决，不开始第222轮，不制作更新包。'
   - '第220轮完成面积7全部二元及全部碰撞纤维的任意阶分类。HH分为公共gap3／终端候选与非公共gap5机制；SS分为A至E五型并删除S1／S2子对；DD三型、HT三型删除唯一HHT子对。连同第219轮非二元与六类低族混合模板，得到B_7、C_7、Delta_7和K_7=P_7-B_7-2N_(>=3)-1_(n>=12)的任意阶精确公式。'
   - '第220轮唯一正式见证2100107字节，SHA-256为e652184ec9204aa97268bb08def68d96d59c55d220a45c43eef8e4e868532ea1。一至十六阶75102条路径完整重放3323个二元键、123个非二元键和3446个碰撞键，四端逐规范字节一致；有限计算不替代符号证明。第217轮下界不变，原问题未解决，不开始第221轮，不制作更新包。'
   - '第219轮固定面积7完整递降签名，以十族零行Z与偶递降E公式完成全部非二元纤维的任意阶分类。SSS两类、唯一HHT、HHH三类与唯一HHHH合成非二元键分段公式；n>=12时为4n-36。任意纤维至多四元，十二阶起最大纤维恰为4。H／T范围以外跨族碰撞完整归为SV、SW、AD-I、AD-II、DV、DS六类二元模板。'
@@ -3171,3 +3175,213 @@ claims:
     - T402
     - T406
     boundary: 第217轮构造下界不变；精确总键数不等于自然area partner或目标分解。自然partner、实际个体第二指数、任意阶实际保存目标、完整目标分解和原问题未解决，不开始第221轮，不制作更新包，不上传GitHub
+  - id: T408
+    title: 面积七旧来源的任意阶提升与模板归因
+    type: area_seven_arbitrary_order_source_lifting_and_template_attribution
+    status: 十三阶基词的任意阶损失提升逐字回到历史实际字和完整签名；旧面积4、面积6输出及第209至211轮52键基表均逐项归入第220轮族模板
+    orders: 任意n>=13及对应合法零、单、双padding；旧二元、旧三元按其任意阶合法参数范围
+    assumptions:
+    - 完整实际纤维和族模板采用T403—T407；第209—211轮52键有限基表只提供两条稀疏损失向量，不提供高阶族型
+    - 提升行的损失由合法padding集决定，基行损失因楼梯斜率不变而原样后移；所有构造不读取保存目标
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第227.2—227.4节。LiftLoss的低行为padding指示向量，后十三行保持基损失；由2n-1-2(k+i)=25-2i得面积恒为7。旧面积4二元统一为H(n-4;O),H(n-2;O)，全部进入HH终端gap5；旧面积6三元统一为O=(p,n-9,n-6,n-3)，公共起点为n-8,n-5,n-2，仅p=n-12时增加n-11。第209轮28键逐单元分布为HH内部13、HH公共6、HT2、DD2、SS3、低族2；第210轮19键为13、4、1、1
+    code:
+    - src/typeb/transport/area_seven_constructive_residual.py::lifted_losses
+    - src/typeb/transport/area_seven_constructive_residual.py::base_words_and_signature
+    - src/typeb/transport/area_seven_constructive_residual.py::old_binary_spec
+    - src/typeb/transport/area_seven_constructive_residual.py::old_ternary_spec
+    - src/typeb/transport/area_seven_constructive_residual.py::source_replay
+    - 测试/只读面积七构造残差验证.py
+    - 测试/test_area_seven_constructive_residual.py
+    witnesses:
+    - path: 见证/运输/area-seven-constructive-residual.json
+      sha256: fc77f1a1ac077254007101b0c6f19a007e1a608bc5b6d89d6339e971cfd452f0
+    depends_on:
+    - T394
+    - T396
+    - T399
+    - T400
+    - T403
+    - T405
+    - T406
+    boundary: 52键基表与历史普查一致是有限来源审计，不是任意阶完整来源枚举；任意阶族型由显式reading和公共起点证明，不由有限分布外推
+  - id: T409
+    title: 面积七迁移纤维与实际亏缺加强
+    type: area_seven_xs014_migration_and_saturated_actual_deficit
+    status: xs014在双填充(r,s)下迁移为HHH当且仅当s-r=3；碰撞键下界不变，完整实际亏缺归因加强为L_D+max(n-17,0)+1_(n>=12)
+    orders: 任意n>=13及合法双padding；h=max(n-17,0)，H_4=1_(n>=12)
+    assumptions:
+    - xs014的两条构造字公共普通行为(r,s,n-6,n-3)，两个固定重行起点为n-5,n-2
+    - 合法padding满足s<=n-15且s-r>=2，故低行至n-6的间隔至少9；完整实际纤维采用T399和T406
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第227.5—227.6节。额外公共gap只能来自(r,s)，故充要条件为s-r=3，第三成员为H(r+1;(r,s,n-6,n-3))，共h个。其余第211轮四键保持HH内部gap5。触及二元键A_B=b+28c+19u+5z-h，触及非二元键A_N=t+h，其中HHH为t-H_4+h、HHHH为H_4，故A_C=L_C；实际亏缺A_D=A_B+2(t-H_4+h)+3H_4=L_D+h+H_4
+    code:
+    - src/typeb/transport/area_seven_constructive_residual.py::lifted_source_spec
+    - src/typeb/transport/area_seven_constructive_residual.py::attribution_counts
+    - src/typeb/transport/area_seven_constructive_residual.py::representative_replay
+    - 测试/只读面积七构造残差验证.py
+    - 测试/test_area_seven_constructive_residual.py
+    witnesses:
+    - path: 见证/运输/area-seven-constructive-residual.json
+      sha256: fc77f1a1ac077254007101b0c6f19a007e1a608bc5b6d89d6339e971cfd452f0
+    depends_on:
+    - T399
+    - T400
+    - T403
+    - T408
+    boundary: 加强发生在已经触及的键上，不是新碰撞键来源；十八阶F=(0,3)的第三字H(1;(0,3,12,15))否定“两条构造字必饱和实际纤维”。旧下界接口和历史见证不回改
+  - id: T410
+    title: 面积七完全未触及键与实际亏差闭式
+    type: area_seven_untouched_collision_and_actual_deficit_residual_formulas
+    status: 逐族非负残差给出R_C=C_7-L_C和R_D=R_B+2R_N；未触及非二元键只有HHH、S1、S2和HHT，唯一HHHH已触及
+    orders: 任意整数n>=1；n>=17时R_C=(n^3-13n^2+88n-404)/2，R_D=(n^3-13n^2+92n-422)/2
+    assumptions:
+    - 精确总数采用T406—T407，触及数采用T408—T409；每阶同一实际签名只归一个来源单元
+    - R_HHH按n<10、n=10、n=11、12<=n<=16、n>=17分段；其他未触及非二元族各按其实际起点计入
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第227.7节。七类二元残差分别由精确族数减去A_HHterminal、A_HHinternal、A_HHcommon、A_SS、A_DD、A_HT、A_low。R_HHH=N_HHH-(t-H_4+h)，R_N=R_HHH+1_(n>=7)+2*1_(n>=9)。因此R_C=C_7-L_C，R_D=Delta_7-(L_D+h+H_4)=R_B+2R_N；Delta_7-L_D=R_D+h+H_4，后两项是已触及键上的追加而非未解释部分。n>=17时A_D=(n^3-12n^2-91n+1236)/6
+    code:
+    - src/typeb/transport/area_seven_constructive_residual.py::residual_family_counts
+    - src/typeb/transport/area_seven_constructive_residual.py::formula_replay
+    - src/typeb/transport/area_seven_constructive_residual.py::arbitrary_order_theorem
+    - 测试/只读面积七构造残差验证.py
+    - 测试/test_area_seven_constructive_residual.py
+    witnesses:
+    - path: 见证/运输/area-seven-constructive-residual.json
+      sha256: fc77f1a1ac077254007101b0c6f19a007e1a608bc5b6d89d6339e971cfd452f0
+    depends_on:
+    - T407
+    - T408
+    - T409
+    boundary: 完全未触及残差不等于总亏缺减旧下界；公式覆盖面积7现有来源归因，不主张面积8或一般面积的残差结构，也不解决自然partner
+  - id: T411
+    title: 面积七构造残差四端重放与停止边界
+    type: area_seven_constructive_residual_four_endpoint_replay_and_evidence_boundary
+    status: 十一至二十阶完整来源重放1493个触及键、3056条实际成员和1563份实际亏缺，全部严格图互逆；主端普通／优化及独立端普通／优化逐规范字节一致
+    orders: 完整来源重放十一至二十阶；公式重放一至二十五阶及五十、一百、一千阶；高阶代表二十二、五十、一千阶各56个
+    assumptions:
+    - 任意阶提升、迁移和残差公式分别采用T408—T410；有限重放和独立端只作审计，不替代证明
+    - 主端在十一、十二、十三、十八阶将全部实际成员与第219／220轮精确解码器对照；二十二阶代表执行严格互逆，五十和一千阶代表不执行
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第227.8节。完整来源重放含6个迁移纤维，实际触及亏缺总数1563，新增碰撞键0。四端输出均3236629字节，SHA-256为fc77f1a1ac077254007101b0c6f19a007e1a608bc5b6d89d6339e971cfd452f0；唯一正式见证在四端一致后首次写入，无--force覆盖。探索失败另记两项：十八阶第三实际字否定xs014二元饱和；十七阶p=0否定旧三元临时p+4/p+2参数化，统一O公式修正后全部通过
+    code:
+    - src/typeb/transport/area_seven_constructive_residual.py::build_analysis
+    - src/typeb/transport/area_seven_constructive_residual.py::validate_against_round220
+    - src/typeb/transport/area_seven_constructive_residual.py::validate_against_previous_base_censuses
+    - src/typeb/transport/area_seven_constructive_residual.py::verify_witness
+    - 测试/只读面积七构造残差验证.py
+    - 测试/test_area_seven_constructive_residual.py
+    witnesses:
+    - path: 见证/运输/area-seven-constructive-residual.json
+      sha256: fc77f1a1ac077254007101b0c6f19a007e1a608bc5b6d89d6339e971cfd452f0
+    depends_on:
+    - T394
+    - T408
+    - T409
+    - T410
+    boundary: 高阶代表不是完整来源单元枚举，有限计算不是任意阶证明。未构造自然area partner、实际个体第二指数、任意阶实际保存目标或完整目标分解，原问题未解决；不开始第222轮，不制作更新包，不上传GitHub，不集中执行全仓测试
+  - id: T412
+    title: 原语分量面积—偶峰引理与全局偶递降间隙
+    type: primitive_component_area_even_peak_lemma_and_global_even_descent_gap
+    status: 任意实际字不存在a-e=2；重删且a-e=3时恰为一个损失2、其余损失1、2的后继为1，并且没有普通终端单删run
+    orders: 任意正整数阶和任意实际移位ballot字；a为Type B面积，e为偶位置NE递降数
+    assumptions:
+    - 根滤子、严格分拆与实际路径互逆采用既有全局构造；原语分量由首次回轴划分，正损失行的极大run与分量一一对应
+    - 偶峰只统计原语分量内部，不包含中性NE因子的峰；平衡分量即使位于全字末尾也不是终端分量
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第228.2节。run长m的分量面积至少为m，等号当且仅当为普通run字NN(EN)^(m-1)EE或NN(EN)^(m-1)，其偶位置峰数分别为m、m-1；非普通分量的偶峰数至多m-2。无重删时K=0且a-e为0或1；有重删时K=a-M>=1且e<=a-K-2-tau，故a-e>=K+2+tau>=3。等号a-e=3迫使K=1、tau=0，损失恰为一个2和若干1，2的后继为1，不存在普通终端单删run
+    code:
+    - src/typeb/transport/terminal_gap_five_complete_fibers.py::component_decomposition
+    - src/typeb/transport/terminal_gap_five_complete_fibers.py::even_gap_certificate
+    - src/typeb/transport/terminal_gap_five_complete_fibers.py::component_census
+    - 测试/只读终端gap五完整纤维验证.py
+    - 测试/test_terminal_gap_five_complete_fibers.py
+    witnesses:
+    - path: 见证/运输/terminal-gap-five-complete-fibers.json
+      sha256: 22812a9e4fee5299c2eb488e08be2e65d5dea897db654a8f77f7a203da3970ba
+    depends_on:
+    - T334
+    - T396
+    boundary: 这是实际路径签名上的全局间隙，不是目标系数分解；分量引理不把有限枚举升级为证明，也不主张一般a-e>=4的路径已分类
+  - id: T413
+    title: 任意面积终端gap五完整二元实际纤维
+    type: arbitrary_area_terminal_gap_five_complete_binary_actual_fibers
+    status: 对任意r>=1、n>=r+4及P含于{0,...,n-6}、|P|=r-1，O=P并{n-5}时，完整实际纤维恰为{H(n-4;O),H(n-2;O)}，额外成员为0
+    orders: 任意r>=1、n>=r+4；面积a=r+3>=4，所有普通行集合合法且不读取保存目标
+    assumptions:
+    - 全局偶递降间隙采用T412；H型损失为heavy处2、heavy+1处1、普通行各1，根滤子互逆采用T334
+    - 两条显式实际字只是候选；完整纤维结论必须由同一完整零行和偶递降签名穷尽所有实际成员
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第228.1、228.3节。maxO=n-5使n-4属于B(O)，故两种重块起点的零行均为B(O)并{n-2}，偶递降均为E(O)，且a-e=3。任一同键实际路径由T412必为无普通终端行的H型，E恢复同一O；因n-2不属于B(O)，共同零行中的n-2必属于C_2(h)，只剩h=n-2或n-4。两字损失向量不同、严格分拆互异，均经显式实际字和图互逆认证，故纤维严格二元
+    code:
+    - src/typeb/transport/terminal_gap_five_complete_fibers.py::general_h_losses
+    - src/typeb/transport/terminal_gap_five_complete_fibers.py::terminal_pair
+    - src/typeb/transport/terminal_gap_five_complete_fibers.py::full_fiber_replay
+    - 测试/只读终端gap五完整纤维验证.py
+    - 测试/test_terminal_gap_five_complete_fibers.py
+    witnesses:
+    - path: 见证/运输/terminal-gap-five-complete-fibers.json
+      sha256: 22812a9e4fee5299c2eb488e08be2e65d5dea897db654a8f77f7a203da3970ba
+    depends_on:
+    - T334
+    - T403
+    - T412
+    boundary: 只覆盖maxO=n-5的终端gap5机制，不扩张为一般H型、一般固定面积或全部碰撞分类；完整二元是任意阶定理，不依赖有限普查
+  - id: T414
+    title: 终端gap五逐面积计数、生成函数与面积七残差回接
+    type: terminal_gap_five_area_counts_generating_function_and_area_seven_residual_reconciliation
+    status: 面积a完整二元键数及实际键亏缺均为binomial(n-5,a-4)；面积生成函数为x^4(1+x)^(n-5)，总面积层计数2^(n-5)，面积7新增解释binomial(n-5,3)-binomial(n-8,3)
+    orders: 任意整数n>=1、面积a>=0，二项式越界为0；非空条件a>=4且n>=a+1；生成函数和总面积层公式从n>=5起
+    assumptions:
+    - 完整二元纤维采用T413；不同O由E(O)唯一恢复，参数不重复计键
+    - 面积7旧触及数和终端gap5未触及残差采用T403、T410；每键恰两条实际路径，故贡献一份实际键亏缺
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第228.4节。固定a时r=a-3，P有binomial((n-5),(r-1))=binomial(n-5,a-4)种，E(O)互异故无重。对a求和得x^4(1+x)^(n-5)及2^(n-5)。a=7时总数binomial(n-5,3)，减去旧触及binomial(n-8,3)，恰等于第221轮终端gap5未触及残差，且这些残差键全部为完整二元实际纤维
+    code:
+    - src/typeb/transport/terminal_gap_five_complete_fibers.py::key_count
+    - src/typeb/transport/terminal_gap_five_complete_fibers.py::total_key_count
+    - src/typeb/transport/terminal_gap_five_complete_fibers.py::formula_replay
+    - src/typeb/transport/terminal_gap_five_complete_fibers.py::validate_against_round220
+    - 测试/只读终端gap五完整纤维验证.py
+    - 测试/test_terminal_gap_five_complete_fibers.py
+    witnesses:
+    - path: 见证/运输/terminal-gap-five-complete-fibers.json
+      sha256: 22812a9e4fee5299c2eb488e08be2e65d5dea897db654a8f77f7a203da3970ba
+    depends_on:
+    - T403
+    - T410
+    - T413
+    boundary: 只解释第221轮终端gap5残差，不自动解释其他残差族，也不改变面积7旧下界；高阶代表和公式重放不替代符号计数证明
+  - id: T415
+    title: 终端gap五完整纤维四端证据与停止边界
+    type: terminal_gap_five_complete_fiber_four_endpoint_evidence_and_stop_boundary
+    status: 主端普通／优化与标准库独立端普通／优化输出逐规范字节一致；27个固定面积完整普查单元的126个目标纤维全部恰好二元，唯一正式见证未覆盖
+    orders: 一至八阶全路径17576条、原语分量22254个；五至十一阶且n>=a+1、a=4至9共27个完整普查单元；公式27阶点；十二、二十、五十、一千阶代表
+    assumptions:
+    - 任意阶数学结论分别采用T412—T414；有限完整纤维、全路径和高阶代表只作独立重放，不是证明前提
+    - 十二、二十、五十阶代表执行严格图互逆，一千阶代表不展开大严格图；正式见证只读验证，不使用--force例行重建
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: 第228.5节。27个单元共22899条实际路径，提取126个目标纤维、252条成员，额外实际成员0；八至十六阶与第220轮接口逐签名、逐字一致。四端输出均165898字节，SHA-256为22812a9e4fee5299c2eb488e08be2e65d5dea897db654a8f77f7a203da3970ba，见证在四端一致后首次写入。探索中的高末端高度和平衡末分量问题已修正，无数学反例遗留
+    code:
+    - src/typeb/transport/terminal_gap_five_complete_fibers.py::build_analysis
+    - src/typeb/transport/terminal_gap_five_complete_fibers.py::validate_against_round220
+    - src/typeb/transport/terminal_gap_five_complete_fibers.py::verify_witness
+    - 测试/只读终端gap五完整纤维验证.py
+    - 测试/test_terminal_gap_five_complete_fibers.py
+    witnesses:
+    - path: 见证/运输/terminal-gap-five-complete-fibers.json
+      sha256: 22812a9e4fee5299c2eb488e08be2e65d5dea897db654a8f77f7a203da3970ba
+    depends_on:
+    - T403
+    - T412
+    - T413
+    - T414
+    boundary: 有限普查不是任意阶完备性的逻辑前提；未构造自然area partner、实际个体第二指数、任意阶实际保存目标或完整目标分解，原问题未解决。不开始第223轮，不制作更新包，不上传GitHub，不集中执行全仓测试
