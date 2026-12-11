@@ -1,5 +1,13 @@
 # 测试与验证
 
+## 第224轮聚焦入口
+
+正式正文为[第230节：Oblomkov深度分层边际](../文档/定理/Oblomkov深度分层边际.md)，主模块为 `src/typeb/transport/oblomkov_depth_marginal.py`，独立入口为 `只读Oblomkov深度边际验证.py`，专项为 `test_oblomkov_depth_marginal.py`。唯一正式见证为 `../见证/运输/oblomkov-depth-marginal.json`，280327字节，SHA-256为 `47ef84d7a329e1f400897f401cb7fbdae6e5bc7ab691d453d526c5c440d441bd`。
+
+主端与独立端均不读取保存目标、不调用求解器；独立端只使用标准库。四端完整输出逐规范字节一致。任意阶证明覆盖深度、隧道、旋转和目标 q-ballot 递归；一至十阶总边际、一至七阶深度层及实际递归只是有限证据，一般阶边际仍未证明。
+
+第224轮十项专项首轮为 `Ran 10 tests in 22.369s`、`OK`，写回后复跑为 `Ran 10 tests in 23.100s`、`OK`；第223、222、221、220轮直接前序回归分别为10项44.824秒、10项94.435秒、12项84.567秒、11项91.296秒，均为 `OK`。登记实测300／138／438条主张、142条第二卷见证哈希记录，快照224且原问题未解决。组合快速脚本只静态增补入口，未完整运行，不集中执行全仓测试。详细命令见[第224轮复现记录](../文档/复现02.md#第224轮聚焦验收记录)。
+
 ## 第220轮聚焦入口
 
 正式正文为[第226节：面积七全部碰撞](../文档/定理/面积七全部碰撞.md)，主模块为 `src/typeb/transport/area_seven_descent_set_all_fibers.py`，独立入口为 `只读面积七全部碰撞验证.py`，专项为 `test_area_seven_descent_set_all_fibers.py`。唯一正式见证为 `../见证/运输/area-seven-descent-set-all-fibers.json`，2100107字节，SHA-256 为 `e652184ec9204aa97268bb08def68d96d59c55d220a45c43eef8e4e868532ea1`。

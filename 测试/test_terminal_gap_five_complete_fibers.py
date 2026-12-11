@@ -179,12 +179,14 @@ class Round222Test(unittest.TestCase):
             with self.assertRaises(transport.VerificationError):
                 transport.verify_witness(path)
         registry = yaml.safe_load((ROOT / "主张登记02.yaml").read_text(encoding="utf-8"))
-        self.assertEqual(registry["snapshot"]["through_round"], 222)
+        self.assertEqual(registry["snapshot"]["through_round"], 224)
         self.assertFalse(registry["snapshot"]["original_problem_solved"])
-        self.assertEqual(len(registry["claims"]), 129)
-        self.assertEqual([row["id"] for row in registry["claims"][-4:]],
+        self.assertEqual(len(registry["claims"]), 138)
+        own_claims = [row for row in registry["claims"] if row["id"] in
+                      {"T412", "T413", "T414", "T415"}]
+        self.assertEqual([row["id"] for row in own_claims],
                          ["T412", "T413", "T414", "T415"])
-        for claim in registry["claims"][-4:]:
+        for claim in own_claims:
             self.assertFalse(claim["reads_target_coefficients"])
             self.assertEqual(claim["witnesses"][0]["sha256"], EXPECTED_WITNESS_SHA256)
         self.assertEqual(sha256(ROOT / "src" / "typeb" / "transport" /

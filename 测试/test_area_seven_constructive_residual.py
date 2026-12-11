@@ -220,10 +220,11 @@ class Round221Test(unittest.TestCase):
 
     def test_12_registry_navigation_frozen_identities_and_stop_boundary(self) -> None:
         registry = yaml.safe_load((ROOT / "主张登记02.yaml").read_text(encoding="utf-8"))
-        self.assertEqual(registry["snapshot"]["through_round"], 222)
+        self.assertEqual(registry["snapshot"]["through_round"], 224)
         self.assertFalse(registry["snapshot"]["original_problem_solved"])
-        self.assertEqual(len(registry["claims"]), 129)
-        own_claims = registry["claims"][-8:-4]
+        self.assertEqual(len(registry["claims"]), 138)
+        own_claims = [row for row in registry["claims"] if row["id"] in
+                      {"T408", "T409", "T410", "T411"}]
         self.assertEqual([row["id"] for row in own_claims],
                          ["T408", "T409", "T410", "T411"])
         for claim in own_claims:
