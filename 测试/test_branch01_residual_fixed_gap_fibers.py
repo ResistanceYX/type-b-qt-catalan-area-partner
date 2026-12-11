@@ -1,0 +1,290 @@
+#!/usr/bin/env python3
+from __future__ import annotations
+
+import hashlib
+import itertools
+import json
+import math
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import unittest
+
+import yaml
+
+from typeb.transport import branch01_residual_fixed_gap_fibers as branch
+from typeb.transport import branch01_multi_h_signature_fibers as previous
+
+ROOT = Path(__file__).resolve().parents[1]
+WITNESS = ROOT / "见证" / "运输" / "branch01-residual-fixed-gap-fibers.json"
+INDEPENDENT = ROOT / "测试" / "只读分支01第005轮剩余损失纤维验证.py"
+MODULE = ROOT / "src" / "typeb" / "transport" / "branch01_residual_fixed_gap_fibers.py"
+REGISTRY = ROOT / "分支01" / "主张登记.yaml"
+EXPECTED_WITNESS_SHA256 = "d8b893afcc4e3e278be5068ee9c337d10b47566368c84bd917211d120924420d"
+EXPECTED_MODULE_SHA256 = "ef9ea59d37625c98df82cb73174bfbdc590d7670069e4e4157145a56f27468c3"
+EXPECTED_INDEPENDENT_SHA256 = "80e63694a847f17914d13442adfd680fae9a70af22d4ee7c7f5ae1ea5f95c30e"
+EXPECTED_ROOT_README_SHA256 = "d76be3c8d8ab5ff6331529b3b8325edec02be49ad568c1ace923d156459cb9e6"
+ROUND4_WITNESS_SHA256 = "25d60b402c7d50bb00c26f4dc9ec2f9f7daa1222623da96ed58f4ba0320b3ecd"
+ROUND4_MODULE_SHA256 = "075615e48fc0519bec58d41948f4078b39e4b2d6eb3fc18684f29382698ee6da"
+ROUND4_INDEPENDENT_SHA256 = "fb56f5bd4e0a794b1f84742dc6c32d659dbc4b92a0b36abf740ccdf72eef3474"
+ROUND3_WITNESS_SHA256 = "98a0b1df2b8a7e92c7ed312f9f08cc10dad52e6276262556b14555fa9aee9d27"
+ROUND3_MODULE_SHA256 = "e7bf4e94cd63eec84dd6ae2b4eb1bf4adc1c29c5ff5e3fb9b49dec8ea2db3d3d"
+ROUND3_INDEPENDENT_SHA256 = "9fecee1b639e85d72eca3d4698c5bbc630b03cd363666bb1265440d91dbb8a98"
+ROUND2_WITNESS_SHA256 = "a738875733903e007e0d93621c54ef6ff32ecf04ab19dfdec77755baf2def3f1"
+ROUND2_MODULE_SHA256 = "3171447137679e72bf16a7a853f61393af5b83f1f074fbeaa2fc913646f6aae9"
+ROUND2_INDEPENDENT_SHA256 = "c3a070f3a0fc53967e34b85c7d5eb2fa09b58813a36c4dd608ee235588869ef8"
+ROUND1_WITNESS_SHA256 = "aa4808eaaa175f407c369c7266379400edf40b4f9447801c7049a29db1b499f4"
+ROUND1_MODULE_SHA256 = "22e34f348addb19524d356aca5785e9fd9f3a5664e819826b012561c15c8b518"
+ROUND1_INDEPENDENT_SHA256 = "0132b12c7f074d409a2e71716f67dbb082955cae871f918a2f61892022b50f01"
+
+
+def sha256(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def even_descent_count(word: str) -> int:
+    return sum((index + 1) % 2 == 0 and word[index:index + 2] == "NE"
+               for index in range(len(word) - 1))
+
+
+class Branch01Round005Test(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.raw = WITNESS.read_bytes()
+        cls.result = json.loads(cls.raw)
+
+    def test_01_unique_witness_canonical_bytes_and_scope(self) -> None:
+        self.assertEqual(self.raw, branch.canonical_bytes(self.result))
+        self.assertEqual(len(self.raw), 29015)
+        self.assertEqual(sha256(WITNESS), EXPECTED_WITNESS_SHA256)
+        metadata = self.result["metadata"]
+        self.assertEqual((metadata["branch"], metadata["round"]), ("01", 5))
+        self.assertEqual(metadata["previous_round_commit"], branch.PREVIOUS_ROUND_COMMIT)
+        for key in ("target_file_read", "saved_target_compared", "solver_used",
+                    "old_formal_witnesses_modified", "root_readme_modified",
+                    "main_registry_modified", "full_repository_tests_run",
+                    "cloud_operations_performed", "next_round_started",
+                    "arbitrary_gap_closed_form_multiplicities_classified",
+                    "arbitrary_rank_unrestricted_periodic_contact_only",
+                    "original_problem_solved"):
+            self.assertFalse(metadata[key])
+        self.assertTrue(metadata["arbitrary_fixed_gap_residual_inverse_classified"])
+        self.assertTrue(metadata["gap_six_unrestricted_actual_fibers_classified"])
+        self.assertTrue(metadata["contact_subfamily_eventual_sharp_law_classified"])
+
+    def test_02_atomic_table_and_ten_global_skeletons(self) -> None:
+        table = branch.canonical_core_table(6)
+        self.assertEqual(len(table), 14)
+        self.assertEqual([sum(row["gap"] == gap for row in table) for gap in range(3, 7)],
+                         [2, 2, 4, 6])
+        classification = branch.gap_six_skeleton_classification()
+        self.assertEqual(classification["gap_six_global_skeleton_count"], 10)
+        self.assertEqual(set(classification["gap_six_global_skeleton_labels"]), branch.GAP6_LABELS)
+        self.assertTrue(classification["finite_shape_search_is_inside_proved_bounds"])
+        self.assertEqual(branch.atomic_core_record((2, 1, 1), True)["gap"], 4)
+        self.assertIsNone(branch.fitted_partition_from_beta(3, (3, 1, 0)))
+
+    def test_03_positive_support_residual_count_and_word_roundtrip(self) -> None:
+        checked = 0
+        for n in range(1, 9):
+            self.assertEqual(len(branch.residual_vectors(n, 6)), math.comb(n + 5, 6))
+            for word in branch.ballot_words(n):
+                beta = branch.losses_from_word(word)
+                rows = branch.even_rows_from_signature(n, branch.descent_signature(word))
+                self.assertTrue(all(beta[row] > 0 for row in rows), (n, word, rows, beta))
+                self.assertEqual(sum(beta), previous.path_record(word)["area"])
+                self.assertEqual(sum(beta) - len(rows),
+                                 sum(beta) - even_descent_count(word))
+                self.assertEqual(branch.word_from_losses(n, beta), word)
+                gamma = tuple(value - int(row in rows) for row, value in enumerate(beta))
+                self.assertTrue(all(value >= 0 for value in gamma))
+                self.assertEqual(sum(gamma), sum(beta) - len(rows))
+                checked += 1
+        self.assertEqual(checked, 17576)
+
+    def test_04_complete_actual_census_and_residual_inverse(self) -> None:
+        for n in range(6, 9):
+            self.assertEqual(branch.actual_gap6_census(n),
+                             self.result["finite_complete_actual_census"][n - 1])
+        summary = self.result["evidence_summary"]
+        self.assertEqual(summary["full_ballot_path_count"], 250952)
+        self.assertEqual(summary["gap_six_path_count"], 3840)
+        self.assertEqual(summary["gap_six_key_count"], 3267)
+        self.assertEqual(summary["complete_actual_keys_matched_by_residual_inverse"], 3267)
+        self.assertEqual(summary["unexpected_or_missing_actual_members"], 0)
+        self.assertEqual(summary["fitted_residual_candidate_count"], 328558)
+        ten = self.result["finite_complete_actual_census"][-1]
+        self.assertEqual((ten["gap_six_path_count"], ten["gap_six_key_count"]), (2272, 1903))
+        self.assertEqual(ten["fitted_residual_candidate_count"], 239585)
+        self.assertEqual(ten["maximum_unrestricted_actual_gap_six_fiber_size"], 4)
+
+    def test_05_general_gap_crosschecks_and_smallest_mixed_fiber(self) -> None:
+        self.assertEqual(branch.general_gap_crosschecks(),
+                         self.result["selected_examples"]["general_gap_crosschecks"])
+        smallest = branch.fixed_gap_fiber_from_key(6, 6, 6, (3, 7, 11), True, True)
+        self.assertEqual(smallest["complete_actual_fixed_gap_fiber_size"], 2)
+        self.assertEqual({member["word"] for member in smallest["members"]},
+                         {"NNNEENNEEENE", "NNNEEENENNNE"})
+        self.assertEqual({member["skeleton"] for member in smallest["members"]},
+                         {"N(2,1,2,1)", "N(2,1)+T(2,1)"})
+        with self.assertRaises(branch.VerificationError):
+            branch.fixed_gap_fiber_from_key(6, 6, 999, (3, 7, 11))
+
+    def test_06_rank_two_unrestricted_four_and_skeleton_union(self) -> None:
+        old = previous.complete_double_h_fiber(10, (1, 6), (0, 5), False, False)
+        self.assertEqual(old["complete_double_h_subfamily_fiber_size"], 3)
+        full = branch.fixed_gap_fiber_from_key(10, 6, old["area"], old["signature"], True, True)
+        self.assertEqual(full["complete_actual_fixed_gap_fiber_size"], 4)
+        labels = [member["skeleton"] for member in full["members"]]
+        self.assertEqual(labels.count("N(2,1)+T(2,1)"), 2)
+        self.assertEqual(labels.count("N(2,1)+N(2,1)"), 1)
+        self.assertEqual(labels.count("N(2,1,2,1)"), 1)
+        double_words = {member["word"] for member in
+                        previous.complete_double_h_fiber(10, (1, 6), (0, 5), False, True)["members"]}
+        self.assertTrue(double_words < {member["word"] for member in full["members"]})
+
+    def test_07_contact_readings_strict_decoding_and_complete_inverse(self) -> None:
+        expected = [1, 5, 18, 56, 160]
+        for index, n in enumerate(range(4, 9)):
+            row = branch.contact_reading_census(n, True)
+            self.assertEqual(row, self.result["finite_contact_reading_census"][index])
+            self.assertEqual(row["reading_count"], expected[index])
+            self.assertTrue(row["all_complete_contact_subfamily_fibers_matched"])
+            self.assertTrue(row["all_internal_external_and_eventual_bounds_checked"])
+        self.assertEqual(self.result["evidence_summary"]["contact_reading_count"], 11520)
+        self.assertEqual(self.result["evidence_summary"]["contact_key_count"], 9496)
+
+    def test_08_contact_family_contains_formerly_excluded_adjacent_pair(self) -> None:
+        rows = tuple(3 * index for index in range(6))
+        with self.assertRaises(previous.VerificationError):
+            previous.multi_h_parameters(18, (1, 4), rows)
+        member = branch.contact_member(18, (1, 4), rows, True, True)
+        self.assertEqual(member["area"] - even_descent_count(member["word"]), 6)
+        self.assertEqual(branch.fast_skeleton(member["word"])["label"], "N(2,1,2,1)")
+        self.assertEqual(branch.decode_contact(member["word"], True), ((1, 4), rows))
+        with self.assertRaises(branch.VerificationError):
+            branch.contact_record(18, (1, 2), rows)
+
+    def test_09_periodic_all_pairs_and_contact_sharp_law(self) -> None:
+        for rank in range(3, 11):
+            fiber = branch.periodic_contact_fiber(rank, rank <= 6, False)
+            self.assertEqual(fiber["complete_contact_subfamily_fiber_size"], math.comb(rank, 2))
+            candidates = [3 * index + 1 for index in range(rank)]
+            self.assertEqual(fiber["candidate_starts"], candidates)
+            self.assertEqual(fiber["heavy_start_pairs"],
+                             [list(pair) for pair in itertools.combinations(candidates, 2)])
+            self.assertEqual(fiber["external_size"], 0)
+            if rank >= 7:
+                self.assertEqual(branch.contact_eventual_sharp_maximum(rank), math.comb(rank, 2))
+                self.assertGreaterEqual(math.comb(rank, 2), 2 * rank + 1)
+                self.assertGreaterEqual(math.comb(rank, 2), rank + 6)
+
+    def test_10_finite_unrestricted_periodic_scope_is_not_overclaimed(self) -> None:
+        expected = {3: 3, 6: 15, 7: 21, 8: 28}
+        for rank, size in expected.items():
+            contact = branch.periodic_contact_fiber(rank, False, False)
+            full = branch.fixed_gap_fiber_from_key(contact["order"], 6, contact["area"],
+                                                  contact["signature"], False, True)
+            self.assertEqual(full["complete_actual_fixed_gap_fiber_size"], size)
+            self.assertTrue({member["skeleton"] for member in full["members"]} <= branch.CONTACT_LABELS)
+        for row in self.result["selected_examples"]["finite_periodic_unrestricted_fibers"]:
+            self.assertTrue(row["finite_unrestricted_check_only"])
+            self.assertFalse(row["arbitrary_rank_unrestricted_uniqueness_claimed"])
+
+    def test_11_high_rank_replays_have_honest_check_levels(self) -> None:
+        rows = self.result["periodic_contact_formula_replays"]
+        self.assertEqual([row["rank"] for row in rows], list(branch.CONTACT_SHARP_RANKS))
+        self.assertEqual(rows[-1]["complete_contact_subfamily_fiber_size"], math.comb(1000, 2))
+        self.assertEqual(rows[-1]["adjacent_contact_pair_count"], 999)
+        self.assertEqual(rows[-1]["nonadjacent_separated_double_h_pair_count"], math.comb(999, 2))
+        self.assertEqual(rows[-1]["representative_check_level"], "linear_loss_area_signature_checked")
+        self.assertEqual(branch.periodic_contact_formula_replay(1000), rows[-1])
+        self.assertEqual(branch.periodic_contact_formula_replay(25)["representative_check_level"],
+                         "component_loss_word_inverse_checked")
+
+    def test_12_four_end_byte_identity(self) -> None:
+        environment = dict(os.environ, PYTHONDONTWRITEBYTECODE="1", PYTHONPATH="src")
+        commands = [
+            [sys.executable, "-m", "typeb.transport.branch01_residual_fixed_gap_fibers"],
+            [sys.executable, "-O", "-m", "typeb.transport.branch01_residual_fixed_gap_fibers"],
+            [sys.executable, str(INDEPENDENT)],
+            [sys.executable, "-O", str(INDEPENDENT)],
+        ]
+        for command in commands:
+            with self.subTest(command=command):
+                completed = subprocess.run(command, cwd=ROOT, env=environment,
+                                           check=True, capture_output=True)
+                self.assertEqual(completed.stderr, b"")
+                self.assertEqual(completed.stdout, self.raw)
+
+    def test_13_no_overwrite_tamper_rejection_and_cumulative_registry(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "witness.json"
+            branch.write_new(self.result, path)
+            with self.assertRaises(branch.VerificationError):
+                branch.write_new(self.result, path)
+            path.write_bytes(path.read_bytes() + b" ")
+            with self.assertRaises(branch.VerificationError):
+                branch.verify_witness(path)
+        registry = yaml.safe_load(REGISTRY.read_text(encoding="utf-8"))
+        self.assertEqual(registry["snapshot"]["through_round"], 10)
+        self.assertEqual(registry["snapshot"]["claim_count"], 53)
+        self.assertEqual(len(registry["claims"]), 53)
+        self.assertTrue(registry["snapshot"]["gap_six_unrestricted_full_fibers_classified"])
+        self.assertFalse(registry["snapshot"]["arbitrary_gap_closed_form_multiplicities_classified"])
+        self.assertTrue(registry["snapshot"]["arbitrary_rank_unrestricted_periodic_contact_only"])
+        self.assertTrue(registry["snapshot"]["whole_periodic_R_group_classified"])
+        self.assertTrue(registry["snapshot"]["all_gap_six_cross_order_maximum_classified"])
+        for index, claim in enumerate(registry["claims"], 1):
+            self.assertEqual(claim["id"], f"B01-T{index:03d}")
+            self.assertFalse(claim["reads_target_coefficients"])
+            self.assertFalse(claim["solver_used"])
+            expected = (ROUND1_WITNESS_SHA256 if index <= 8 else
+                        ROUND2_WITNESS_SHA256 if index <= 15 else
+                        ROUND3_WITNESS_SHA256 if index <= 21 else
+                        ROUND4_WITNESS_SHA256 if index <= 27 else
+                        EXPECTED_WITNESS_SHA256 if index <= 33 else
+                        "ce051c0b8fcd75c2a442dc9d7defb02c88dafd6c22704aad57492366ae9ecab1" if index <= 37 else
+                        "cc451b2615e98a94ece797ba909dba0731a860948b13e1789732145f672f3b74" if index <= 41 else
+                        "57547763c4e851ea9b16b2af4eaaa81a04d5df56c104374d6286bdf73b9e2592" if index <= 45 else
+                        "0b37dea99688162f0f03f8748f49a3f29287e86b5719d41d20ab5c53610dd22c" if index <= 49 else
+                        "f741bdfb8df928773fbfb643da94634def39e61ce517816d9e09e3713b46c2a6")
+            self.assertEqual(claim["witnesses"][0]["sha256"], expected)
+
+    def test_14_frozen_identities_documents_and_no_target_solver(self) -> None:
+        self.assertEqual(sha256(MODULE), EXPECTED_MODULE_SHA256)
+        self.assertEqual(sha256(INDEPENDENT), EXPECTED_INDEPENDENT_SHA256)
+        self.assertEqual(sha256(ROOT / "README.md"), EXPECTED_ROOT_README_SHA256)
+        for path, expected in [
+            (ROOT / "src" / "typeb" / "transport" / "branch01_multi_h_signature_fibers.py", ROUND4_MODULE_SHA256),
+            (ROOT / "测试" / "只读分支01第004轮多H签名纤维验证.py", ROUND4_INDEPENDENT_SHA256),
+            (ROOT / "见证" / "运输" / "branch01-multi-h-signature-fibers.json", ROUND4_WITNESS_SHA256),
+            (ROOT / "src" / "typeb" / "transport" / "branch01_gap_five_token_fibers.py", ROUND3_MODULE_SHA256),
+            (ROOT / "测试" / "只读分支01第003轮gap五令牌纤维验证.py", ROUND3_INDEPENDENT_SHA256),
+            (ROOT / "见证" / "运输" / "branch01-gap-five-token-fibers.json", ROUND3_WITNESS_SHA256),
+            (ROOT / "src" / "typeb" / "transport" / "branch01_fixed_gap_cores.py", ROUND2_MODULE_SHA256),
+            (ROOT / "测试" / "只读分支01第002轮固定gap核心验证.py", ROUND2_INDEPENDENT_SHA256),
+            (ROOT / "见证" / "运输" / "branch01-fixed-gap-cores.json", ROUND2_WITNESS_SHA256),
+            (ROOT / "src" / "typeb" / "transport" / "branch01_gap_three_h_fibers.py", ROUND1_MODULE_SHA256),
+            (ROOT / "测试" / "只读分支01第001轮gap三H纤维验证.py", ROUND1_INDEPENDENT_SHA256),
+            (ROOT / "见证" / "运输" / "branch01-gap-three-h-fibers.json", ROUND1_WITNESS_SHA256),
+        ]:
+            self.assertEqual(sha256(path), expected, str(path))
+        theorem = ROOT / "文档" / "分支01" / "定理" / "剩余损失反演与gap六完整实际纤维.md"
+        thought = ROOT / "思维过程" / "分支01" / "第005轮-2026-12-11.md"
+        self.assertTrue(theorem.is_file())
+        self.assertTrue(thought.is_file())
+        combined = MODULE.read_text(encoding="utf-8") + INDEPENDENT.read_text(encoding="utf-8")
+        self.assertNotIn("ortools", combined)
+        self.assertNotIn("data/polynomials", combined)
+        self.assertNotIn("saved_target_compared\": True", combined)
+        independent = INDEPENDENT.read_text(encoding="utf-8")
+        self.assertNotIn("from typeb", independent)
+        self.assertNotIn("import typeb", independent)
+        self.assertNotIn("Path(", independent)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
