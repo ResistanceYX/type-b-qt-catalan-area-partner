@@ -1,16 +1,22 @@
 schema_version: 1
 snapshot:
-  through_round: 222
+  through_round: 225
   segment: 2
   base_volume: 主张登记.yaml
   base_through_round: 186
-  updated_on: "2026-12-10"
+  updated_on: "2026-12-11"
   original_problem_solved: false
   natural_target_independent_partner_found: false
   complete_stable_zone_proved: false
   complete_path_decomposition_for_general_n_proved: false
 notes:
-  - '第二卷从第187轮开始；第一卷主张登记.yaml固定覆盖第1—186轮、300条主张，原检查器继续按该封版口径运行。第二卷登记T287—T415，共129条，两卷合计429条；依赖检查时合并两卷编号，不把第一卷快照机械推进到222。'
+  - '第二卷从第187轮开始；第一卷主张登记.yaml固定覆盖第1—186轮、300条主张，原检查器继续按该封版口径运行。第二卷登记T287—T429，共143条，两卷合计443条；依赖检查时合并两卷编号，不把第一卷快照机械推进到225。'
+  - '第225轮证明Oblomkov深度r=1-min b_i及一般成对插入公式：切口高度h处插入01/10分别新增b=h/h+1，旧坐标不变，U增量由新增A^-项与交叉dinv精确给出，深度不降低。首次最低点01插入给出深度增1、U增2r+1的保权单射，精确实现下降支。'
+  - '第225轮另证明：保持旧坐标并新增旧最低坐标的任意插入至少有一个交叉dinv，故不能给同深度2r-1；首次最低点10插入增量为(2r-1)+N_m+N_(m+1)^before，恰为2r的源字集精确等于上一阶01嵌入像。完整Q_(n,r)递归及一般边际仍未证。唯一见证12484字节，SHA-256为624e69447bb3d601ad01aa014e839ca121d0686378bcf4f661acb5530d76192c；四端逐规范字节一致。不打包、不上传GitHub、不集中执行全仓测试、不开始第226轮。'
+  - '第224轮研究Oblomkov U单变量边际，不重开固定AST_B接口。任意阶证明包括深度r=-min h、隧道未匹配D数等于深度、左旋深度增减律、b坐标律及U精确增量。目标侧正确q-ballot面积层R_(n,r)=q^(-rho)B_(n+r,n-r)满足二步递归；若实际Q_(n,r)满足同递归，则由Q_(n,0)=C_n归纳得到任意阶边际。该假设尚未证明，一般边际仍未决。'
+  - '第224轮有限证据为一至十阶area/U/V边际逐系数相等（250952条路径或字）、一至七阶35个深度层相等及27个U递归单元；这些不升级为任意阶定理。Type C/B zeta、隧道xi、Nelson nu、负块反射和0u1v简易增量均保存精确反例。唯一正式见证280327字节，SHA-256为47ef84d7a329e1f400897f401cb7fbdae6e5bc7ab691d453d526c5c440d441bd；四端逐规范字节一致。不构造自然partner或第二指数，不打包、不上传GitHub、不集中执行全仓测试、不开始第225轮。'
+  - '第223轮按预定路线转向Oblomkov m=1平衡路径多项式的AST_B直接接口判定。文献定义U=dinv_1+A^-、V=dinv_1+A^+与hook—partition公式U=H_1+c、V=n^2-2|alpha|+H_1+c在一至八阶17576条平衡字上独立交叉复现，反转补路径交换U,V。零路径Z_n=(NE)^n的AST_B像0^n1^n给出(area,U,V)=(0,n^2,0)，满路径F_n=N^(2n)的像0^(n-1)1^n0给出(n^2,(n-1)^2,1)，故area=U∘b对所有n>=1失败，area=V∘b对所有n>=2失败。把U当面积时，Z_n产生候选键(0,0)，而U+V>=n排除Oblomkov多项式的常数项，故该联合分布方向任意阶不可能；把V当面积时，二阶三个完整多项式两两不同。'
+  - '第223轮一至八阶area、U∘b、V∘b的单变量边际相同只是有限巧合，不产生保面积双射或第二指数。唯一正式见证592042字节，SHA-256为1f6da30cd28e605ef17148654a32960c590f4162840d87796236e452eea5b5cd；四端逐规范字节一致。本轮不证伪Oblomkov一般猜想，不排除其他双射、旋转或预处理；固定接口失败后按预定停止，不加端点补项，不构造自然partner、实际个体第二指数、完整目标分解或原问题解答。'
   - '第222轮把面积7终端gap 5残差推广为任意面积、任意阶完整二元实际纤维。原语分量面积—偶峰引理排除a-e=2，并迫使a-e=3的重删路径为无普通终端行的H型；共同零行和偶递降集唯一恢复H(n-4;O),H(n-2;O)，没有第三实际成员。每面积a的键数为binomial(n-5,a-4)，面积生成函数为x^4(1+x)^(n-5)。'
   - '第222轮唯一正式见证165898字节，SHA-256为22812a9e4fee5299c2eb488e08be2e65d5dea897db654a8f77f7a203da3970ba。一至八阶全路径17576条、原语分量22254个；27个固定面积完整普查单元共22899条实际路径，126个目标纤维均为二元，额外实际成员0；四端逐规范字节一致。有限计算不替代任意阶证明。原问题未解决，不开始第223轮，不制作更新包。'
   - '第221轮把面积7旧下界的五类来源逐项归因到完整实际纤维。十三阶基词的任意阶损失提升、旧二元／三元统一reading、52键固定模板和第211轮xs014的s-r=3迁移充要条件共同证明：碰撞键下界仍为L_C，完整实际亏缺归因加强为L_D+max(n-17,0)+1_(n>=12)。'
@@ -3385,3 +3391,265 @@ claims:
     - T413
     - T414
     boundary: 有限普查不是任意阶完备性的逻辑前提；未构造自然area partner、实际个体第二指数、任意阶实际保存目标或完整目标分解，原问题未解决。不开始第223轮，不制作更新包，不上传GitHub，不集中执行全仓测试
+
+  - id: T416
+    title: Oblomkov平衡路径统计量、hook—partition交叉公式与反转对称的独立复现
+    type: literature_reproduction_with_finite_computation
+    status: reproduced_direct_hook_formulas_and_reversal_symmetry
+    orders: "直接定义、hook—partition恒等式、反转补路径和差式在一至八阶17576条AST_B平衡像上逐字核验；任意阶数学身份按所引文献复现登记，不把有限穷举升级为外部定理证明"
+    assumptions:
+      - "平衡字含n个0和n个1，1为N、0为E；e_i为第i个N之前的E数，b_i=i-e_i"
+      - "U=dinv_1+A^-、V=dinv_1+A^+及定理10.2的m=1 hook—partition公式按Oblomkov文献独立转写；c_(1,n)(alpha)=sum_i[2(alpha_i-(n+1-i))-1]_+"
+      - "AST_B双射采用第100节已发表构造的项目复现；第157轮同名A^±是旋转轨道正负高度面积，不是本轮Oblomkov统计量"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第229.1节及公式229.1—229.9；当前正文：文档/定理/Oblomkov平衡路径ASTB接口.md"
+    code: ["src/typeb/transport/oblomkov_astb_interface.py::validate_balanced_word", "src/typeb/transport/oblomkov_astb_interface.py::statistics", "src/typeb/transport/oblomkov_astb_interface.py::hook_partition_statistics", "src/typeb/transport/oblomkov_astb_interface.py::order_census", "测试/只读Oblomkov_ASTB接口验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/运输/oblomkov-astb-interface.json"
+        sha256: "1f6da30cd28e605ef17148654a32960c590f4162840d87796236e452eea5b5cd"
+    depends_on: [T061, T117]
+    boundary: "一至八阶直接定义与hook形式、反转交换U,V及U-V=2|alpha|-n^2均一致，只是外部恒等式的独立有限复核；不宣称新外部定理，不证明或否证Oblomkov一般Type B shuffle猜想，不把第157轮同名面积当作已做接口。"
+
+  - id: T417
+    title: AST_B固定接口的任意阶端点障碍与U面积方向常数项排除
+    type: arbitrary_order_theorem
+    status: proved_endpoint_obstructions_and_no_constant_term_exclusion
+    orders: "端点公式及两种逐点面积排除适用于所示任意阶；U面积方向的联合分布排除适用于任意n>=1"
+    assumptions:
+      - "mathfrak b为第100节AST_B双射，Z_n=(NE)^n、F_n=N^(2n)；第100节给出b(Z_n)=0^n1^n、b(F_n)=0^(n-1)1^n0"
+      - "Oblomkov路径多项式为P_hat_(n,1)(q,t)=sum_w q^U(w)t^V(w)；候选联合分布只比较(area,V∘b)与(area,U∘b)两种固定接口"
+      - "U+V=2dinv_1+sum_i|2b_i-1|，而每个奇数|2b_i-1|>=1"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第229.2节及公式229.10—229.15；当前正文：文档/定理/Oblomkov平衡路径ASTB接口.md"
+    code: ["src/typeb/transport/oblomkov_astb_interface.py::endpoint_certificate", "src/typeb/transport/oblomkov_astb_interface.py::arbitrary_order_obstruction", "src/typeb/transport/oblomkov_astb_interface.py::order_census", "测试/只读Oblomkov_ASTB接口验证.py::endpoint_certificate"]
+    witnesses:
+      - path: "见证/运输/oblomkov-astb-interface.json"
+        sha256: "1f6da30cd28e605ef17148654a32960c590f4162840d87796236e452eea5b5cd"
+    depends_on: [T061, T117, T416]
+    boundary: "Z_n给出(area,U,V)=(0,n^2,0)，F_n给出(n^2,(n-1)^2,1)，故area=U∘b对每个n>=1失败，area=V∘b对每个n>=2失败且一阶为例外。把U当面积时Z_n产生(0,0)，而U+V>=n使P_hat_(n,1)无常数项，所以该联合分布方向任意阶不相等。这不排除其他双射、旋转、预处理或非固定接口。"
+
+  - id: T418
+    title: V面积方向二阶完整联合分布反例与一至八阶有限边际巧合
+    type: exact_counterexample_with_finite_computation
+    status: disproved_second_fixed_joint_distribution_at_order_two_and_recorded_finite_marginals
+    orders: "二阶六条路径为完整精确反例；单变量边际、逐点计数和联合分布表只覆盖一至八阶17576条实际路径"
+    assumptions:
+      - "把V∘b当面积时唯一待比较的第二坐标为area；把U∘b当面积时唯一待比较的第二坐标为V∘b"
+      - "C_2^-(q,t)=sum_D q^area(D)t^V(b(D))，C_2^+(q,t)=sum_D q^area(D)t^U(b(D))；名称只区分方向，不暗示目标恒等式"
+      - "逐点相等、单变量边际相等和双变量联合分布相等是三种不同命题"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第229.3—229.4节及公式229.16—229.20；当前正文：文档/定理/Oblomkov平衡路径ASTB接口.md"
+    code: ["src/typeb/transport/oblomkov_astb_interface.py::path_record", "src/typeb/transport/oblomkov_astb_interface.py::counter_rows", "src/typeb/transport/oblomkov_astb_interface.py::order_census", "测试/只读Oblomkov_ASTB接口验证.py::order_census"]
+    witnesses:
+      - path: "见证/运输/oblomkov-astb-interface.json"
+        sha256: "1f6da30cd28e605ef17148654a32960c590f4162840d87796236e452eea5b5cd"
+    depends_on: [T061, T117, T416, T417]
+    boundary: "二阶P_hat_(2,1)=t^4+qt+qt^3+q^2t^2+q^3t+q^4，C_2^-=1+qt+qt^3+q^2t^2+q^3t^4+q^4t，C_2^+=t^4+qt+qt^3+q^2t^2+q^3+q^4t，三者两两不同，故两种固定接口联合分布均在二阶失败。area、U∘b、V∘b的一至八阶单变量边际相同仅为有限巧合，不产生保面积双射、自然第二指数或任意阶边际定理；第二方向没有宣称任意阶差式。"
+
+  - id: T419
+    title: Oblomkov—AST_B固定接口四端证据与停止边界
+    type: engineering_certificate
+    status: verified_four_end_consistency_and_fixed_interface_stop
+    orders: "正式见证覆盖一至八阶17576条路径、27个端点阶点及二阶完整记录；四端输出逐规范字节一致"
+    assumptions:
+      - "主端与标准库独立端分别重建AST_B像及Oblomkov统计量；普通与python3 -O均用显式require而非assert"
+      - "唯一正式见证只写一次；--verify只读比较，不覆盖、不用--force例行重建"
+      - "本轮验收为第223轮及受机械同步影响的直接前序定向检查，不是集中全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第229.5节及第223轮日志；当前正文：文档/定理/Oblomkov平衡路径ASTB接口.md"
+    code: ["src/typeb/transport/oblomkov_astb_interface.py::build_analysis", "src/typeb/transport/oblomkov_astb_interface.py::write_new", "src/typeb/transport/oblomkov_astb_interface.py::verify_witness", "测试/只读Oblomkov_ASTB接口验证.py::main", "测试/test_oblomkov_astb_interface.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-astb-interface.json"
+        sha256: "1f6da30cd28e605ef17148654a32960c590f4162840d87796236e452eea5b5cd"
+    depends_on: [T061, T117, T416, T417, T418]
+    boundary: "唯一正式见证592042字节，SHA-256为1f6da30cd28e605ef17148654a32960c590f4162840d87796236e452eea5b5cd。固定直接AST_B接口按第223轮预定条件停止，不添加端点补项；不证伪Oblomkov猜想，不排除其他接口，不构造自然area partner、实际个体第二指数、任意阶实际保存目标或完整目标分解，原问题未解决。不开始第224轮，不制作更新包，不上传GitHub，不集中执行全仓测试"
+
+
+  - id: T420
+    title: Oblomkov平衡字的深度、隧道未配对数与左旋统计量的任意阶公式
+    type: arbitrary_order_theorem
+    status: proved_depth_tunnel_rotation_and_exact_U_increment_formulas
+    orders: "所有n>=1及所有平衡字；一至八阶17576字仅作逐字重放"
+    assumptions:
+      - "h_i为前i步中1与0的个数差，r(w)=-min h_i；隧道按高度匹配U/D"
+      - "L为左旋一位；Oblomkov b_i、dinv_1、A^-与U沿用第229节，不与第157轮同名面积混同"
+      - "首步为1时N_0,N_1,N_2,N_<0只统计截断序列b_2,...,b_n"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第230.1—230.3节，定理230.1—230.3及公式230.2—230.8；当前正文：文档/定理/Oblomkov深度分层边际.md"
+    code: ["src/typeb/transport/oblomkov_depth_marginal.py::depth", "src/typeb/transport/oblomkov_depth_marginal.py::tunnel_unmatched", "src/typeb/transport/oblomkov_depth_marginal.py::left_rotation", "src/typeb/transport/oblomkov_depth_marginal.py::rotation_certificate", "测试/只读Oblomkov深度边际验证.py::rotation_certificate"]
+    witnesses:
+      - path: "见证/运输/oblomkov-depth-marginal.json"
+        sha256: "47ef84d7a329e1f400897f401cb7fbdae6e5bc7ab691d453d526c5c440d441bd"
+    depends_on: [T416]
+    boundary: "r=0恰为普通Dyck字，r=n恰为0^n1^n；首步1/0分别使深度增1/减1。b坐标与U增量有闭式，但U增量还读取低位b值，不能只由深度决定。该定理不证明面积边际，也不构造第二指数。"
+
+  - id: T421
+    title: 正确q-ballot面积层的二步递归与Oblomkov边际的条件化简
+    type: arbitrary_order_theorem_with_explicit_unproved_hypothesis
+    status: proved_target_recurrence_and_conditional_reduction_not_U_recurrence
+    orders: "目标侧递归适用于所有n>=2、1<=r<=n；条件化简适用于所有阶，但实际U侧递归假设尚未建立"
+    assumptions:
+      - "R_(n,r)=q^(-rho_(n,r))B_(n+r,n-r)，B_(a,b)=B_(a-1,b)+q^aB_(a,b-1)，rho按第230.4节定义"
+      - "Q_(n,r)为深度r平衡字的U生成函数；普通Dyck上dinv/area定理给出Q_(n,0)=C_n"
+      - "二步展开只在r>=1且相应参数合法时使用，r=0不能机械展开"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第230.4节，定理230.4—230.5及公式230.9—230.13。R_(n,r)递归为q^(2r-1)R_(n-1,r-1)+(q^(2r-1)+q^(2r))R_(n-1,r)+q^(2r)R_(n-1,r+1)，省略越界项；若Q满足同式，则逐层归纳并求和得到Q_n=A_n。"
+    code: ["src/typeb/transport/oblomkov_depth_marginal.py::depth_target_distribution", "src/typeb/transport/oblomkov_depth_marginal.py::target_two_step_recurrence", "测试/只读Oblomkov深度边际验证.py::target_recurrence"]
+    witnesses:
+      - path: "见证/运输/oblomkov-depth-marginal.json"
+        sha256: "47ef84d7a329e1f400897f401cb7fbdae6e5bc7ab691d453d526c5c440d441bd"
+    depends_on: [T416, T420]
+    boundary: "这是目标侧任意阶定理加明确的条件命题，不是实际U侧递归的证明。二至三十阶464个目标递归重放只作回归。普通ballot数的高斯差式不能直接q化，第16节已要求使用递推定义的q-ballot多项式。"
+
+  - id: T422
+    title: Oblomkov边际固定预处理与简易反射递推的精确失败反例
+    type: exact_counterexamples
+    status: rejected_explicit_zeta_bridge_block_and_concatenation_candidates
+    orders: "各反例只覆盖所列最小或指定阶；固定字变换表另为二至五阶有限排除，不外推为所有预处理的不可能"
+    assumptions:
+      - "zeta_B/zeta_C为既有发表映射的项目复现；xi与nu分别为隧道匹配和Nelson最低点双射"
+      - "负块候选逐零返回本原负块补字；0u1v候选增量为2k+1，其中k为u的阶"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第230.6节。1001在Type C zeta下面积为3而U=2，在xi下面积1，在nu下面积3；100101在Type B zeta下面积6而U=5；01到10使U=1而面积0，二/三阶反射像只有2/5个；u=1100,v=空时011001实际U增量4而非5。"
+    code: ["src/typeb/transport/oblomkov_depth_marginal.py::xi_image", "src/typeb/transport/oblomkov_depth_marginal.py::nelson_image", "src/typeb/transport/oblomkov_depth_marginal.py::primitive_block_reflection", "src/typeb/transport/oblomkov_depth_marginal.py::fixed_interface_counterexamples", "测试/只读Oblomkov深度边际验证.py::counterexamples"]
+    witnesses:
+      - path: "见证/运输/oblomkov-depth-marginal.json"
+        sha256: "47ef84d7a329e1f400897f401cb7fbdae6e5bc7ab691d453d526c5c440d441bd"
+    depends_on: [T416]
+    boundary: "只排除明确写出的逐字公式、固定映射或简易增量；不证伪Oblomkov一般猜想，不排除其他双射、旋转、保权重排或分拆对应，也不把二阶zeta_B巧合外推。"
+
+  - id: T423
+    title: Oblomkov面积边际十阶扩展与深度细分七阶有限证据
+    type: finite_computation
+    status: verified_ten_total_marginals_and_seven_depth_refined_orders
+    orders: "总面积边际1<=n<=10；深度层1<=n<=7；实际U二步递归2<=n<=7、1<=r<=n"
+    assumptions:
+      - "实际路径面积、平衡字U与V分别直接枚举；V另受第229节反转对称支持但仍独立重算"
+      - "深度目标层使用T421的正确q-ballot递推，不使用已排除的简单高斯差式"
+      - "有限覆盖不是任意阶证明，不产生保权双射"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第230.5节及公式230.14—230.15。十阶对象数依次为2,6,20,70,252,924,3432,12870,48620,184756，总计250952；一至七阶35层、4706字逐层相等，27个实际递归单元成立。"
+    code: ["src/typeb/transport/oblomkov_depth_marginal.py::marginal_census", "src/typeb/transport/oblomkov_depth_marginal.py::depth_census", "src/typeb/transport/oblomkov_depth_marginal.py::u_two_step_recurrence_replay", "测试/只读Oblomkov深度边际验证.py::build_analysis"]
+    witnesses:
+      - path: "见证/运输/oblomkov-depth-marginal.json"
+        sha256: "47ef84d7a329e1f400897f401cb7fbdae6e5bc7ab691d453d526c5c440d441bd"
+    depends_on: [T416, T420, T421]
+    boundary: "一般n的Q_n=A_n仍未证明，有限深度层相等和有限递归不得升级为定理230.5的假设已满足。没有识别自然area partner、实际个体第二指数或完整目标分解。"
+
+  - id: T424
+    title: Oblomkov深度边际四端证据、唯一见证与未决停止边界
+    type: engineering_certificate
+    status: verified_four_end_consistency_and_explicitly_unsolved_general_marginal
+    orders: "主端与标准库独立端普通／优化四份完整输出逐规范字节一致；专项覆盖十阶边际、七阶深度、八阶旋转及三十阶目标递归"
+    assumptions:
+      - "主端调用既有统计与q-ballot接口；独立端只使用标准库并重新生成全部对象"
+      - "公共检查使用显式require；唯一见证只在四端一致后首次写入，不覆盖、不用--force例行重建"
+      - "本轮只运行聚焦专项及直接前序定向回归，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第230.7节及第224轮日志；唯一见证280327字节，SHA-256为47ef84d7a329e1f400897f401cb7fbdae6e5bc7ab691d453d526c5c440d441bd；主模块与独立端SHA-256分别为0dd5be9c2390d15c02e9c535e77b7a6129e5ec74b471532f0d12ae286610e419、857bf7f6622905d2f56a2532ef4d40115724fecc1bc126a3f98834ddc443bf66。"
+    code: ["src/typeb/transport/oblomkov_depth_marginal.py::build_analysis", "src/typeb/transport/oblomkov_depth_marginal.py::write_new", "src/typeb/transport/oblomkov_depth_marginal.py::verify_witness", "测试/只读Oblomkov深度边际验证.py::main", "测试/test_oblomkov_depth_marginal.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-depth-marginal.json"
+        sha256: "47ef84d7a329e1f400897f401cb7fbdae6e5bc7ab691d453d526c5c440d441bd"
+    depends_on: [T416, T420, T421, T422, T423]
+    boundary: "一般阶边际仍未决；自然partner、实际个体第二指数、任意阶实际保存目标、完整目标分解和原问题均未解决。不打包、不上传GitHub、不集中执行全仓测试、不自动开始第225轮。"
+
+  - id: T425
+    title: Oblomkov平衡字深度等于最低b坐标的补数
+    type: arbitrary_order_theorem
+    status: proved_depth_equals_one_minus_minimum_b
+    orders: "所有n>=1及所有平衡字；一至十阶250952字仅作有限回归"
+    assumptions:
+      - "第i个1之前有e_i个0，b_i=i-e_i；h_j为前j步中1与0的个数差，r=-min h_j"
+      - "第i个1之前高度为b_i-1，末个1之后只含0且b_n=n-e_n>=0"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第231.1节定理231.1及公式231.1—231.3。首段、相邻1之间和末段给出min h=min(0,min b_i-1)；b_1<=1使0项恒不生效，故r=1-min b_i。当前正文：文档/定理/Oblomkov最低坐标插入与递归障碍.md"
+    code: ["src/typeb/transport/oblomkov_min_coordinate_insertion.py::depth_coordinate_certificate", "src/typeb/transport/oblomkov_min_coordinate_insertion.py::first_minimum_census", "测试/只读Oblomkov最低坐标插入验证.py::depth_coordinate_certificate"]
+    witnesses:
+      - path: "见证/运输/oblomkov-min-coordinate-insertion.json"
+        sha256: "624e69447bb3d601ad01aa014e839ca121d0686378bcf4f661acb5530d76192c"
+    depends_on: [T416, T420]
+    boundary: "该公式统一各深度层并取代探索中的max(0,1-min b_i)，但不单独给出U递归、面积边际或第二指数。"
+
+  - id: T426
+    title: 任意切口01／10成对插入的b坐标、U交叉公式与深度不降低律
+    type: arbitrary_order_theorem
+    status: proved_general_pair_insertion_coordinate_crossing_and_depth_formulas
+    orders: "所有平衡字、所有合法切口及两种字母对；一至七阶134140次插入仅作有限回归"
+    assumptions:
+      - "切口前有k个1、ell个0且高度h=k-ell；新坐标插入b序列第k+1位"
+      - "a^-(c)=1-2c（c<=0），否则为0；C_k(b,c)按第231.2节统计新旧dinv_1交叉对"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第231.2节定理231.2及公式231.4—231.7。01/10分别新增b=h/h+1，旧b不变；Delta U=a^-(c)+C_k(b,c)。最低旧坐标仍保留，故插入不能降低深度。"
+    code: ["src/typeb/transport/oblomkov_min_coordinate_insertion.py::crossing_count", "src/typeb/transport/oblomkov_min_coordinate_insertion.py::pair_insertion_certificate", "src/typeb/transport/oblomkov_min_coordinate_insertion.py::general_insertion_census", "测试/只读Oblomkov最低坐标插入验证.py::pair_insertion_certificate"]
+    witnesses:
+      - path: "见证/运输/oblomkov-min-coordinate-insertion.json"
+        sha256: "624e69447bb3d601ad01aa014e839ca121d0686378bcf4f661acb5530d76192c"
+    depends_on: [T425]
+    boundary: "只排除一次普通成对插入实现深度降低源支；不排除复合旋转、非局部删除、拼接、全局求和或其他保权双射。"
+
+  - id: T427
+    title: 首次最低点01插入的任意阶保权单射与下降支恒等式
+    type: arbitrary_order_theorem
+    status: proved_injective_weighted_depth_plus_one_embedding
+    orders: "所有n>=1及所有原深度r>=0；一至十阶250952个像逐字检查单射与逆删除"
+    assumptions:
+      - "t(w)为首次达到最低高度的切口，F(w)=I_(t(w),01)(w)"
+      - "Q_(n,r)是深度r平衡字的U生成函数；B_n^(r)为相应字集"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第231.3节定理231.3及公式231.8—231.10。首次性排除切口前的旧最低坐标，最低性排除其余潜在交叉，故r(Fw)=r+1且Delta U=2r+1。像有唯一最低点，两侧01可逆删除，故F单射；x^(2r-1)Q_(n-1,r-1)等于F(B_(n-1)^(r-1))像上的U生成函数。"
+    code: ["src/typeb/transport/oblomkov_min_coordinate_insertion.py::first_minimum_cut", "src/typeb/transport/oblomkov_min_coordinate_insertion.py::first_minimum_01_certificate", "src/typeb/transport/oblomkov_min_coordinate_insertion.py::first_minimum_census", "测试/只读Oblomkov最低坐标插入验证.py::first_minimum_01_certificate"]
+    witnesses:
+      - path: "见证/运输/oblomkov-min-coordinate-insertion.json"
+        sha256: "624e69447bb3d601ad01aa014e839ca121d0686378bcf4f661acb5530d76192c"
+    depends_on: [T421, T425, T426]
+    boundary: "这是目标下降支的精确部分实现，右边只对F像求和；没有覆盖整个新深度层，也没有证明完整二步递归或一般阶边际。"
+
+  - id: T428
+    title: 最低坐标插入障碍、首次最低点10精确增量与偶数平移源集分类
+    type: arbitrary_order_theorem
+    status: proved_crossing_obstruction_reverse_increment_and_exact_source_set
+    orders: "最低坐标障碍与10公式适用于所有r>=1；源集分类适用于所有n>=1并含空字约定"
+    assumptions:
+      - "m=1-r，N_m统计旧最低坐标数，N_(m+1)^before只统计首次最低点切口之前的次低坐标"
+      - "S_n为满足N_m=1且N_(m+1)^before=0的非Dyck平衡字；B_0={空}且F(空)=01"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第231.4—231.5节定理231.4—231.6及公式231.11—231.14。任意新增旧最低坐标都与一个旧最低坐标形成差0交叉，故Delta U>=2r而非2r-1。首次最低点10插入满足Delta U=(2r-1)+N_m+N_(m+1)^before；等号源集S_n精确等于F(B_(n-1))，逆操作为删除唯一首次最低谷01。"
+    code: ["src/typeb/transport/oblomkov_min_coordinate_insertion.py::minimum_coordinate_census", "src/typeb/transport/oblomkov_min_coordinate_insertion.py::first_minimum_10_certificate", "src/typeb/transport/oblomkov_min_coordinate_insertion.py::even_shift_source_inverse_certificate", "测试/只读Oblomkov最低坐标插入验证.py::even_shift_source_inverse_certificate"]
+    witnesses:
+      - path: "见证/运输/oblomkov-min-coordinate-insertion.json"
+        sha256: "624e69447bb3d601ad01aa014e839ca121d0686378bcf4f661acb5530d76192c"
+    depends_on: [T425, T426, T427]
+    boundary: "源字数恒为上一阶平衡字总数是源集恒等式的推论，不是同深度偶数目标支已经闭合。障碍只覆盖保持旧坐标并新增最低坐标的插入，以及明确写出的首次最低点10操作。"
+
+  - id: T429
+    title: 第225轮四端证据、最低坐标插入有限普查与完整递归未决边界
+    type: engineering_certificate_with_finite_computation
+    status: verified_four_end_consistency_and_explicitly_unclosed_recurrence
+    orders: "首次最低点及深度回归1<=n<=10；一般全切口插入1<=n<=7；最低坐标插入1<=n<=8"
+    assumptions:
+      - "主端调用既有Oblomkov统计与深度接口；独立端只使用标准库并重新生成全部对象"
+      - "公共检查使用显式require；唯一见证只在四端一致后首次写入，不覆盖旧见证、不用--force"
+      - "只运行本轮聚焦专项及直接前序定向回归，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第231.7节及第225轮日志。有限回归共检查250952字及其01像、134140次一般插入、94846次最低坐标插入；零交叉最低坐标案例为0。唯一见证12484字节，SHA-256为624e69447bb3d601ad01aa014e839ca121d0686378bcf4f661acb5530d76192c；主模块与独立端SHA-256分别为388edc737f1a076b896bb8d9b7dd04d4c4cc11b40617ec2f97468ab3e0816f8e、c6622b70995f9c6cea5984dd71d9d6da85a98d90851861c862599ae3fc07183c。"
+    code: ["src/typeb/transport/oblomkov_min_coordinate_insertion.py::build_analysis", "src/typeb/transport/oblomkov_min_coordinate_insertion.py::write_new", "src/typeb/transport/oblomkov_min_coordinate_insertion.py::verify_witness", "测试/只读Oblomkov最低坐标插入验证.py::main", "测试/test_oblomkov_min_coordinate_insertion.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-min-coordinate-insertion.json"
+        sha256: "624e69447bb3d601ad01aa014e839ca121d0686378bcf4f661acb5530d76192c"
+    depends_on: [T420, T421, T425, T426, T427, T428]
+    boundary: "有限回归不是任意阶证明的逻辑前提。完整Q_(n,r)递归、一般阶边际、自然partner、实际个体第二指数、任意阶实际保存目标、完整目标分解和原问题均未解决。不打包、不上传GitHub、不集中执行全仓测试、不自动开始第226轮。"
