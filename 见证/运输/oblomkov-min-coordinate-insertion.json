@@ -1,0 +1,357 @@
+{
+  "arbitrary_order_results": {
+    "depth_formula": "r(w)=1-min_i b_i for every nonempty balanced word",
+    "even_shift_source_characterization": "The even-shift 10 sources are exactly the previous-order first-minimum 01 images: delete their unique deepest 01 at the first old minimum and apply F to recover them.",
+    "first_minimum_01": "F is injective, has a unique lowest image cut, raises depth r to r+1, and adds exactly 2r+1=2(r+1)-1 to U.",
+    "first_minimum_10": "For r>=1 and m=1-r, Delta U=(2r-1)+N_m+N_(m+1)^before; equality with 2r holds exactly when N_m=1 and N_(m+1)^before=0.",
+    "minimum_coordinate_obstruction": "For r>=1, every insertion preserving old b and adding the old minimum b=1-r has at least one crossing and Delta U>=2r, never 2r-1.",
+    "pair_insertion_U": "Delta U=(1-2c if c<=0 else 0)+C_k(b,c), with C_k the displayed old/new dinv_1 crossing count.",
+    "pair_insertion_b": "At a cut of height h with k preceding ones, 01 inserts b=h and 10 inserts b=h+1 at position k+1; every old b is unchanged.",
+    "pair_insertion_depth": "Every such insertion has depth at least the old depth; hence a single insertion cannot realize the depth-lowering source branch.",
+    "proof_location": "文档/定理/Oblomkov最低坐标插入与递归障碍.md, Theorems 231.1--231.6"
+  },
+  "evidence_summary": {
+    "finite_computation_is_not_general_proof": true,
+    "first_minimum_injective_images": 250952,
+    "first_minimum_orders": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "first_minimum_words": 250952,
+    "general_U_depth_recurrence_remains_unproved": true,
+    "general_insertion_operations": 134140,
+    "general_insertion_orders": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "general_marginal_remains_unresolved": true,
+    "minimum_coordinate_insertions": 94846,
+    "minimum_coordinate_orders": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "zero_crossing_minimum_coordinate_cases": 0
+  },
+  "exact_examples": [
+    {
+      "01_delta": 3,
+      "10_crossings": 2,
+      "10_delta": 3,
+      "10_exactly_even_shift": false,
+      "b": [
+        1,
+        0
+      ],
+      "cut": 3,
+      "depth": 1,
+      "insert_01": "100011",
+      "insert_10": "100101",
+      "word": "1001"
+    },
+    {
+      "01_delta": 3,
+      "10_crossings": 3,
+      "10_delta": 4,
+      "10_exactly_even_shift": false,
+      "b": [
+        1,
+        1,
+        0
+      ],
+      "cut": 5,
+      "depth": 1,
+      "insert_01": "10100011",
+      "insert_10": "10100101",
+      "word": "101001"
+    },
+    {
+      "01_delta": 5,
+      "10_crossings": 1,
+      "10_delta": 4,
+      "10_exactly_even_shift": true,
+      "b": [
+        -1,
+        0
+      ],
+      "cut": 2,
+      "depth": 2,
+      "insert_01": "000111",
+      "insert_10": "001011",
+      "word": "0011"
+    },
+    {
+      "01_delta": 3,
+      "10_crossings": 2,
+      "10_delta": 3,
+      "10_exactly_even_shift": false,
+      "b": [
+        0,
+        0
+      ],
+      "cut": 1,
+      "depth": 1,
+      "insert_01": "001101",
+      "insert_10": "010101",
+      "word": "0101"
+    }
+  ],
+  "finite_first_minimum_censuses": [
+    {
+      "even_shift_sources_equal_previous_01_images": true,
+      "injective_01_images": 2,
+      "order": 1,
+      "records_sha256": "fb6659b266063ebe6495e560fcaba5fca8e5233d80795a40863314307a835ce6",
+      "reverse_10_exactly_even_shift_words": 1,
+      "reverse_10_words": 1,
+      "sorted_01_images_sha256": "9c79beb7af0a59aa1169144fe39f9b97fce5d56dd20e34e4dffb3ad11697401d",
+      "words": 2
+    },
+    {
+      "even_shift_sources_equal_previous_01_images": true,
+      "injective_01_images": 6,
+      "order": 2,
+      "records_sha256": "5aabad0fb2adb3902cc83a2e1f83807c73c99819a5ca51a7a293c90afc0248d4",
+      "reverse_10_exactly_even_shift_words": 2,
+      "reverse_10_words": 4,
+      "sorted_01_images_sha256": "3e0cfd3ddbd879d4c6c1852a55c14acbaabfc3c365b8d79d6927af3f90b07ba4",
+      "words": 6
+    },
+    {
+      "even_shift_sources_equal_previous_01_images": true,
+      "injective_01_images": 20,
+      "order": 3,
+      "records_sha256": "e5b8426f97f7b96cb116b3e029e71f26108a37a6cda91fbb8d1b254c372c967d",
+      "reverse_10_exactly_even_shift_words": 6,
+      "reverse_10_words": 15,
+      "sorted_01_images_sha256": "37aecabac83770a6b2015f48601571cf20bb53db05ceffcf6174b13c20c950d7",
+      "words": 20
+    },
+    {
+      "even_shift_sources_equal_previous_01_images": true,
+      "injective_01_images": 70,
+      "order": 4,
+      "records_sha256": "e8b8ce0f0524a927911e9df73172efbeb13b16bef67c2e12a4ef9d515f4e6675",
+      "reverse_10_exactly_even_shift_words": 20,
+      "reverse_10_words": 56,
+      "sorted_01_images_sha256": "1d440620a130d63525eba01723e94819299ae772974e2636c2ba4fa923077522",
+      "words": 70
+    },
+    {
+      "even_shift_sources_equal_previous_01_images": true,
+      "injective_01_images": 252,
+      "order": 5,
+      "records_sha256": "b6951d0c8c2e0bf9948f859d45994ed5269b910783a0c37c51864786291a0387",
+      "reverse_10_exactly_even_shift_words": 70,
+      "reverse_10_words": 210,
+      "sorted_01_images_sha256": "4262da376da970051a744145099796e70ea7aa7d058faf265dbc4de7318cfa5b",
+      "words": 252
+    },
+    {
+      "even_shift_sources_equal_previous_01_images": true,
+      "injective_01_images": 924,
+      "order": 6,
+      "records_sha256": "15386e05b7792aa120478de09e224e63ac8235d2ef3db71ada69115948ee60e5",
+      "reverse_10_exactly_even_shift_words": 252,
+      "reverse_10_words": 792,
+      "sorted_01_images_sha256": "249613499a97a77d3c08d87dab264d98d5b6a4c86a576f4b9c6ae722259fb285",
+      "words": 924
+    },
+    {
+      "even_shift_sources_equal_previous_01_images": true,
+      "injective_01_images": 3432,
+      "order": 7,
+      "records_sha256": "3acac270a715757edf22766fef499739814a71d02a8e5d1bde3521d343cad4cc",
+      "reverse_10_exactly_even_shift_words": 924,
+      "reverse_10_words": 3003,
+      "sorted_01_images_sha256": "e15b57821dcdcf7d91794656cb7fdcff1f2c35ad4316c1b7422b2c521f91f007",
+      "words": 3432
+    },
+    {
+      "even_shift_sources_equal_previous_01_images": true,
+      "injective_01_images": 12870,
+      "order": 8,
+      "records_sha256": "293566537eecea3071124957731914d3f1c6d00d809a227716946b7aec37191f",
+      "reverse_10_exactly_even_shift_words": 3432,
+      "reverse_10_words": 11440,
+      "sorted_01_images_sha256": "e4c8c0869d5eaf4b1d7bf98d69ebd28951e62ff7cbb7d3b56162c89ddd439544",
+      "words": 12870
+    },
+    {
+      "even_shift_sources_equal_previous_01_images": true,
+      "injective_01_images": 48620,
+      "order": 9,
+      "records_sha256": "ec5790797e8d04bbfcedcb25ca0fb1f9ca922bacbcb375a3fb671b6650af6478",
+      "reverse_10_exactly_even_shift_words": 12870,
+      "reverse_10_words": 43758,
+      "sorted_01_images_sha256": "99df77cb1303ed580e419bb01b323103db283f44ae07ff8723f1ddb54f745077",
+      "words": 48620
+    },
+    {
+      "even_shift_sources_equal_previous_01_images": true,
+      "injective_01_images": 184756,
+      "order": 10,
+      "records_sha256": "65e62804a557eca4926365b559716922c1f353a311c87e6b1101962c1b05c97b",
+      "reverse_10_exactly_even_shift_words": 48620,
+      "reverse_10_words": 167960,
+      "sorted_01_images_sha256": "8a092412310646c2ffc88950483e2e105a7ea6e6446c64867c76547f33581fd8",
+      "words": 184756
+    }
+  ],
+  "finite_general_pair_insertion_censuses": [
+    {
+      "all_coordinate_and_U_formulas_pass": true,
+      "all_depths_nondecreasing": true,
+      "operations": 12,
+      "order": 1,
+      "records_sha256": "b2e4c9cdacf3fd9578c716361c4feee59583a612e24ad34b2cd42e755669b291"
+    },
+    {
+      "all_coordinate_and_U_formulas_pass": true,
+      "all_depths_nondecreasing": true,
+      "operations": 60,
+      "order": 2,
+      "records_sha256": "1e3f7076034a735cad0d155bdc1301acffa1f3e03ba399d7efd77db866aad717"
+    },
+    {
+      "all_coordinate_and_U_formulas_pass": true,
+      "all_depths_nondecreasing": true,
+      "operations": 280,
+      "order": 3,
+      "records_sha256": "e26c0e52b55b50068b868030176f7f9d81c5bbc9d221eb45a4d4157b469b3cb0"
+    },
+    {
+      "all_coordinate_and_U_formulas_pass": true,
+      "all_depths_nondecreasing": true,
+      "operations": 1260,
+      "order": 4,
+      "records_sha256": "8e8e3375266f69ce6f5391c1308ac638673f3f8ac132b38ac92f3bde30143e23"
+    },
+    {
+      "all_coordinate_and_U_formulas_pass": true,
+      "all_depths_nondecreasing": true,
+      "operations": 5544,
+      "order": 5,
+      "records_sha256": "1d8e7874119e10fe3dadc30959f829e16381295fd4780d592c7e2d656ed8dc4a"
+    },
+    {
+      "all_coordinate_and_U_formulas_pass": true,
+      "all_depths_nondecreasing": true,
+      "operations": 24024,
+      "order": 6,
+      "records_sha256": "dc3229d6d6196a0a76c9856ba7c5daf6803262dc8a2d03fea1b81ab69011f145"
+    },
+    {
+      "all_coordinate_and_U_formulas_pass": true,
+      "all_depths_nondecreasing": true,
+      "operations": 102960,
+      "order": 7,
+      "records_sha256": "e9f39687940d95dc70c1ba627caa98888d78d3cecd233263ea2ce737339eaacb"
+    }
+  ],
+  "finite_minimum_coordinate_censuses": [
+    {
+      "all_U_deltas_at_least_2r": true,
+      "minimum_coordinate_insertions": 3,
+      "minimum_observed_crossings": 1,
+      "order": 1,
+      "records_sha256": "83663193cbfe21f8ed6a155e6fdbce4cce6ba420d6daa861faf363754ad04b41",
+      "zero_crossing_cases": 0
+    },
+    {
+      "all_U_deltas_at_least_2r": true,
+      "minimum_coordinate_insertions": 16,
+      "minimum_observed_crossings": 1,
+      "order": 2,
+      "records_sha256": "f7f4408a45b753cff701a3a589269a314a0fde044d4b8f018c85586136f3f862",
+      "zero_crossing_cases": 0
+    },
+    {
+      "all_U_deltas_at_least_2r": true,
+      "minimum_coordinate_insertions": 70,
+      "minimum_observed_crossings": 1,
+      "order": 3,
+      "records_sha256": "8c87222f9ea0874606152638fabcca08837b46f870179d02b7483c5df50a53e9",
+      "zero_crossing_cases": 0
+    },
+    {
+      "all_U_deltas_at_least_2r": true,
+      "minimum_coordinate_insertions": 288,
+      "minimum_observed_crossings": 1,
+      "order": 4,
+      "records_sha256": "4c63daf6235df8cc10402ca5d461c48a9179cb870fccba4aee22bee14b11eda0",
+      "zero_crossing_cases": 0
+    },
+    {
+      "all_U_deltas_at_least_2r": true,
+      "minimum_coordinate_insertions": 1155,
+      "minimum_observed_crossings": 1,
+      "order": 5,
+      "records_sha256": "7e3f112e2bb6fdf374ddddcb9262f24cf6c33906fb72340836e93dd961d41885",
+      "zero_crossing_cases": 0
+    },
+    {
+      "all_U_deltas_at_least_2r": true,
+      "minimum_coordinate_insertions": 4576,
+      "minimum_observed_crossings": 1,
+      "order": 6,
+      "records_sha256": "0ec53d32d9fbe920f962d67496d78aad32f49c5c0d871cadc574f83d5b10634c",
+      "zero_crossing_cases": 0
+    },
+    {
+      "all_U_deltas_at_least_2r": true,
+      "minimum_coordinate_insertions": 18018,
+      "minimum_observed_crossings": 1,
+      "order": 7,
+      "records_sha256": "9228bb0b0c64b5cc1feac4049f47b26aca30c0a7dc9fd29e3a25e13201ad47ec",
+      "zero_crossing_cases": 0
+    },
+    {
+      "all_U_deltas_at_least_2r": true,
+      "minimum_coordinate_insertions": 70720,
+      "minimum_observed_crossings": 1,
+      "order": 8,
+      "records_sha256": "11df246a3f3fd6982bd5228431d279a912d6fe16ea025e60d360ad34ba5970c5",
+      "zero_crossing_cases": 0
+    }
+  ],
+  "metadata": {
+    "U_depth_recurrence_proved": false,
+    "construction_reads_target_coefficients": false,
+    "date": "2026-12-11",
+    "full_repository_tests_run": false,
+    "general_marginal_theorem_proved": false,
+    "github_uploaded": false,
+    "natural_area_partner_constructed": false,
+    "next_round_started": false,
+    "old_formal_witnesses_modified": false,
+    "original_problem_solved": false,
+    "round": 225,
+    "saved_target_compared": false,
+    "section": 231,
+    "solver_used": false,
+    "target_file_read": false,
+    "title": "Oblomkov depth as minimum b and exact balanced-pair insertion laws",
+    "update_package_created": false,
+    "witness_kind": "oblomkov-min-coordinate-insertion-round225-v1"
+  },
+  "scope_boundary": "Only the stated pair-insertion class is excluded for the missing shifts. Other rotations, deletions, splice maps, global generating-function arguments, and weight-preserving bijections remain open. No natural area partner, second exponent, general marginal, complete target decomposition, or original-problem solution is claimed."
+}
