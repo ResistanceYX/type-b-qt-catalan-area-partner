@@ -1,0 +1,641 @@
+snapshot:
+  branch: "01"
+  through_round: 10
+  date: "2026-12-11"
+  public_base_commit: "eee958eed7ef3f7eaac50a209b41e2283861bed5"
+  claim_count: 53
+  original_problem_solved: false
+  natural_area_partner_constructed: false
+  arbitrary_gap_classified: false
+  gap_four_full_fibers_classified: true
+  gap_five_full_fibers_classified: true
+  multi_h_signature_calculus_classified: true
+  double_h_subfamily_full_fibers_classified: true
+  gap_six_unrestricted_full_fibers_classified: true
+  arbitrary_fixed_gap_residual_inverse_classified: true
+  contact_subfamily_eventual_sharp_law_classified: true
+  arbitrary_gap_closed_form_multiplicities_classified: false
+  run_local_signature_calculus_classified: true
+  periodic_run_tile_classification_proved: true
+  whole_periodic_R_group_classified: true
+  arbitrary_rank_unrestricted_periodic_contact_only: true
+  gap_five_to_noncontact_gap_six_bijection_classified: true
+  noncontact_gap_six_full_fibers_classified: true
+  noncontact_gap_six_sharp_maximum_classified: true
+  unified_external_token_bounds_classified: true
+  all_gap_six_cross_order_maximum_classified: true
+  periodic_contact_dominates_from_rank_five: true
+  old_max_conjecture_disproved: true
+  arbitrary_contact_m_h_family_classified: true
+  contact_m_h_two_power_skeletons_proved: true
+  contact_m_h_exact_rank_count_proved: true
+  contact_m_h_full_subfamily_fibers_classified: true
+  contact_m_h_external_vandermonde_bound_proved: true
+  contact_m_h_eventual_sharp_binomial_law_proved: true
+  contact_m_h_explicit_sufficient_threshold_proved: true
+  external_two_block_path_cover_theorem_proved: true
+  left_loop_charge_theorem_proved: true
+  path_polynomial_merging_theorem_proved: true
+  all_path_constructions_attain_closed_form: true
+  contact_m_h_all_rank_maximum_classified: true
+  rank_zero_terminal_path_law_classified: true
+  three_term_conjecture_disproved: true
+  uniform_three_m_minus_one_threshold_asserted: true
+  closed_path_coefficient_formula_proved: true
+  normalized_periodic_upward_closure_proved: true
+  half_evaluation_bound_proved: true
+  uniform_three_m_minus_one_threshold_proved: true
+  uniform_three_m_minus_two_threshold_for_m_at_least_four_proved: true
+  uniform_three_m_minus_three_threshold_for_m_at_least_eleven_proved: true
+  first_three_uniform_offset_starts_optimal: true
+  pointwise_optimal_periodic_threshold_classified: false
+  unrestricted_gap_three_m_classified_for_m_at_least_three: false
+  root_readme_modified: false
+  main_registry_modified: false
+
+claims:
+  - id: B01-T001
+    title: 原语分量与正损失run的阈值对应
+    status: proved_arbitrary_order
+    statement: 单调阈值f(i)=i+beta_i给出逆构造横坐标；run与原语分量一一对应，分量面积等于run损失。
+    document: 文档/分支01/定理/gap三完整H纤维与无界重数.md#22-损失阈值公式
+    witnesses:
+      - path: 见证/运输/branch01-gap-three-h-fibers.json
+        sha256: aa4808eaaa175f407c369c7266379400edf40b4f9447801c7049a29db1b499f4
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T002
+    title: 分量面积等号轨迹与非普通偶峰亏缺
+    status: proved_arbitrary_order
+    statement: 分量面积至少为m且等号恰为普通Q_m；非普通分量偶峰数至多m-2，终端按N或E结尾完整分案。
+    document: 文档/分支01/定理/gap三完整H纤维与无界重数.md#3-分量面积与偶峰引理
+    witnesses:
+      - path: 见证/运输/branch01-gap-three-h-fibers.json
+        sha256: aa4808eaaa175f407c369c7266379400edf40b4f9447801c7049a29db1b499f4
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T003
+    title: 精细原语账本及逐分量等号判据
+    status: proved_arbitrary_order
+    statement: a-e至少为X+2r+tau；等号当且仅当每个非普通分量恰有m_j-2个偶位置峰。
+    document: 文档/分支01/定理/gap三完整H纤维与无界重数.md#4-精细账本与gap-3强制h型
+    witnesses:
+      - path: 见证/运输/branch01-gap-three-h-fibers.json
+        sha256: aa4808eaaa175f407c369c7266379400edf40b4f9447801c7049a29db1b499f4
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T004
+    title: 实际gap 3路径的H型穷尽
+    status: proved_arbitrary_order
+    statement: gap 3强制X=1、r=1、tau=0；路径恰为无普通终端单删行的H(n,h;O)。
+    document: 文档/分支01/定理/gap三完整H纤维与无界重数.md#4-精细账本与gap-3强制h型
+    witnesses:
+      - path: 见证/运输/branch01-gap-three-h-fibers.json
+        sha256: aa4808eaaa175f407c369c7266379400edf40b4f9447801c7049a29db1b499f4
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T005
+    title: 完整H纤维与内部遮蔽类
+    status: proved_arbitrary_order
+    statement: 同键纤维由B(O)并C_2(k)的令牌方程精确给出；内部起点具有显式前驱后继判据，类重数至多|O|且可以任意大。
+    document: 文档/分支01/定理/gap三完整H纤维与无界重数.md#61-内部遮蔽类
+    witnesses:
+      - path: 见证/运输/branch01-gap-three-h-fibers.json
+        sha256: aa4808eaaa175f407c369c7266379400edf40b4f9447801c7049a29db1b499f4
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T006
+    title: 外部非终端桥与终端桥的完整二元分类
+    status: proved_arbitrary_order
+    statement: 外部非单例恰为非终端桥和终端桥，均有显式参数域并恰含两个实际成员；主干终端gap 5族是终端桥特例。
+    document: 文档/分支01/定理/gap三完整H纤维与无界重数.md#62-外部新增一个或两个令牌
+    witnesses:
+      - path: 见证/运输/branch01-gap-three-h-fibers.json
+        sha256: aa4808eaaa175f407c369c7266379400edf40b4f9447801c7049a29db1b499f4
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T007
+    title: 固定面积gap 3纤维重数的跨阶尖锐最大值
+    status: proved_arbitrary_order
+    statement: 最大重数依次为1（面积3）、2（面积4）、a-3（面积a至少5）；周期内部类达到上界，故键亏缺无界。
+    document: 文档/分支01/定理/gap三完整H纤维与无界重数.md#7-固定面积的尖锐最大重数
+    witnesses:
+      - path: 见证/运输/branch01-gap-three-h-fibers.json
+        sha256: aa4808eaaa175f407c369c7266379400edf40b4f9447801c7049a29db1b499f4
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T008
+    title: 面积7四元恢复与面积8完整五元实例
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 面积7最大4在n=12达到；面积8在n=15存在完整五元纤维。后者不构成面积8全景分类。
+    document: 文档/分支01/定理/gap三完整H纤维与无界重数.md#7-固定面积的尖锐最大重数
+    witnesses:
+      - path: 见证/运输/branch01-gap-three-h-fibers.json
+        sha256: aa4808eaaa175f407c369c7266379400edf40b4f9447801c7049a29db1b499f4
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T009
+    title: 非普通原语分量的精确局部gap预算
+    status: proved_arbitrary_order
+    statement: 令x=A-m且ell=m-2-e_C，则A-e_C=x+2+ell；普通非终端与普通终端分量的局部gap分别为0和1。
+    document: 文档/分支01/定理/固定gap规范核心与gap四完整纤维.md#2-局部gap的精确预算
+    witnesses:
+      - path: 见证/运输/branch01-fixed-gap-cores.json
+        sha256: a738875733903e007e0d93621c54ef6ff32ecf04ab19dfdec77755baf2def3f1
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T010
+    title: 合法损失一插入与偶峰切割公式
+    status: proved_arbitrary_order
+    statement: 合法插入在局部位置2j+2加入EN且面积增1；只有E|N与终端E|空切割使gap增1，其余合法槽位惰性，非法严格损失向量必须拒绝。
+    document: 文档/分支01/定理/固定gap规范核心与gap四完整纤维.md#3-合法损失一插入
+    witnesses:
+      - path: 见证/运输/branch01-fixed-gap-cores.json
+        sha256: a738875733903e007e0d93621c54ef6ff32ecf04ab19dfdec77755baf2def3f1
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T011
+    title: 任意固定gap的规范核心与显式有限界
+    status: proved_arbitrary_order
+    statement: 面积等于核心面积加tau与Omega，gap等于核心gap加tau；核心数、损失值、长度和总长度均有只依赖g的显式界，故固定gap只有有限多个规范骨架。
+    document: 文档/分支01/定理/固定gap规范核心与gap四完整纤维.md#4-任意固定gap的规范核心
+    witnesses:
+      - path: 见证/运输/branch01-fixed-gap-cores.json
+        sha256: a738875733903e007e0d93621c54ef6ff32ecf04ab19dfdec77755baf2def3f1
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T012
+    title: gap 4三类规范骨架与无重复reading
+    status: proved_arbitrary_order
+    statement: 全部gap 4路径恰为T(3,1)、T(2,1,1)、N(2,1)加普通终端分量三类，且具有无重复的逐行损失参数化。
+    document: 文档/分支01/定理/固定gap规范核心与gap四完整纤维.md#5-gap-3回接与gap-4三类穷尽
+    witnesses:
+      - path: 见证/运输/branch01-fixed-gap-cores.json
+        sha256: a738875733903e007e0d93621c54ef6ff32ecf04ab19dfdec77755baf2def3f1
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T013
+    title: gap 3—gap 4末字母双射与面积多项式平移
+    status: proved_arbitrary_order
+    statement: 把gap 3路径最后的E改为N恰得到gap 4路径；面积增1、偶递降集不变、完整递降集只可能删去2n-1，故P_n,4(q)=qP_n,3(q)。
+    document: 文档/分支01/定理/固定gap规范核心与gap四完整纤维.md#6-末字母双射与面积平移
+    witnesses:
+      - path: 见证/运输/branch01-fixed-gap-cores.json
+        sha256: a738875733903e007e0d93621c54ef6ff32ecf04ab19dfdec77755baf2def3f1
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T014
+    title: gap 4逐阶与逐面积精确计数
+    status: proved_arbitrary_order
+    statement: 三类逐阶公式合计n2^(n-3)，并分别具有A二项式、B终端尾长求和、C普通终端run长求和的逐面积闭式。
+    document: 文档/分支01/定理/固定gap规范核心与gap四完整纤维.md#7-三类直接reading与精确计数
+    witnesses:
+      - path: 见证/运输/branch01-fixed-gap-cores.json
+        sha256: a738875733903e007e0d93621c54ef6ff32ecf04ab19dfdec77755baf2def3f1
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T015
+    title: gap 4完整实际纤维的双preimage闭式
+    status: proved_arbitrary_order
+    statement: 每个gap 4完整实际纤维恰为至多两个仅差2n-1的gap 3完整纤维经末字母双射所得像的不交并，重数为两个实现原像纤维重数之和。
+    document: 文档/分支01/定理/固定gap规范核心与gap四完整纤维.md#8-gap-4完整实际纤维
+    witnesses:
+      - path: 见证/运输/branch01-fixed-gap-cores.json
+        sha256: a738875733903e007e0d93621c54ef6ff32ecf04ab19dfdec77755baf2def3f1
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T016
+    title: gap 5四核心、重块分裂双射与面积多项式
+    status: proved_arbitrary_order
+    statement: gap 5恰有N/T(2,2,1)与N/T(3,2,1)四个原子核心；把gap 3 H重损失2替换为(c,2)且c为2或3，双覆盖全部gap 5路径，面积增c并给出两条面积多项式恒等式。
+    document: 文档/分支01/定理/gap五重块分裂与任意距离令牌纤维.md#3-从gap-3到gap-5的重块分裂
+    witnesses:
+      - path: 见证/运输/branch01-gap-five-token-fibers.json
+        sha256: 98a0b1df2b8a7e92c7ed312f9f08cc10dad52e6276262556b14555fa9aee9d27
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T017
+    title: gap 5统一偶行reading与精确计数
+    status: proved_arbitrary_order
+    statement: 全部gap 5路径由(h,R)无重复参数化，面积为|R|+5、偶递降数为|R|、完整签名为Z=B(R)并K_3(h)；非终端与终端起点分别贡献两个二项式项。
+    document: 文档/分支01/定理/gap五重块分裂与任意距离令牌纤维.md#4-统一偶行reading与精确计数
+    witnesses:
+      - path: 见证/运输/branch01-gap-five-token-fibers.json
+        sha256: 98a0b1df2b8a7e92c7ed312f9f08cc10dad52e6276262556b14555fa9aee9d27
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T018
+    title: 任意距离双令牌完整模型纤维的统一上界
+    status: proved_arbitrary_order
+    statement: 对任意d至少2，内部纤维经起点减一注入R，外部新增两个令牌时为单例、新增一个令牌时至多二元，故完整模型纤维至多max(2,|R|)元。
+    document: 文档/分支01/定理/gap五重块分裂与任意距离令牌纤维.md#5-任意距离的双令牌模型
+    witnesses:
+      - path: 见证/运输/branch01-gap-five-token-fibers.json
+        sha256: 98a0b1df2b8a7e92c7ed312f9f08cc10dad52e6276262556b14555fa9aee9d27
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T019
+    title: 任意距离模型的跨阶尖锐重数与gap 3回接
+    status: proved_arbitrary_order
+    statement: 固定d时秩r最大重数为1、2、r（分别对应r=0、1、至少2），终端单例、外部二元与周期内部族统一达到；d=2恢复第001轮gap 3最大重数。
+    document: 文档/分支01/定理/gap五重块分裂与任意距离令牌纤维.md#6-跨阶尖锐最大重数
+    witnesses:
+      - path: 见证/运输/branch01-gap-five-token-fibers.json
+        sha256: 98a0b1df2b8a7e92c7ed312f9f08cc10dad52e6276262556b14555fa9aee9d27
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T020
+    title: gap 5完整实际信息键纤维的令牌反演
+    status: proved_arbitrary_order
+    statement: 从完整递降集读出R与Z后，只需检查至多n-2个合法起点并解B(R)并K_3(h)=Z，即无遗漏地得到完整实际纤维，其大小至多max(2,|R|)。
+    document: 文档/分支01/定理/gap五重块分裂与任意距离令牌纤维.md#7-gap-5完整实际纤维与固定面积尖锐最大值
+    witnesses:
+      - path: 见证/运输/branch01-gap-five-token-fibers.json
+        sha256: 98a0b1df2b8a7e92c7ed312f9f08cc10dad52e6276262556b14555fa9aee9d27
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T021
+    title: gap 5固定面积的跨阶尖锐最大重数
+    status: proved_arbitrary_order
+    statement: 固定面积a的最大完整纤维重数为1（a=5）、2（a=6）、a-5（a至少7）；面积6外部二元与周期内部族达到上界，c=2、c=3及混合内部纤维均存在。
+    document: 文档/分支01/定理/gap五重块分裂与任意距离令牌纤维.md#7-gap-5完整实际纤维与固定面积尖锐最大值
+    witnesses:
+      - path: 见证/运输/branch01-gap-five-token-fibers.json
+        sha256: 98a0b1df2b8a7e92c7ed312f9f08cc10dad52e6276262556b14555fa9aee9d27
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T022
+    title: 任意多H核心的统一签名演算
+    status: proved_arbitrary_order
+    statement: m个分隔H核心满足面积|R|+3m、偶递降数|R|、gap 3m与Z=B(R)并全部C_2令牌；损失向量无重复解码，run分隔条件不可省略。
+    document: 文档/分支01/定理/多H核心签名与二次完整纤维.md#3-任意多个h核心的统一签名演算
+    witnesses:
+      - path: 见证/运输/branch01-multi-h-signature-fibers.json
+        sha256: 25d60b402c7d50bb00c26f4dc9ec2f9f7daa1222623da96ed58f4ba0320b3ecd
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T023
+    title: 双H子族完整信息键纤维的精确反演
+    status: proved_arbitrary_order
+    statement: 从键恢复R与Z后，合法起点对恰由B(R)并两个C_2令牌等于Z给出；该反演是K逆与双H子族之交，不冒充unrestricted实际纤维。
+    document: 文档/分支01/定理/多H核心签名与二次完整纤维.md#4-双h子族完整纤维的精确反演
+    witnesses:
+      - path: 见证/运输/branch01-multi-h-signature-fibers.json
+        sha256: 25d60b402c7d50bb00c26f4dc9ec2f9f7daa1222623da96ed58f4ba0320b3ecd
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T024
+    title: 内部双H候选的收费与饱和周期三链
+    status: proved_arbitrary_order
+    statement: 内部候选经h减一注入R；候选数达到|R|时右收费强制周期三链并止于终端，完整纤维恰为链上的非相邻对，大小为二项式(rank-1,2)。
+    document: 文档/分支01/定理/多H核心签名与二次完整纤维.md#5-内部候选两次收费与周期3链
+    witnesses:
+      - path: 见证/运输/branch01-multi-h-signature-fibers.json
+        sha256: 25d60b402c7d50bb00c26f4dc9ec2f9f7daa1222623da96ed58f4ba0320b3ecd
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T025
+    title: 双H外部缺失行的四类上界
+    status: proved_arbitrary_order
+    statement: 对外部缺失行数d为1、2、3、4，双H子族纤维分别至多2r+1、r+6、9、3元；小秩精确最大值不在本轮冒充闭式。
+    document: 文档/分支01/定理/多H核心签名与二次完整纤维.md#6-外部候选缺失行的四种有限分案
+    witnesses:
+      - path: 见证/运输/branch01-multi-h-signature-fibers.json
+        sha256: 25d60b402c7d50bb00c26f4dc9ec2f9f7daa1222623da96ed58f4ba0320b3ecd
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T026
+    title: 双H纤维跨阶尖锐二次秩定律
+    status: proved_arbitrary_order
+    statement: 任意秩r至少7，跨所有阶的双H子族最大完整纤维重数恰为二项式(r-1,2)，由n=3r的内部周期三链达到；秩6阶18给出十元实例。
+    document: 文档/分支01/定理/多H核心签名与二次完整纤维.md#7-秩至少7的跨阶尖锐二次定律
+    witnesses:
+      - path: 见证/运输/branch01-multi-h-signature-fibers.json
+        sha256: 25d60b402c7d50bb00c26f4dc9ec2f9f7daa1222623da96ed58f4ba0320b3ecd
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T027
+    title: 单核心界失效与跨骨架碰撞边界
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 十阶秩2双H子族纤维有3元，超过单核心max(2,r)=2；同键另含其他骨架字使unrestricted纤维为4元。六阶起出现跨骨架键，故第004轮尚不能封闭全部gap 6实际纤维；该缺口由第005轮B01-T030封闭。
+    scope_updated_in_round: 5
+    document: 文档/分支01/定理/多H核心签名与二次完整纤维.md#8-单核心理论不能解释的现象
+    witnesses:
+      - path: 见证/运输/branch01-multi-h-signature-fibers.json
+        sha256: 25d60b402c7d50bb00c26f4dc9ec2f9f7daa1222623da96ed58f4ba0320b3ecd
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T028
+    title: 偶递降行正损失与剩余损失分解
+    status: proved_arbitrary_order
+    statement: 每个偶递降行都落在对应原语分量的正损失run内，故beta=1_R+gamma，gamma非负且总权恰为area-|R|=gap。
+    document: 文档/分支01/定理/剩余损失反演与gap六完整实际纤维.md#3-偶递降行正损失引理
+    witnesses:
+      - path: 见证/运输/branch01-residual-fixed-gap-fibers.json
+        sha256: d8b893afcc4e3e278be5068ee9c337d10b47566368c84bd917211d120924420d
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T029
+    title: 任意固定gap完整实际纤维的精确有限反演
+    status: proved_arbitrary_order
+    statement: 固定键先恢复R并要求area=|R|+gap，再检查所有总权为gap的剩余弱组合；拟合严格且签名一致的逆字无遗漏无重复地给出完整实际纤维。
+    document: 文档/分支01/定理/剩余损失反演与gap六完整实际纤维.md#4-任意固定-gap-的精确有限反演
+    witnesses:
+      - path: 见证/运输/branch01-residual-fixed-gap-fibers.json
+        sha256: d8b893afcc4e3e278be5068ee9c337d10b47566368c84bd917211d120924420d
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T030
+    title: 全部unrestricted实际gap 6信息键纤维的任意阶分类
+    status: proved_arbitrary_order
+    statement: gap 6恰有十种全局规范骨架；剩余损失反演先给出unrestricted完整实际纤维，再按唯一骨架标签求并，故全部gap 6实际键纤维均任意阶精确可构造。
+    document: 文档/分支01/定理/剩余损失反演与gap六完整实际纤维.md#5-gap-6-的十四项原子表与十种全局骨架
+    witnesses:
+      - path: 见证/运输/branch01-residual-fixed-gap-fibers.json
+        sha256: d8b893afcc4e3e278be5068ee9c337d10b47566368c84bd917211d120924420d
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T031
+    title: 接触双H重块族的统一签名与逐键反演
+    status: proved_arbitrary_order
+    statement: 同run接触核心与分隔双H统一为四骨架族；两起点距离至少2且R避开重块及后继时，area=|R|+6且Z=B(R)并两个C_2令牌，合法候选对精确求出完整子族纤维。
+    document: 文档/分支01/定理/剩余损失反演与gap六完整实际纤维.md#7-接触双-h-重块族
+    witnesses:
+      - path: 见证/运输/branch01-residual-fixed-gap-fibers.json
+        sha256: d8b893afcc4e3e278be5068ee9c337d10b47566368c84bd917211d120924420d
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T032
+    title: 接触族周期全对与跨阶尖锐二项式秩定律
+    status: proved_arbitrary_order
+    statement: 饱和内部链上全部候选对在接触族中合法，完整子族纤维大小为二项式(r,2)；结合外部四类上界，秩至少7时接触族跨阶最大重数恰为二项式(r,2)。
+    document: 文档/分支01/定理/剩余损失反演与gap六完整实际纤维.md#8-周期三链上的全对定律
+    witnesses:
+      - path: 见证/运输/branch01-residual-fixed-gap-fibers.json
+        sha256: d8b893afcc4e3e278be5068ee9c337d10b47566368c84bd917211d120924420d
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T033
+    title: 相邻接触对补全与有限unrestricted周期验证
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 周期链中第004轮遗漏的r-1个相邻对恰由接触核心补全，使二项式(r-1,2)增至二项式(r,2)；秩3、6、7、8的unrestricted纤维有限验证为3、15、21、28，不据此断言任意秩唯一性。
+    document: 文档/分支01/定理/剩余损失反演与gap六完整实际纤维.md#10-有限-unrestricted-周期实例
+    witnesses:
+      - path: 见证/运输/branch01-residual-fixed-gap-fibers.json
+        sha256: d8b893afcc4e3e278be5068ee9c337d10b47566368c84bd917211d120924420d
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T034
+    title: run局部平移签名演算
+    status: proved_arbitrary_order
+    statement: 每个正损失run的局部原语字经起点平移后，其偶行与零行的不交并恰重建全局R和Z；run段外中性行不贡献签名。
+    document: 文档/分支01/定理/周期run瓦片与任意秩unrestricted唯一性.md#定理-b01-t034
+    witnesses:
+      - path: 见证/运输/branch01-periodic-run-tiles.json
+        sha256: ce051c0b8fcd75c2a442dc9d7defb02c88dafd6c22704aad57492366ae9ecab1
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T035
+    title: 周期run有限界与九瓦片定理
+    status: proved_arbitrary_order
+    statement: 周期三链剩余质量6强制run长度至多10、损失值至多7；有限局部签名表有14个保偶行瓦片，排除起点相位1后余9个，其中5个为目标瓦片。
+    document: 文档/分支01/定理/周期run瓦片与任意秩unrestricted唯一性.md#定理-b01-t035
+    witnesses:
+      - path: 见证/运输/branch01-periodic-run-tiles.json
+        sha256: ce051c0b8fcd75c2a442dc9d7defb02c88dafd6c22704aad57492366ae9ecab1
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T036
+    title: 完整周期R组的H对与Q单例分类
+    status: proved_arbitrary_order
+    statement: 任意秩r至少3的完整周期R组恰含二项式(r,2)个H对字和r-1个Q字，共二项式(r,2)+(r-1)字、r个实际键；目标外每个Q键均为单例。
+    document: 文档/分支01/定理/周期run瓦片与任意秩unrestricted唯一性.md#定理-b01-t036
+    witnesses:
+      - path: 见证/运输/branch01-periodic-run-tiles.json
+        sha256: ce051c0b8fcd75c2a442dc9d7defb02c88dafd6c22704aad57492366ae9ecab1
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T037
+    title: 任意秩周期目标unrestricted纤维唯一性
+    status: proved_arbitrary_order
+    statement: 任意秩r至少3的周期目标unrestricted实际纤维恰为接触族全部H对成员，大小为二项式(r,2)；Q字因额外零行被目标完整签名排除。
+    document: 文档/分支01/定理/周期run瓦片与任意秩unrestricted唯一性.md#定理-b01-t037
+    witnesses:
+      - path: 见证/运输/branch01-periodic-run-tiles.json
+        sha256: ce051c0b8fcd75c2a442dc9d7defb02c88dafd6c22704aad57492366ae9ecab1
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T038
+    title: gap 5到非接触gap 6六骨架的显式双射与签名平移
+    status: proved_arbitrary_order
+    statement: A型终端普通损失插入与B型终端重块编辑给出全部gap 5字到全部非接触gap 6字的双射，保持R、面积增1且Z增加末行n-1；每个非接触键至多有两个完整gap 5原像键。
+    document: 文档/分支01/定理/gap六非接触双射与全局尖锐重数.md#3-gap-5到非接触gap-6的双射
+    witnesses:
+      - path: 见证/运输/branch01-gap-six-global-multiplicity.json
+        sha256: cc451b2615e98a94ece797ba909dba0731a860948b13e1789732145f672f3b74
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T039
+    title: 非接触gap 6完整纤维的跨阶尖锐重数
+    status: proved_arbitrary_order
+    statement: 跨所有阶的非接触最大重数在秩0、1、至少2分别为1、2、r；秩r至少2时由n=4r+2、周期4偶行系统和r个起点达到，逐键反演排除额外成员。
+    document: 文档/分支01/定理/gap六非接触双射与全局尖锐重数.md#4-非接触族的尖锐最大重数
+    witnesses:
+      - path: 见证/运输/branch01-gap-six-global-multiplicity.json
+        sha256: cc451b2615e98a94ece797ba909dba0731a860948b13e1789732145f672f3b74
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T040
+    title: 内部混合收费与四种外部零行的统一上界
+    status: proved_arbitrary_order
+    statement: 内部接触与非接触候选具有不同左收费且c+q至多r；d为1、2、3、4时完整混合纤维分别至多max(r+2,2r-1)、r+2、2（r=0）或3（r至少1）、1，外部枢纽和EE边强制相应收费缺口及非接触排斥。
+    document: 文档/分支01/定理/gap六非接触双射与全局尖锐重数.md#5-内部收费与混合纤维
+    witnesses:
+      - path: 见证/运输/branch01-gap-six-global-multiplicity.json
+        sha256: cc451b2615e98a94ece797ba909dba0731a860948b13e1789732145f672f3b74
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T041
+    title: 全gap 6 unrestricted跨阶尖锐最大重数及旧猜想反例
+    status: proved_arbitrary_order_with_finite_counterexample
+    statement: 任意秩r的M_6(r)恰为max(r+2,2r-1,二项式(r,2))，初值2,3,4,5,7,10,15,21；双外部枢纽族和周期接触族分别达到后两项，周期族当且仅当r至少5时支配。旧max(r+2,二项式(r,2))猜想由十四阶秩4七元实际纤维否定，且三至十三阶完整模型无违例。
+    document: 文档/分支01/定理/gap六非接触双射与全局尖锐重数.md#9-尖锐公式与支配区间
+    witnesses:
+      - path: 见证/运输/branch01-gap-six-global-multiplicity.json
+        sha256: cc451b2615e98a94ece797ba909dba0731a860948b13e1789732145f672f3b74
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T042
+    title: 任意m接触H族的统一签名与二幂骨架分类
+    status: proved_arbitrary_order
+    statement: 对任意m至少1，两两距离至少2的起点及避开各重块和后继的R无重复给出实际接触字，面积|R|+3m、gap 3m且Z=B(R)并全部K_2令牌；按m的有序组成和最后核心N／T选择，全局规范骨架恰有2^m种。
+    document: 文档/分支01/定理/任意m接触H核心与二项式秩定律.md#2-任意m接触族的损失参数与统一签名
+    witnesses:
+      - path: 见证/运输/branch01-contact-m-h-rank-law.json
+        sha256: 57547763c4e851ea9b16b2af4eaaa81a04d5df56c104374d6286bdf73b9e2592
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T043
+    title: 任意m接触reading的精确逐秩计数
+    status: proved_arbitrary_order
+    statement: 阶n秩r的接触reading数恰为C(n-m-1,m)C(n-1-2m,r)+C(n-m-1,m-1)C(n-2m,r)，两项分别对应非终端和终端最后重块；终端最后后继不在R行宇宙中，故允许行数多1。
+    document: 文档/分支01/定理/任意m接触H核心与二项式秩定律.md#4-精确逐秩计数
+    witnesses:
+      - path: 见证/运输/branch01-contact-m-h-rank-law.json
+        sha256: 57547763c4e851ea9b16b2af4eaaa81a04d5df56c104374d6286bdf73b9e2592
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T044
+    title: 完整接触子族反演、内部收费与范德蒙外部界
+    status: proved_arbitrary_order
+    statement: 完整接触子族纤维恰为相邻距离至少2且令牌并覆盖Z的合法候选m元子集；内部候选经h到h-1单射收费，外部候选满足s至多2d至多4m。D非空时重数至多C(c+s,m)-C(c,m)至多C(r+4m,m)-C(r,m)，故固定m时外部界关于r的次数至多m-1。
+    document: 文档/分支01/定理/任意m接触H核心与二项式秩定律.md#5-完整子族纤维的逐键反演
+    witnesses:
+      - path: 见证/运输/branch01-contact-m-h-rank-law.json
+        sha256: 57547763c4e851ea9b16b2af4eaaa81a04d5df56c104374d6286bdf73b9e2592
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T045
+    title: 任意m接触族的最终尖锐二项式秩定律与显式充分阈值
+    status: proved_arbitrary_order
+    statement: 周期三链上全部候选m元子集共享同一键，达到C(r,m)；若2C(r,m)至少C(r+4m,m)，则跨阶接触子族最大重数恰为C(r,m)，而r至少6m^2+m是统一充分条件。该阈值不冒充最优，结论也不分类m至少3的unrestricted gap 3m纤维。
+    document: 文档/分支01/定理/任意m接触H核心与二项式秩定律.md#7-周期达到构造与尖锐判据
+    witnesses:
+      - path: 见证/运输/branch01-contact-m-h-rank-law.json
+        sha256: 57547763c4e851ea9b16b2af4eaaa81a04d5df56c104374d6286bdf73b9e2592
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T046
+    title: 外部2-分块、路径边覆盖与左端环收费
+    status: proved_arbitrary_order
+    statement: D按相邻差2极大分块后，外部候选逐块分解为左端环、路径边和右端环，允许终端截断；成员在每块形成完整顶点覆盖。内部候选经h到h-1单射收费，每个实际左端环再强制一个不同的未收费R行，故c+q至多r，并有显式逐块多项式上界。
+    document: 文档/分支01/定理/接触外部块路径覆盖与全秩重数.md#2-外部零行的2-分块与路径候选
+    witnesses:
+      - path: 见证/运输/branch01-contact-path-cover-rank-law.json
+        sha256: 0b37dea99688162f0f03f8748f49a3f29287e86b5719d41d20ab5c53610dd22c
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T047
+    title: 路径覆盖多项式递推与逐系数归并
+    status: proved_arbitrary_order
+    statement: G_0=1+x、G_1=2x+x^2、G_d=x(G_{d-1}+G_{d-2})，H_1=x、H_d=xG_{d-2}精确计数有左端环和删去左端环的路径覆盖；G_aH_b、G_aG_b、(1+x)H_aH_b满足统一归并，多块逐键界化为正秩(1+x)^{r-1}G_d及秩0 H_d。
+    document: 文档/分支01/定理/接触外部块路径覆盖与全秩重数.md#4-逐系数归并定理
+    witnesses:
+      - path: 见证/运输/branch01-contact-path-cover-rank-law.json
+        sha256: 0b37dea99688162f0f03f8748f49a3f29287e86b5719d41d20ab5c53610dd22c
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T048
+    title: 任意d与任意秩的尖锐路径及终端构造
+    status: proved_arbitrary_order
+    statement: 正秩阶3r+2d的单外部块加周期三内部链精确实现[x^m](1+x)^{r-1}G_d，候选无遗漏且外部完整覆盖后可任意内部补足；秩0阶2d、R为空的偶数起点终端路径精确实现[x^m]H_d，d=0由周期三链实现。
+    document: 文档/分支01/定理/接触外部块路径覆盖与全秩重数.md#5-任意正秩的路径达到构造
+    witnesses:
+      - path: 见证/运输/branch01-contact-path-cover-rank-law.json
+        sha256: 0b37dea99688162f0f03f8748f49a3f29287e86b5719d41d20ab5c53610dd22c
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T049
+    title: 任意m全秩跨阶最大重数公式及旧三主项反例
+    status: proved_arbitrary_order_with_finite_counterexample
+    statement: 任意正秩M_m^CH(r)恰为0至多d至多2m时[x^m](1+x)^{r-1}G_d的有限最大值，秩0恰为1至多d至多2m时[x^m]H_d的最大值；恢复m=1、2旧定律。旧正秩三主项猜想由九阶秩1四元三核心实际纤维否定，不声称统一3m-1周期支配阈值。
+    document: 文档/分支01/定理/接触外部块路径覆盖与全秩重数.md#7-全秩最大重数定理与旧定律回接
+    witnesses:
+      - path: 见证/运输/branch01-contact-path-cover-rank-law.json
+        sha256: 0b37dea99688162f0f03f8748f49a3f29287e86b5719d41d20ab5c53610dd22c
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T050
+    title: 闭式路径系数与归一化向上封闭
+    status: proved_arbitrary_order
+    statement: N_{d,t}=C(t+1,2t-d)由帕斯卡规则成立；以C(r-1,m-1)归一化后，非周期项是1≤t≤m的下降阶乘比值加权和且不随r增加，周期项恰为r/m。因此周期项一旦在r0至少m处占优，之后每秩均严格占优。
+    document: 文档/分支01/定理/接触路径周期支配与统一阈值.md#3-归一化比较与向上封闭
+    witnesses:
+      - path: 见证/运输/branch01-contact-path-periodic-threshold.json
+        sha256: f741bdfb8df928773fbfb643da94634def39e61ce517816d9e09e3713b46c2a6
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T051
+    title: 半赋值界与任意m偏移解析判据
+    status: proved_arbitrary_order
+    statement: 对所有d至少1，2G_d(1/2)至多11/4；若1至多j至多3、r=3m-j且m至少4j，则归一化乘积各因子至多1/2，所有非周期项至多11/4而周期项至少11/4，故周期支配并向上严格。
+    document: 文档/分支01/定理/接触路径周期支配与统一阈值.md#4-半赋值界与任意-m-解析证书
+    witnesses:
+      - path: 见证/运输/branch01-contact-path-periodic-threshold.json
+        sha256: f741bdfb8df928773fbfb643da94634def39e61ce517816d9e09e3713b46c2a6
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T052
+    title: 三条统一周期阈值与约化精确律
+    status: proved_arbitrary_order
+    statement: 任意m至少1时r至少3m-1、m至少4时r至少3m-2、m至少11时r至少3m-3，均有M_m^CH(r)=C(r,m)。证明由任意m解析判据及八个精确基例组成；阈值以下保留第009轮有限最大值，秩0不变。
+    document: 文档/分支01/定理/接触路径周期支配与统一阈值.md#5-三条统一周期阈值
+    witnesses:
+      - path: 见证/运输/branch01-contact-path-periodic-threshold.json
+        sha256: f741bdfb8df928773fbfb643da94634def39e61ce517816d9e09e3713b46c2a6
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T053
+    title: 前三个偏移的最小统一起点及实际反例
+    status: proved_arbitrary_order_with_finite_counterexamples
+    statement: 对固定j=1、2、3，命题“所有m至少m0时周期项在r=3m-j占优”的最小起点依次为1、4、11；m=3、r=7的36大于35及m=10、r=27的8469175大于8436285排除更早起点。此最佳性不声称逐m首次周期秩公式。
+    document: 文档/分支01/定理/接触路径周期支配与统一阈值.md#6-三个偏移的最小统一起点
+    witnesses:
+      - path: 见证/运输/branch01-contact-path-periodic-threshold.json
+        sha256: f741bdfb8df928773fbfb643da94634def39e61ce517816d9e09e3713b46c2a6
+    reads_target_coefficients: false
+    solver_used: false
