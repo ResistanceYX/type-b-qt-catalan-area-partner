@@ -1,0 +1,1080 @@
+{
+  "arbitrary_order_results": {
+    "U_rotation": "Delta U=X_j+2rN_r+sum_(b<=r)(1-2b); X_j is the new-minus-old cross dinv and also equals sum_h(a_h T_(h+1)-a_(h+1)T_h).",
+    "coordinate_rotation": "If k ones precede the marked Dyck cut, b(w)=(b_(k+1)-r,...,b_n-r,b_1-r,...,b_k-r).",
+    "extra_A": "A_(n,r)-x^(2r-1)Q_(n-1,r-1)=x^(2r-1) sum_z x^U(z) sum_(j=1)^(alpha(z)-1) x^j.",
+    "marked_dyck_bijection": "Positive-depth words are uniquely rotations of Dyck words at a height-r vertex whose strict suffix stays positive; the cut is in the last primitive Dyck component.",
+    "parent_drop_inverse": "For depth(z)=r-1, the inverse cuts are exactly all minimum-height cuts. At the j-th such cut, C=j and Delta U=2r-1+j.",
+    "parent_same_inverse": "For depth(z)=r>=1, the inverse cuts are exactly the height 1-r cuts before the first old minimum. Delta U=2r+M(z)-1+K(z,t), where M=N_(1-r) and K=N_(2-r)^before.",
+    "proof_location": "文档/定理/Oblomkov最低谷逆像与标记Dyck旋转.md, Theorems 233.1--233.4",
+    "refined_recursion": "Q_(n,r)=A_(n,r)+B_(n,r), with A=x^(2r-1) sum_z x^U(z) (1+...+x^(alpha(z)-1)); B=x^(2r) sum_z x^U(z) sum_t x^(M(z)-1+K(z,t))."
+  },
+  "direct_branch_pairing_finite_obstruction": {
+    "boundary": "This rejects only the stated direct A/B pairing through order seven; it does not reject the actual total recurrence or any other regrouping.",
+    "cells": 27,
+    "cells_detail": [
+      {
+        "A_equals_down_plus_up": false,
+        "B_equals_two_same_depth_terms": false,
+        "depth": 1,
+        "order": 2,
+        "trivial_full_depth_boundary": false
+      },
+      {
+        "A_equals_down_plus_up": true,
+        "B_equals_two_same_depth_terms": true,
+        "depth": 2,
+        "order": 2,
+        "trivial_full_depth_boundary": true
+      },
+      {
+        "A_equals_down_plus_up": false,
+        "B_equals_two_same_depth_terms": false,
+        "depth": 1,
+        "order": 3,
+        "trivial_full_depth_boundary": false
+      },
+      {
+        "A_equals_down_plus_up": false,
+        "B_equals_two_same_depth_terms": false,
+        "depth": 2,
+        "order": 3,
+        "trivial_full_depth_boundary": false
+      },
+      {
+        "A_equals_down_plus_up": true,
+        "B_equals_two_same_depth_terms": true,
+        "depth": 3,
+        "order": 3,
+        "trivial_full_depth_boundary": true
+      },
+      {
+        "A_equals_down_plus_up": false,
+        "B_equals_two_same_depth_terms": false,
+        "depth": 1,
+        "order": 4,
+        "trivial_full_depth_boundary": false
+      },
+      {
+        "A_equals_down_plus_up": false,
+        "B_equals_two_same_depth_terms": false,
+        "depth": 2,
+        "order": 4,
+        "trivial_full_depth_boundary": false
+      },
+      {
+        "A_equals_down_plus_up": false,
+        "B_equals_two_same_depth_terms": false,
+        "depth": 3,
+        "order": 4,
+        "trivial_full_depth_boundary": false
+      },
+      {
+        "A_equals_down_plus_up": true,
+        "B_equals_two_same_depth_terms": true,
+        "depth": 4,
+        "order": 4,
+        "trivial_full_depth_boundary": true
+      },
+      {
+        "A_equals_down_plus_up": false,
+        "B_equals_two_same_depth_terms": false,
+        "depth": 1,
+        "order": 5,
+        "trivial_full_depth_boundary": false
+      },
+      {
+        "A_equals_down_plus_up": false,
+        "B_equals_two_same_depth_terms": false,
+        "depth": 2,
+        "order": 5,
+        "trivial_full_depth_boundary": false
+      },
+      {
+        "A_equals_down_plus_up": false,
+        "B_equals_two_same_depth_terms": false,
+        "depth": 3,
+        "order": 5,
+        "trivial_full_depth_boundary": false
+      },
+      {
+        "A_equals_down_plus_up": false,
+        "B_equals_two_same_depth_terms": false,
+        "depth": 4,
+        "order": 5,
+        "trivial_full_depth_boundary": false
+      },
+      {
+        "A_equals_down_plus_up": true,
+        "B_equals_two_same_depth_terms": true,
+        "depth": 5,
+        "order": 5,
+        "trivial_full_depth_boundary": true
+      },
+      {
+        "A_equals_down_plus_up": false,
+        "B_equals_two_same_depth_terms": false,
+        "depth": 1,
+        "order": 6,
+        "trivial_full_depth_boundary": false
+      },
+      {
+        "A_equals_down_plus_up": false,
+        "B_equals_two_same_depth_terms": false,
+        "depth": 2,
+        "order": 6,
+        "trivial_full_depth_boundary": false
+      },
+      {
+        "A_equals_down_plus_up": false,
+        "B_equals_two_same_depth_terms": false,
+        "depth": 3,
+        "order": 6,
+        "trivial_full_depth_boundary": false
+      },
+      {
+        "A_equals_down_plus_up": false,
+        "B_equals_two_same_depth_terms": false,
+        "depth": 4,
+        "order": 6,
+        "trivial_full_depth_boundary": false
+      },
+      {
+        "A_equals_down_plus_up": false,
+        "B_equals_two_same_depth_terms": false,
+        "depth": 5,
+        "order": 6,
+        "trivial_full_depth_boundary": false
+      },
+      {
+        "A_equals_down_plus_up": true,
+        "B_equals_two_same_depth_terms": true,
+        "depth": 6,
+        "order": 6,
+        "trivial_full_depth_boundary": true
+      },
+      {
+        "A_equals_down_plus_up": false,
+        "B_equals_two_same_depth_terms": false,
+        "depth": 1,
+        "order": 7,
+        "trivial_full_depth_boundary": false
+      },
+      {
+        "A_equals_down_plus_up": false,
+        "B_equals_two_same_depth_terms": false,
+        "depth": 2,
+        "order": 7,
+        "trivial_full_depth_boundary": false
+      },
+      {
+        "A_equals_down_plus_up": false,
+        "B_equals_two_same_depth_terms": false,
+        "depth": 3,
+        "order": 7,
+        "trivial_full_depth_boundary": false
+      },
+      {
+        "A_equals_down_plus_up": false,
+        "B_equals_two_same_depth_terms": false,
+        "depth": 4,
+        "order": 7,
+        "trivial_full_depth_boundary": false
+      },
+      {
+        "A_equals_down_plus_up": false,
+        "B_equals_two_same_depth_terms": false,
+        "depth": 5,
+        "order": 7,
+        "trivial_full_depth_boundary": false
+      },
+      {
+        "A_equals_down_plus_up": false,
+        "B_equals_two_same_depth_terms": false,
+        "depth": 6,
+        "order": 7,
+        "trivial_full_depth_boundary": false
+      },
+      {
+        "A_equals_down_plus_up": true,
+        "B_equals_two_same_depth_terms": true,
+        "depth": 7,
+        "order": 7,
+        "trivial_full_depth_boundary": true
+      }
+    ],
+    "failed_nontrivial_cells": 21,
+    "nontrivial_cells": 21,
+    "orders": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "smallest_example": {
+      "actual_A": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "actual_B": [
+        [
+          3,
+          1
+        ]
+      ],
+      "depth": 1,
+      "guessed_A": [
+        [
+          1,
+          1
+        ]
+      ],
+      "guessed_B": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "order": 2
+    },
+    "trivial_full_depth_matches": 6
+  },
+  "evidence_summary": {
+    "F_branch_words": 17577,
+    "all_parent_insertion_cuts": 285861,
+    "balanced_words": 66196,
+    "depth_layers": 54,
+    "extra_A_words": 15521,
+    "finite_computation_is_not_general_proof": true,
+    "general_marginal_remains_unresolved": true,
+    "inverse_insertions": 59279,
+    "marked_dyck_vertices": 59279,
+    "orders": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "positive_depth_words": 59279,
+    "target_two_step_recurrence_remains_unproved": true
+  },
+  "exact_examples": {
+    "parent_10_all_cuts": [
+      {
+        "U_delta": 1,
+        "crossings": 0,
+        "cut": 0,
+        "depth": 1,
+        "image": "0110",
+        "inverse": true,
+        "kind": "parent_drop"
+      },
+      {
+        "U_delta": 1,
+        "crossings": 1,
+        "cut": 1,
+        "depth": 0,
+        "image": "1010",
+        "inverse": false,
+        "kind": null
+      },
+      {
+        "U_delta": 2,
+        "crossings": 1,
+        "cut": 2,
+        "depth": 1,
+        "image": "1001",
+        "inverse": true,
+        "kind": "parent_drop"
+      }
+    ],
+    "rotation_1001": {
+      "U_delta": 2,
+      "cross_delta": 1,
+      "cut": 1,
+      "depth": 1,
+      "dyck": "1100",
+      "dyck_U": 0,
+      "level_cross_delta": 1,
+      "low_count": 1,
+      "low_sum": -1,
+      "ones_before_cut": 1,
+      "word": "1001",
+      "word_U": 2
+    }
+  },
+  "finite_censuses": [
+    {
+      "F_branch_words": 1,
+      "all_parent_insertion_cuts": 1,
+      "deletion_records_sha256": "fc7b181205eac9ce9d58a4bdc37633983339a7808637e63676550ba4549092da",
+      "depth_layers": 2,
+      "extra_A_words": 0,
+      "first_valley_deletions": 1,
+      "inverse_drop_insertions": 1,
+      "inverse_records_sha256": "07752da190287a19f46ef9e2081c9ad66023497b71234533b07cd8e4d2800931",
+      "inverse_same_insertions": 0,
+      "layers": [
+        {
+          "A_sha256": "14a2a8cdecd33647cfdb0ad8ed65d0c60e795f90a38b03cd0cca26b54fa5177d",
+          "A_words": 1,
+          "B_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "B_words": 0,
+          "F_words": 1,
+          "Q_sha256": "14a2a8cdecd33647cfdb0ad8ed65d0c60e795f90a38b03cd0cca26b54fa5177d",
+          "depth": 1,
+          "extra_A_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "extra_A_words": 0,
+          "words": 1
+        }
+      ],
+      "marked_dyck_vertices": 1,
+      "marked_records_sha256": "47be0496fb77984c1c1f7fb077047b190acb0a111f6070b82d1cd2d8f408a566",
+      "order": 1,
+      "parent_drop_deletions": 1,
+      "parent_same_deletions": 0,
+      "positive_depth_words": 1,
+      "rotation_records_sha256": "8dfd6632b5b265824db4f29cc4c1292732f3c4666aac74ecfab9d073be5facb5",
+      "words": 2
+    },
+    {
+      "F_branch_words": 2,
+      "all_parent_insertion_cuts": 6,
+      "deletion_records_sha256": "98a2d8e7b6558365081076a4f64e545efee071abe938be30e18db555175e2121",
+      "depth_layers": 3,
+      "extra_A_words": 1,
+      "first_valley_deletions": 4,
+      "inverse_drop_insertions": 3,
+      "inverse_records_sha256": "654874e3dc0ccbf7140d4b1f231eebb88179260215ae269f35a73f2279eb0eca",
+      "inverse_same_insertions": 1,
+      "layers": [
+        {
+          "A_sha256": "8a398ace62a16a1fa46ccd6ce3cc8c0a8b3c8948598861c56f71aad2c8dd41b0",
+          "A_words": 2,
+          "B_sha256": "82477f08802f2f307ebfb302bf6ea1732228be8549d979844ebf64c1cc56492f",
+          "B_words": 1,
+          "F_words": 1,
+          "Q_sha256": "9dc9f79384565decfa062b476f74253f53aa81e6f8ae28923431338cb671ae00",
+          "depth": 1,
+          "extra_A_sha256": "cf2d921f4a83560452a095fa6afefd869beb515a395a71676a563241777e2bc2",
+          "extra_A_words": 1,
+          "words": 3
+        },
+        {
+          "A_sha256": "0461db5684c3bc9bde92e89a7eae7aae248eba70b6728a419f857f076087b4ca",
+          "A_words": 1,
+          "B_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "B_words": 0,
+          "F_words": 1,
+          "Q_sha256": "0461db5684c3bc9bde92e89a7eae7aae248eba70b6728a419f857f076087b4ca",
+          "depth": 2,
+          "extra_A_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "extra_A_words": 0,
+          "words": 1
+        }
+      ],
+      "marked_dyck_vertices": 4,
+      "marked_records_sha256": "e8cedf1aa87f103aee1145d484a59c84e3586f82d2c6c6308192780ab1259675",
+      "order": 2,
+      "parent_drop_deletions": 3,
+      "parent_same_deletions": 1,
+      "positive_depth_words": 4,
+      "rotation_records_sha256": "bfc558a6d6bdc6431c9cf77b78b339a479254a7d6e1bb15f76b8fcfa3b69f52b",
+      "words": 6
+    },
+    {
+      "F_branch_words": 6,
+      "all_parent_insertion_cuts": 30,
+      "deletion_records_sha256": "1f8512fff04db50f7f6ef6bcf118ec196062303f3c8bf27030cacde6c5a1caaf",
+      "depth_layers": 4,
+      "extra_A_words": 4,
+      "first_valley_deletions": 15,
+      "inverse_drop_insertions": 10,
+      "inverse_records_sha256": "2d03794157db0f31d5b5ebdc49bd3af00ca6846ec8224004eaf34fb553b96a5f",
+      "inverse_same_insertions": 5,
+      "layers": [
+        {
+          "A_sha256": "03d4ff2264f64379803ffa78370b449391cba0329aea225f847f410cac9ddedb",
+          "A_words": 5,
+          "B_sha256": "fda3a6d9aa43685b76814b392d18bb6da8d8a8c126965eae87f65274722366f3",
+          "B_words": 4,
+          "F_words": 2,
+          "Q_sha256": "b56eeed6b7dc766f8d4620fdd841077e39e870f984b554575ecdd083f2005794",
+          "depth": 1,
+          "extra_A_sha256": "b673b4032a866c8f8a61987340d0f11323d7fb6c3e1fd0f75a09e5351f05416a",
+          "extra_A_words": 3,
+          "words": 9
+        },
+        {
+          "A_sha256": "b0c7e69b487781ec96e0e05a3f67a3409b5682a59ef2d4d3a8154300cd5c5783",
+          "A_words": 4,
+          "B_sha256": "f86293eec5c2f957cf3e702da24aadbce723938130fed0894cb24041278ab192",
+          "B_words": 1,
+          "F_words": 3,
+          "Q_sha256": "375b2b440779d72d0084a59e673716f9405e328a4c050f85efa035224edd9bda",
+          "depth": 2,
+          "extra_A_sha256": "1e40acfc5b199b4d2c6e8f918dddb4d7e3eef67332e794581c261ccee57567ee",
+          "extra_A_words": 1,
+          "words": 5
+        },
+        {
+          "A_sha256": "2220f200683bb52302ab0f1a830515bd21af3080690b6a67c0b71a62379a8341",
+          "A_words": 1,
+          "B_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "B_words": 0,
+          "F_words": 1,
+          "Q_sha256": "2220f200683bb52302ab0f1a830515bd21af3080690b6a67c0b71a62379a8341",
+          "depth": 3,
+          "extra_A_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "extra_A_words": 0,
+          "words": 1
+        }
+      ],
+      "marked_dyck_vertices": 15,
+      "marked_records_sha256": "2324a9603b320d09ad41a0c78c93028a116b4da081b0848d4f701e3e71097720",
+      "order": 3,
+      "parent_drop_deletions": 10,
+      "parent_same_deletions": 5,
+      "positive_depth_words": 15,
+      "rotation_records_sha256": "057f83f8f05915dd289cf28797806b12770deabb69ccde8527a577edcd09f906",
+      "words": 20
+    },
+    {
+      "F_branch_words": 20,
+      "all_parent_insertion_cuts": 140,
+      "deletion_records_sha256": "7eeedb5f1f4819a420285bec2a6a255c5c348cd9904379fea61a7a17122382fb",
+      "depth_layers": 5,
+      "extra_A_words": 15,
+      "first_valley_deletions": 56,
+      "inverse_drop_insertions": 35,
+      "inverse_records_sha256": "737b12f2f12ffa59988a2cbff49870383b7d94a5eceefc41803e2c3c9bf454f5",
+      "inverse_same_insertions": 21,
+      "layers": [
+        {
+          "A_sha256": "eb3d709c76a25631776a705d07e1d548af7c64ab0b3e710cb8da12fc74bd5594",
+          "A_words": 14,
+          "B_sha256": "eba9e4bd308299229b26e49fc115e190a45ed311cea15b8e64e3b6f495df42ff",
+          "B_words": 14,
+          "F_words": 5,
+          "Q_sha256": "10f2cfd30d19aed586dc759820facb3a262c8bbcca923e3ebad8838a0a3c883f",
+          "depth": 1,
+          "extra_A_sha256": "e6a55101e40bb80e0ec5365449f9d8a104e70d6af10ae6dfffa2942f7496c466",
+          "extra_A_words": 9,
+          "words": 28
+        },
+        {
+          "A_sha256": "d1cb78a38afea7052ae29022780b3a76c0ae7a271df2d56021b5b465a4df6782",
+          "A_words": 14,
+          "B_sha256": "9a296441ef146cf176dba01e6c48f7d357c1213f8ac5a9916d1186fc70804dc5",
+          "B_words": 6,
+          "F_words": 9,
+          "Q_sha256": "18aa5906c38e53074188792cda5673a7d632573ffbffed549d78cfe890bc96e7",
+          "depth": 2,
+          "extra_A_sha256": "7c372cbbc52065d6d1ea85353d57d27dcec8d7f9a5b8b1f3e4db1bd99bd5c304",
+          "extra_A_words": 5,
+          "words": 20
+        },
+        {
+          "A_sha256": "719eee7f0f1a3a08c8d7ad5fda396493ba16d6c0b1ab2ffa672611540ab0e505",
+          "A_words": 6,
+          "B_sha256": "ac9fd0366bdf2494efdd438d8d0788fdaf34e9ca332dfb62b5b27df5f8dd4973",
+          "B_words": 1,
+          "F_words": 5,
+          "Q_sha256": "358b1fc570756b97594775a648481af8572500662b3d9bc3faa9cd81398eaa65",
+          "depth": 3,
+          "extra_A_sha256": "899c73dc4cc2d9047ca366024608c850ad0f6fe4bebfbf5769184c2dfb3fe593",
+          "extra_A_words": 1,
+          "words": 7
+        },
+        {
+          "A_sha256": "c53acdc34d6514cdbd06cb47e98878251ed2eaaba29630343887663f0e620170",
+          "A_words": 1,
+          "B_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "B_words": 0,
+          "F_words": 1,
+          "Q_sha256": "c53acdc34d6514cdbd06cb47e98878251ed2eaaba29630343887663f0e620170",
+          "depth": 4,
+          "extra_A_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "extra_A_words": 0,
+          "words": 1
+        }
+      ],
+      "marked_dyck_vertices": 56,
+      "marked_records_sha256": "ebf8dc5edf351fbfc3483e436abe21b3e8837ecf034b0d0611069a77df5205d7",
+      "order": 4,
+      "parent_drop_deletions": 35,
+      "parent_same_deletions": 21,
+      "positive_depth_words": 56,
+      "rotation_records_sha256": "9c4badac49407234e5a1595049b1d98e1cc5cf24da3c6443050c7a04a4bd7421",
+      "words": 70
+    },
+    {
+      "F_branch_words": 70,
+      "all_parent_insertion_cuts": 630,
+      "deletion_records_sha256": "077c2ee4e99c490fdf5c9816179bf03b639394fee9031f4595cc0486c7c9ff72",
+      "depth_layers": 6,
+      "extra_A_words": 56,
+      "first_valley_deletions": 210,
+      "inverse_drop_insertions": 126,
+      "inverse_records_sha256": "14bcca9fed329e2fd2023342d895a14039cf98074ba2741aab3e7a0dbc2b3501",
+      "inverse_same_insertions": 84,
+      "layers": [
+        {
+          "A_sha256": "60b05263da638b3d9cf3dca8fdc1cd124b453b39f0c60a0c96d19ec47e4fa253",
+          "A_words": 42,
+          "B_sha256": "ed0c0873e071111bf3c6da8e6ad30170138b924120b91a35e32d6f0128dfdc05",
+          "B_words": 48,
+          "F_words": 14,
+          "Q_sha256": "a646b1b1424a6580003cf7d21f2027fc75c28a09a0d3e4212cee647def77211f",
+          "depth": 1,
+          "extra_A_sha256": "14e512a65848627e3edbd0c2219688c372a00063507217fb071d8c7497125e3d",
+          "extra_A_words": 28,
+          "words": 90
+        },
+        {
+          "A_sha256": "4c3b60e1350590d65ce4be9771ebfbeb84d6777da4f56efd65115fc4defb3a03",
+          "A_words": 48,
+          "B_sha256": "14a04046318a4a1e01f0fbd2148e0e5c31e6dee7b42f8678569f5d8aec16a67e",
+          "B_words": 27,
+          "F_words": 28,
+          "Q_sha256": "175a28ca9aa78e40dad12bd5fbddef42f6f14c7db7b47e7d6918477163aef882",
+          "depth": 2,
+          "extra_A_sha256": "439b66c3171fc0e8f8834140e2378c846617b92402ca7175234396ba77ae3ae0",
+          "extra_A_words": 20,
+          "words": 75
+        },
+        {
+          "A_sha256": "124fef925c3b12d0539cce0b5d492c1767558fb49e6a9cd91959581ec6acb762",
+          "A_words": 27,
+          "B_sha256": "05ebc7eee4a9747809872a9f15abc6cbe134880232f0ee9d9f0d8b5eb93f76a7",
+          "B_words": 8,
+          "F_words": 20,
+          "Q_sha256": "b601ad9d940b5741edd32ca304fe0b0855f60350286a95b9113f7d47376ede78",
+          "depth": 3,
+          "extra_A_sha256": "276d6923e78eaafee709e7589dbf934da658bcff813c8187e4a03c991aa80b9a",
+          "extra_A_words": 7,
+          "words": 35
+        },
+        {
+          "A_sha256": "97959af294efab990882302eb74172d666c130d8e66d28d84c11df13f258dd7e",
+          "A_words": 8,
+          "B_sha256": "ad2d00d64b6fb83846708fbd420ac56ae56fe58a255e207139b18c0b8a8397b0",
+          "B_words": 1,
+          "F_words": 7,
+          "Q_sha256": "0dbbfb4617fc31d4d1f306c004a60294d56fb18b4b5d85e32951c8e528025f7c",
+          "depth": 4,
+          "extra_A_sha256": "45418c2963b5a0bfc29a66807cd27c9ccbd2af0ed7ab5994eb99691c94643c74",
+          "extra_A_words": 1,
+          "words": 9
+        },
+        {
+          "A_sha256": "0590283fe3e78f38680053a7ff300161e70b415e81f708766a998b34e959fa5e",
+          "A_words": 1,
+          "B_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "B_words": 0,
+          "F_words": 1,
+          "Q_sha256": "0590283fe3e78f38680053a7ff300161e70b415e81f708766a998b34e959fa5e",
+          "depth": 5,
+          "extra_A_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "extra_A_words": 0,
+          "words": 1
+        }
+      ],
+      "marked_dyck_vertices": 210,
+      "marked_records_sha256": "c31f292655ff66d79f7c8fd716a28208997b8519db2a74bea909725524fff9fd",
+      "order": 5,
+      "parent_drop_deletions": 126,
+      "parent_same_deletions": 84,
+      "positive_depth_words": 210,
+      "rotation_records_sha256": "482d5da6cc80a5723c2e23501122eae899c86cd4fa9fa5354fcb431326427af0",
+      "words": 252
+    },
+    {
+      "F_branch_words": 252,
+      "all_parent_insertion_cuts": 2772,
+      "deletion_records_sha256": "67aad33157de7a7307628dae810aa093aa4cc7ac77af56e202fd5d30b8400a82",
+      "depth_layers": 7,
+      "extra_A_words": 210,
+      "first_valley_deletions": 792,
+      "inverse_drop_insertions": 462,
+      "inverse_records_sha256": "87f5af6d6b241f4fafab9a7f4cd2ad81d8ab5a72493a9cc412b760ec15cbae3a",
+      "inverse_same_insertions": 330,
+      "layers": [
+        {
+          "A_sha256": "be71e2534adfb24a2f091b049fa9cf69c944e613c9b8670aa0863d73cb77e824",
+          "A_words": 132,
+          "B_sha256": "1c02ea0e68d1196775e2a52a2aedc13c81d62b0a0052dcffb31beb5bc555d11d",
+          "B_words": 165,
+          "F_words": 42,
+          "Q_sha256": "bc09bca82adc00d9119787ef5ceb833a4ce2e0259eb912a1252babe1d46db6e1",
+          "depth": 1,
+          "extra_A_sha256": "f3d7cb9caadf6ce7dfb2256b607dca4cdcae2e594cb49b73d1d0d52cd718c11e",
+          "extra_A_words": 90,
+          "words": 297
+        },
+        {
+          "A_sha256": "7b4e06b4d228660a8abfb83ea9284a444530036686408d70d27f929ad23bf309",
+          "A_words": 165,
+          "B_sha256": "d9dbdd0c3bd3cfc672cf0a01cd2dbd30dbf85c52745ccf601aa751177c8f4a0a",
+          "B_words": 110,
+          "F_words": 90,
+          "Q_sha256": "b07fd92388736ac7f0098f245aaadfd2ea33619e3946561d9681cc01b599e7e9",
+          "depth": 2,
+          "extra_A_sha256": "5ce21a4a97a1f73859d3e615ede9a7b9309bde527e255a20ab7cc3b7df91bd17",
+          "extra_A_words": 75,
+          "words": 275
+        },
+        {
+          "A_sha256": "8ea4a936170c51da6ec1c30c5b884a5b4ecb5b6e08ab470d2792225c6e7cfb2b",
+          "A_words": 110,
+          "B_sha256": "f06acf2f948b810bedd342749672f4556daebd3e42e1980a6e03e161626ecda2",
+          "B_words": 44,
+          "F_words": 75,
+          "Q_sha256": "13fadaf4d2dfe470991320b9a9d5601ac7c48f0939b8c04a2362361f427a7f7b",
+          "depth": 3,
+          "extra_A_sha256": "7eecb5a662c19b1a8a81f028ecf94bfefa5694717a44e812aa81d340509670ac",
+          "extra_A_words": 35,
+          "words": 154
+        },
+        {
+          "A_sha256": "b16710286aef4c2ad157f1e15681b40392440756fe49d0c1c339b50b6fba32c1",
+          "A_words": 44,
+          "B_sha256": "8566a1e8d6d122387c23c580ab5086b982825cc449e1796d228d0b5409702549",
+          "B_words": 10,
+          "F_words": 35,
+          "Q_sha256": "6430f96b2e68746878f958898910394fee392c215c6a60b31972a3cac683ee71",
+          "depth": 4,
+          "extra_A_sha256": "c50b2ee80edd9dfb4936c20fd20cf8f82f54ce9ad94830b03d216b5b81997b69",
+          "extra_A_words": 9,
+          "words": 54
+        },
+        {
+          "A_sha256": "e87fa1a2da271b7a509714a2bdfae7c8accb75c7f6c26be1fee4148c3322dd62",
+          "A_words": 10,
+          "B_sha256": "0c673bef470e2a8b446b9ef6788daea74dbfc3f0880d688f50536e2c2a9a476b",
+          "B_words": 1,
+          "F_words": 9,
+          "Q_sha256": "478207e723e29ff4c8b90ae26e6eee7ce72ebaf48d686e427ea5d81213ce9f33",
+          "depth": 5,
+          "extra_A_sha256": "531246488a7e9baec6d60c80ad61a11000665189cf2bd1930881bf8692e928cf",
+          "extra_A_words": 1,
+          "words": 11
+        },
+        {
+          "A_sha256": "cf3bfa61ef2f08ffbc58de53ae42515ce878232579faa51e10423bf4e171bb5c",
+          "A_words": 1,
+          "B_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "B_words": 0,
+          "F_words": 1,
+          "Q_sha256": "cf3bfa61ef2f08ffbc58de53ae42515ce878232579faa51e10423bf4e171bb5c",
+          "depth": 6,
+          "extra_A_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "extra_A_words": 0,
+          "words": 1
+        }
+      ],
+      "marked_dyck_vertices": 792,
+      "marked_records_sha256": "05ba58c069299b61d9c52fdc8b8dbdbcf8c0da068f31df0a37749a7d99f1521f",
+      "order": 6,
+      "parent_drop_deletions": 462,
+      "parent_same_deletions": 330,
+      "positive_depth_words": 792,
+      "rotation_records_sha256": "5ac187919914b0844a13c8714d24987f34f03553b9ed627ee3d8848de1ddcb52",
+      "words": 924
+    },
+    {
+      "F_branch_words": 924,
+      "all_parent_insertion_cuts": 12012,
+      "deletion_records_sha256": "e7ebb78848d896b582327ec097dfb631e093632446e1df35a8694d1ba3962c30",
+      "depth_layers": 8,
+      "extra_A_words": 792,
+      "first_valley_deletions": 3003,
+      "inverse_drop_insertions": 1716,
+      "inverse_records_sha256": "708e40e38c7537aa4ea7ad4e4358f1b7943b8b31cbffa58b3e84673d9c4f29f7",
+      "inverse_same_insertions": 1287,
+      "layers": [
+        {
+          "A_sha256": "85a9393a6fff0694fb2299dfe8febb396e3bc5015e0d4e6cd3aeb807d64187e9",
+          "A_words": 429,
+          "B_sha256": "6ae786b014a4d36a033c77b691c1d0de63f8bf8cf5680278c9d76257d9dcee6b",
+          "B_words": 572,
+          "F_words": 132,
+          "Q_sha256": "04e2da3a72996278a1fd01645fda8281dafc8fa3d44c7dcd9882402760a9370c",
+          "depth": 1,
+          "extra_A_sha256": "3916e137271ba8a99891e37346aa1706b23c956b73f666d7fa415e0cfa92a872",
+          "extra_A_words": 297,
+          "words": 1001
+        },
+        {
+          "A_sha256": "0f94e85f908d06258d755f8589bbf50d96e1545032ff020e02d207204e272f8c",
+          "A_words": 572,
+          "B_sha256": "8c36454fa433c6e25b748932b78eee0b4016468072294ec67feaaa943858da52",
+          "B_words": 429,
+          "F_words": 297,
+          "Q_sha256": "1c529210d43bb99b2a1ea40ee07b66d0c0ac47cbdaca4184729c559aa7eed05a",
+          "depth": 2,
+          "extra_A_sha256": "af022be65a2bc1838064b7a7412fde1f61ec71fea55d2d32f3217911f5f3a968",
+          "extra_A_words": 275,
+          "words": 1001
+        },
+        {
+          "A_sha256": "88bbb66825e5f9626e67640850001ead476c8ff3ee0a6b0159d927f485e998ec",
+          "A_words": 429,
+          "B_sha256": "264df3b1c72bd9af76ed05cb8bbe8cce2e64af9d6ffc89213a4604a7382f9bc1",
+          "B_words": 208,
+          "F_words": 275,
+          "Q_sha256": "2748523ac9f8335ebf5f496a55d0ababd8166c2d38725c261114bbb381bab997",
+          "depth": 3,
+          "extra_A_sha256": "e02e82f7b8c4bcd82cd427a66303f57cea36322bae94ea2e7eec235f6e94ed97",
+          "extra_A_words": 154,
+          "words": 637
+        },
+        {
+          "A_sha256": "54bdb95510de47768acf8346d34b12f941ee1d17063f1148d4fc34366f8f52d8",
+          "A_words": 208,
+          "B_sha256": "aedeb2953a2914d078d1f5d7cae0662b0c36d19f8b651c3550c327244d31353f",
+          "B_words": 65,
+          "F_words": 154,
+          "Q_sha256": "6b82b2b0c248357b58cca1069b217cbb480e42b58c96b8fcda13d15db32c7763",
+          "depth": 4,
+          "extra_A_sha256": "57ec62b3bdadf17932079ea18ea30b84655952c762a1957804d5348d40d428b6",
+          "extra_A_words": 54,
+          "words": 273
+        },
+        {
+          "A_sha256": "4c8dd757f2351938f56b23c7857d4a8f9c533594144a1b1306148ce4263d1789",
+          "A_words": 65,
+          "B_sha256": "e32b33b5cad4e4125dcff6dd89382c023460fe9c6d8eccab4744aa12198feabb",
+          "B_words": 12,
+          "F_words": 54,
+          "Q_sha256": "44aebe3fdcc72af2bfd1889c8c9c2a41f84319c8adfc87a4d6b70e648414c7ab",
+          "depth": 5,
+          "extra_A_sha256": "76b031a83067db9a128048c114d54898aaeb845ddbadc9a8790f5cf542cfddb6",
+          "extra_A_words": 11,
+          "words": 77
+        },
+        {
+          "A_sha256": "68208d7240826d89f91e2bb8cd027cbc9658777e662351584fa01448c0a99bd3",
+          "A_words": 12,
+          "B_sha256": "0840af5b4269b66a165df27ccf28452467605a94275ef22ef7a37483758dc842",
+          "B_words": 1,
+          "F_words": 11,
+          "Q_sha256": "2988ec9e5957ee851db1b54a709d3ff3cba028ba21de9ac733572444c987016a",
+          "depth": 6,
+          "extra_A_sha256": "43fa98202d5d7a2a7972475f53a478765b0542b2b27103f117697a09fdf7a823",
+          "extra_A_words": 1,
+          "words": 13
+        },
+        {
+          "A_sha256": "8b762d9005cc5ac445f9b40dc728fc6e1c6cd52889cdf525601f472e8ed24dd1",
+          "A_words": 1,
+          "B_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "B_words": 0,
+          "F_words": 1,
+          "Q_sha256": "8b762d9005cc5ac445f9b40dc728fc6e1c6cd52889cdf525601f472e8ed24dd1",
+          "depth": 7,
+          "extra_A_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "extra_A_words": 0,
+          "words": 1
+        }
+      ],
+      "marked_dyck_vertices": 3003,
+      "marked_records_sha256": "4f0889574418ed044e8f0067ce834f91a4d435a6dae303b3d829fccc5d04403f",
+      "order": 7,
+      "parent_drop_deletions": 1716,
+      "parent_same_deletions": 1287,
+      "positive_depth_words": 3003,
+      "rotation_records_sha256": "8f105a24c3db14fb45841b40ba5c1790e494add243c5db9f37e816154d6da0fa",
+      "words": 3432
+    },
+    {
+      "F_branch_words": 3432,
+      "all_parent_insertion_cuts": 51480,
+      "deletion_records_sha256": "4c700e1e7316343ddfa6c74a7e6a374a75f2ee5ca82ae1080ad64735d325bf9a",
+      "depth_layers": 9,
+      "extra_A_words": 3003,
+      "first_valley_deletions": 11440,
+      "inverse_drop_insertions": 6435,
+      "inverse_records_sha256": "d72b2e6fbf2928cc2325b4f6c257c40b413c10ba51c5320a15cb8cde47d09101",
+      "inverse_same_insertions": 5005,
+      "layers": [
+        {
+          "A_sha256": "ef9a7c3113a3e329383cc6bfbbdad9aab2217e47d9e9c764b7ba5dc1e2d9fd4f",
+          "A_words": 1430,
+          "B_sha256": "c58e9963464e6e5b821cae4261dc829f2130bcef5138e6d6d71120ac15e59f2d",
+          "B_words": 2002,
+          "F_words": 429,
+          "Q_sha256": "e3ff925eb719e0586454299ecaf50062d2da5118e1fed25ac4147edd34a61074",
+          "depth": 1,
+          "extra_A_sha256": "a038050b5a16335faa9a43ed085ff3a2bb11bbe8140803bea2fe8c7dcc97d0c1",
+          "extra_A_words": 1001,
+          "words": 3432
+        },
+        {
+          "A_sha256": "7c69e67ffee46e4961d41948d638201f16cc85cf59ba6f2ffa07e1b00d7c5d0d",
+          "A_words": 2002,
+          "B_sha256": "ceb1d17e1aed28dda85319bece170d06979188734b211937e02c299b7dd543eb",
+          "B_words": 1638,
+          "F_words": 1001,
+          "Q_sha256": "58180b370d85159407f3ef166650af626cf2db39f5bfae9b3207ac562c8e6906",
+          "depth": 2,
+          "extra_A_sha256": "7a1d8d7ebe0300dab258589f6c463138ded7430977f35f422f1f49aa5e5ac41e",
+          "extra_A_words": 1001,
+          "words": 3640
+        },
+        {
+          "A_sha256": "6fbde5b77bf16e97eaf16b7cd73a572b158850f8c13f54aa68beaf5a68a0d908",
+          "A_words": 1638,
+          "B_sha256": "dd69c5dae112cb8283597c0950cc0d37ebb9988a2c95057555b61bed2c78f09d",
+          "B_words": 910,
+          "F_words": 1001,
+          "Q_sha256": "28f0be222a3dddc8355333bb5e11de4ff1464bb96157ac253fdd8589107992d6",
+          "depth": 3,
+          "extra_A_sha256": "4b8b8ff5710f568c06397839d3bd3660e86b17c0d2e6350f114ca6be05f22fc1",
+          "extra_A_words": 637,
+          "words": 2548
+        },
+        {
+          "A_sha256": "d5792fda463e84d446067be8b2a230557d222db5ff638f87049260651832fffa",
+          "A_words": 910,
+          "B_sha256": "bcd8e7b1f91ce6d78ef51eaf6b10eba8aecae0ea9ae5f3b7b0625211e35042cb",
+          "B_words": 350,
+          "F_words": 637,
+          "Q_sha256": "cbc30affb8fe5acc3c03a14d6249c0b4d8a2e949edf318765f530e22c7f04ac7",
+          "depth": 4,
+          "extra_A_sha256": "45060960e2f3b29ffc4e43792276aaf95423e607028de61f5aa9ed5eb99bdbc1",
+          "extra_A_words": 273,
+          "words": 1260
+        },
+        {
+          "A_sha256": "6b5c2ca08e105599996afbde4ebd76e9c24cc12d41216d3e9012c0388a8969a4",
+          "A_words": 350,
+          "B_sha256": "27360e1cd21c57221ff89dcd583e66d94afcd6b9359a003dc086a34fb04837f9",
+          "B_words": 90,
+          "F_words": 273,
+          "Q_sha256": "bb57905d03d9bbbdfd359c30fa52ee2aa54a84a8b21f19a45a0c481f07423433",
+          "depth": 5,
+          "extra_A_sha256": "f29612199a6bb47ca5f6a7a3609a37ba397d7230263bfebf9ec9ef0a60f60bb7",
+          "extra_A_words": 77,
+          "words": 440
+        },
+        {
+          "A_sha256": "6b271cd2e825bb5b6c92ac5e863de958a4a3cc6bdd28a4a0ed6dc980a92768c4",
+          "A_words": 90,
+          "B_sha256": "eb7f4c41a793f1376813fd2ab412d5a98e4b2a8fdf7fa3eae3280e12768b44c4",
+          "B_words": 14,
+          "F_words": 77,
+          "Q_sha256": "425578fee711f594d9db9fc1df1b568fd1f5a8653e6a715eca5891b5b79de226",
+          "depth": 6,
+          "extra_A_sha256": "3fbd86d6df6b00f7d0b356bcae943d7b678830bb9bcf63ad034f5e3f2c8e2973",
+          "extra_A_words": 13,
+          "words": 104
+        },
+        {
+          "A_sha256": "3effe85870a6fb592a279dcfbb35fa3cc4f3dcb220d39120436817920f980241",
+          "A_words": 14,
+          "B_sha256": "6a2f76eeccd69199adf8869d1daefedff9072007fdfa6dcc6ffc35a701140a27",
+          "B_words": 1,
+          "F_words": 13,
+          "Q_sha256": "3e54d5ab5dee44277be1e0215b9d3b46bc2a40c8de0a550656a2b7f9637d7e54",
+          "depth": 7,
+          "extra_A_sha256": "4bc7784d2907a8beab76cc506633103e2153f5d78aa78e2e613c45298ea83c4c",
+          "extra_A_words": 1,
+          "words": 15
+        },
+        {
+          "A_sha256": "daa33e2ea5af40f08703ad1ac1e01c55630331535354a3d9e562d9e254015a81",
+          "A_words": 1,
+          "B_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "B_words": 0,
+          "F_words": 1,
+          "Q_sha256": "daa33e2ea5af40f08703ad1ac1e01c55630331535354a3d9e562d9e254015a81",
+          "depth": 8,
+          "extra_A_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "extra_A_words": 0,
+          "words": 1
+        }
+      ],
+      "marked_dyck_vertices": 11440,
+      "marked_records_sha256": "ea989bbb18a432668ebc2daf884357a8d06be082c6f2bb4d07f2e89e363ac2b4",
+      "order": 8,
+      "parent_drop_deletions": 6435,
+      "parent_same_deletions": 5005,
+      "positive_depth_words": 11440,
+      "rotation_records_sha256": "05e2c5a2ab1b8eb93a97cc65b529b79a911e88b4a2cfa1ad544f0254ebe33a1a",
+      "words": 12870
+    },
+    {
+      "F_branch_words": 12870,
+      "all_parent_insertion_cuts": 218790,
+      "deletion_records_sha256": "b5125781b58c58f869c5521e195398e98aa53fff43db067a50917cf5caf528e2",
+      "depth_layers": 10,
+      "extra_A_words": 11440,
+      "first_valley_deletions": 43758,
+      "inverse_drop_insertions": 24310,
+      "inverse_records_sha256": "c7323cf6f50f812bd60fc15d939e385ea79be9448389098d327f263184547ab0",
+      "inverse_same_insertions": 19448,
+      "layers": [
+        {
+          "A_sha256": "1d9fc518defa129888a5e8dd68eeabcb39c75235c2f14c2003ffe9745da15430",
+          "A_words": 4862,
+          "B_sha256": "0416a786cb9aef2a0a232ad5aad07eac816251881672cb75717804d92d27c038",
+          "B_words": 7072,
+          "F_words": 1430,
+          "Q_sha256": "f47230bb54a65198b07340db13b42a3d0615c53995ca57e7e8e8cbcbac73a25f",
+          "depth": 1,
+          "extra_A_sha256": "7a1fa19bcce2d13307626570cfd6bffcd046e2a523e39565100aa32187cdee51",
+          "extra_A_words": 3432,
+          "words": 11934
+        },
+        {
+          "A_sha256": "01a21cb281cec4f8bf3c8c3bba40931937222db4fbada7a9f1e0eaed46298738",
+          "A_words": 7072,
+          "B_sha256": "bd2e4c62263470098662675721e3a23edfb77ad7db4fffce9569ae9629917e44",
+          "B_words": 6188,
+          "F_words": 3432,
+          "Q_sha256": "f06769a80f9d2a0d01f2c7b4014e2a8b49dc5a6b097a6463558732baa54dad7f",
+          "depth": 2,
+          "extra_A_sha256": "601c55464f8144d08e2923fd4221268742ebe92dba8df4c4d4f6d2254c4106a1",
+          "extra_A_words": 3640,
+          "words": 13260
+        },
+        {
+          "A_sha256": "aca6f9451b898a7d9090b2a6b09bd3cf76963622e95ae5fc40c79d4ca0fa48bd",
+          "A_words": 6188,
+          "B_sha256": "31cced925e0a17db5c4aa8f1c368a2f225d0404e5baa7b6e2dacb2917a80e6f6",
+          "B_words": 3808,
+          "F_words": 3640,
+          "Q_sha256": "446710ab1e15554d3d6574827d1d515a7f717d3892c6f16a4bad6a18b2332a18",
+          "depth": 3,
+          "extra_A_sha256": "ef98c50425142e227b6959a2d9a0565476c8d5d2ba5c519a3d35a6ffd09d8ada",
+          "extra_A_words": 2548,
+          "words": 9996
+        },
+        {
+          "A_sha256": "4e1f8ccb3a5b1cfaa6ce659f21515b6a0092c9c9c137898d718e0b09fbe9be09",
+          "A_words": 3808,
+          "B_sha256": "440432bf39e4ade12780a14e03183110aac977711d7bae1d45c09c3fcd920b85",
+          "B_words": 1700,
+          "F_words": 2548,
+          "Q_sha256": "417ed5fc97660369b82cde55e338eb4ff01159b831e94120f4fba34c08fbe7df",
+          "depth": 4,
+          "extra_A_sha256": "a6ac4a38118fd4c58b2f7da295095c2f8dd9791ee37f35531f9f758eb68c22d8",
+          "extra_A_words": 1260,
+          "words": 5508
+        },
+        {
+          "A_sha256": "8ff84098ab98e766a60bd572ce9da6564cb5b8617b4b09a870f091c2a4636925",
+          "A_words": 1700,
+          "B_sha256": "dbd37342275e7049f3a446146b9de18f2989e07593aa44d75d773637b8a50028",
+          "B_words": 544,
+          "F_words": 1260,
+          "Q_sha256": "e6e62dad874d71e82df7a1c18864b81c0881a5b3d29e26789d8e01354f1852b6",
+          "depth": 5,
+          "extra_A_sha256": "c3440f83f8402aac4c8c06f2968ecd2e7339ec75ee66c39321c06c1e4ae2a4c4",
+          "extra_A_words": 440,
+          "words": 2244
+        },
+        {
+          "A_sha256": "fa661937581d0156a1ad482f8c21b3279829a703d73494d86de1e093b55aacf0",
+          "A_words": 544,
+          "B_sha256": "3ffaebbfb37f903cdcd67ed495b7378531394525065f866f813af0494365b798",
+          "B_words": 119,
+          "F_words": 440,
+          "Q_sha256": "67c564c0c812727a2364fa09a8361b8ed3ff05dc817ce307d5f19b37d66dda64",
+          "depth": 6,
+          "extra_A_sha256": "91f34a509b7a58a599345608234953ee8ddb092efe5dc035c95e549c66269910",
+          "extra_A_words": 104,
+          "words": 663
+        },
+        {
+          "A_sha256": "271c550105cf0d5847c7738074787e31e81d942d231574ecb2819cf40bd56d4e",
+          "A_words": 119,
+          "B_sha256": "e32c84bbddbffec95c46148e34ef688a1a06a16686155a69f2ba737af7eb2e4f",
+          "B_words": 16,
+          "F_words": 104,
+          "Q_sha256": "e4f6ddf54b906929ff893349e3c1e93da64c100f3d342f7f74cff3154fc4b679",
+          "depth": 7,
+          "extra_A_sha256": "32e28ff61c24214be510658c86d4e4d8ba06d3c9c2a08fcaa4b19cf78ed9a7c1",
+          "extra_A_words": 15,
+          "words": 135
+        },
+        {
+          "A_sha256": "f5e927f0711bb6af5b181eef5fdb000a49246fed95244cd7c86ab8a6a13e25dc",
+          "A_words": 16,
+          "B_sha256": "5f568fc205d21b836e644e2e251309bf70e9410469286b0167ae749944a5a2df",
+          "B_words": 1,
+          "F_words": 15,
+          "Q_sha256": "ba2c9f1cf97e899a5ff53f81cd7f2a23a96379729323bd8d373f9436d09ceae4",
+          "depth": 8,
+          "extra_A_sha256": "ca3b1d70e94b7881384b15a473eb458a36e9edfd744085df5219d99d81fe8300",
+          "extra_A_words": 1,
+          "words": 17
+        },
+        {
+          "A_sha256": "a3bc1230f11853de4236f41ca5f47ca3f24b0ad101618c0c27b8d0dc6ba8a390",
+          "A_words": 1,
+          "B_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "B_words": 0,
+          "F_words": 1,
+          "Q_sha256": "a3bc1230f11853de4236f41ca5f47ca3f24b0ad101618c0c27b8d0dc6ba8a390",
+          "depth": 9,
+          "extra_A_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "extra_A_words": 0,
+          "words": 1
+        }
+      ],
+      "marked_dyck_vertices": 43758,
+      "marked_records_sha256": "787d3521b2bada8eb5d35d5c1b67f31999cf59cc5457158e7dcf1e282844567e",
+      "order": 9,
+      "parent_drop_deletions": 24310,
+      "parent_same_deletions": 19448,
+      "positive_depth_words": 43758,
+      "rotation_records_sha256": "48a9781f0c0ea1c8f81b3da083db7539360887523573783dd2c2a8921abea616",
+      "words": 48620
+    }
+  ],
+  "metadata": {
+    "U_depth_recurrence_proved": false,
+    "all_orders_direct_branch_pairing_disproved": false,
+    "construction_reads_target_coefficients": false,
+    "date": "2026-12-12",
+    "full_repository_tests_run": false,
+    "general_marginal_theorem_proved": false,
+    "github_uploaded": false,
+    "inverse_first_valley_classification_proved": true,
+    "marked_dyck_rotation_bijection_proved": true,
+    "natural_area_partner_constructed": false,
+    "next_round_started": false,
+    "old_formal_witnesses_modified": false,
+    "original_problem_solved": false,
+    "refined_deletion_recurrence_proved": true,
+    "rotation_U_formula_proved": true,
+    "round": 227,
+    "saved_target_compared": false,
+    "section": 233,
+    "solver_used": false,
+    "target_file_read": false,
+    "title": "Oblomkov inverse first-valley classification, refined deletion recursion, and marked-Dyck rotation",
+    "update_package_created": false,
+    "witness_kind": "oblomkov-valley-inverse-rotation-round227-v1"
+  },
+  "scope_boundary": "The inverse deletion classification, refined A+B recursion, and marked-Dyck U formulas are arbitrary-order results. The simple four-branch Q_(n,r) recursion, general U/area marginal, natural area partner, complete target decomposition, and original problem remain unresolved. Finite pairing failures do not disprove the actual total recursion or other regroupings."
+}

@@ -1,0 +1,1255 @@
+{
+  "arbitrary_order_results": {
+    "crossing_formula": "C=N_m(z)+N_(m+1)^before(z), m=1-r. Parent depth r forces C>=1 and Delta U>=2r.",
+    "dyck_basis": "On ordinary Dyck words, U=0 has the unique word 1^m0^m; U=1 has exactly E_(m,j)=1^(m-j)0 1^j 0^(m-1), 1<=j<=m-1.",
+    "first_valley_deletion": "For depth r>=1, delete the 01 around the first lowest vertex. The parent depth is r-1 or r, the restored 01 has new b=1-r, and Delta U=2r-1+C.",
+    "generating_function_prefix": "For 1<=r<n, Q_(n,r)=x^(r^2)(1+(n-r)x+x^2 Qtilde_(n,r)); Q_(n,n)=x^(n^2). The Dyck prefix is 1+(n-1)x for n>=2.",
+    "layer_minimum": "Every depth-r word has U>=r^2. Equality holds uniquely at 0^r1^n0^(n-r)=F^r(1^(n-r)0^(n-r)).",
+    "positive_depth_second": "For 1<=r<n, the U=r^2+1 words are exactly A_(n,r)=1^(n-r)0^n1^r and B_(n,r,j)=0^r1^(n-j)0 1^j 0^(n-r-1), 1<=j<=n-r-1.",
+    "proof_location": "文档/定理/Oblomkov最低谷删除与深度层最低两项.md, Theorems 232.1--232.4",
+    "zero_crossing_branch": "C=0 iff the parent has depth r-1 and w=F(parent), where F is the round-225 first-minimum 01 insertion."
+  },
+  "evidence_summary": {
+    "all_65_layer_minima_and_second_sets_pass": true,
+    "balanced_words": 250952,
+    "depth_layers": 65,
+    "finite_computation_is_not_general_proof": true,
+    "first_valley_deletions": 227239,
+    "general_U_depth_recurrence_remains_unproved": true,
+    "general_marginal_remains_unresolved": true,
+    "lowest_F_orbit_images_checked": 615,
+    "orders": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "zero_crossing_F_round_trips": 66197
+  },
+  "exact_examples": [
+    {
+      "depth": 2,
+      "lowest_two_coefficients": [
+        1,
+        2
+      ],
+      "order": 4,
+      "words": [
+        {
+          "U": 4,
+          "word": "00111100"
+        },
+        {
+          "U": 5,
+          "word": "00111010"
+        },
+        {
+          "U": 5,
+          "word": "11000011"
+        }
+      ]
+    },
+    {
+      "depth": 1,
+      "lowest_two_coefficients": [
+        1,
+        2
+      ],
+      "order": 3,
+      "words": [
+        {
+          "U": 1,
+          "word": "011100"
+        },
+        {
+          "U": 2,
+          "word": "011010"
+        },
+        {
+          "U": 2,
+          "word": "110001"
+        }
+      ]
+    }
+  ],
+  "finite_censuses": [
+    {
+      "deletion_records_sha256": "731bf35d6118f917490690f425f94e39579f2302e75f77236e0407faa4345d28",
+      "depth_layers": 2,
+      "dyck_valley_bound_checks": 1,
+      "first_valley_deletions": 1,
+      "layer_records_sha256": "a9bdb2bb02ed2641748a290f04f585eecaedbb84bd20c4be9586d1ac9dab57fd",
+      "layers": [
+        {
+          "depth": 0,
+          "distribution_sha256": "3d858a0c6990b9005606cce2ced9f8c991d8f98452e27a5b459c695104432e4f",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 0,
+          "minimum_word": "10",
+          "second_coefficient": 0,
+          "second_exponent": null,
+          "second_words": [],
+          "words": 1
+        },
+        {
+          "depth": 1,
+          "distribution_sha256": "14a2a8cdecd33647cfdb0ad8ed65d0c60e795f90a38b03cd0cca26b54fa5177d",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 1,
+          "minimum_word": "01",
+          "second_coefficient": 0,
+          "second_exponent": null,
+          "second_words": [],
+          "words": 1
+        }
+      ],
+      "lowest_F_orbit_images_checked": 0,
+      "order": 1,
+      "parent_depth_r": 0,
+      "parent_depth_r_minus_1": 1,
+      "positive_crossing_deletions": 0,
+      "word_records_sha256": "2a3f71cccd1a54ba6b736a561aa0b3643572993695a4b9ec019b94aa75e04d3b",
+      "words": 2,
+      "zero_crossing_F_round_trips": 1
+    },
+    {
+      "deletion_records_sha256": "44da52659765e047c6cb700edc8fd09d3d992de97e113d1c5ddef664433ffca0",
+      "depth_layers": 3,
+      "dyck_valley_bound_checks": 2,
+      "first_valley_deletions": 4,
+      "layer_records_sha256": "f04ff353657ac26b20b3d6693c66c73744ece9acf336cf75d05ee7ce1f89f157",
+      "layers": [
+        {
+          "depth": 0,
+          "distribution_sha256": "fe97c172b8717b76b44e2a20e25c515794a073714f1bfe2358dbd24a0dca0a4d",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 0,
+          "minimum_word": "1100",
+          "second_coefficient": 1,
+          "second_exponent": 1,
+          "second_words": [
+            "1010"
+          ],
+          "words": 2
+        },
+        {
+          "depth": 1,
+          "distribution_sha256": "9dc9f79384565decfa062b476f74253f53aa81e6f8ae28923431338cb671ae00",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 1,
+          "minimum_word": "0110",
+          "second_coefficient": 1,
+          "second_exponent": 2,
+          "second_words": [
+            "1001"
+          ],
+          "words": 3
+        },
+        {
+          "depth": 2,
+          "distribution_sha256": "0461db5684c3bc9bde92e89a7eae7aae248eba70b6728a419f857f076087b4ca",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 4,
+          "minimum_word": "0011",
+          "second_coefficient": 0,
+          "second_exponent": null,
+          "second_words": [],
+          "words": 1
+        }
+      ],
+      "lowest_F_orbit_images_checked": 1,
+      "order": 2,
+      "parent_depth_r": 1,
+      "parent_depth_r_minus_1": 3,
+      "positive_crossing_deletions": 2,
+      "word_records_sha256": "b2f061f26d5203778fa17605939f697fc17e3b9f9cd2e6095d0af615490df114",
+      "words": 6,
+      "zero_crossing_F_round_trips": 2
+    },
+    {
+      "deletion_records_sha256": "9af3d731850363e607ade1867da502bea880a64e0ed0e78ee9ec124c15492dff",
+      "depth_layers": 4,
+      "dyck_valley_bound_checks": 5,
+      "first_valley_deletions": 15,
+      "layer_records_sha256": "c58e748e19c3b24904321e0513f02b000e58fb0b72bf4c6e78c6219d04ee988f",
+      "layers": [
+        {
+          "depth": 0,
+          "distribution_sha256": "e5027bee96e68b26a6b0e7adc92c8ee2da926a051fe7f92407fd6ea8db30ae5f",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 0,
+          "minimum_word": "111000",
+          "second_coefficient": 2,
+          "second_exponent": 1,
+          "second_words": [
+            "101100",
+            "110100"
+          ],
+          "words": 5
+        },
+        {
+          "depth": 1,
+          "distribution_sha256": "b56eeed6b7dc766f8d4620fdd841077e39e870f984b554575ecdd083f2005794",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 1,
+          "minimum_word": "011100",
+          "second_coefficient": 2,
+          "second_exponent": 2,
+          "second_words": [
+            "011010",
+            "110001"
+          ],
+          "words": 9
+        },
+        {
+          "depth": 2,
+          "distribution_sha256": "375b2b440779d72d0084a59e673716f9405e328a4c050f85efa035224edd9bda",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 4,
+          "minimum_word": "001110",
+          "second_coefficient": 1,
+          "second_exponent": 5,
+          "second_words": [
+            "100011"
+          ],
+          "words": 5
+        },
+        {
+          "depth": 3,
+          "distribution_sha256": "2220f200683bb52302ab0f1a830515bd21af3080690b6a67c0b71a62379a8341",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 9,
+          "minimum_word": "000111",
+          "second_coefficient": 0,
+          "second_exponent": null,
+          "second_words": [],
+          "words": 1
+        }
+      ],
+      "lowest_F_orbit_images_checked": 5,
+      "order": 3,
+      "parent_depth_r": 5,
+      "parent_depth_r_minus_1": 10,
+      "positive_crossing_deletions": 9,
+      "word_records_sha256": "9c0aecd4ce24dd02526bfbb365fd3a24c5603f32332172595375b5b909036b2e",
+      "words": 20,
+      "zero_crossing_F_round_trips": 6
+    },
+    {
+      "deletion_records_sha256": "1571beebd0fc9b969f96a0b3f37eda766b4d7449c8fc35219cb06455ebb52996",
+      "depth_layers": 5,
+      "dyck_valley_bound_checks": 14,
+      "first_valley_deletions": 56,
+      "layer_records_sha256": "81d66d1a62e9aeee92003b2447facde273346122b83b37d7fb77ece8efc7e59f",
+      "layers": [
+        {
+          "depth": 0,
+          "distribution_sha256": "ec94710053968353a3d740f173af2b68b6971dea5db62add7a0bd8e82853f7d0",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 0,
+          "minimum_word": "11110000",
+          "second_coefficient": 3,
+          "second_exponent": 1,
+          "second_words": [
+            "10111000",
+            "11011000",
+            "11101000"
+          ],
+          "words": 14
+        },
+        {
+          "depth": 1,
+          "distribution_sha256": "10f2cfd30d19aed586dc759820facb3a262c8bbcca923e3ebad8838a0a3c883f",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 1,
+          "minimum_word": "01111000",
+          "second_coefficient": 3,
+          "second_exponent": 2,
+          "second_words": [
+            "01101100",
+            "01110100",
+            "11100001"
+          ],
+          "words": 28
+        },
+        {
+          "depth": 2,
+          "distribution_sha256": "18aa5906c38e53074188792cda5673a7d632573ffbffed549d78cfe890bc96e7",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 4,
+          "minimum_word": "00111100",
+          "second_coefficient": 2,
+          "second_exponent": 5,
+          "second_words": [
+            "00111010",
+            "11000011"
+          ],
+          "words": 20
+        },
+        {
+          "depth": 3,
+          "distribution_sha256": "358b1fc570756b97594775a648481af8572500662b3d9bc3faa9cd81398eaa65",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 9,
+          "minimum_word": "00011110",
+          "second_coefficient": 1,
+          "second_exponent": 10,
+          "second_words": [
+            "10000111"
+          ],
+          "words": 7
+        },
+        {
+          "depth": 4,
+          "distribution_sha256": "c53acdc34d6514cdbd06cb47e98878251ed2eaaba29630343887663f0e620170",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 16,
+          "minimum_word": "00001111",
+          "second_coefficient": 0,
+          "second_exponent": null,
+          "second_words": [],
+          "words": 1
+        }
+      ],
+      "lowest_F_orbit_images_checked": 13,
+      "order": 4,
+      "parent_depth_r": 21,
+      "parent_depth_r_minus_1": 35,
+      "positive_crossing_deletions": 36,
+      "word_records_sha256": "5624ee2a8ebc54b1ddeabbc632df8539678be46398b5e6b7d75fdd03196bc282",
+      "words": 70,
+      "zero_crossing_F_round_trips": 20
+    },
+    {
+      "deletion_records_sha256": "8237affacb562c62118b82bd07de686f10c4e9444d0a3c9cbb5df4944d80a1e3",
+      "depth_layers": 6,
+      "dyck_valley_bound_checks": 42,
+      "first_valley_deletions": 210,
+      "layer_records_sha256": "ddf8c79e412986dcaa238c3519dcf161f82f5d3ff21469549bd8a06e3456e57b",
+      "layers": [
+        {
+          "depth": 0,
+          "distribution_sha256": "ab7e9a7978ee7332a39f4c8b37c90735d54f1657f0389452ee2574d3672d2344",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 0,
+          "minimum_word": "1111100000",
+          "second_coefficient": 4,
+          "second_exponent": 1,
+          "second_words": [
+            "1011110000",
+            "1101110000",
+            "1110110000",
+            "1111010000"
+          ],
+          "words": 42
+        },
+        {
+          "depth": 1,
+          "distribution_sha256": "a646b1b1424a6580003cf7d21f2027fc75c28a09a0d3e4212cee647def77211f",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 1,
+          "minimum_word": "0111110000",
+          "second_coefficient": 4,
+          "second_exponent": 2,
+          "second_words": [
+            "0110111000",
+            "0111011000",
+            "0111101000",
+            "1111000001"
+          ],
+          "words": 90
+        },
+        {
+          "depth": 2,
+          "distribution_sha256": "175a28ca9aa78e40dad12bd5fbddef42f6f14c7db7b47e7d6918477163aef882",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 4,
+          "minimum_word": "0011111000",
+          "second_coefficient": 3,
+          "second_exponent": 5,
+          "second_words": [
+            "0011101100",
+            "0011110100",
+            "1110000011"
+          ],
+          "words": 75
+        },
+        {
+          "depth": 3,
+          "distribution_sha256": "b601ad9d940b5741edd32ca304fe0b0855f60350286a95b9113f7d47376ede78",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 9,
+          "minimum_word": "0001111100",
+          "second_coefficient": 2,
+          "second_exponent": 10,
+          "second_words": [
+            "0001111010",
+            "1100000111"
+          ],
+          "words": 35
+        },
+        {
+          "depth": 4,
+          "distribution_sha256": "0dbbfb4617fc31d4d1f306c004a60294d56fb18b4b5d85e32951c8e528025f7c",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 16,
+          "minimum_word": "0000111110",
+          "second_coefficient": 1,
+          "second_exponent": 17,
+          "second_words": [
+            "1000001111"
+          ],
+          "words": 9
+        },
+        {
+          "depth": 5,
+          "distribution_sha256": "0590283fe3e78f38680053a7ff300161e70b415e81f708766a998b34e959fa5e",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 25,
+          "minimum_word": "0000011111",
+          "second_coefficient": 0,
+          "second_exponent": null,
+          "second_words": [],
+          "words": 1
+        }
+      ],
+      "lowest_F_orbit_images_checked": 26,
+      "order": 5,
+      "parent_depth_r": 84,
+      "parent_depth_r_minus_1": 126,
+      "positive_crossing_deletions": 140,
+      "word_records_sha256": "e3b8c55e3c9149fcebdc42b36bcd96219a287850fb13175d31bc797c9344a199",
+      "words": 252,
+      "zero_crossing_F_round_trips": 70
+    },
+    {
+      "deletion_records_sha256": "8e66d2c657c7b183a39b5be841142b0dc6251db6ec30dfeda88a50b4dd624304",
+      "depth_layers": 7,
+      "dyck_valley_bound_checks": 132,
+      "first_valley_deletions": 792,
+      "layer_records_sha256": "7b2e8514cd9a443df274fd793dc4154c594842ac260c80e9e2fab0b07daaca00",
+      "layers": [
+        {
+          "depth": 0,
+          "distribution_sha256": "d2a2e32f9691eff9b0671f12ef42f15f281f3f8b074718cff658f9070a38dca7",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 0,
+          "minimum_word": "111111000000",
+          "second_coefficient": 5,
+          "second_exponent": 1,
+          "second_words": [
+            "101111100000",
+            "110111100000",
+            "111011100000",
+            "111101100000",
+            "111110100000"
+          ],
+          "words": 132
+        },
+        {
+          "depth": 1,
+          "distribution_sha256": "bc09bca82adc00d9119787ef5ceb833a4ce2e0259eb912a1252babe1d46db6e1",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 1,
+          "minimum_word": "011111100000",
+          "second_coefficient": 5,
+          "second_exponent": 2,
+          "second_words": [
+            "011011110000",
+            "011101110000",
+            "011110110000",
+            "011111010000",
+            "111110000001"
+          ],
+          "words": 297
+        },
+        {
+          "depth": 2,
+          "distribution_sha256": "b07fd92388736ac7f0098f245aaadfd2ea33619e3946561d9681cc01b599e7e9",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 4,
+          "minimum_word": "001111110000",
+          "second_coefficient": 4,
+          "second_exponent": 5,
+          "second_words": [
+            "001110111000",
+            "001111011000",
+            "001111101000",
+            "111100000011"
+          ],
+          "words": 275
+        },
+        {
+          "depth": 3,
+          "distribution_sha256": "13fadaf4d2dfe470991320b9a9d5601ac7c48f0939b8c04a2362361f427a7f7b",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 9,
+          "minimum_word": "000111111000",
+          "second_coefficient": 3,
+          "second_exponent": 10,
+          "second_words": [
+            "000111101100",
+            "000111110100",
+            "111000000111"
+          ],
+          "words": 154
+        },
+        {
+          "depth": 4,
+          "distribution_sha256": "6430f96b2e68746878f958898910394fee392c215c6a60b31972a3cac683ee71",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 16,
+          "minimum_word": "000011111100",
+          "second_coefficient": 2,
+          "second_exponent": 17,
+          "second_words": [
+            "000011111010",
+            "110000001111"
+          ],
+          "words": 54
+        },
+        {
+          "depth": 5,
+          "distribution_sha256": "478207e723e29ff4c8b90ae26e6eee7ce72ebaf48d686e427ea5d81213ce9f33",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 25,
+          "minimum_word": "000001111110",
+          "second_coefficient": 1,
+          "second_exponent": 26,
+          "second_words": [
+            "100000011111"
+          ],
+          "words": 11
+        },
+        {
+          "depth": 6,
+          "distribution_sha256": "cf3bfa61ef2f08ffbc58de53ae42515ce878232579faa51e10423bf4e171bb5c",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 36,
+          "minimum_word": "000000111111",
+          "second_coefficient": 0,
+          "second_exponent": null,
+          "second_words": [],
+          "words": 1
+        }
+      ],
+      "lowest_F_orbit_images_checked": 45,
+      "order": 6,
+      "parent_depth_r": 330,
+      "parent_depth_r_minus_1": 462,
+      "positive_crossing_deletions": 540,
+      "word_records_sha256": "16d3cf1bfd9477c23a968c61cff16d9e90d0ab4c15959e5ccc1a8ee2267e863d",
+      "words": 924,
+      "zero_crossing_F_round_trips": 252
+    },
+    {
+      "deletion_records_sha256": "91a43babd86b6e3c963d5196385964aa43919e2dd1fc11d2d7e95aed14a69e46",
+      "depth_layers": 8,
+      "dyck_valley_bound_checks": 429,
+      "first_valley_deletions": 3003,
+      "layer_records_sha256": "1b3950e0565ebe338fe9f8762cd5e8e83a4e3f0a16f8669fef2dec9d7ce63b5b",
+      "layers": [
+        {
+          "depth": 0,
+          "distribution_sha256": "73ef76685c7d16d0ab64705399dbc7fefa10a6b0e1e47037387375e220c5c1a9",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 0,
+          "minimum_word": "11111110000000",
+          "second_coefficient": 6,
+          "second_exponent": 1,
+          "second_words": [
+            "10111111000000",
+            "11011111000000",
+            "11101111000000",
+            "11110111000000",
+            "11111011000000",
+            "11111101000000"
+          ],
+          "words": 429
+        },
+        {
+          "depth": 1,
+          "distribution_sha256": "04e2da3a72996278a1fd01645fda8281dafc8fa3d44c7dcd9882402760a9370c",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 1,
+          "minimum_word": "01111111000000",
+          "second_coefficient": 6,
+          "second_exponent": 2,
+          "second_words": [
+            "01101111100000",
+            "01110111100000",
+            "01111011100000",
+            "01111101100000",
+            "01111110100000",
+            "11111100000001"
+          ],
+          "words": 1001
+        },
+        {
+          "depth": 2,
+          "distribution_sha256": "1c529210d43bb99b2a1ea40ee07b66d0c0ac47cbdaca4184729c559aa7eed05a",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 4,
+          "minimum_word": "00111111100000",
+          "second_coefficient": 5,
+          "second_exponent": 5,
+          "second_words": [
+            "00111011110000",
+            "00111101110000",
+            "00111110110000",
+            "00111111010000",
+            "11111000000011"
+          ],
+          "words": 1001
+        },
+        {
+          "depth": 3,
+          "distribution_sha256": "2748523ac9f8335ebf5f496a55d0ababd8166c2d38725c261114bbb381bab997",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 9,
+          "minimum_word": "00011111110000",
+          "second_coefficient": 4,
+          "second_exponent": 10,
+          "second_words": [
+            "00011110111000",
+            "00011111011000",
+            "00011111101000",
+            "11110000000111"
+          ],
+          "words": 637
+        },
+        {
+          "depth": 4,
+          "distribution_sha256": "6b82b2b0c248357b58cca1069b217cbb480e42b58c96b8fcda13d15db32c7763",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 16,
+          "minimum_word": "00001111111000",
+          "second_coefficient": 3,
+          "second_exponent": 17,
+          "second_words": [
+            "00001111101100",
+            "00001111110100",
+            "11100000001111"
+          ],
+          "words": 273
+        },
+        {
+          "depth": 5,
+          "distribution_sha256": "44aebe3fdcc72af2bfd1889c8c9c2a41f84319c8adfc87a4d6b70e648414c7ab",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 25,
+          "minimum_word": "00000111111100",
+          "second_coefficient": 2,
+          "second_exponent": 26,
+          "second_words": [
+            "00000111111010",
+            "11000000011111"
+          ],
+          "words": 77
+        },
+        {
+          "depth": 6,
+          "distribution_sha256": "2988ec9e5957ee851db1b54a709d3ff3cba028ba21de9ac733572444c987016a",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 36,
+          "minimum_word": "00000011111110",
+          "second_coefficient": 1,
+          "second_exponent": 37,
+          "second_words": [
+            "10000000111111"
+          ],
+          "words": 13
+        },
+        {
+          "depth": 7,
+          "distribution_sha256": "8b762d9005cc5ac445f9b40dc728fc6e1c6cd52889cdf525601f472e8ed24dd1",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 49,
+          "minimum_word": "00000001111111",
+          "second_coefficient": 0,
+          "second_exponent": null,
+          "second_words": [],
+          "words": 1
+        }
+      ],
+      "lowest_F_orbit_images_checked": 71,
+      "order": 7,
+      "parent_depth_r": 1287,
+      "parent_depth_r_minus_1": 1716,
+      "positive_crossing_deletions": 2079,
+      "word_records_sha256": "4cc9ffbdd0fd131ff7f36934e355296011dce682edca5da504e28cea521a94b8",
+      "words": 3432,
+      "zero_crossing_F_round_trips": 924
+    },
+    {
+      "deletion_records_sha256": "27c47e78c09fcb9cccb3a4a84964f851212563af10f43d205e9f6ac627260c6a",
+      "depth_layers": 9,
+      "dyck_valley_bound_checks": 1430,
+      "first_valley_deletions": 11440,
+      "layer_records_sha256": "f14f0b7048f2ef178c1f3c0a0ea4bc55bf4ab4d9048ee0ea43ecceb460c05d26",
+      "layers": [
+        {
+          "depth": 0,
+          "distribution_sha256": "70359649e67144fdec8f102c776653d16bebc0350c5755b2cba8c41aa7e64a2a",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 0,
+          "minimum_word": "1111111100000000",
+          "second_coefficient": 7,
+          "second_exponent": 1,
+          "second_words": [
+            "1011111110000000",
+            "1101111110000000",
+            "1110111110000000",
+            "1111011110000000",
+            "1111101110000000",
+            "1111110110000000",
+            "1111111010000000"
+          ],
+          "words": 1430
+        },
+        {
+          "depth": 1,
+          "distribution_sha256": "e3ff925eb719e0586454299ecaf50062d2da5118e1fed25ac4147edd34a61074",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 1,
+          "minimum_word": "0111111110000000",
+          "second_coefficient": 7,
+          "second_exponent": 2,
+          "second_words": [
+            "0110111111000000",
+            "0111011111000000",
+            "0111101111000000",
+            "0111110111000000",
+            "0111111011000000",
+            "0111111101000000",
+            "1111111000000001"
+          ],
+          "words": 3432
+        },
+        {
+          "depth": 2,
+          "distribution_sha256": "58180b370d85159407f3ef166650af626cf2db39f5bfae9b3207ac562c8e6906",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 4,
+          "minimum_word": "0011111111000000",
+          "second_coefficient": 6,
+          "second_exponent": 5,
+          "second_words": [
+            "0011101111100000",
+            "0011110111100000",
+            "0011111011100000",
+            "0011111101100000",
+            "0011111110100000",
+            "1111110000000011"
+          ],
+          "words": 3640
+        },
+        {
+          "depth": 3,
+          "distribution_sha256": "28f0be222a3dddc8355333bb5e11de4ff1464bb96157ac253fdd8589107992d6",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 9,
+          "minimum_word": "0001111111100000",
+          "second_coefficient": 5,
+          "second_exponent": 10,
+          "second_words": [
+            "0001111011110000",
+            "0001111101110000",
+            "0001111110110000",
+            "0001111111010000",
+            "1111100000000111"
+          ],
+          "words": 2548
+        },
+        {
+          "depth": 4,
+          "distribution_sha256": "cbc30affb8fe5acc3c03a14d6249c0b4d8a2e949edf318765f530e22c7f04ac7",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 16,
+          "minimum_word": "0000111111110000",
+          "second_coefficient": 4,
+          "second_exponent": 17,
+          "second_words": [
+            "0000111110111000",
+            "0000111111011000",
+            "0000111111101000",
+            "1111000000001111"
+          ],
+          "words": 1260
+        },
+        {
+          "depth": 5,
+          "distribution_sha256": "bb57905d03d9bbbdfd359c30fa52ee2aa54a84a8b21f19a45a0c481f07423433",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 25,
+          "minimum_word": "0000011111111000",
+          "second_coefficient": 3,
+          "second_exponent": 26,
+          "second_words": [
+            "0000011111101100",
+            "0000011111110100",
+            "1110000000011111"
+          ],
+          "words": 440
+        },
+        {
+          "depth": 6,
+          "distribution_sha256": "425578fee711f594d9db9fc1df1b568fd1f5a8653e6a715eca5891b5b79de226",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 36,
+          "minimum_word": "0000001111111100",
+          "second_coefficient": 2,
+          "second_exponent": 37,
+          "second_words": [
+            "0000001111111010",
+            "1100000000111111"
+          ],
+          "words": 104
+        },
+        {
+          "depth": 7,
+          "distribution_sha256": "3e54d5ab5dee44277be1e0215b9d3b46bc2a40c8de0a550656a2b7f9637d7e54",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 49,
+          "minimum_word": "0000000111111110",
+          "second_coefficient": 1,
+          "second_exponent": 50,
+          "second_words": [
+            "1000000001111111"
+          ],
+          "words": 15
+        },
+        {
+          "depth": 8,
+          "distribution_sha256": "daa33e2ea5af40f08703ad1ac1e01c55630331535354a3d9e562d9e254015a81",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 64,
+          "minimum_word": "0000000011111111",
+          "second_coefficient": 0,
+          "second_exponent": null,
+          "second_words": [],
+          "words": 1
+        }
+      ],
+      "lowest_F_orbit_images_checked": 105,
+      "order": 8,
+      "parent_depth_r": 5005,
+      "parent_depth_r_minus_1": 6435,
+      "positive_crossing_deletions": 8008,
+      "word_records_sha256": "1b6e2cfe0c533aaa0e60a6970e40322199b6b6d4140097a75ae342c9b3829567",
+      "words": 12870,
+      "zero_crossing_F_round_trips": 3432
+    },
+    {
+      "deletion_records_sha256": "76444788ecffb72b6b5d0d88bd8821a2de14c83069c002bb65d203c58e695b97",
+      "depth_layers": 10,
+      "dyck_valley_bound_checks": 4862,
+      "first_valley_deletions": 43758,
+      "layer_records_sha256": "402b7ecfe20474a05abb4e237f8823e3e7830977206f98d38bbdf46854db118a",
+      "layers": [
+        {
+          "depth": 0,
+          "distribution_sha256": "df9957c81e802242c1f902d3a90b9109af05b24057c9de75c85276f59a3cae0b",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 0,
+          "minimum_word": "111111111000000000",
+          "second_coefficient": 8,
+          "second_exponent": 1,
+          "second_words": [
+            "101111111100000000",
+            "110111111100000000",
+            "111011111100000000",
+            "111101111100000000",
+            "111110111100000000",
+            "111111011100000000",
+            "111111101100000000",
+            "111111110100000000"
+          ],
+          "words": 4862
+        },
+        {
+          "depth": 1,
+          "distribution_sha256": "f47230bb54a65198b07340db13b42a3d0615c53995ca57e7e8e8cbcbac73a25f",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 1,
+          "minimum_word": "011111111100000000",
+          "second_coefficient": 8,
+          "second_exponent": 2,
+          "second_words": [
+            "011011111110000000",
+            "011101111110000000",
+            "011110111110000000",
+            "011111011110000000",
+            "011111101110000000",
+            "011111110110000000",
+            "011111111010000000",
+            "111111110000000001"
+          ],
+          "words": 11934
+        },
+        {
+          "depth": 2,
+          "distribution_sha256": "f06769a80f9d2a0d01f2c7b4014e2a8b49dc5a6b097a6463558732baa54dad7f",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 4,
+          "minimum_word": "001111111110000000",
+          "second_coefficient": 7,
+          "second_exponent": 5,
+          "second_words": [
+            "001110111111000000",
+            "001111011111000000",
+            "001111101111000000",
+            "001111110111000000",
+            "001111111011000000",
+            "001111111101000000",
+            "111111100000000011"
+          ],
+          "words": 13260
+        },
+        {
+          "depth": 3,
+          "distribution_sha256": "446710ab1e15554d3d6574827d1d515a7f717d3892c6f16a4bad6a18b2332a18",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 9,
+          "minimum_word": "000111111111000000",
+          "second_coefficient": 6,
+          "second_exponent": 10,
+          "second_words": [
+            "000111101111100000",
+            "000111110111100000",
+            "000111111011100000",
+            "000111111101100000",
+            "000111111110100000",
+            "111111000000000111"
+          ],
+          "words": 9996
+        },
+        {
+          "depth": 4,
+          "distribution_sha256": "417ed5fc97660369b82cde55e338eb4ff01159b831e94120f4fba34c08fbe7df",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 16,
+          "minimum_word": "000011111111100000",
+          "second_coefficient": 5,
+          "second_exponent": 17,
+          "second_words": [
+            "000011111011110000",
+            "000011111101110000",
+            "000011111110110000",
+            "000011111111010000",
+            "111110000000001111"
+          ],
+          "words": 5508
+        },
+        {
+          "depth": 5,
+          "distribution_sha256": "e6e62dad874d71e82df7a1c18864b81c0881a5b3d29e26789d8e01354f1852b6",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 25,
+          "minimum_word": "000001111111110000",
+          "second_coefficient": 4,
+          "second_exponent": 26,
+          "second_words": [
+            "000001111110111000",
+            "000001111111011000",
+            "000001111111101000",
+            "111100000000011111"
+          ],
+          "words": 2244
+        },
+        {
+          "depth": 6,
+          "distribution_sha256": "67c564c0c812727a2364fa09a8361b8ed3ff05dc817ce307d5f19b37d66dda64",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 36,
+          "minimum_word": "000000111111111000",
+          "second_coefficient": 3,
+          "second_exponent": 37,
+          "second_words": [
+            "000000111111101100",
+            "000000111111110100",
+            "111000000000111111"
+          ],
+          "words": 663
+        },
+        {
+          "depth": 7,
+          "distribution_sha256": "e4f6ddf54b906929ff893349e3c1e93da64c100f3d342f7f74cff3154fc4b679",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 49,
+          "minimum_word": "000000011111111100",
+          "second_coefficient": 2,
+          "second_exponent": 50,
+          "second_words": [
+            "000000011111111010",
+            "110000000001111111"
+          ],
+          "words": 135
+        },
+        {
+          "depth": 8,
+          "distribution_sha256": "ba2c9f1cf97e899a5ff53f81cd7f2a23a96379729323bd8d373f9436d09ceae4",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 64,
+          "minimum_word": "000000001111111110",
+          "second_coefficient": 1,
+          "second_exponent": 65,
+          "second_words": [
+            "100000000011111111"
+          ],
+          "words": 17
+        },
+        {
+          "depth": 9,
+          "distribution_sha256": "a3bc1230f11853de4236f41ca5f47ca3f24b0ad101618c0c27b8d0dc6ba8a390",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 81,
+          "minimum_word": "000000000111111111",
+          "second_coefficient": 0,
+          "second_exponent": null,
+          "second_words": [],
+          "words": 1
+        }
+      ],
+      "lowest_F_orbit_images_checked": 148,
+      "order": 9,
+      "parent_depth_r": 19448,
+      "parent_depth_r_minus_1": 24310,
+      "positive_crossing_deletions": 30888,
+      "word_records_sha256": "948e9b079a8396530485e3f8ec14c855edb794930b9befd2cb7ff107b45bc25a",
+      "words": 48620,
+      "zero_crossing_F_round_trips": 12870
+    },
+    {
+      "deletion_records_sha256": "2e91c8800ae2a5bb45671504b6b4624426fd6eb473bfcf50dbb956447d75c9b6",
+      "depth_layers": 11,
+      "dyck_valley_bound_checks": 16796,
+      "first_valley_deletions": 167960,
+      "layer_records_sha256": "44841459c7fe8e1ba37295c73f2573a3086546c17c7134a75484c6e6f72cd800",
+      "layers": [
+        {
+          "depth": 0,
+          "distribution_sha256": "f0e51280f0be7e5ffb88d9c62485fa1dbffe91bd1fd1a40311aaf70944e37204",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 0,
+          "minimum_word": "11111111110000000000",
+          "second_coefficient": 9,
+          "second_exponent": 1,
+          "second_words": [
+            "10111111111000000000",
+            "11011111111000000000",
+            "11101111111000000000",
+            "11110111111000000000",
+            "11111011111000000000",
+            "11111101111000000000",
+            "11111110111000000000",
+            "11111111011000000000",
+            "11111111101000000000"
+          ],
+          "words": 16796
+        },
+        {
+          "depth": 1,
+          "distribution_sha256": "ae844bb1960575004f1e385935a94cc2ffe548365fd85f406bb2283def81777a",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 1,
+          "minimum_word": "01111111111000000000",
+          "second_coefficient": 9,
+          "second_exponent": 2,
+          "second_words": [
+            "01101111111100000000",
+            "01110111111100000000",
+            "01111011111100000000",
+            "01111101111100000000",
+            "01111110111100000000",
+            "01111111011100000000",
+            "01111111101100000000",
+            "01111111110100000000",
+            "11111111100000000001"
+          ],
+          "words": 41990
+        },
+        {
+          "depth": 2,
+          "distribution_sha256": "643a2412b6bc2332e2c9babcb4c6a3e864bfc5a8aa3b4888dd70dd5bcd6eb9a1",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 4,
+          "minimum_word": "00111111111100000000",
+          "second_coefficient": 8,
+          "second_exponent": 5,
+          "second_words": [
+            "00111011111110000000",
+            "00111101111110000000",
+            "00111110111110000000",
+            "00111111011110000000",
+            "00111111101110000000",
+            "00111111110110000000",
+            "00111111111010000000",
+            "11111111000000000011"
+          ],
+          "words": 48450
+        },
+        {
+          "depth": 3,
+          "distribution_sha256": "c58901fbd38b03f1f5fc645fba061054f5aa4468c175696de343dc844d950b38",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 9,
+          "minimum_word": "00011111111110000000",
+          "second_coefficient": 7,
+          "second_exponent": 10,
+          "second_words": [
+            "00011110111111000000",
+            "00011111011111000000",
+            "00011111101111000000",
+            "00011111110111000000",
+            "00011111111011000000",
+            "00011111111101000000",
+            "11111110000000000111"
+          ],
+          "words": 38760
+        },
+        {
+          "depth": 4,
+          "distribution_sha256": "ec83d7e4c14985bbc9adb3adaf101051ea9a0df64803c92f00b994d605ee999f",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 16,
+          "minimum_word": "00001111111111000000",
+          "second_coefficient": 6,
+          "second_exponent": 17,
+          "second_words": [
+            "00001111101111100000",
+            "00001111110111100000",
+            "00001111111011100000",
+            "00001111111101100000",
+            "00001111111110100000",
+            "11111100000000001111"
+          ],
+          "words": 23256
+        },
+        {
+          "depth": 5,
+          "distribution_sha256": "be8d72f8c92cab601b03afe6678e892daa56ef5d1c47c8e21649814d48653e12",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 25,
+          "minimum_word": "00000111111111100000",
+          "second_coefficient": 5,
+          "second_exponent": 26,
+          "second_words": [
+            "00000111111011110000",
+            "00000111111101110000",
+            "00000111111110110000",
+            "00000111111111010000",
+            "11111000000000011111"
+          ],
+          "words": 10659
+        },
+        {
+          "depth": 6,
+          "distribution_sha256": "1e44a4e3cc8b279304ee1022a49cddfd927f9dc8b20c638f248d1775be176477",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 36,
+          "minimum_word": "00000011111111110000",
+          "second_coefficient": 4,
+          "second_exponent": 37,
+          "second_words": [
+            "00000011111110111000",
+            "00000011111111011000",
+            "00000011111111101000",
+            "11110000000000111111"
+          ],
+          "words": 3705
+        },
+        {
+          "depth": 7,
+          "distribution_sha256": "7ec61094aa22cac2ffd1c747482ca86ef754b29d33351d7c216117e7053af867",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 49,
+          "minimum_word": "00000001111111111000",
+          "second_coefficient": 3,
+          "second_exponent": 50,
+          "second_words": [
+            "00000001111111101100",
+            "00000001111111110100",
+            "11100000000001111111"
+          ],
+          "words": 950
+        },
+        {
+          "depth": 8,
+          "distribution_sha256": "5b69f2ec8d3a54f21b7c5a68d5bcefba7bbc69ba02990bf4a8b04acb0b00d2c5",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 64,
+          "minimum_word": "00000000111111111100",
+          "second_coefficient": 2,
+          "second_exponent": 65,
+          "second_words": [
+            "00000000111111111010",
+            "11000000000011111111"
+          ],
+          "words": 170
+        },
+        {
+          "depth": 9,
+          "distribution_sha256": "b2d6a491650395c138aa75f734bd3b852a83869711616d9ef0efa83b31afb015",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 81,
+          "minimum_word": "00000000011111111110",
+          "second_coefficient": 1,
+          "second_exponent": 82,
+          "second_words": [
+            "10000000000111111111"
+          ],
+          "words": 19
+        },
+        {
+          "depth": 10,
+          "distribution_sha256": "7b621be9c35fc044174dd449ea727f4e9f756ee7760dae30e36ff2fdec526622",
+          "minimum_coefficient": 1,
+          "minimum_exponent": 100,
+          "minimum_word": "00000000001111111111",
+          "second_coefficient": 0,
+          "second_exponent": null,
+          "second_words": [],
+          "words": 1
+        }
+      ],
+      "lowest_F_orbit_images_checked": 201,
+      "order": 10,
+      "parent_depth_r": 75582,
+      "parent_depth_r_minus_1": 92378,
+      "positive_crossing_deletions": 119340,
+      "word_records_sha256": "8117fe45d2ae6b0c7e01344b511f2b00092be6449e9683bc2c3d22462466b4bf",
+      "words": 184756,
+      "zero_crossing_F_round_trips": 48620
+    }
+  ],
+  "metadata": {
+    "U_depth_recurrence_proved": false,
+    "area_target_individual_second_exponent_identified": false,
+    "construction_reads_target_coefficients": false,
+    "date": "2026-12-11",
+    "depth_layer_lowest_two_terms_proved": true,
+    "full_repository_tests_run": false,
+    "general_marginal_theorem_proved": false,
+    "github_uploaded": false,
+    "natural_area_partner_constructed": false,
+    "next_round_started": false,
+    "old_formal_witnesses_modified": false,
+    "original_problem_solved": false,
+    "round": 226,
+    "saved_target_compared": false,
+    "section": 232,
+    "solver_used": false,
+    "target_file_read": false,
+    "title": "Oblomkov first-valley deletion and the lowest two terms of every depth layer",
+    "update_package_created": false,
+    "witness_kind": "oblomkov-valley-lowest-terms-round226-v1"
+  },
+  "scope_boundary": "Only the lowest two exponents and their explicit words are classified. No complete Q_(n,r) recurrence, general U/area marginal, natural area partner, area-target individual second exponent, complete target decomposition, or original-problem solution is claimed."
+}

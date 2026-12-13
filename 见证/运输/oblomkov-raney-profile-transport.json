@@ -1,0 +1,955 @@
+{
+  "arbitrary_order_theorems": {
+    "bilateral_profile_factorization": "S-hat(Y,X;u,z)=omega(YX) U(theta(Y,X);u,z), where theta_a=x^(N_a(Y)+N_(a+1)(Y)+N_a(X)+N_(a-1)(X)) and U(t;u,z)=sum_A u^|A| z^c(A) eta(A) prod_a t_a^N_a(A).",
+    "common_prefix_transport": "Pi_p S-hat(R,empty;u,z)=x^alpha_p omega(Y_pX_p) K_R(u,z), with the same K_R for every 0<=p<=j.",
+    "double_index_geometric_sum": "The direct sum over 1<=s<r<=j+1 of a^r b^s(C_(r-1)-C_(s-1)) equals sum_(p=1)^j C_p sum_(s=1)^p a^(p+1)b^s minus sum_(p=0)^(j-1) C_p sum_(r=p+2)^(j+1)a^r b^(p+1). Equivalently the two inner sums have rational geometric evaluations; the remaining p index is not summed.",
+    "finite_coordinate_truncation_obstruction": "At d=1, for every k>=2 and m>=1, wrapped contexts with identical coordinates through m and identical base weights have different complete u^(m+1)z scalar suffix coefficients. Their minimum x-degrees are -2k and -2k+1; positivity prevents cancellation of the minimum terms.",
+    "transport_invariant_common_basis": "For R=B_1...B_j, Y_p=B_(p+1)...B_j and X_p=Q_1...Q_p, theta_a(Y_p,X_p)=x^(-p 1_(a=1)) theta_a(R,empty). Since c(A)=N_1(A), U(theta(Y_p,X_p);u,x^p z)=U(theta(R,empty);u,z) for every p."
+  },
+  "double_index_example": {
+    "R": "1100",
+    "coefficients": [
+      [
+        [
+          2,
+          1,
+          -18,
+          [
+            [
+              "L",
+              4,
+              1
+            ],
+            [
+              "R",
+              3,
+              1
+            ]
+          ]
+        ],
+        -1
+      ],
+      [
+        [
+          2,
+          1,
+          -17,
+          []
+        ],
+        1
+      ]
+    ],
+    "d": 4,
+    "direct_equals_geometric": true,
+    "k": 2
+  },
+  "minimal_common_basis_example": {
+    "R": "110010",
+    "all_transported_profiles_equal": true,
+    "common_profile_coefficients": [
+      [
+        [
+          0,
+          0,
+          0,
+          []
+        ],
+        1
+      ],
+      [
+        [
+          1,
+          1,
+          3,
+          []
+        ],
+        1
+      ],
+      [
+        [
+          2,
+          1,
+          2,
+          [
+            [
+              "L",
+              4,
+              1
+            ],
+            [
+              "R",
+              3,
+              1
+            ]
+          ]
+        ],
+        1
+      ],
+      [
+        [
+          2,
+          2,
+          7,
+          []
+        ],
+        1
+      ]
+    ],
+    "cuts": 2,
+    "d": 4,
+    "k": 2,
+    "maximum_A_semicount": 2
+  },
+  "regressions": {
+    "double_index": {
+      "R_semicounts": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "direct_and_common_basis_series_matches": 36,
+      "direct_and_geometric_form_matches": 36,
+      "double_index_coefficient_terms": 216,
+      "double_index_systems": 36,
+      "failures": 0,
+      "finite_evidence_not_proof": true,
+      "ordered_r_s_pairs": 76,
+      "remaining_prefix_index_not_summed": true
+    },
+    "finite_truncation_obstruction": {
+      "arbitrary_level_theorem_not_inferred_from_finite_cases": true,
+      "cases": [
+        {
+          "common_base_form": [
+            -6,
+            []
+          ],
+          "common_low_coordinates": [
+            1
+          ],
+          "complete_coefficients_differ": true,
+          "exterior_vectors_empty_at_depth_one": true,
+          "k": 2,
+          "left_coefficient_minimum_x_degree": -4,
+          "left_context": "11101000",
+          "left_coordinates": [
+            1,
+            2,
+            3,
+            3
+          ],
+          "left_minimum_coefficient": 1,
+          "left_stair_kappa": 3,
+          "primitive_words_in_each_complete_coefficient": 1,
+          "right_coefficient_minimum_x_degree": -3,
+          "right_context": "11011000",
+          "right_coordinates": [
+            1,
+            2,
+            2,
+            3
+          ],
+          "right_minimum_coefficient": 1,
+          "right_stair_kappa": 4,
+          "stair_detector": "1100",
+          "suffix_semicount": 2,
+          "truncation_level": 1
+        },
+        {
+          "common_base_form": [
+            -8,
+            []
+          ],
+          "common_low_coordinates": [
+            1
+          ],
+          "complete_coefficients_differ": true,
+          "exterior_vectors_empty_at_depth_one": true,
+          "k": 3,
+          "left_coefficient_minimum_x_degree": -6,
+          "left_context": "11101000",
+          "left_coordinates": [
+            1,
+            2,
+            3,
+            3
+          ],
+          "left_minimum_coefficient": 1,
+          "left_stair_kappa": 3,
+          "primitive_words_in_each_complete_coefficient": 1,
+          "right_coefficient_minimum_x_degree": -5,
+          "right_context": "11011000",
+          "right_coordinates": [
+            1,
+            2,
+            2,
+            3
+          ],
+          "right_minimum_coefficient": 1,
+          "right_stair_kappa": 4,
+          "stair_detector": "1100",
+          "suffix_semicount": 2,
+          "truncation_level": 1
+        },
+        {
+          "common_base_form": [
+            -12,
+            []
+          ],
+          "common_low_coordinates": [
+            1
+          ],
+          "complete_coefficients_differ": true,
+          "exterior_vectors_empty_at_depth_one": true,
+          "k": 5,
+          "left_coefficient_minimum_x_degree": -10,
+          "left_context": "11101000",
+          "left_coordinates": [
+            1,
+            2,
+            3,
+            3
+          ],
+          "left_minimum_coefficient": 1,
+          "left_stair_kappa": 3,
+          "primitive_words_in_each_complete_coefficient": 1,
+          "right_coefficient_minimum_x_degree": -9,
+          "right_context": "11011000",
+          "right_coordinates": [
+            1,
+            2,
+            2,
+            3
+          ],
+          "right_minimum_coefficient": 1,
+          "right_stair_kappa": 4,
+          "stair_detector": "1100",
+          "suffix_semicount": 2,
+          "truncation_level": 1
+        },
+        {
+          "common_base_form": [
+            -7,
+            []
+          ],
+          "common_low_coordinates": [
+            1,
+            2
+          ],
+          "complete_coefficients_differ": true,
+          "exterior_vectors_empty_at_depth_one": true,
+          "k": 2,
+          "left_coefficient_minimum_x_degree": -4,
+          "left_context": "1111010000",
+          "left_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            4
+          ],
+          "left_minimum_coefficient": 1,
+          "left_stair_kappa": 5,
+          "primitive_words_in_each_complete_coefficient": 2,
+          "right_coefficient_minimum_x_degree": -3,
+          "right_context": "1110110000",
+          "right_coordinates": [
+            1,
+            2,
+            3,
+            3,
+            4
+          ],
+          "right_minimum_coefficient": 2,
+          "right_stair_kappa": 6,
+          "stair_detector": "111000",
+          "suffix_semicount": 3,
+          "truncation_level": 2
+        },
+        {
+          "common_base_form": [
+            -9,
+            []
+          ],
+          "common_low_coordinates": [
+            1,
+            2
+          ],
+          "complete_coefficients_differ": true,
+          "exterior_vectors_empty_at_depth_one": true,
+          "k": 3,
+          "left_coefficient_minimum_x_degree": -6,
+          "left_context": "1111010000",
+          "left_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            4
+          ],
+          "left_minimum_coefficient": 1,
+          "left_stair_kappa": 5,
+          "primitive_words_in_each_complete_coefficient": 2,
+          "right_coefficient_minimum_x_degree": -5,
+          "right_context": "1110110000",
+          "right_coordinates": [
+            1,
+            2,
+            3,
+            3,
+            4
+          ],
+          "right_minimum_coefficient": 2,
+          "right_stair_kappa": 6,
+          "stair_detector": "111000",
+          "suffix_semicount": 3,
+          "truncation_level": 2
+        },
+        {
+          "common_base_form": [
+            -13,
+            []
+          ],
+          "common_low_coordinates": [
+            1,
+            2
+          ],
+          "complete_coefficients_differ": true,
+          "exterior_vectors_empty_at_depth_one": true,
+          "k": 5,
+          "left_coefficient_minimum_x_degree": -10,
+          "left_context": "1111010000",
+          "left_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            4
+          ],
+          "left_minimum_coefficient": 1,
+          "left_stair_kappa": 5,
+          "primitive_words_in_each_complete_coefficient": 2,
+          "right_coefficient_minimum_x_degree": -9,
+          "right_context": "1110110000",
+          "right_coordinates": [
+            1,
+            2,
+            3,
+            3,
+            4
+          ],
+          "right_minimum_coefficient": 2,
+          "right_stair_kappa": 6,
+          "stair_detector": "111000",
+          "suffix_semicount": 3,
+          "truncation_level": 2
+        },
+        {
+          "common_base_form": [
+            -8,
+            []
+          ],
+          "common_low_coordinates": [
+            1,
+            2,
+            3
+          ],
+          "complete_coefficients_differ": true,
+          "exterior_vectors_empty_at_depth_one": true,
+          "k": 2,
+          "left_coefficient_minimum_x_degree": -4,
+          "left_context": "111110100000",
+          "left_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            5
+          ],
+          "left_minimum_coefficient": 1,
+          "left_stair_kappa": 7,
+          "primitive_words_in_each_complete_coefficient": 5,
+          "right_coefficient_minimum_x_degree": -3,
+          "right_context": "111101100000",
+          "right_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            4,
+            5
+          ],
+          "right_minimum_coefficient": 3,
+          "right_stair_kappa": 8,
+          "stair_detector": "11110000",
+          "suffix_semicount": 4,
+          "truncation_level": 3
+        },
+        {
+          "common_base_form": [
+            -10,
+            []
+          ],
+          "common_low_coordinates": [
+            1,
+            2,
+            3
+          ],
+          "complete_coefficients_differ": true,
+          "exterior_vectors_empty_at_depth_one": true,
+          "k": 3,
+          "left_coefficient_minimum_x_degree": -6,
+          "left_context": "111110100000",
+          "left_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            5
+          ],
+          "left_minimum_coefficient": 1,
+          "left_stair_kappa": 7,
+          "primitive_words_in_each_complete_coefficient": 5,
+          "right_coefficient_minimum_x_degree": -5,
+          "right_context": "111101100000",
+          "right_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            4,
+            5
+          ],
+          "right_minimum_coefficient": 3,
+          "right_stair_kappa": 8,
+          "stair_detector": "11110000",
+          "suffix_semicount": 4,
+          "truncation_level": 3
+        },
+        {
+          "common_base_form": [
+            -14,
+            []
+          ],
+          "common_low_coordinates": [
+            1,
+            2,
+            3
+          ],
+          "complete_coefficients_differ": true,
+          "exterior_vectors_empty_at_depth_one": true,
+          "k": 5,
+          "left_coefficient_minimum_x_degree": -10,
+          "left_context": "111110100000",
+          "left_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            5
+          ],
+          "left_minimum_coefficient": 1,
+          "left_stair_kappa": 7,
+          "primitive_words_in_each_complete_coefficient": 5,
+          "right_coefficient_minimum_x_degree": -9,
+          "right_context": "111101100000",
+          "right_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            4,
+            5
+          ],
+          "right_minimum_coefficient": 3,
+          "right_stair_kappa": 8,
+          "stair_detector": "11110000",
+          "suffix_semicount": 4,
+          "truncation_level": 3
+        },
+        {
+          "common_base_form": [
+            -9,
+            []
+          ],
+          "common_low_coordinates": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "complete_coefficients_differ": true,
+          "exterior_vectors_empty_at_depth_one": true,
+          "k": 2,
+          "left_coefficient_minimum_x_degree": -4,
+          "left_context": "11111101000000",
+          "left_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6
+          ],
+          "left_minimum_coefficient": 1,
+          "left_stair_kappa": 9,
+          "primitive_words_in_each_complete_coefficient": 14,
+          "right_coefficient_minimum_x_degree": -3,
+          "right_context": "11111011000000",
+          "right_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            5,
+            6
+          ],
+          "right_minimum_coefficient": 4,
+          "right_stair_kappa": 10,
+          "stair_detector": "1111100000",
+          "suffix_semicount": 5,
+          "truncation_level": 4
+        },
+        {
+          "common_base_form": [
+            -11,
+            []
+          ],
+          "common_low_coordinates": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "complete_coefficients_differ": true,
+          "exterior_vectors_empty_at_depth_one": true,
+          "k": 3,
+          "left_coefficient_minimum_x_degree": -6,
+          "left_context": "11111101000000",
+          "left_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6
+          ],
+          "left_minimum_coefficient": 1,
+          "left_stair_kappa": 9,
+          "primitive_words_in_each_complete_coefficient": 14,
+          "right_coefficient_minimum_x_degree": -5,
+          "right_context": "11111011000000",
+          "right_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            5,
+            6
+          ],
+          "right_minimum_coefficient": 4,
+          "right_stair_kappa": 10,
+          "stair_detector": "1111100000",
+          "suffix_semicount": 5,
+          "truncation_level": 4
+        },
+        {
+          "common_base_form": [
+            -15,
+            []
+          ],
+          "common_low_coordinates": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "complete_coefficients_differ": true,
+          "exterior_vectors_empty_at_depth_one": true,
+          "k": 5,
+          "left_coefficient_minimum_x_degree": -10,
+          "left_context": "11111101000000",
+          "left_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6
+          ],
+          "left_minimum_coefficient": 1,
+          "left_stair_kappa": 9,
+          "primitive_words_in_each_complete_coefficient": 14,
+          "right_coefficient_minimum_x_degree": -9,
+          "right_context": "11111011000000",
+          "right_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            5,
+            6
+          ],
+          "right_minimum_coefficient": 4,
+          "right_stair_kappa": 10,
+          "stair_detector": "1111100000",
+          "suffix_semicount": 5,
+          "truncation_level": 4
+        },
+        {
+          "common_base_form": [
+            -10,
+            []
+          ],
+          "common_low_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "complete_coefficients_differ": true,
+          "exterior_vectors_empty_at_depth_one": true,
+          "k": 2,
+          "left_coefficient_minimum_x_degree": -4,
+          "left_context": "1111111010000000",
+          "left_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            7
+          ],
+          "left_minimum_coefficient": 1,
+          "left_stair_kappa": 11,
+          "primitive_words_in_each_complete_coefficient": 42,
+          "right_coefficient_minimum_x_degree": -3,
+          "right_context": "1111110110000000",
+          "right_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            7
+          ],
+          "right_minimum_coefficient": 5,
+          "right_stair_kappa": 12,
+          "stair_detector": "111111000000",
+          "suffix_semicount": 6,
+          "truncation_level": 5
+        },
+        {
+          "common_base_form": [
+            -12,
+            []
+          ],
+          "common_low_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "complete_coefficients_differ": true,
+          "exterior_vectors_empty_at_depth_one": true,
+          "k": 3,
+          "left_coefficient_minimum_x_degree": -6,
+          "left_context": "1111111010000000",
+          "left_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            7
+          ],
+          "left_minimum_coefficient": 1,
+          "left_stair_kappa": 11,
+          "primitive_words_in_each_complete_coefficient": 42,
+          "right_coefficient_minimum_x_degree": -5,
+          "right_context": "1111110110000000",
+          "right_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            7
+          ],
+          "right_minimum_coefficient": 5,
+          "right_stair_kappa": 12,
+          "stair_detector": "111111000000",
+          "suffix_semicount": 6,
+          "truncation_level": 5
+        },
+        {
+          "common_base_form": [
+            -16,
+            []
+          ],
+          "common_low_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "complete_coefficients_differ": true,
+          "exterior_vectors_empty_at_depth_one": true,
+          "k": 5,
+          "left_coefficient_minimum_x_degree": -10,
+          "left_context": "1111111010000000",
+          "left_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            7
+          ],
+          "left_minimum_coefficient": 1,
+          "left_stair_kappa": 11,
+          "primitive_words_in_each_complete_coefficient": 42,
+          "right_coefficient_minimum_x_degree": -9,
+          "right_context": "1111110110000000",
+          "right_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            7
+          ],
+          "right_minimum_coefficient": 5,
+          "right_stair_kappa": 12,
+          "stair_detector": "111111000000",
+          "suffix_semicount": 6,
+          "truncation_level": 5
+        },
+        {
+          "common_base_form": [
+            -21,
+            []
+          ],
+          "common_low_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "complete_coefficients_differ": true,
+          "exterior_vectors_empty_at_depth_one": true,
+          "k": 7,
+          "left_coefficient_minimum_x_degree": -14,
+          "left_context": "111111110100000000",
+          "left_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            8
+          ],
+          "left_minimum_coefficient": 1,
+          "left_stair_kappa": 13,
+          "primitive_words_in_each_complete_coefficient": 132,
+          "right_coefficient_minimum_x_degree": -13,
+          "right_context": "111111101100000000",
+          "right_coordinates": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            7,
+            8
+          ],
+          "right_minimum_coefficient": 6,
+          "right_stair_kappa": 14,
+          "stair_detector": "11111110000000",
+          "suffix_semicount": 7,
+          "truncation_level": 6
+        }
+      ],
+      "complete_scalar_coefficient_counterexamples": 16,
+      "failures": 0,
+      "truncation_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "profile_factorization": {
+      "external_vectors_retained": true,
+      "failures": 0,
+      "finite_evidence_not_proof": true,
+      "larger_context_coefficient_terms": 276,
+      "larger_context_systems": 12,
+      "systematic_coefficient_terms": 944,
+      "systematic_factorization_systems": 80,
+      "systematic_rows": [
+        {
+          "coefficient_terms": 144,
+          "d": 1,
+          "k": 2,
+          "maximum_A_semicount": 3,
+          "systems": 16
+        },
+        {
+          "coefficient_terms": 144,
+          "d": 4,
+          "k": 2,
+          "maximum_A_semicount": 3,
+          "systems": 16
+        },
+        {
+          "coefficient_terms": 144,
+          "d": 6,
+          "k": 3,
+          "maximum_A_semicount": 3,
+          "systems": 16
+        },
+        {
+          "coefficient_terms": 144,
+          "d": 3,
+          "k": 4,
+          "maximum_A_semicount": 3,
+          "systems": 16
+        },
+        {
+          "coefficient_terms": 368,
+          "d": 8,
+          "k": 5,
+          "maximum_A_semicount": 4,
+          "systems": 16
+        }
+      ]
+    },
+    "transport_invariance": {
+      "R_semicounts": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "all_transport_cuts_share_initial_profile": true,
+      "common_prefix_series_matches": 88,
+      "failures": 0,
+      "finite_evidence_not_proof": true,
+      "larger_common_basis_terms": 598,
+      "larger_transport_cuts": 26,
+      "rows": [
+        {
+          "R_systems": 9,
+          "d": 1,
+          "k": 2,
+          "partial_and_full_cuts": 22
+        },
+        {
+          "R_systems": 9,
+          "d": 4,
+          "k": 2,
+          "partial_and_full_cuts": 22
+        },
+        {
+          "R_systems": 9,
+          "d": 6,
+          "k": 3,
+          "partial_and_full_cuts": 22
+        },
+        {
+          "R_systems": 9,
+          "d": 3,
+          "k": 4,
+          "partial_and_full_cuts": 22
+        }
+      ],
+      "systematic_R_systems": 36,
+      "systematic_transport_cuts": 88,
+      "transported_profile_coefficient_terms": 792
+    },
+    "zero_U_uniqueness": {
+      "all_Dyck_words_checked_through_semicount": 7,
+      "finite_evidence_not_proof": true,
+      "rows": [
+        {
+          "semicount": 1,
+          "unique_zero_U_word": "10"
+        },
+        {
+          "semicount": 2,
+          "unique_zero_U_word": "1100"
+        },
+        {
+          "semicount": 3,
+          "unique_zero_U_word": "111000"
+        },
+        {
+          "semicount": 4,
+          "unique_zero_U_word": "11110000"
+        },
+        {
+          "semicount": 5,
+          "unique_zero_U_word": "1111100000"
+        },
+        {
+          "semicount": 6,
+          "unique_zero_U_word": "111111000000"
+        },
+        {
+          "semicount": 7,
+          "unique_zero_U_word": "11111110000000"
+        }
+      ]
+    }
+  },
+  "round": 240,
+  "scope_boundary": "The varying double contexts and q-shifts from round 239 collapse to one common profile series under every partial prefix transport, and the (r,s) indices have an exact geometric summation. This does not evaluate the universal profile series, sum the remaining R or p indices, telescope the whole arbitrary-k residual, or prove the arbitrary-k kernel formula. The finite-coordinate obstruction is proved at d=1 for every k and m; it does not exclude every non-coordinate basis. No relation to Q_(m,d)+Q_(m,d+1), the four-branch recursion, general marginals, a natural area partner, or the original problem is claimed. No package, upload, full-repository test run, or round 241 is claimed.",
+  "section": 246,
+  "title": "Bilateral coordinate profiles and a transport-invariant common suffix basis",
+  "verification_summary": {
+    "all_finite_checks_passed": true,
+    "complete_truncation_counterexamples": 16,
+    "double_index_systems": 36,
+    "finite_computation_is_not_arbitrary_order_proof": true,
+    "ordered_r_s_pairs": 76,
+    "profile_factorization_systems": 92,
+    "profile_factorization_terms": 1220,
+    "transport_R_systems": 44,
+    "transport_cuts": 114
+  }
+}

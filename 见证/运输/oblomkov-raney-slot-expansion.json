@@ -1,0 +1,7446 @@
+{
+  "construction": {
+    "input": "balanced words and Raney Dyck configurations generated from definitions",
+    "inverse": "join the outer blocks inward and wrap the middle Dyck block as 1A0",
+    "mark_recovery": "the mark is the primitive-component count of P",
+    "operation": "replace P(1A0)S in slot o by P,A,S in slots o-1,o,o+1",
+    "reads_saved_target_coefficients": false,
+    "uses_external_symbolic_software": false,
+    "uses_solver": false
+  },
+  "depth_one_permutation_obstruction": {
+    "failures": [
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 5,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 2,
+          "source_word": "011001"
+        },
+        "matching_records": 4,
+        "permutation": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 1,
+        "permutation": [
+          0,
+          1,
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 5,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 2,
+          "source_word": "011001"
+        },
+        "matching_records": 7,
+        "permutation": [
+          0,
+          1,
+          3,
+          2,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 3,
+        "permutation": [
+          0,
+          1,
+          3,
+          4,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 2,
+        "permutation": [
+          0,
+          1,
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 1,
+        "permutation": [
+          0,
+          1,
+          4,
+          3,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 5,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 2,
+          "source_word": "011001"
+        },
+        "matching_records": 7,
+        "permutation": [
+          0,
+          2,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 3,
+        "permutation": [
+          0,
+          2,
+          1,
+          4,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 5,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 2,
+          "source_word": "011001"
+        },
+        "matching_records": 4,
+        "permutation": [
+          0,
+          2,
+          3,
+          1,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 1,
+        "permutation": [
+          0,
+          2,
+          3,
+          4,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 1,
+        "permutation": [
+          0,
+          2,
+          4,
+          1,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 2,
+        "permutation": [
+          0,
+          2,
+          4,
+          3,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 5,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 2,
+          "source_word": "011001"
+        },
+        "matching_records": 14,
+        "permutation": [
+          0,
+          3,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 8,
+        "permutation": [
+          0,
+          3,
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 5,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 2,
+          "source_word": "011001"
+        },
+        "matching_records": 8,
+        "permutation": [
+          0,
+          3,
+          2,
+          1,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 4,
+        "permutation": [
+          0,
+          3,
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 4,
+        "permutation": [
+          0,
+          3,
+          4,
+          1,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 6,
+        "permutation": [
+          0,
+          3,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 5,
+        "permutation": [
+          0,
+          4,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 3,
+        "permutation": [
+          0,
+          4,
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 2,
+        "permutation": [
+          0,
+          4,
+          2,
+          1,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 1,
+        "permutation": [
+          0,
+          4,
+          2,
+          3,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 1,
+        "permutation": [
+          0,
+          4,
+          3,
+          1,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 2,
+        "permutation": [
+          0,
+          4,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 5,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 2,
+          "source_word": "011001"
+        },
+        "matching_records": 7,
+        "permutation": [
+          1,
+          0,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 3,
+        "permutation": [
+          1,
+          0,
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 5,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 2,
+          "source_word": "011001"
+        },
+        "matching_records": 6,
+        "permutation": [
+          1,
+          0,
+          3,
+          2,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 3,
+        "permutation": [
+          1,
+          0,
+          3,
+          4,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 1,
+        "permutation": [
+          1,
+          0,
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 2,
+        "permutation": [
+          1,
+          0,
+          4,
+          3,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 5,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 2,
+          "source_word": "011001"
+        },
+        "matching_records": 6,
+        "permutation": [
+          1,
+          2,
+          0,
+          3,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 3,
+        "permutation": [
+          1,
+          2,
+          0,
+          4,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 5,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 2,
+          "source_word": "011001"
+        },
+        "matching_records": 8,
+        "permutation": [
+          1,
+          2,
+          3,
+          0,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 3,
+        "permutation": [
+          1,
+          2,
+          3,
+          4,
+          0
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 4,
+        "permutation": [
+          1,
+          2,
+          4,
+          0,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 2,
+        "permutation": [
+          1,
+          2,
+          4,
+          3,
+          0
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 5,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 2,
+          "source_word": "011001"
+        },
+        "matching_records": 9,
+        "permutation": [
+          1,
+          3,
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 7,
+        "permutation": [
+          1,
+          3,
+          0,
+          4,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 5,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 2,
+          "source_word": "011001"
+        },
+        "matching_records": 12,
+        "permutation": [
+          1,
+          3,
+          2,
+          0,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 7,
+        "permutation": [
+          1,
+          3,
+          2,
+          4,
+          0
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 7,
+        "permutation": [
+          1,
+          3,
+          4,
+          0,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 4,
+        "permutation": [
+          1,
+          3,
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 2,
+        "permutation": [
+          1,
+          4,
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 3,
+        "permutation": [
+          1,
+          4,
+          0,
+          3,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 5,
+        "permutation": [
+          1,
+          4,
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 4,
+        "permutation": [
+          1,
+          4,
+          2,
+          3,
+          0
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 4,
+        "permutation": [
+          1,
+          4,
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 2,
+        "permutation": [
+          1,
+          4,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 7,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 3,
+          "source_word": "010101"
+        },
+        "matching_records": 14,
+        "permutation": [
+          2,
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 7,
+        "permutation": [
+          2,
+          0,
+          1,
+          4,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 7,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 3,
+          "source_word": "010101"
+        },
+        "matching_records": 10,
+        "permutation": [
+          2,
+          0,
+          3,
+          1,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 5,
+        "permutation": [
+          2,
+          0,
+          3,
+          4,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 4,
+        "permutation": [
+          2,
+          0,
+          4,
+          1,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 6,
+        "permutation": [
+          2,
+          0,
+          4,
+          3,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 7,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 3,
+          "source_word": "010101"
+        },
+        "matching_records": 10,
+        "permutation": [
+          2,
+          1,
+          0,
+          3,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 5,
+        "permutation": [
+          2,
+          1,
+          0,
+          4,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 7,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 3,
+          "source_word": "010101"
+        },
+        "matching_records": 15,
+        "permutation": [
+          2,
+          1,
+          3,
+          0,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 7,
+        "permutation": [
+          2,
+          1,
+          3,
+          4,
+          0
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 8,
+        "permutation": [
+          2,
+          1,
+          4,
+          0,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 5,
+        "permutation": [
+          2,
+          1,
+          4,
+          3,
+          0
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 1,
+          "expected_transport_exponent": 8,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 4,
+          "source_word": "010101"
+        },
+        "matching_records": 13,
+        "permutation": [
+          2,
+          3,
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 8,
+        "permutation": [
+          2,
+          3,
+          0,
+          4,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 1,
+          "expected_transport_exponent": 10,
+          "permuted_U": 11,
+          "permuted_factors": [
+            "",
+            "",
+            "1100",
+            "",
+            ""
+          ],
+          "permuted_word": "00110011",
+          "record_index": 14,
+          "source_word": "01100101"
+        },
+        "matching_records": 22,
+        "permutation": [
+          2,
+          3,
+          1,
+          0,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 12,
+        "permutation": [
+          2,
+          3,
+          1,
+          4,
+          0
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 13,
+        "permutation": [
+          2,
+          3,
+          4,
+          0,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 8,
+        "permutation": [
+          2,
+          3,
+          4,
+          1,
+          0
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 5,
+        "permutation": [
+          2,
+          4,
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 5,
+        "permutation": [
+          2,
+          4,
+          0,
+          3,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 11,
+        "permutation": [
+          2,
+          4,
+          1,
+          0,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 8,
+        "permutation": [
+          2,
+          4,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 9,
+        "permutation": [
+          2,
+          4,
+          3,
+          0,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 6,
+        "permutation": [
+          2,
+          4,
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 5,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 2,
+          "source_word": "011001"
+        },
+        "matching_records": 9,
+        "permutation": [
+          3,
+          0,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 4,
+        "permutation": [
+          3,
+          0,
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 5,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 2,
+          "source_word": "011001"
+        },
+        "matching_records": 6,
+        "permutation": [
+          3,
+          0,
+          2,
+          1,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 2,
+        "permutation": [
+          3,
+          0,
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 1,
+        "permutation": [
+          3,
+          0,
+          4,
+          1,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 2,
+        "permutation": [
+          3,
+          0,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 5,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 2,
+          "source_word": "011001"
+        },
+        "matching_records": 5,
+        "permutation": [
+          3,
+          1,
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 3,
+        "permutation": [
+          3,
+          1,
+          0,
+          4,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 5,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 2,
+          "source_word": "011001"
+        },
+        "matching_records": 7,
+        "permutation": [
+          3,
+          1,
+          2,
+          0,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 3,
+        "permutation": [
+          3,
+          1,
+          2,
+          4,
+          0
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 3,
+        "permutation": [
+          3,
+          1,
+          4,
+          0,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 1,
+        "permutation": [
+          3,
+          1,
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 5,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 2,
+          "source_word": "011001"
+        },
+        "matching_records": 5,
+        "permutation": [
+          3,
+          2,
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 2,
+        "permutation": [
+          3,
+          2,
+          0,
+          4,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 5,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 2,
+          "source_word": "011001"
+        },
+        "matching_records": 10,
+        "permutation": [
+          3,
+          2,
+          1,
+          0,
+          4
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 6,
+          "permuted_factors": [
+            "",
+            "",
+            "",
+            "10",
+            ""
+          ],
+          "permuted_word": "001101",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 4,
+        "permutation": [
+          3,
+          2,
+          1,
+          4,
+          0
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 5,
+        "permutation": [
+          3,
+          2,
+          4,
+          0,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 8,
+          "permuted_factors": [
+            "",
+            "",
+            "10",
+            "",
+            ""
+          ],
+          "permuted_word": "001011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 2,
+        "permutation": [
+          3,
+          2,
+          4,
+          1,
+          0
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 2,
+        "permutation": [
+          3,
+          4,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 1,
+        "permutation": [
+          3,
+          4,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 5,
+        "permutation": [
+          3,
+          4,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 4,
+        "permutation": [
+          3,
+          4,
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 4,
+        "permutation": [
+          3,
+          4,
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 7,
+          "permuted_factors": [
+            "",
+            "10",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "010011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 4,
+        "permutation": [
+          3,
+          4,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 3,
+        "permutation": [
+          4,
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 5,
+        "permutation": [
+          4,
+          0,
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 2,
+        "permutation": [
+          4,
+          0,
+          2,
+          1,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 2,
+        "permutation": [
+          4,
+          0,
+          2,
+          3,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 3,
+        "permutation": [
+          4,
+          0,
+          3,
+          1,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 1,
+        "permutation": [
+          4,
+          0,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 1,
+        "permutation": [
+          4,
+          1,
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 4,
+        "permutation": [
+          4,
+          1,
+          0,
+          3,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 3,
+        "permutation": [
+          4,
+          1,
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 2,
+        "permutation": [
+          4,
+          1,
+          2,
+          3,
+          0
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 6,
+        "permutation": [
+          4,
+          1,
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 2,
+        "permutation": [
+          4,
+          1,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 2,
+        "permutation": [
+          4,
+          2,
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 2,
+        "permutation": [
+          4,
+          2,
+          0,
+          3,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 5,
+        "permutation": [
+          4,
+          2,
+          1,
+          0,
+          3
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 3,
+        "permutation": [
+          4,
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 4,
+        "permutation": [
+          4,
+          2,
+          3,
+          0,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 2,
+        "permutation": [
+          4,
+          2,
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 7,
+        "permutation": [
+          4,
+          3,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 4,
+        "permutation": [
+          4,
+          3,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 11,
+        "permutation": [
+          4,
+          3,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 7,
+        "permutation": [
+          4,
+          3,
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 7,
+        "permutation": [
+          4,
+          3,
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "first_failure": {
+          "central_mark": 0,
+          "expected_transport_exponent": 4,
+          "permuted_U": 5,
+          "permuted_factors": [
+            "10",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "permuted_word": "100011",
+          "record_index": 1,
+          "source_word": "010110"
+        },
+        "matching_records": 6,
+        "permutation": [
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      }
+    ],
+    "marked_record_count": 26,
+    "marked_records": [
+      {
+        "central_mark": 0,
+        "expanded_factors": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "index": 0,
+        "source_U": 3,
+        "source_dyck_semilength": 1,
+        "source_factors": [
+          "",
+          "10",
+          ""
+        ],
+        "source_word": "0101",
+        "target_U": 4,
+        "target_word": "0011",
+        "transport_exponent": 4
+      },
+      {
+        "central_mark": 0,
+        "expanded_factors": [
+          "",
+          "",
+          "",
+          "",
+          "10"
+        ],
+        "index": 1,
+        "source_U": 3,
+        "source_dyck_semilength": 2,
+        "source_factors": [
+          "",
+          "10",
+          "10"
+        ],
+        "source_word": "010110",
+        "target_U": 4,
+        "target_word": "001110",
+        "transport_exponent": 4
+      },
+      {
+        "central_mark": 0,
+        "expanded_factors": [
+          "",
+          "",
+          "10",
+          "",
+          ""
+        ],
+        "index": 2,
+        "source_U": 4,
+        "source_dyck_semilength": 2,
+        "source_factors": [
+          "",
+          "1100",
+          ""
+        ],
+        "source_word": "011001",
+        "target_U": 8,
+        "target_word": "001011",
+        "transport_exponent": 5
+      },
+      {
+        "central_mark": 0,
+        "expanded_factors": [
+          "",
+          "",
+          "",
+          "10",
+          ""
+        ],
+        "index": 3,
+        "source_U": 6,
+        "source_dyck_semilength": 2,
+        "source_factors": [
+          "",
+          "1010",
+          ""
+        ],
+        "source_word": "010101",
+        "target_U": 6,
+        "target_word": "001101",
+        "transport_exponent": 7
+      },
+      {
+        "central_mark": 1,
+        "expanded_factors": [
+          "",
+          "10",
+          "",
+          "",
+          ""
+        ],
+        "index": 4,
+        "source_U": 6,
+        "source_dyck_semilength": 2,
+        "source_factors": [
+          "",
+          "1010",
+          ""
+        ],
+        "source_word": "010101",
+        "target_U": 7,
+        "target_word": "010011",
+        "transport_exponent": 8
+      },
+      {
+        "central_mark": 0,
+        "expanded_factors": [
+          "10",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "index": 5,
+        "source_U": 5,
+        "source_dyck_semilength": 2,
+        "source_factors": [
+          "10",
+          "10",
+          ""
+        ],
+        "source_word": "100101",
+        "target_U": 5,
+        "target_word": "100011",
+        "transport_exponent": 6
+      },
+      {
+        "central_mark": 0,
+        "expanded_factors": [
+          "",
+          "",
+          "",
+          "",
+          "1100"
+        ],
+        "index": 6,
+        "source_U": 3,
+        "source_dyck_semilength": 3,
+        "source_factors": [
+          "",
+          "10",
+          "1100"
+        ],
+        "source_word": "01011100",
+        "target_U": 4,
+        "target_word": "00111100",
+        "transport_exponent": 4
+      },
+      {
+        "central_mark": 0,
+        "expanded_factors": [
+          "",
+          "",
+          "",
+          "",
+          "1010"
+        ],
+        "index": 7,
+        "source_U": 4,
+        "source_dyck_semilength": 3,
+        "source_factors": [
+          "",
+          "10",
+          "1010"
+        ],
+        "source_word": "01011010",
+        "target_U": 5,
+        "target_word": "00111010",
+        "transport_exponent": 5
+      },
+      {
+        "central_mark": 0,
+        "expanded_factors": [
+          "",
+          "",
+          "10",
+          "",
+          "10"
+        ],
+        "index": 8,
+        "source_U": 5,
+        "source_dyck_semilength": 3,
+        "source_factors": [
+          "",
+          "1100",
+          "10"
+        ],
+        "source_word": "01100110",
+        "target_U": 8,
+        "target_word": "00101110",
+        "transport_exponent": 6
+      },
+      {
+        "central_mark": 0,
+        "expanded_factors": [
+          "",
+          "",
+          "",
+          "10",
+          "10"
+        ],
+        "index": 9,
+        "source_U": 6,
+        "source_dyck_semilength": 3,
+        "source_factors": [
+          "",
+          "1010",
+          "10"
+        ],
+        "source_word": "01010110",
+        "target_U": 6,
+        "target_word": "00110110",
+        "transport_exponent": 7
+      },
+      {
+        "central_mark": 1,
+        "expanded_factors": [
+          "",
+          "10",
+          "",
+          "",
+          "10"
+        ],
+        "index": 10,
+        "source_U": 6,
+        "source_dyck_semilength": 3,
+        "source_factors": [
+          "",
+          "1010",
+          "10"
+        ],
+        "source_word": "01010110",
+        "target_U": 7,
+        "target_word": "01001110",
+        "transport_exponent": 8
+      },
+      {
+        "central_mark": 0,
+        "expanded_factors": [
+          "",
+          "",
+          "1100",
+          "",
+          ""
+        ],
+        "index": 11,
+        "source_U": 4,
+        "source_dyck_semilength": 3,
+        "source_factors": [
+          "",
+          "111000",
+          ""
+        ],
+        "source_word": "01110001",
+        "target_U": 11,
+        "target_word": "00110011",
+        "transport_exponent": 5
+      },
+      {
+        "central_mark": 0,
+        "expanded_factors": [
+          "",
+          "",
+          "1010",
+          "",
+          ""
+        ],
+        "index": 12,
+        "source_U": 6,
+        "source_dyck_semilength": 3,
+        "source_factors": [
+          "",
+          "110100",
+          ""
+        ],
+        "source_word": "01101001",
+        "target_U": 13,
+        "target_word": "00101011",
+        "transport_exponent": 7
+      },
+      {
+        "central_mark": 0,
+        "expanded_factors": [
+          "",
+          "",
+          "10",
+          "10",
+          ""
+        ],
+        "index": 13,
+        "source_U": 8,
+        "source_dyck_semilength": 3,
+        "source_factors": [
+          "",
+          "110010",
+          ""
+        ],
+        "source_word": "01100101",
+        "target_U": 10,
+        "target_word": "00101101",
+        "transport_exponent": 9
+      },
+      {
+        "central_mark": 1,
+        "expanded_factors": [
+          "",
+          "1100",
+          "",
+          "",
+          ""
+        ],
+        "index": 14,
+        "source_U": 8,
+        "source_dyck_semilength": 3,
+        "source_factors": [
+          "",
+          "110010",
+          ""
+        ],
+        "source_word": "01100101",
+        "target_U": 8,
+        "target_word": "01100011",
+        "transport_exponent": 10
+      },
+      {
+        "central_mark": 0,
+        "expanded_factors": [
+          "",
+          "",
+          "",
+          "1100",
+          ""
+        ],
+        "index": 15,
+        "source_U": 7,
+        "source_dyck_semilength": 3,
+        "source_factors": [
+          "",
+          "101100",
+          ""
+        ],
+        "source_word": "01011001",
+        "target_U": 7,
+        "target_word": "00111001",
+        "transport_exponent": 8
+      },
+      {
+        "central_mark": 1,
+        "expanded_factors": [
+          "",
+          "10",
+          "10",
+          "",
+          ""
+        ],
+        "index": 16,
+        "source_U": 7,
+        "source_dyck_semilength": 3,
+        "source_factors": [
+          "",
+          "101100",
+          ""
+        ],
+        "source_word": "01011001",
+        "target_U": 12,
+        "target_word": "01001011",
+        "transport_exponent": 9
+      },
+      {
+        "central_mark": 0,
+        "expanded_factors": [
+          "",
+          "",
+          "",
+          "1010",
+          ""
+        ],
+        "index": 17,
+        "source_U": 10,
+        "source_dyck_semilength": 3,
+        "source_factors": [
+          "",
+          "101010",
+          ""
+        ],
+        "source_word": "01010101",
+        "target_U": 9,
+        "target_word": "00110101",
+        "transport_exponent": 11
+      },
+      {
+        "central_mark": 1,
+        "expanded_factors": [
+          "",
+          "10",
+          "",
+          "10",
+          ""
+        ],
+        "index": 18,
+        "source_U": 10,
+        "source_dyck_semilength": 3,
+        "source_factors": [
+          "",
+          "101010",
+          ""
+        ],
+        "source_word": "01010101",
+        "target_U": 10,
+        "target_word": "01001101",
+        "transport_exponent": 12
+      },
+      {
+        "central_mark": 2,
+        "expanded_factors": [
+          "",
+          "1010",
+          "",
+          "",
+          ""
+        ],
+        "index": 19,
+        "source_U": 10,
+        "source_dyck_semilength": 3,
+        "source_factors": [
+          "",
+          "101010",
+          ""
+        ],
+        "source_word": "01010101",
+        "target_U": 11,
+        "target_word": "01010011",
+        "transport_exponent": 13
+      },
+      {
+        "central_mark": 0,
+        "expanded_factors": [
+          "10",
+          "",
+          "",
+          "",
+          "10"
+        ],
+        "index": 20,
+        "source_U": 6,
+        "source_dyck_semilength": 3,
+        "source_factors": [
+          "10",
+          "10",
+          "10"
+        ],
+        "source_word": "10010110",
+        "target_U": 6,
+        "target_word": "10001110",
+        "transport_exponent": 7
+      },
+      {
+        "central_mark": 0,
+        "expanded_factors": [
+          "10",
+          "",
+          "10",
+          "",
+          ""
+        ],
+        "index": 21,
+        "source_U": 7,
+        "source_dyck_semilength": 3,
+        "source_factors": [
+          "10",
+          "1100",
+          ""
+        ],
+        "source_word": "10011001",
+        "target_U": 9,
+        "target_word": "10001011",
+        "transport_exponent": 8
+      },
+      {
+        "central_mark": 0,
+        "expanded_factors": [
+          "10",
+          "",
+          "",
+          "10",
+          ""
+        ],
+        "index": 22,
+        "source_U": 9,
+        "source_dyck_semilength": 3,
+        "source_factors": [
+          "10",
+          "1010",
+          ""
+        ],
+        "source_word": "10010101",
+        "target_U": 8,
+        "target_word": "10001101",
+        "transport_exponent": 10
+      },
+      {
+        "central_mark": 1,
+        "expanded_factors": [
+          "10",
+          "10",
+          "",
+          "",
+          ""
+        ],
+        "index": 23,
+        "source_U": 9,
+        "source_dyck_semilength": 3,
+        "source_factors": [
+          "10",
+          "1010",
+          ""
+        ],
+        "source_word": "10010101",
+        "target_U": 9,
+        "target_word": "10010011",
+        "transport_exponent": 11
+      },
+      {
+        "central_mark": 0,
+        "expanded_factors": [
+          "1100",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "index": 24,
+        "source_U": 5,
+        "source_dyck_semilength": 3,
+        "source_factors": [
+          "1100",
+          "10",
+          ""
+        ],
+        "source_word": "11000101",
+        "target_U": 5,
+        "target_word": "11000011",
+        "transport_exponent": 6
+      },
+      {
+        "central_mark": 0,
+        "expanded_factors": [
+          "1010",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "index": 25,
+        "source_U": 8,
+        "source_dyck_semilength": 3,
+        "source_factors": [
+          "1010",
+          "10",
+          ""
+        ],
+        "source_word": "10100101",
+        "target_U": 7,
+        "target_word": "10100011",
+        "transport_exponent": 9
+      }
+    ],
+    "permutations_tested": 120,
+    "scope": "No fixed permutation of the five depth-two Raney slots transports the depth-one central-mark exponent pointwise to U. This finite classification does not exclude non-permutation or nonlocal bijections.",
+    "source_dyck_semilengths": [
+      1,
+      2,
+      3
+    ],
+    "surviving_permutations": 0,
+    "weight_comparisons": 3120
+  },
+  "expansion_regression": {
+    "depth_range": [
+      0,
+      3
+    ],
+    "finite_checks_are_not_the_arbitrary_order_proof": true,
+    "source_dyck_semilength_range": [
+      0,
+      4
+    ],
+    "systems": [
+      {
+        "depth": 0,
+        "inverse_and_rebuild_checks": 0,
+        "marked_source_records": 0,
+        "offset": 0,
+        "record_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_dyck_semilength": 0,
+        "target_configurations": 0
+      },
+      {
+        "depth": 0,
+        "inverse_and_rebuild_checks": 1,
+        "marked_source_records": 1,
+        "offset": 0,
+        "record_digest": "a911289a24ede4429f6d6d16def33239c4574302fd86c4f9fe0c81d8c126f8b5",
+        "source_dyck_semilength": 1,
+        "target_configurations": 1
+      },
+      {
+        "depth": 0,
+        "inverse_and_rebuild_checks": 3,
+        "marked_source_records": 3,
+        "offset": 0,
+        "record_digest": "2527f2eb0ef0530cce2e3e97a3767bb98456d62787b37d556d8db9382cb9b52d",
+        "source_dyck_semilength": 2,
+        "target_configurations": 3
+      },
+      {
+        "depth": 0,
+        "inverse_and_rebuild_checks": 9,
+        "marked_source_records": 9,
+        "offset": 0,
+        "record_digest": "dd0be242e74c049b9bbbff8f31436c555fcebafc23732487e5c61acafb33b0dc",
+        "source_dyck_semilength": 3,
+        "target_configurations": 9
+      },
+      {
+        "depth": 0,
+        "inverse_and_rebuild_checks": 28,
+        "marked_source_records": 28,
+        "offset": 0,
+        "record_digest": "d7690ebce55fdf310f0ee28cf6289b7a111584258994acf63f20b414a50b77b8",
+        "source_dyck_semilength": 4,
+        "target_configurations": 28
+      },
+      {
+        "depth": 1,
+        "inverse_and_rebuild_checks": 0,
+        "marked_source_records": 0,
+        "offset": -1,
+        "record_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_dyck_semilength": 0,
+        "target_configurations": 0
+      },
+      {
+        "depth": 1,
+        "inverse_and_rebuild_checks": 0,
+        "marked_source_records": 0,
+        "offset": 0,
+        "record_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_dyck_semilength": 0,
+        "target_configurations": 0
+      },
+      {
+        "depth": 1,
+        "inverse_and_rebuild_checks": 0,
+        "marked_source_records": 0,
+        "offset": 1,
+        "record_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_dyck_semilength": 0,
+        "target_configurations": 0
+      },
+      {
+        "depth": 1,
+        "inverse_and_rebuild_checks": 1,
+        "marked_source_records": 1,
+        "offset": -1,
+        "record_digest": "e4a3635b7cb483c835f51244b0104c67195b448181b703ca4ce0fe7bb659498b",
+        "source_dyck_semilength": 1,
+        "target_configurations": 1
+      },
+      {
+        "depth": 1,
+        "inverse_and_rebuild_checks": 1,
+        "marked_source_records": 1,
+        "offset": 0,
+        "record_digest": "843cdec516e75f2633b7ca4869efb3cddfa167a208a433fdcac2a1e997c16060",
+        "source_dyck_semilength": 1,
+        "target_configurations": 1
+      },
+      {
+        "depth": 1,
+        "inverse_and_rebuild_checks": 1,
+        "marked_source_records": 1,
+        "offset": 1,
+        "record_digest": "57a9e5f5261d0b81b535c0b2aee0cc469fcaeb846b39afb0b8f1a5cf4a9e6344",
+        "source_dyck_semilength": 1,
+        "target_configurations": 1
+      },
+      {
+        "depth": 1,
+        "inverse_and_rebuild_checks": 5,
+        "marked_source_records": 5,
+        "offset": -1,
+        "record_digest": "bebc59037c922466e83ba5507c3369ad572bb2f383c92f6e32b6dcc235ac46b9",
+        "source_dyck_semilength": 2,
+        "target_configurations": 5
+      },
+      {
+        "depth": 1,
+        "inverse_and_rebuild_checks": 5,
+        "marked_source_records": 5,
+        "offset": 0,
+        "record_digest": "0c2a63f21b45929908912b7e66003a193bc9b8f5c76254af753bf746a2e7fa6d",
+        "source_dyck_semilength": 2,
+        "target_configurations": 5
+      },
+      {
+        "depth": 1,
+        "inverse_and_rebuild_checks": 5,
+        "marked_source_records": 5,
+        "offset": 1,
+        "record_digest": "3946927084417fbf9d3f90e280d3553b0bc1c63cc4f758674f45f2057d894dcc",
+        "source_dyck_semilength": 2,
+        "target_configurations": 5
+      },
+      {
+        "depth": 1,
+        "inverse_and_rebuild_checks": 20,
+        "marked_source_records": 20,
+        "offset": -1,
+        "record_digest": "3fffea292d5820321001f7d585d38e2ead365f97be49ee150834250ff1aa5539",
+        "source_dyck_semilength": 3,
+        "target_configurations": 20
+      },
+      {
+        "depth": 1,
+        "inverse_and_rebuild_checks": 20,
+        "marked_source_records": 20,
+        "offset": 0,
+        "record_digest": "4c132e178068b4e083e029bc963613c816b4e0c63889f1f374dfadc062fcf7f0",
+        "source_dyck_semilength": 3,
+        "target_configurations": 20
+      },
+      {
+        "depth": 1,
+        "inverse_and_rebuild_checks": 20,
+        "marked_source_records": 20,
+        "offset": 1,
+        "record_digest": "2c83cc1268a3cfa56577859fffe803d3a4bb40ee3c97bea59a40d19eaebd3fb9",
+        "source_dyck_semilength": 3,
+        "target_configurations": 20
+      },
+      {
+        "depth": 1,
+        "inverse_and_rebuild_checks": 75,
+        "marked_source_records": 75,
+        "offset": -1,
+        "record_digest": "bda834af5bba1b8f51818afc21d172af049b012883a00b9dfc13d258dcfb21ec",
+        "source_dyck_semilength": 4,
+        "target_configurations": 75
+      },
+      {
+        "depth": 1,
+        "inverse_and_rebuild_checks": 75,
+        "marked_source_records": 75,
+        "offset": 0,
+        "record_digest": "3bc520a14258bb0f0f0709e2b3f25a533802ae244fac5b70557873d1416c4f07",
+        "source_dyck_semilength": 4,
+        "target_configurations": 75
+      },
+      {
+        "depth": 1,
+        "inverse_and_rebuild_checks": 75,
+        "marked_source_records": 75,
+        "offset": 1,
+        "record_digest": "53b352f2f1f1e95fa6ad4b635b544d4ef1ab00d6769f2ba93fbd829626e9cab3",
+        "source_dyck_semilength": 4,
+        "target_configurations": 75
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 0,
+        "marked_source_records": 0,
+        "offset": -2,
+        "record_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_dyck_semilength": 0,
+        "target_configurations": 0
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 0,
+        "marked_source_records": 0,
+        "offset": -1,
+        "record_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_dyck_semilength": 0,
+        "target_configurations": 0
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 0,
+        "marked_source_records": 0,
+        "offset": 0,
+        "record_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_dyck_semilength": 0,
+        "target_configurations": 0
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 0,
+        "marked_source_records": 0,
+        "offset": 1,
+        "record_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_dyck_semilength": 0,
+        "target_configurations": 0
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 0,
+        "marked_source_records": 0,
+        "offset": 2,
+        "record_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_dyck_semilength": 0,
+        "target_configurations": 0
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 1,
+        "marked_source_records": 1,
+        "offset": -2,
+        "record_digest": "5bb96e7e10eca04dd95dc1fd79a9be50faf889db055fbef089e96ba2ea0c010b",
+        "source_dyck_semilength": 1,
+        "target_configurations": 1
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 1,
+        "marked_source_records": 1,
+        "offset": -1,
+        "record_digest": "0cb49ef533c2af9c5b5881972ba53299e4636db39014637554cd38cba01e5617",
+        "source_dyck_semilength": 1,
+        "target_configurations": 1
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 1,
+        "marked_source_records": 1,
+        "offset": 0,
+        "record_digest": "442bb739f192c5abaac29c0cc207e0891f131202ce3b0f6e766ba459b0339e6f",
+        "source_dyck_semilength": 1,
+        "target_configurations": 1
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 1,
+        "marked_source_records": 1,
+        "offset": 1,
+        "record_digest": "8725e3dfd7031d5af3876421c108c58f523445ca625d52ad2cb683ddbf2ca730",
+        "source_dyck_semilength": 1,
+        "target_configurations": 1
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 1,
+        "marked_source_records": 1,
+        "offset": 2,
+        "record_digest": "d138451ce50b5b8d31b3f9d31e55bdbeba79c11031c3a137f4304a1a3c44e4a5",
+        "source_dyck_semilength": 1,
+        "target_configurations": 1
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 7,
+        "marked_source_records": 7,
+        "offset": -2,
+        "record_digest": "3aba11672450e4b9927d26492f4c58c2900348411a8aa6062fc8cf78d4e2de2e",
+        "source_dyck_semilength": 2,
+        "target_configurations": 7
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 7,
+        "marked_source_records": 7,
+        "offset": -1,
+        "record_digest": "b6173dae9eb22ea4d4ce05542256eec119d496e684a08a915960e2e7bb91b8c0",
+        "source_dyck_semilength": 2,
+        "target_configurations": 7
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 7,
+        "marked_source_records": 7,
+        "offset": 0,
+        "record_digest": "bdfacfd85504ef8859638cf237382c13a3273bb80cd51d0d5ded1eb9c7247298",
+        "source_dyck_semilength": 2,
+        "target_configurations": 7
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 7,
+        "marked_source_records": 7,
+        "offset": 1,
+        "record_digest": "93991384f6fabe2d6f54056267bbb2a8bea8d2a28d8b39b9b75f76d37c2b00c2",
+        "source_dyck_semilength": 2,
+        "target_configurations": 7
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 7,
+        "marked_source_records": 7,
+        "offset": 2,
+        "record_digest": "b1d216e54410b6e971a107c4d38f1fc28216f29e0e22d2609674a385a199e5cb",
+        "source_dyck_semilength": 2,
+        "target_configurations": 7
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 35,
+        "marked_source_records": 35,
+        "offset": -2,
+        "record_digest": "ca835c8bbe7268b1492d2b5a36404e8cdf931b44006262813fe210bc5c32a870",
+        "source_dyck_semilength": 3,
+        "target_configurations": 35
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 35,
+        "marked_source_records": 35,
+        "offset": -1,
+        "record_digest": "85b070e28f9213d8167a107fc0610e20bb1e2f6ab66ffb831d5d857422e9d34a",
+        "source_dyck_semilength": 3,
+        "target_configurations": 35
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 35,
+        "marked_source_records": 35,
+        "offset": 0,
+        "record_digest": "021a9e99e76a6f0dd43a20c8aafb69cbbc993890f0274401fd8a1bf1ee2414a5",
+        "source_dyck_semilength": 3,
+        "target_configurations": 35
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 35,
+        "marked_source_records": 35,
+        "offset": 1,
+        "record_digest": "df5ad3dbcb7dd9760541bd16f9911556ea573d1dd0d7182531f807329e901b11",
+        "source_dyck_semilength": 3,
+        "target_configurations": 35
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 35,
+        "marked_source_records": 35,
+        "offset": 2,
+        "record_digest": "2d7c9642178c0b3ad001ed5f3c63f5d7a42e5230ce7fd9d5eb3c84d411e031d9",
+        "source_dyck_semilength": 3,
+        "target_configurations": 35
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 154,
+        "marked_source_records": 154,
+        "offset": -2,
+        "record_digest": "0c13358bf179da740426ae3ca2b87282707ac13ee6df41dc8a17c77177e8d4ff",
+        "source_dyck_semilength": 4,
+        "target_configurations": 154
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 154,
+        "marked_source_records": 154,
+        "offset": -1,
+        "record_digest": "41b2dfd9a03ca14d3e97cc342ae7aec7df4adcc23e1e45625f37e82826cc6033",
+        "source_dyck_semilength": 4,
+        "target_configurations": 154
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 154,
+        "marked_source_records": 154,
+        "offset": 0,
+        "record_digest": "dfb7c5c52f99b0ed93c4505111a827dd2e0378e1ed0b3849216e2c0a6ebb5b64",
+        "source_dyck_semilength": 4,
+        "target_configurations": 154
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 154,
+        "marked_source_records": 154,
+        "offset": 1,
+        "record_digest": "3e5f98906303e01ce2d525616e2be92f7fb73574a15ef484f1a80dfe04990c86",
+        "source_dyck_semilength": 4,
+        "target_configurations": 154
+      },
+      {
+        "depth": 2,
+        "inverse_and_rebuild_checks": 154,
+        "marked_source_records": 154,
+        "offset": 2,
+        "record_digest": "3860f09d06908606f5db95536bd6350732ccdd62b9e20047bca591c817f0b4ac",
+        "source_dyck_semilength": 4,
+        "target_configurations": 154
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 0,
+        "marked_source_records": 0,
+        "offset": -3,
+        "record_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_dyck_semilength": 0,
+        "target_configurations": 0
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 0,
+        "marked_source_records": 0,
+        "offset": -2,
+        "record_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_dyck_semilength": 0,
+        "target_configurations": 0
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 0,
+        "marked_source_records": 0,
+        "offset": -1,
+        "record_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_dyck_semilength": 0,
+        "target_configurations": 0
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 0,
+        "marked_source_records": 0,
+        "offset": 0,
+        "record_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_dyck_semilength": 0,
+        "target_configurations": 0
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 0,
+        "marked_source_records": 0,
+        "offset": 1,
+        "record_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_dyck_semilength": 0,
+        "target_configurations": 0
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 0,
+        "marked_source_records": 0,
+        "offset": 2,
+        "record_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_dyck_semilength": 0,
+        "target_configurations": 0
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 0,
+        "marked_source_records": 0,
+        "offset": 3,
+        "record_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_dyck_semilength": 0,
+        "target_configurations": 0
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 1,
+        "marked_source_records": 1,
+        "offset": -3,
+        "record_digest": "6f441375e136df3deb4befaca0dff9a7f5e1f1978c7e80ce76406493f15915f7",
+        "source_dyck_semilength": 1,
+        "target_configurations": 1
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 1,
+        "marked_source_records": 1,
+        "offset": -2,
+        "record_digest": "d38d0e3d99f93fa4dd06fcabfe726d7dd2960c93627db705d9c12dc5c41653ac",
+        "source_dyck_semilength": 1,
+        "target_configurations": 1
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 1,
+        "marked_source_records": 1,
+        "offset": -1,
+        "record_digest": "5b244a763558f5a80ddb5ff61ed64eea3863d1f30f23ad6deb555f98be01ccea",
+        "source_dyck_semilength": 1,
+        "target_configurations": 1
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 1,
+        "marked_source_records": 1,
+        "offset": 0,
+        "record_digest": "a3131e86f7c7a0b92648073aa53bb09843430f3c1fce68eed4880c5596baba4f",
+        "source_dyck_semilength": 1,
+        "target_configurations": 1
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 1,
+        "marked_source_records": 1,
+        "offset": 1,
+        "record_digest": "fce7e8b8ff2c0ba8dc4b95a40a95a0f75f4d70a1654e9385715532aa48deb6e3",
+        "source_dyck_semilength": 1,
+        "target_configurations": 1
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 1,
+        "marked_source_records": 1,
+        "offset": 2,
+        "record_digest": "a68e50c2e19dedeba33525e540e2b8561a215cc4c19eae5cc380211e4116ef7c",
+        "source_dyck_semilength": 1,
+        "target_configurations": 1
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 1,
+        "marked_source_records": 1,
+        "offset": 3,
+        "record_digest": "4d6ad7873567a020a578a7fe27b193b7c5a498a86611e14d518e182c445241ba",
+        "source_dyck_semilength": 1,
+        "target_configurations": 1
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 9,
+        "marked_source_records": 9,
+        "offset": -3,
+        "record_digest": "4fde20823baca182fe91a411d2f741a27a480f2fcbe6b1023fdfd6c41ce25975",
+        "source_dyck_semilength": 2,
+        "target_configurations": 9
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 9,
+        "marked_source_records": 9,
+        "offset": -2,
+        "record_digest": "4c36e230d9a5bb2a16dabad6ece476424b59907c3ed51b114238bd21786ea05d",
+        "source_dyck_semilength": 2,
+        "target_configurations": 9
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 9,
+        "marked_source_records": 9,
+        "offset": -1,
+        "record_digest": "dab423f0f79405e8be436b4283ca866f9e4539d4fb3552cd6a1168ab04012383",
+        "source_dyck_semilength": 2,
+        "target_configurations": 9
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 9,
+        "marked_source_records": 9,
+        "offset": 0,
+        "record_digest": "4d5a1ff78231ba86b67c5bbf41b4509b223fd3ed826ad8eff5e4c375c1d0483c",
+        "source_dyck_semilength": 2,
+        "target_configurations": 9
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 9,
+        "marked_source_records": 9,
+        "offset": 1,
+        "record_digest": "4aaf9ac584943c11c4e0d69ba20977427338ca4e08609ffd019e20a73750f2cb",
+        "source_dyck_semilength": 2,
+        "target_configurations": 9
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 9,
+        "marked_source_records": 9,
+        "offset": 2,
+        "record_digest": "07c20d87b8a53f4f0b7643ee5501ee0be8dd091928a013391d78e6e216299ab0",
+        "source_dyck_semilength": 2,
+        "target_configurations": 9
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 9,
+        "marked_source_records": 9,
+        "offset": 3,
+        "record_digest": "8450f25c1ca0ad86c9b7c1eebdc66545b32d46d7053917eaf20e5a8e3b0660a2",
+        "source_dyck_semilength": 2,
+        "target_configurations": 9
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 54,
+        "marked_source_records": 54,
+        "offset": -3,
+        "record_digest": "b6b2fca36417436791364c054b53ebfba8d1ac6d8925d9979d0cbb38f9dbd25a",
+        "source_dyck_semilength": 3,
+        "target_configurations": 54
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 54,
+        "marked_source_records": 54,
+        "offset": -2,
+        "record_digest": "148431f3fd5274c06f78c275c388543a6341e23d76a85b8bf4e1fe9d397e145b",
+        "source_dyck_semilength": 3,
+        "target_configurations": 54
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 54,
+        "marked_source_records": 54,
+        "offset": -1,
+        "record_digest": "b7bb1998aca214f077e24c06f0de352c261137c893ff933cd362ae54fa8046b1",
+        "source_dyck_semilength": 3,
+        "target_configurations": 54
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 54,
+        "marked_source_records": 54,
+        "offset": 0,
+        "record_digest": "0a3eed4c4cf7707f27b0371ef26ea3c8e02d695de05aa6e2a5a4354a11787982",
+        "source_dyck_semilength": 3,
+        "target_configurations": 54
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 54,
+        "marked_source_records": 54,
+        "offset": 1,
+        "record_digest": "067457a5dbe3215a611ff5ff65c7dc2e4355a3cca0b2e9678c41609e5d295180",
+        "source_dyck_semilength": 3,
+        "target_configurations": 54
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 54,
+        "marked_source_records": 54,
+        "offset": 2,
+        "record_digest": "c71a7fe0dcb5c0bfe65b253c7103e558e54b88bef3b0e838843de6e47045599c",
+        "source_dyck_semilength": 3,
+        "target_configurations": 54
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 54,
+        "marked_source_records": 54,
+        "offset": 3,
+        "record_digest": "9cee09ad4954426a14870259f503e0aba0d4886f472e4de8daf4d68232f61f3c",
+        "source_dyck_semilength": 3,
+        "target_configurations": 54
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 273,
+        "marked_source_records": 273,
+        "offset": -3,
+        "record_digest": "62b0cf0a9e206afde837a174eb0fbaa1be53f80b5f5a5663c3e3a78d5375dd99",
+        "source_dyck_semilength": 4,
+        "target_configurations": 273
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 273,
+        "marked_source_records": 273,
+        "offset": -2,
+        "record_digest": "e332c3253b5e15e5ad7f1f78ce47943dacfd3b7203caeaa8abed675b8960f0df",
+        "source_dyck_semilength": 4,
+        "target_configurations": 273
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 273,
+        "marked_source_records": 273,
+        "offset": -1,
+        "record_digest": "c4a17ee813900b32a493d6b347cdba9ef15e069c7ad77bc74df29acdf5c728c6",
+        "source_dyck_semilength": 4,
+        "target_configurations": 273
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 273,
+        "marked_source_records": 273,
+        "offset": 0,
+        "record_digest": "7140b36d2e7d2178dc6804725e3ea713a5bae5e7ec97863976865b3864c2de3e",
+        "source_dyck_semilength": 4,
+        "target_configurations": 273
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 273,
+        "marked_source_records": 273,
+        "offset": 1,
+        "record_digest": "e121045c9947379674336b433d00719529860b12a9601453acd3e0b863416ee6",
+        "source_dyck_semilength": 4,
+        "target_configurations": 273
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 273,
+        "marked_source_records": 273,
+        "offset": 2,
+        "record_digest": "e819441d4e3dc2033d731db8f277f9011fb99a1ac5b76515199255f0144f4b0b",
+        "source_dyck_semilength": 4,
+        "target_configurations": 273
+      },
+      {
+        "depth": 3,
+        "inverse_and_rebuild_checks": 273,
+        "marked_source_records": 273,
+        "offset": 3,
+        "record_digest": "15542fe749f2fdb22c3103576ebcfa6705dd84e02b539461b059e82d55d58105",
+        "source_dyck_semilength": 4,
+        "target_configurations": 273
+      }
+    ],
+    "total_marked_records": 3688
+  },
+  "explicit_defect_examples": {
+    "cancellation_warning": "At m=2,d=1 the B base defect is x^4-x^3 and the B lift defect is x^3-x^4. Neither vanishes, but their sum does. Hence B cannot be reduced to the lift defect alone.",
+    "central_expansion_pointwise_failure": {
+      "mark": 0,
+      "meaning": "The expansion is bijective but not pointwise weight preserving.",
+      "offset": 0,
+      "required_transport_exponent": 6,
+      "source": "100101",
+      "source_U": 5,
+      "target": "100011",
+      "target_U": 5
+    },
+    "return_expansion_pointwise_failure": {
+      "central_components": 0,
+      "mark": 0,
+      "offset": -1,
+      "return_transport_exponent": 3,
+      "source": "1001",
+      "source_U": 2,
+      "target": "0011",
+      "target_U": 4
+    },
+    "smallest_B_two_defect_cancellation": {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_full_minus_B_full": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 1,
+      "A_pointwise_mismatches": 0,
+      "B_base_defect": [
+        [
+          3,
+          -1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "B_candidate_residual": [],
+      "B_lift_defect": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "B_marked_extra_records": 1,
+      "B_pointwise_mismatches": 1,
+      "B_two_defect_sum": [],
+      "Q_d": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "Q_next": [
+        [
+          4,
+          1
+        ]
+      ],
+      "d": 1,
+      "m": 2
+    }
+  },
+  "finite_defect_census": [
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 1,
+      "A_pointwise_mismatches": 0,
+      "Q_d": [
+        [
+          0,
+          1
+        ]
+      ],
+      "Q_next": [
+        [
+          1,
+          1
+        ]
+      ],
+      "d": 0,
+      "m": 1
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_full_minus_B_full": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 0,
+      "A_pointwise_mismatches": 0,
+      "B_base_defect": [],
+      "B_candidate_residual": [],
+      "B_lift_defect": [],
+      "B_marked_extra_records": 0,
+      "B_pointwise_mismatches": 0,
+      "B_two_defect_sum": [],
+      "Q_d": [
+        [
+          1,
+          1
+        ]
+      ],
+      "Q_next": [],
+      "d": 1,
+      "m": 1
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 3,
+      "A_pointwise_mismatches": 3,
+      "Q_d": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "Q_next": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "d": 0,
+      "m": 2
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_full_minus_B_full": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 1,
+      "A_pointwise_mismatches": 0,
+      "B_base_defect": [
+        [
+          3,
+          -1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "B_candidate_residual": [],
+      "B_lift_defect": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "B_marked_extra_records": 1,
+      "B_pointwise_mismatches": 1,
+      "B_two_defect_sum": [],
+      "Q_d": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "Q_next": [
+        [
+          4,
+          1
+        ]
+      ],
+      "d": 1,
+      "m": 2
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_full_minus_B_full": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 0,
+      "A_pointwise_mismatches": 0,
+      "B_base_defect": [],
+      "B_candidate_residual": [],
+      "B_lift_defect": [],
+      "B_marked_extra_records": 0,
+      "B_pointwise_mismatches": 0,
+      "B_two_defect_sum": [],
+      "Q_d": [
+        [
+          4,
+          1
+        ]
+      ],
+      "Q_next": [],
+      "d": 2,
+      "m": 2
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 9,
+      "A_pointwise_mismatches": 8,
+      "Q_d": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "Q_next": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "d": 0,
+      "m": 3
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_full_minus_B_full": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 5,
+      "A_pointwise_mismatches": 4,
+      "B_base_defect": [
+        [
+          3,
+          -1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "B_candidate_residual": [],
+      "B_lift_defect": [
+        [
+          3,
+          1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "B_marked_extra_records": 5,
+      "B_pointwise_mismatches": 4,
+      "B_two_defect_sum": [],
+      "Q_d": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "Q_next": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "d": 1,
+      "m": 3
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_full_minus_B_full": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 1,
+      "A_pointwise_mismatches": 0,
+      "B_base_defect": [
+        [
+          8,
+          -1
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "B_candidate_residual": [],
+      "B_lift_defect": [
+        [
+          8,
+          1
+        ],
+        [
+          9,
+          -1
+        ]
+      ],
+      "B_marked_extra_records": 1,
+      "B_pointwise_mismatches": 1,
+      "B_two_defect_sum": [],
+      "Q_d": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "Q_next": [
+        [
+          9,
+          1
+        ]
+      ],
+      "d": 2,
+      "m": 3
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_full_minus_B_full": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 0,
+      "A_pointwise_mismatches": 0,
+      "B_base_defect": [],
+      "B_candidate_residual": [],
+      "B_lift_defect": [],
+      "B_marked_extra_records": 0,
+      "B_pointwise_mismatches": 0,
+      "B_two_defect_sum": [],
+      "Q_d": [
+        [
+          9,
+          1
+        ]
+      ],
+      "Q_next": [],
+      "d": 3,
+      "m": 3
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 28,
+      "A_pointwise_mismatches": 26,
+      "Q_d": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "Q_next": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "d": 0,
+      "m": 4
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_full_minus_B_full": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 20,
+      "A_pointwise_mismatches": 18,
+      "B_base_defect": [
+        [
+          3,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          6,
+          -1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "B_candidate_residual": [],
+      "B_lift_defect": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          9,
+          -1
+        ],
+        [
+          11,
+          -1
+        ],
+        [
+          13,
+          -1
+        ]
+      ],
+      "B_marked_extra_records": 20,
+      "B_pointwise_mismatches": 17,
+      "B_two_defect_sum": [],
+      "Q_d": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "Q_next": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "d": 1,
+      "m": 4
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_full_minus_B_full": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 7,
+      "A_pointwise_mismatches": 4,
+      "B_base_defect": [
+        [
+          8,
+          -1
+        ],
+        [
+          15,
+          1
+        ]
+      ],
+      "B_candidate_residual": [],
+      "B_lift_defect": [
+        [
+          8,
+          1
+        ],
+        [
+          15,
+          -1
+        ]
+      ],
+      "B_marked_extra_records": 7,
+      "B_pointwise_mismatches": 5,
+      "B_two_defect_sum": [],
+      "Q_d": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "Q_next": [
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          15,
+          1
+        ]
+      ],
+      "d": 2,
+      "m": 4
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_full_minus_B_full": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 1,
+      "A_pointwise_mismatches": 0,
+      "B_base_defect": [
+        [
+          15,
+          -1
+        ],
+        [
+          16,
+          1
+        ]
+      ],
+      "B_candidate_residual": [],
+      "B_lift_defect": [
+        [
+          15,
+          1
+        ],
+        [
+          16,
+          -1
+        ]
+      ],
+      "B_marked_extra_records": 1,
+      "B_pointwise_mismatches": 1,
+      "B_two_defect_sum": [],
+      "Q_d": [
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          15,
+          1
+        ]
+      ],
+      "Q_next": [
+        [
+          16,
+          1
+        ]
+      ],
+      "d": 3,
+      "m": 4
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_full_minus_B_full": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 0,
+      "A_pointwise_mismatches": 0,
+      "B_base_defect": [],
+      "B_candidate_residual": [],
+      "B_lift_defect": [],
+      "B_marked_extra_records": 0,
+      "B_pointwise_mismatches": 0,
+      "B_two_defect_sum": [],
+      "Q_d": [
+        [
+          16,
+          1
+        ]
+      ],
+      "Q_next": [],
+      "d": 4,
+      "m": 4
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 90,
+      "A_pointwise_mismatches": 86,
+      "Q_d": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "Q_next": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          15,
+          1
+        ]
+      ],
+      "d": 0,
+      "m": 5
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_full_minus_B_full": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 75,
+      "A_pointwise_mismatches": 66,
+      "B_base_defect": [
+        [
+          3,
+          -1
+        ],
+        [
+          4,
+          -2
+        ],
+        [
+          5,
+          -1
+        ],
+        [
+          6,
+          -2
+        ],
+        [
+          7,
+          -1
+        ],
+        [
+          8,
+          -1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          19,
+          1
+        ]
+      ],
+      "B_candidate_residual": [],
+      "B_lift_defect": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          11,
+          -1
+        ],
+        [
+          13,
+          -2
+        ],
+        [
+          14,
+          -1
+        ],
+        [
+          15,
+          -1
+        ],
+        [
+          16,
+          -1
+        ],
+        [
+          17,
+          -1
+        ],
+        [
+          19,
+          -1
+        ]
+      ],
+      "B_marked_extra_records": 75,
+      "B_pointwise_mismatches": 72,
+      "B_two_defect_sum": [],
+      "Q_d": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          15,
+          1
+        ]
+      ],
+      "Q_next": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          19,
+          1
+        ]
+      ],
+      "d": 1,
+      "m": 5
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_full_minus_B_full": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 35,
+      "A_pointwise_mismatches": 26,
+      "B_base_defect": [
+        [
+          8,
+          -1
+        ],
+        [
+          9,
+          -1
+        ],
+        [
+          11,
+          -1
+        ],
+        [
+          13,
+          -1
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          22,
+          1
+        ]
+      ],
+      "B_candidate_residual": [],
+      "B_lift_defect": [
+        [
+          8,
+          1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          16,
+          -1
+        ],
+        [
+          18,
+          -1
+        ],
+        [
+          20,
+          -1
+        ],
+        [
+          22,
+          -1
+        ]
+      ],
+      "B_marked_extra_records": 35,
+      "B_pointwise_mismatches": 29,
+      "B_two_defect_sum": [],
+      "Q_d": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          19,
+          1
+        ]
+      ],
+      "Q_next": [
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          14,
+          4
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          18,
+          3
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          20,
+          2
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          22,
+          1
+        ]
+      ],
+      "d": 2,
+      "m": 5
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_full_minus_B_full": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 9,
+      "A_pointwise_mismatches": 4,
+      "B_base_defect": [
+        [
+          15,
+          -1
+        ],
+        [
+          24,
+          1
+        ]
+      ],
+      "B_candidate_residual": [],
+      "B_lift_defect": [
+        [
+          15,
+          1
+        ],
+        [
+          24,
+          -1
+        ]
+      ],
+      "B_marked_extra_records": 9,
+      "B_pointwise_mismatches": 7,
+      "B_two_defect_sum": [],
+      "Q_d": [
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          14,
+          4
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          18,
+          3
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          20,
+          2
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          22,
+          1
+        ]
+      ],
+      "Q_next": [
+        [
+          16,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          22,
+          1
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          24,
+          1
+        ]
+      ],
+      "d": 3,
+      "m": 5
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_full_minus_B_full": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 1,
+      "A_pointwise_mismatches": 0,
+      "B_base_defect": [
+        [
+          24,
+          -1
+        ],
+        [
+          25,
+          1
+        ]
+      ],
+      "B_candidate_residual": [],
+      "B_lift_defect": [
+        [
+          24,
+          1
+        ],
+        [
+          25,
+          -1
+        ]
+      ],
+      "B_marked_extra_records": 1,
+      "B_pointwise_mismatches": 1,
+      "B_two_defect_sum": [],
+      "Q_d": [
+        [
+          16,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          22,
+          1
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          24,
+          1
+        ]
+      ],
+      "Q_next": [
+        [
+          25,
+          1
+        ]
+      ],
+      "d": 4,
+      "m": 5
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_full_minus_B_full": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 0,
+      "A_pointwise_mismatches": 0,
+      "B_base_defect": [],
+      "B_candidate_residual": [],
+      "B_lift_defect": [],
+      "B_marked_extra_records": 0,
+      "B_pointwise_mismatches": 0,
+      "B_two_defect_sum": [],
+      "Q_d": [
+        [
+          25,
+          1
+        ]
+      ],
+      "Q_next": [],
+      "d": 5,
+      "m": 5
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 297,
+      "A_pointwise_mismatches": 288,
+      "Q_d": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          4,
+          17
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          15,
+          1
+        ]
+      ],
+      "Q_next": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          18
+        ],
+        [
+          5,
+          24
+        ],
+        [
+          6,
+          27
+        ],
+        [
+          7,
+          30
+        ],
+        [
+          8,
+          29
+        ],
+        [
+          9,
+          28
+        ],
+        [
+          10,
+          25
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          12,
+          19
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          14,
+          12
+        ],
+        [
+          15,
+          10
+        ],
+        [
+          16,
+          7
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          18,
+          3
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          21,
+          1
+        ]
+      ],
+      "d": 0,
+      "m": 6
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_full_minus_B_full": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 275,
+      "A_pointwise_mismatches": 247,
+      "B_base_defect": [
+        [
+          3,
+          -1
+        ],
+        [
+          4,
+          -3
+        ],
+        [
+          5,
+          -3
+        ],
+        [
+          6,
+          -4
+        ],
+        [
+          7,
+          -4
+        ],
+        [
+          8,
+          -3
+        ],
+        [
+          9,
+          -3
+        ],
+        [
+          10,
+          -1
+        ],
+        [
+          11,
+          -1
+        ],
+        [
+          14,
+          3
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          18,
+          3
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          20,
+          3
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          22,
+          2
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          24,
+          1
+        ],
+        [
+          26,
+          1
+        ]
+      ],
+      "B_candidate_residual": [],
+      "B_lift_defect": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          14,
+          -3
+        ],
+        [
+          15,
+          -1
+        ],
+        [
+          16,
+          -3
+        ],
+        [
+          17,
+          -2
+        ],
+        [
+          18,
+          -3
+        ],
+        [
+          19,
+          -2
+        ],
+        [
+          20,
+          -3
+        ],
+        [
+          21,
+          -1
+        ],
+        [
+          22,
+          -2
+        ],
+        [
+          23,
+          -1
+        ],
+        [
+          24,
+          -1
+        ],
+        [
+          26,
+          -1
+        ]
+      ],
+      "B_marked_extra_records": 275,
+      "B_pointwise_mismatches": 254,
+      "B_two_defect_sum": [],
+      "Q_d": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          18
+        ],
+        [
+          5,
+          24
+        ],
+        [
+          6,
+          27
+        ],
+        [
+          7,
+          30
+        ],
+        [
+          8,
+          29
+        ],
+        [
+          9,
+          28
+        ],
+        [
+          10,
+          25
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          12,
+          19
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          14,
+          12
+        ],
+        [
+          15,
+          10
+        ],
+        [
+          16,
+          7
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          18,
+          3
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          21,
+          1
+        ]
+      ],
+      "Q_next": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          10,
+          21
+        ],
+        [
+          11,
+          22
+        ],
+        [
+          12,
+          23
+        ],
+        [
+          13,
+          23
+        ],
+        [
+          14,
+          23
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          19,
+          11
+        ],
+        [
+          20,
+          9
+        ],
+        [
+          21,
+          6
+        ],
+        [
+          22,
+          5
+        ],
+        [
+          23,
+          3
+        ],
+        [
+          24,
+          2
+        ],
+        [
+          25,
+          1
+        ],
+        [
+          26,
+          1
+        ]
+      ],
+      "d": 1,
+      "m": 6
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_full_minus_B_full": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 154,
+      "A_pointwise_mismatches": 120,
+      "B_base_defect": [
+        [
+          8,
+          -1
+        ],
+        [
+          9,
+          -2
+        ],
+        [
+          10,
+          -1
+        ],
+        [
+          11,
+          -2
+        ],
+        [
+          12,
+          -1
+        ],
+        [
+          13,
+          -2
+        ],
+        [
+          14,
+          -2
+        ],
+        [
+          15,
+          -1
+        ],
+        [
+          17,
+          -1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          22,
+          2
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          24,
+          2
+        ],
+        [
+          25,
+          1
+        ],
+        [
+          26,
+          1
+        ],
+        [
+          27,
+          1
+        ],
+        [
+          28,
+          1
+        ],
+        [
+          30,
+          1
+        ]
+      ],
+      "B_candidate_residual": [],
+      "B_lift_defect": [
+        [
+          8,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          18,
+          -1
+        ],
+        [
+          20,
+          -1
+        ],
+        [
+          21,
+          -1
+        ],
+        [
+          22,
+          -2
+        ],
+        [
+          23,
+          -1
+        ],
+        [
+          24,
+          -2
+        ],
+        [
+          25,
+          -1
+        ],
+        [
+          26,
+          -1
+        ],
+        [
+          27,
+          -1
+        ],
+        [
+          28,
+          -1
+        ],
+        [
+          30,
+          -1
+        ]
+      ],
+      "B_marked_extra_records": 154,
+      "B_pointwise_mismatches": 142,
+      "B_two_defect_sum": [],
+      "Q_d": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          10,
+          21
+        ],
+        [
+          11,
+          22
+        ],
+        [
+          12,
+          23
+        ],
+        [
+          13,
+          23
+        ],
+        [
+          14,
+          23
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          19,
+          11
+        ],
+        [
+          20,
+          9
+        ],
+        [
+          21,
+          6
+        ],
+        [
+          22,
+          5
+        ],
+        [
+          23,
+          3
+        ],
+        [
+          24,
+          2
+        ],
+        [
+          25,
+          1
+        ],
+        [
+          26,
+          1
+        ]
+      ],
+      "Q_next": [
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          15,
+          11
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          17,
+          12
+        ],
+        [
+          18,
+          13
+        ],
+        [
+          19,
+          12
+        ],
+        [
+          20,
+          12
+        ],
+        [
+          21,
+          11
+        ],
+        [
+          22,
+          10
+        ],
+        [
+          23,
+          8
+        ],
+        [
+          24,
+          7
+        ],
+        [
+          25,
+          5
+        ],
+        [
+          26,
+          4
+        ],
+        [
+          27,
+          3
+        ],
+        [
+          28,
+          2
+        ],
+        [
+          29,
+          1
+        ],
+        [
+          30,
+          1
+        ]
+      ],
+      "d": 2,
+      "m": 6
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_full_minus_B_full": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 54,
+      "A_pointwise_mismatches": 34,
+      "B_base_defect": [
+        [
+          15,
+          -1
+        ],
+        [
+          16,
+          -1
+        ],
+        [
+          18,
+          -1
+        ],
+        [
+          20,
+          -1
+        ],
+        [
+          22,
+          -1
+        ],
+        [
+          25,
+          1
+        ],
+        [
+          27,
+          1
+        ],
+        [
+          29,
+          1
+        ],
+        [
+          31,
+          1
+        ],
+        [
+          33,
+          1
+        ]
+      ],
+      "B_candidate_residual": [],
+      "B_lift_defect": [
+        [
+          15,
+          1
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          22,
+          1
+        ],
+        [
+          25,
+          -1
+        ],
+        [
+          27,
+          -1
+        ],
+        [
+          29,
+          -1
+        ],
+        [
+          31,
+          -1
+        ],
+        [
+          33,
+          -1
+        ]
+      ],
+      "B_marked_extra_records": 54,
+      "B_pointwise_mismatches": 44,
+      "B_two_defect_sum": [],
+      "Q_d": [
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          15,
+          11
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          17,
+          12
+        ],
+        [
+          18,
+          13
+        ],
+        [
+          19,
+          12
+        ],
+        [
+          20,
+          12
+        ],
+        [
+          21,
+          11
+        ],
+        [
+          22,
+          10
+        ],
+        [
+          23,
+          8
+        ],
+        [
+          24,
+          7
+        ],
+        [
+          25,
+          5
+        ],
+        [
+          26,
+          4
+        ],
+        [
+          27,
+          3
+        ],
+        [
+          28,
+          2
+        ],
+        [
+          29,
+          1
+        ],
+        [
+          30,
+          1
+        ]
+      ],
+      "Q_next": [
+        [
+          16,
+          1
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          19,
+          3
+        ],
+        [
+          20,
+          3
+        ],
+        [
+          21,
+          4
+        ],
+        [
+          22,
+          4
+        ],
+        [
+          23,
+          5
+        ],
+        [
+          24,
+          5
+        ],
+        [
+          25,
+          5
+        ],
+        [
+          26,
+          4
+        ],
+        [
+          27,
+          4
+        ],
+        [
+          28,
+          3
+        ],
+        [
+          29,
+          3
+        ],
+        [
+          30,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          33,
+          1
+        ]
+      ],
+      "d": 3,
+      "m": 6
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_full_minus_B_full": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 11,
+      "A_pointwise_mismatches": 4,
+      "B_base_defect": [
+        [
+          24,
+          -1
+        ],
+        [
+          35,
+          1
+        ]
+      ],
+      "B_candidate_residual": [],
+      "B_lift_defect": [
+        [
+          24,
+          1
+        ],
+        [
+          35,
+          -1
+        ]
+      ],
+      "B_marked_extra_records": 11,
+      "B_pointwise_mismatches": 9,
+      "B_two_defect_sum": [],
+      "Q_d": [
+        [
+          16,
+          1
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          19,
+          3
+        ],
+        [
+          20,
+          3
+        ],
+        [
+          21,
+          4
+        ],
+        [
+          22,
+          4
+        ],
+        [
+          23,
+          5
+        ],
+        [
+          24,
+          5
+        ],
+        [
+          25,
+          5
+        ],
+        [
+          26,
+          4
+        ],
+        [
+          27,
+          4
+        ],
+        [
+          28,
+          3
+        ],
+        [
+          29,
+          3
+        ],
+        [
+          30,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          33,
+          1
+        ]
+      ],
+      "Q_next": [
+        [
+          25,
+          1
+        ],
+        [
+          26,
+          1
+        ],
+        [
+          27,
+          1
+        ],
+        [
+          28,
+          1
+        ],
+        [
+          29,
+          1
+        ],
+        [
+          30,
+          1
+        ],
+        [
+          31,
+          1
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          33,
+          1
+        ],
+        [
+          34,
+          1
+        ],
+        [
+          35,
+          1
+        ]
+      ],
+      "d": 4,
+      "m": 6
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_full_minus_B_full": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 1,
+      "A_pointwise_mismatches": 0,
+      "B_base_defect": [
+        [
+          35,
+          -1
+        ],
+        [
+          36,
+          1
+        ]
+      ],
+      "B_candidate_residual": [],
+      "B_lift_defect": [
+        [
+          35,
+          1
+        ],
+        [
+          36,
+          -1
+        ]
+      ],
+      "B_marked_extra_records": 1,
+      "B_pointwise_mismatches": 1,
+      "B_two_defect_sum": [],
+      "Q_d": [
+        [
+          25,
+          1
+        ],
+        [
+          26,
+          1
+        ],
+        [
+          27,
+          1
+        ],
+        [
+          28,
+          1
+        ],
+        [
+          29,
+          1
+        ],
+        [
+          30,
+          1
+        ],
+        [
+          31,
+          1
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          33,
+          1
+        ],
+        [
+          34,
+          1
+        ],
+        [
+          35,
+          1
+        ]
+      ],
+      "Q_next": [
+        [
+          36,
+          1
+        ]
+      ],
+      "d": 5,
+      "m": 6
+    },
+    {
+      "A_base_equals_Q_d": true,
+      "A_candidate_residual": [],
+      "A_full_minus_B_full": [],
+      "A_lift_defect": [],
+      "A_marked_extra_records": 0,
+      "A_pointwise_mismatches": 0,
+      "B_base_defect": [],
+      "B_candidate_residual": [],
+      "B_lift_defect": [],
+      "B_marked_extra_records": 0,
+      "B_pointwise_mismatches": 0,
+      "B_two_defect_sum": [],
+      "Q_d": [
+        [
+          36,
+          1
+        ]
+      ],
+      "Q_next": [],
+      "d": 6,
+      "m": 6
+    }
+  ],
+  "round": 242,
+  "scope_boundary": "Arbitrary-order results are the unweighted slot-expansion bijections, the exact A one-defect and B two-defect decompositions, and the explicitly delimited finite permutation obstruction. Candidate 234.A is equivalent to vanishing of its lift defect; candidate 234.B requires the sum of its base and lift defects. Pointwise expansion failure is not an aggregate counterexample. The general weighted Q-interface, equality of the two marked polynomials, arbitrary-k kernel formula, four-branch recursion, general marginal, natural area partner, and original problem remain unresolved. No round 243 is started.",
+  "section": 248,
+  "verification_summary": {
+    "depth_one_marked_records": 26,
+    "depth_one_permutations": 120,
+    "depth_one_weight_comparisons": 3120,
+    "expansion_marked_records": 3688,
+    "expansion_systems": 80,
+    "finite_computation_is_not_arbitrary_order_weighted_proof": true,
+    "finite_defect_layers": 27
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "arbitrary_order_results_within_proved_scope": {
+    "environment_crosses": "For x=|o|+v with v in b(E_o), K_E(T) adds N_(x-1)(T)+N_(x-2)(T) for o<-1 and N_(x-1)(T)+N_x(T) for o>1. Existing-side and reachable-lower-bound filters remain in force.",
+    "not_proved": "No closed all-component-sequence sum, arbitrary-k kernel formula, general marked-polynomial identity, Q_(m,d)+Q_(m,d+1) relation, four-branch recurrence, general marginal, or original-problem solution is claimed.",
+    "prefix_factorization": "For 1<=r<=j+1, z_r(T,j)=z_1(T,j) product_(u=1)^(r-1)J_E(P_u). The full residual is therefore computed from the single-block initial weight and jumps of P_1,...,P_j only.",
+    "proof_location": "文档/定理/OblomkovRaney轨道初值与零切口分解.md, Theorems 244.1--244.3",
+    "single_block_initial_law": "For every k>=2, d>=1, nonempty Dyck D=(1A0)R and old-window environment E, z_1=x^(-1-c(A))*w_(-1,E)(RA), where w is the normalized single-configuration weight and its signed external linear form.",
+    "suffix_separation": "Summing over R,A leaves the exact factor x^(-1-c(A)) w_(-1,E)(RA) multiplied by the prefix-only residual factor. This is an exact generating-function reduction, not a closed suffix sum or a telescoping proof.",
+    "tau_coordinate_law": "tau_d(t)=2d+1-2t for t<d, tau_d(d)=1, and tau_d(t)=0 for t>d. The explicit initial constant is u_0+U(T)+sum_(t in b(T))tau_d(t)+K_E(T)-1-c(A), T=RA; the external vector is additive.",
+    "zero_cut_bijection": "If T=P_1...P_c and 0<=j<=c, then D=(1P_(j+1)...P_c 0)P_1...P_j satisfies D<->(T,j), c(D)=j+1 and c(A)=c(T)-j."
+  },
+  "evidence_summary": {
+    "all_finite_checks_passed": true,
+    "explicit_naive_rotation_counterexamples": 2,
+    "explicit_scalar_suffix_counterexample_pairs": 1,
+    "finite_computation_is_not_arbitrary_k_proof": true,
+    "full_residual_polynomial_matches": 220,
+    "larger_initial_weight_matches": 260,
+    "marked_zero_cut_round_trips": 196,
+    "prefix_state_weight_matches": 410,
+    "systematic_initial_weight_matches": 1008
+  },
+  "initial_weight_regression": {
+    "direct_compact_and_tau_coordinate_matches": 1008,
+    "dyck_semicounts": [
+      1,
+      2,
+      3
+    ],
+    "environment_template_count": 7,
+    "failures": 0,
+    "finite_evidence_not_proof": true,
+    "rows": [
+      {
+        "d": 1,
+        "initial_weight_matches": 56,
+        "k": 2
+      },
+      {
+        "d": 2,
+        "initial_weight_matches": 56,
+        "k": 2
+      },
+      {
+        "d": 3,
+        "initial_weight_matches": 56,
+        "k": 2
+      },
+      {
+        "d": 4,
+        "initial_weight_matches": 56,
+        "k": 2
+      },
+      {
+        "d": 1,
+        "initial_weight_matches": 56,
+        "k": 3
+      },
+      {
+        "d": 2,
+        "initial_weight_matches": 56,
+        "k": 3
+      },
+      {
+        "d": 3,
+        "initial_weight_matches": 56,
+        "k": 3
+      },
+      {
+        "d": 4,
+        "initial_weight_matches": 56,
+        "k": 3
+      },
+      {
+        "d": 5,
+        "initial_weight_matches": 56,
+        "k": 3
+      },
+      {
+        "d": 6,
+        "initial_weight_matches": 56,
+        "k": 3
+      },
+      {
+        "d": 1,
+        "initial_weight_matches": 56,
+        "k": 4
+      },
+      {
+        "d": 2,
+        "initial_weight_matches": 56,
+        "k": 4
+      },
+      {
+        "d": 3,
+        "initial_weight_matches": 56,
+        "k": 4
+      },
+      {
+        "d": 4,
+        "initial_weight_matches": 56,
+        "k": 4
+      },
+      {
+        "d": 5,
+        "initial_weight_matches": 56,
+        "k": 4
+      },
+      {
+        "d": 6,
+        "initial_weight_matches": 56,
+        "k": 4
+      },
+      {
+        "d": 7,
+        "initial_weight_matches": 56,
+        "k": 4
+      },
+      {
+        "d": 8,
+        "initial_weight_matches": 56,
+        "k": 4
+      }
+    ]
+  },
+  "larger_initial_weight_regression": {
+    "direct_compact_and_tau_coordinate_matches": 260,
+    "failures": 0,
+    "finite_evidence_not_proof": true,
+    "maximum_dyck_semicount": 6,
+    "rows": [
+      {
+        "d": 1,
+        "initial_weight_matches": 26,
+        "k": 5
+      },
+      {
+        "d": 4,
+        "initial_weight_matches": 26,
+        "k": 5
+      },
+      {
+        "d": 5,
+        "initial_weight_matches": 26,
+        "k": 5
+      },
+      {
+        "d": 6,
+        "initial_weight_matches": 26,
+        "k": 5
+      },
+      {
+        "d": 10,
+        "initial_weight_matches": 26,
+        "k": 5
+      },
+      {
+        "d": 1,
+        "initial_weight_matches": 26,
+        "k": 6
+      },
+      {
+        "d": 5,
+        "initial_weight_matches": 26,
+        "k": 6
+      },
+      {
+        "d": 6,
+        "initial_weight_matches": 26,
+        "k": 6
+      },
+      {
+        "d": 7,
+        "initial_weight_matches": 26,
+        "k": 6
+      },
+      {
+        "d": 12,
+        "initial_weight_matches": 26,
+        "k": 6
+      }
+    ]
+  },
+  "metadata": {
+    "U_depth_recurrence_proved": false,
+    "arbitrary_k_inclusion_minimality_proved": false,
+    "arbitrary_k_kernel_formula_proved": false,
+    "construction_reads_target_coefficients": false,
+    "date": "2026-12-12",
+    "external_symbolic_package_used_in_certificate": false,
+    "full_repository_tests_run": false,
+    "general_marginal_theorem_proved": false,
+    "general_marked_return_polynomial_equality_proved": false,
+    "general_q_Raney_identities_proved": false,
+    "github_uploaded": false,
+    "initial_single_block_weight_law_proved": true,
+    "marked_zero_cut_prefix_factorization_proved": true,
+    "natural_area_partner_constructed": false,
+    "next_round_started": false,
+    "old_formal_witnesses_modified": false,
+    "original_problem_solved": false,
+    "round": 238,
+    "round237_code_modified": false,
+    "round237_proof_text_erratum_recorded": true,
+    "saved_target_compared": false,
+    "section": 244,
+    "solver_used": false,
+    "suffix_generating_function_closed": false,
+    "target_file_read": false,
+    "title": "Single-block initial weights and marked zero-cut orbit factorization",
+    "update_package_created": false,
+    "witness_kind": "oblomkov-raney-orbit-initial-zerocut-round238-v1"
+  },
+  "naive_rotation_obstructions": {
+    "naive_cyclic_rotation_initial_formula_valid": false,
+    "route_negation_scope": "Only direct reuse of the r=1 formula after cyclic component rotation is rejected; corrected rotation laws are not excluded.",
+    "rows": [
+      {
+        "D": "110010",
+        "actual_H": [
+          -3,
+          []
+        ],
+        "cyclically_rotated_D": "101100",
+        "d": 4,
+        "equal": false,
+        "k": 2,
+        "naive_rotated_initial_H": [
+          -5,
+          [
+            [
+              "L",
+              4,
+              1
+            ],
+            [
+              "R",
+              3,
+              1
+            ]
+          ]
+        ],
+        "r": 2
+      },
+      {
+        "D": "101100",
+        "actual_H": [
+          -4,
+          []
+        ],
+        "cyclically_rotated_D": "110010",
+        "d": 4,
+        "equal": false,
+        "k": 2,
+        "naive_rotated_initial_H": [
+          -3,
+          []
+        ],
+        "r": 2
+      }
+    ]
+  },
+  "scalar_suffix_obstruction": {
+    "cross_and_single_block_weight_differ": true,
+    "minimum_extra_information": "At least coordinate multiplicities/profile data are required; no finite scalar sufficient state is claimed.",
+    "n_area_U_scalar_suffix_reduction_sufficient": false,
+    "rows": [
+      {
+        "R": "1110100010",
+        "U": 3,
+        "area": 5,
+        "common_suffix_A": "10",
+        "concatenation_cross_kappa": 3,
+        "semilength": 5,
+        "single_block_weight_at_k6_d12": [
+          -10,
+          []
+        ]
+      },
+      {
+        "R": "1101011000",
+        "U": 3,
+        "area": 5,
+        "common_suffix_A": "10",
+        "concatenation_cross_kappa": 4,
+        "semilength": 5,
+        "single_block_weight_at_k6_d12": [
+          -9,
+          []
+        ]
+      }
+    ],
+    "same_n_area_U": true
+  },
+  "scope_boundary": "The arbitrary-order theorem closes the initial weight as a single-block configuration weight and factorizes each marked orbit over its zero-cut prefix. It does not close the suffix Dyck-concatenation generating function. The cross kernel kappa(R,A) depends on coordinate profiles, and the exhibited pair proves that semilength, area and U alone are insufficient. Naive cyclic rotation is separately rejected. Round 236's six central cycles plus two cross repairs remain distinct; no unified eight-pair mechanism is claimed. No package, upload, full-repository test run, or round 239 is claimed.",
+  "zero_cut_bijection_regression": {
+    "T_semicounts": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "finite_evidence_not_proof": true,
+    "marked_zero_cut_pairs_checked": 196,
+    "maximum_T_primitive_components": 5,
+    "round_trip_failures": 0
+  },
+  "zero_cut_orbit_regression": {
+    "T_semicounts": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "failures": 0,
+    "finite_evidence_not_proof": true,
+    "full_residual_and_summation_by_parts_matches": 220,
+    "k_depth_pairs": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "marked_orbits_checked": 220,
+    "maximum_orbit_states": 4,
+    "prefix_state_weight_matches": 410
+  }
+}

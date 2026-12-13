@@ -1,0 +1,382 @@
+{
+  "arbitrary_order_results_within_proved_scope": {
+    "coordinate_jump_law": "For every k>=2, d>=1, primitive B=1A0 and old-window environment E, Phi_(k,d,E)(B)=H_E(D,r+1)-H_E(D,r) is -c(E_-2)+sum_a(phi_d(a)+L_(a+1)-L_(a+3)+R_a-R_(a+2)+sum_(o<-1)ell_(|o|+v)(a)+sum_(o>1)rho_(|o|+v)(a)).",
+    "depth_truncation": "phi_d(a)=1_(1<=a<=d-1)+1_(2<=a<=d); ell_x(a)=1_(a=x-1)-1_(a=x-3), rho_x(a)=1_(a=x)-1_(a=x-2).",
+    "external_reachability": "Retain L_e only when d>=k+1 and e>=k+2; retain R_e only when d>=k and e>=k+1. Omitting an entire nonexistent side is part of the theorem.",
+    "not_proved": "No closed generating function for z_1, no summed all-k kernel identity, no unified eight-pair mechanism, and no general marked-polynomial or Q_(m,d)+Q_(m,d+1) identity is claimed.",
+    "prefix_product": "With J_E(B)=x^Phi, z_r=z_1*product_(s=2)^r J_E(B_s). Equivalently O(D,E)=sum_(i=2)^c B_i*z_(i-1)*(J_E(B_i)-1).",
+    "proof_location": "文档/定理/OblomkovRaney轨道坐标跳跃律.md, Theorems 243.1--243.3",
+    "stable_specialization": "When coordinates are fixed and d is sufficiently large, phi_d(a)=min(a,2). The formula is independent of C,S,R' and additive over environment coordinates.",
+    "summation_by_parts": "B_i=x^i[h_i]_x[c-h_i]_x with h_i=min(i-1,c-i+1); if i=p+2 and c=p+q+2 then B_i=x^(p+2)[p+1]_x[q+1]_x."
+  },
+  "coordinate_jump_regression": {
+    "contexts": [
+      [
+        "",
+        "10",
+        ""
+      ],
+      [
+        "10",
+        "",
+        "1010"
+      ],
+      [
+        "1100",
+        "10",
+        "10"
+      ]
+    ],
+    "direct_jump_matches": 1512,
+    "environment_template_count": 7,
+    "failures": 0,
+    "finite_evidence_not_proof": true,
+    "primitive_semicounts": [
+      1,
+      2,
+      3
+    ],
+    "rows": [
+      {
+        "d": 1,
+        "direct_jump_matches": 84,
+        "k": 2
+      },
+      {
+        "d": 2,
+        "direct_jump_matches": 84,
+        "k": 2
+      },
+      {
+        "d": 3,
+        "direct_jump_matches": 84,
+        "k": 2
+      },
+      {
+        "d": 4,
+        "direct_jump_matches": 84,
+        "k": 2
+      },
+      {
+        "d": 1,
+        "direct_jump_matches": 84,
+        "k": 3
+      },
+      {
+        "d": 2,
+        "direct_jump_matches": 84,
+        "k": 3
+      },
+      {
+        "d": 3,
+        "direct_jump_matches": 84,
+        "k": 3
+      },
+      {
+        "d": 4,
+        "direct_jump_matches": 84,
+        "k": 3
+      },
+      {
+        "d": 5,
+        "direct_jump_matches": 84,
+        "k": 3
+      },
+      {
+        "d": 6,
+        "direct_jump_matches": 84,
+        "k": 3
+      },
+      {
+        "d": 1,
+        "direct_jump_matches": 84,
+        "k": 4
+      },
+      {
+        "d": 2,
+        "direct_jump_matches": 84,
+        "k": 4
+      },
+      {
+        "d": 3,
+        "direct_jump_matches": 84,
+        "k": 4
+      },
+      {
+        "d": 4,
+        "direct_jump_matches": 84,
+        "k": 4
+      },
+      {
+        "d": 5,
+        "direct_jump_matches": 84,
+        "k": 4
+      },
+      {
+        "d": 6,
+        "direct_jump_matches": 84,
+        "k": 4
+      },
+      {
+        "d": 7,
+        "direct_jump_matches": 84,
+        "k": 4
+      },
+      {
+        "d": 8,
+        "direct_jump_matches": 84,
+        "k": 4
+      }
+    ],
+    "stable_specialization_matches": 84
+  },
+  "evidence_summary": {
+    "all_finite_checks_passed": true,
+    "finite_computation_is_not_arbitrary_k_proof": true,
+    "larger_primitive_direct_jump_matches": 200,
+    "orbit_adjacent_jump_matches": 180,
+    "orbit_summation_by_parts_identities": 144,
+    "stable_external_vector_audit_rows": [
+      14,
+      110,
+      910
+    ],
+    "stable_external_vector_zero_groups": [
+      2,
+      6,
+      14
+    ],
+    "systematic_direct_jump_matches": 1512
+  },
+  "larger_primitive_coordinate_regression": {
+    "direct_jump_matches": 200,
+    "failures": 0,
+    "finite_evidence_not_proof": true,
+    "primitive_semicounts_through": 6,
+    "rows": [
+      {
+        "d": 1,
+        "direct_jump_matches": 20,
+        "k": 5
+      },
+      {
+        "d": 4,
+        "direct_jump_matches": 20,
+        "k": 5
+      },
+      {
+        "d": 5,
+        "direct_jump_matches": 20,
+        "k": 5
+      },
+      {
+        "d": 6,
+        "direct_jump_matches": 20,
+        "k": 5
+      },
+      {
+        "d": 10,
+        "direct_jump_matches": 20,
+        "k": 5
+      },
+      {
+        "d": 1,
+        "direct_jump_matches": 20,
+        "k": 6
+      },
+      {
+        "d": 5,
+        "direct_jump_matches": 20,
+        "k": 6
+      },
+      {
+        "d": 6,
+        "direct_jump_matches": 20,
+        "k": 6
+      },
+      {
+        "d": 7,
+        "direct_jump_matches": 20,
+        "k": 6
+      },
+      {
+        "d": 12,
+        "direct_jump_matches": 20,
+        "k": 6
+      }
+    ]
+  },
+  "metadata": {
+    "U_depth_recurrence_proved": false,
+    "arbitrary_k_d_coordinate_jump_law_proved": true,
+    "arbitrary_k_inclusion_minimality_proved": false,
+    "arbitrary_k_kernel_formula_proved": false,
+    "construction_reads_target_coefficients": false,
+    "date": "2026-12-12",
+    "external_symbolic_package_used_in_certificate": false,
+    "full_repository_tests_run": false,
+    "general_marginal_theorem_proved": false,
+    "general_marked_return_polynomial_equality_proved": false,
+    "general_q_Raney_identities_proved": false,
+    "github_uploaded": false,
+    "initial_z1_generating_function_closed": false,
+    "natural_area_partner_constructed": false,
+    "next_round_started": false,
+    "old_formal_witnesses_modified": false,
+    "old_position_necessity_for_arbitrary_k_proved": false,
+    "orbit_prefix_product_interface_proved": true,
+    "original_problem_solved": false,
+    "round": 237,
+    "saved_target_compared": false,
+    "section": 243,
+    "solver_used": false,
+    "target_file_read": false,
+    "title": "Arbitrary-depth coordinate jumps on primitive-component orbits",
+    "update_package_created": false,
+    "witness_kind": "oblomkov-raney-orbit-coordinate-jump-round237-v1"
+  },
+  "orbit_prefix_and_residual_regression": {
+    "adjacent_prefix_jump_matches": 180,
+    "arbitrary_k_kernel_formula_proved": false,
+    "component_suffix_factor_matches": 180,
+    "direct_equals_summation_by_parts_identities": 144,
+    "dyck_semicounts": [
+      2,
+      3
+    ],
+    "failures": 0,
+    "finite_evidence_not_proof": true,
+    "initial_z1_generating_function_closed": false,
+    "maximum_primitive_components": 3,
+    "orbits_checked": 144
+  },
+  "scope_boundary": "The arbitrary-order theorem is only the adjacent orbit coordinate jump law and its algebraic prefix/summation-by-parts interface. It does not close z_1 or sum over all component sequences, so it does not prove the arbitrary-k kernel formula. The external-vector audits are finite stable-depth computations for k=2,3,4 only. Six central cycles plus two cross repairs from round 236 remain separate; no unified eight-pair mechanism is claimed. No package, upload, full-repository test run, or round 238 is claimed.",
+  "stable_external_vector_fiber_audits": [
+    {
+      "configuration_rows": 14,
+      "exact_empty_and_lowest_boundary_fiber_match": true,
+      "external_vector_groups": 4,
+      "finite_audit_not_arbitrary_k_theorem": true,
+      "k": 2,
+      "nonzero_records": [
+        {
+          "external_coordinate_linear_form": [],
+          "signed_constant_coefficients": [
+            [
+              -2,
+              1
+            ]
+          ]
+        },
+        {
+          "external_coordinate_linear_form": [
+            [
+              "L",
+              4,
+              1
+            ],
+            [
+              "R",
+              3,
+              1
+            ]
+          ],
+          "signed_constant_coefficients": [
+            [
+              -2,
+              -1
+            ]
+          ]
+        }
+      ],
+      "nonzero_vector_groups": 2,
+      "raw_signed_residuals": 12,
+      "regression_depth": 4,
+      "zero_vector_groups": 2
+    },
+    {
+      "configuration_rows": 110,
+      "exact_empty_and_lowest_boundary_fiber_match": true,
+      "external_vector_groups": 8,
+      "finite_audit_not_arbitrary_k_theorem": true,
+      "k": 3,
+      "nonzero_records": [
+        {
+          "external_coordinate_linear_form": [],
+          "signed_constant_coefficients": [
+            [
+              -6,
+              1
+            ]
+          ]
+        },
+        {
+          "external_coordinate_linear_form": [
+            [
+              "L",
+              5,
+              1
+            ],
+            [
+              "R",
+              4,
+              1
+            ]
+          ],
+          "signed_constant_coefficients": [
+            [
+              -6,
+              -1
+            ]
+          ]
+        }
+      ],
+      "nonzero_vector_groups": 2,
+      "raw_signed_residuals": 88,
+      "regression_depth": 6,
+      "zero_vector_groups": 6
+    },
+    {
+      "configuration_rows": 910,
+      "exact_empty_and_lowest_boundary_fiber_match": true,
+      "external_vector_groups": 16,
+      "finite_audit_not_arbitrary_k_theorem": true,
+      "k": 4,
+      "nonzero_records": [
+        {
+          "external_coordinate_linear_form": [],
+          "signed_constant_coefficients": [
+            [
+              -12,
+              1
+            ]
+          ]
+        },
+        {
+          "external_coordinate_linear_form": [
+            [
+              "L",
+              6,
+              1
+            ],
+            [
+              "R",
+              5,
+              1
+            ]
+          ],
+          "signed_constant_coefficients": [
+            [
+              -12,
+              -1
+            ]
+          ]
+        }
+      ],
+      "nonzero_vector_groups": 2,
+      "raw_signed_residuals": 700,
+      "regression_depth": 8,
+      "zero_vector_groups": 14
+    }
+  ]
+}

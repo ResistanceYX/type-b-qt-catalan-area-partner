@@ -1,0 +1,3737 @@
+{
+  "construction": {
+    "defect_interface": "sum_y x^U(y)(x^r(y)-1)",
+    "factor_operation": "F[:d]+(P(1A0)S,)+F[d+1:] -> F[:d]+(S,P,A)+F[d+1:]",
+    "inverse": "read (S,P,A) in the three central target slots and recover mark c(P)",
+    "local_operation": "X P(1A0)S Y -> X S0P1A Y",
+    "reads_saved_target_coefficients": false,
+    "target_residual": "r=U(source)+c(P)+1-U(target)",
+    "uses_external_symbolic_software": false,
+    "uses_solver": false
+  },
+  "cycle_regression": {
+    "depth_range": [
+      0,
+      4
+    ],
+    "depth_zero_records": 131,
+    "finite_checks_are_not_the_arbitrary_order_proof": true,
+    "source_dyck_semilength_range": [
+      0,
+      5
+    ],
+    "systems": [
+      {
+        "depth": 0,
+        "inverse_and_exact_formula_checks": 0,
+        "marked_records": 0,
+        "record_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "residual_histogram": [],
+        "source_dyck_semilength": 0,
+        "target_configurations": 0
+      },
+      {
+        "depth": 0,
+        "inverse_and_exact_formula_checks": 1,
+        "marked_records": 1,
+        "record_digest": "eeb727bf0887c67e1e6597a04cb3359bf14b019cddeda16a88034a26cda68e61",
+        "residual_histogram": [
+          [
+            0,
+            1
+          ]
+        ],
+        "source_dyck_semilength": 1,
+        "target_configurations": 1
+      },
+      {
+        "depth": 0,
+        "inverse_and_exact_formula_checks": 3,
+        "marked_records": 3,
+        "record_digest": "bc64f65909a64da7ae3adb6f8c319fdabcd29a782d2d9224db28d63cae556d01",
+        "residual_histogram": [
+          [
+            0,
+            3
+          ]
+        ],
+        "source_dyck_semilength": 2,
+        "target_configurations": 3
+      },
+      {
+        "depth": 0,
+        "inverse_and_exact_formula_checks": 9,
+        "marked_records": 9,
+        "record_digest": "a9f0b400fe99eb6310f03dbdc1d4a6f3dc7cbdfff9f81420fdc83bd4e3a59cfd",
+        "residual_histogram": [
+          [
+            0,
+            9
+          ]
+        ],
+        "source_dyck_semilength": 3,
+        "target_configurations": 9
+      },
+      {
+        "depth": 0,
+        "inverse_and_exact_formula_checks": 28,
+        "marked_records": 28,
+        "record_digest": "a495221b3b4e2b1de654ded77f93df904cd432574c1bb614c68e5765c72468a4",
+        "residual_histogram": [
+          [
+            0,
+            28
+          ]
+        ],
+        "source_dyck_semilength": 4,
+        "target_configurations": 28
+      },
+      {
+        "depth": 0,
+        "inverse_and_exact_formula_checks": 90,
+        "marked_records": 90,
+        "record_digest": "791c61676bb2a757b7f6f628522ec748e33e01a8d7bab09bf568122182d986c2",
+        "residual_histogram": [
+          [
+            0,
+            90
+          ]
+        ],
+        "source_dyck_semilength": 5,
+        "target_configurations": 90
+      },
+      {
+        "depth": 1,
+        "inverse_and_exact_formula_checks": 0,
+        "marked_records": 0,
+        "record_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "residual_histogram": [],
+        "source_dyck_semilength": 0,
+        "target_configurations": 0
+      },
+      {
+        "depth": 1,
+        "inverse_and_exact_formula_checks": 1,
+        "marked_records": 1,
+        "record_digest": "430dbd81e7357020cf4114ac10755e427344bbd9df9279455b17752f34793ccf",
+        "residual_histogram": [
+          [
+            0,
+            1
+          ]
+        ],
+        "source_dyck_semilength": 1,
+        "target_configurations": 1
+      },
+      {
+        "depth": 1,
+        "inverse_and_exact_formula_checks": 5,
+        "marked_records": 5,
+        "record_digest": "9af99b70b91bb134ba7665fc7031a832680970eaa5d8c75c5a9738938a107ded",
+        "residual_histogram": [
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "source_dyck_semilength": 2,
+        "target_configurations": 5
+      },
+      {
+        "depth": 1,
+        "inverse_and_exact_formula_checks": 20,
+        "marked_records": 20,
+        "record_digest": "3e9c87dfb6d6178fd4cc2822dced8ce98185a1a3758e4b0a988ea417225da348",
+        "residual_histogram": [
+          [
+            -2,
+            2
+          ],
+          [
+            -1,
+            3
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "source_dyck_semilength": 3,
+        "target_configurations": 20
+      },
+      {
+        "depth": 1,
+        "inverse_and_exact_formula_checks": 75,
+        "marked_records": 75,
+        "record_digest": "20472a05dd59a28e4de0e5a5104b498ee7b26a842f485e2b476684ab3f80fb26",
+        "residual_histogram": [
+          [
+            -3,
+            4
+          ],
+          [
+            -2,
+            9
+          ],
+          [
+            -1,
+            9
+          ],
+          [
+            0,
+            28
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "source_dyck_semilength": 4,
+        "target_configurations": 75
+      },
+      {
+        "depth": 1,
+        "inverse_and_exact_formula_checks": 275,
+        "marked_records": 275,
+        "record_digest": "0b1857bd87b7916c1d2306371ac777c7e7de3921c7de4ae5ba3b2060078986d3",
+        "residual_histogram": [
+          [
+            -4,
+            9
+          ],
+          [
+            -3,
+            22
+          ],
+          [
+            -2,
+            29
+          ],
+          [
+            -1,
+            26
+          ],
+          [
+            0,
+            90
+          ],
+          [
+            1,
+            42
+          ],
+          [
+            2,
+            39
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "source_dyck_semilength": 5,
+        "target_configurations": 275
+      },
+      {
+        "depth": 2,
+        "inverse_and_exact_formula_checks": 0,
+        "marked_records": 0,
+        "record_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "residual_histogram": [],
+        "source_dyck_semilength": 0,
+        "target_configurations": 0
+      },
+      {
+        "depth": 2,
+        "inverse_and_exact_formula_checks": 1,
+        "marked_records": 1,
+        "record_digest": "2a45e2ecc1d762ad883f2a1464df22eca51a77f72d8bfe9e1299a25b2e2eda5e",
+        "residual_histogram": [
+          [
+            0,
+            1
+          ]
+        ],
+        "source_dyck_semilength": 1,
+        "target_configurations": 1
+      },
+      {
+        "depth": 2,
+        "inverse_and_exact_formula_checks": 7,
+        "marked_records": 7,
+        "record_digest": "7b8a6b9801a0eb249d7aa69044226eabd319b01fb761dbcd705cba4603f117ed",
+        "residual_histogram": [
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "source_dyck_semilength": 2,
+        "target_configurations": 7
+      },
+      {
+        "depth": 2,
+        "inverse_and_exact_formula_checks": 35,
+        "marked_records": 35,
+        "record_digest": "f3dcc2a438e29553c406c9f04243172636910cf1b124212d761002b73fe32f74",
+        "residual_histogram": [
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            4
+          ],
+          [
+            0,
+            22
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "source_dyck_semilength": 3,
+        "target_configurations": 35
+      },
+      {
+        "depth": 2,
+        "inverse_and_exact_formula_checks": 154,
+        "marked_records": 154,
+        "record_digest": "187c9bdc145a2c4877933acb306d18bee82a3906146d96074e9aae3a076d6888",
+        "residual_histogram": [
+          [
+            -5,
+            1
+          ],
+          [
+            -4,
+            3
+          ],
+          [
+            -3,
+            5
+          ],
+          [
+            -2,
+            8
+          ],
+          [
+            -1,
+            13
+          ],
+          [
+            0,
+            81
+          ],
+          [
+            1,
+            29
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "source_dyck_semilength": 4,
+        "target_configurations": 154
+      },
+      {
+        "depth": 2,
+        "inverse_and_exact_formula_checks": 637,
+        "marked_records": 637,
+        "record_digest": "23794b5418d634959c112e10d1afd3ccedeabd70f18b7db701846decb7a7ca6a",
+        "residual_histogram": [
+          [
+            -7,
+            1
+          ],
+          [
+            -6,
+            6
+          ],
+          [
+            -5,
+            9
+          ],
+          [
+            -4,
+            20
+          ],
+          [
+            -3,
+            19
+          ],
+          [
+            -2,
+            38
+          ],
+          [
+            -1,
+            44
+          ],
+          [
+            0,
+            291
+          ],
+          [
+            1,
+            111
+          ],
+          [
+            2,
+            74
+          ],
+          [
+            3,
+            14
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "source_dyck_semilength": 5,
+        "target_configurations": 637
+      },
+      {
+        "depth": 3,
+        "inverse_and_exact_formula_checks": 0,
+        "marked_records": 0,
+        "record_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "residual_histogram": [],
+        "source_dyck_semilength": 0,
+        "target_configurations": 0
+      },
+      {
+        "depth": 3,
+        "inverse_and_exact_formula_checks": 1,
+        "marked_records": 1,
+        "record_digest": "5ca38c73e63acabce20d0f7bc0fa5945fb5eb7dd59e6822b9f7c1a771334c00d",
+        "residual_histogram": [
+          [
+            0,
+            1
+          ]
+        ],
+        "source_dyck_semilength": 1,
+        "target_configurations": 1
+      },
+      {
+        "depth": 3,
+        "inverse_and_exact_formula_checks": 9,
+        "marked_records": 9,
+        "record_digest": "60cfd808eb3d438c42ef9bbb35d0c186b305ed69a45a32466388af1a620aa553",
+        "residual_histogram": [
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "source_dyck_semilength": 2,
+        "target_configurations": 9
+      },
+      {
+        "depth": 3,
+        "inverse_and_exact_formula_checks": 54,
+        "marked_records": 54,
+        "record_digest": "c4a6127d6229ae40f948b8c70060a925418b771dea3e6402dc297556287697a2",
+        "residual_histogram": [
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            6
+          ],
+          [
+            0,
+            37
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "source_dyck_semilength": 3,
+        "target_configurations": 54
+      },
+      {
+        "depth": 3,
+        "inverse_and_exact_formula_checks": 273,
+        "marked_records": 273,
+        "record_digest": "7a2dd5561f9968498f42ecb35928e330d15cc73ba2f34f4a71353cb5f1ff5440",
+        "residual_histogram": [
+          [
+            -5,
+            2
+          ],
+          [
+            -4,
+            2
+          ],
+          [
+            -3,
+            6
+          ],
+          [
+            -2,
+            11
+          ],
+          [
+            -1,
+            26
+          ],
+          [
+            0,
+            164
+          ],
+          [
+            1,
+            44
+          ],
+          [
+            2,
+            15
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "source_dyck_semilength": 4,
+        "target_configurations": 273
+      },
+      {
+        "depth": 3,
+        "inverse_and_exact_formula_checks": 1260,
+        "marked_records": 1260,
+        "record_digest": "b04bcef5df346f01725211795115698434b9d79935f41eab937b6ebebee00f5c",
+        "residual_histogram": [
+          [
+            -7,
+            4
+          ],
+          [
+            -6,
+            7
+          ],
+          [
+            -5,
+            13
+          ],
+          [
+            -4,
+            18
+          ],
+          [
+            -3,
+            29
+          ],
+          [
+            -2,
+            62
+          ],
+          [
+            -1,
+            108
+          ],
+          [
+            0,
+            675
+          ],
+          [
+            1,
+            208
+          ],
+          [
+            2,
+            106
+          ],
+          [
+            3,
+            18
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "source_dyck_semilength": 5,
+        "target_configurations": 1260
+      },
+      {
+        "depth": 4,
+        "inverse_and_exact_formula_checks": 0,
+        "marked_records": 0,
+        "record_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "residual_histogram": [],
+        "source_dyck_semilength": 0,
+        "target_configurations": 0
+      },
+      {
+        "depth": 4,
+        "inverse_and_exact_formula_checks": 1,
+        "marked_records": 1,
+        "record_digest": "919eef71be21f7a5a36b1644aa8ba27540ae41667c3cfdc2cf190f8afafc4ace",
+        "residual_histogram": [
+          [
+            0,
+            1
+          ]
+        ],
+        "source_dyck_semilength": 1,
+        "target_configurations": 1
+      },
+      {
+        "depth": 4,
+        "inverse_and_exact_formula_checks": 11,
+        "marked_records": 11,
+        "record_digest": "61dd23059ff60edc014d0693eefd8923a42bf4062bf54357d1c5d7c9ddd539e5",
+        "residual_histogram": [
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "source_dyck_semilength": 2,
+        "target_configurations": 11
+      },
+      {
+        "depth": 4,
+        "inverse_and_exact_formula_checks": 77,
+        "marked_records": 77,
+        "record_digest": "a461395996b8f0864a53735a8253c501228a40f22de9f038108f87181d3d4f1b",
+        "residual_histogram": [
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            8
+          ],
+          [
+            0,
+            56
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "source_dyck_semilength": 3,
+        "target_configurations": 77
+      },
+      {
+        "depth": 4,
+        "inverse_and_exact_formula_checks": 440,
+        "marked_records": 440,
+        "record_digest": "07e5045fd7b83ab916e1028fb01a98f56e2cb77e665f87bf412a404c3adcfa40",
+        "residual_histogram": [
+          [
+            -5,
+            2
+          ],
+          [
+            -4,
+            2
+          ],
+          [
+            -3,
+            8
+          ],
+          [
+            -2,
+            13
+          ],
+          [
+            -1,
+            43
+          ],
+          [
+            0,
+            287
+          ],
+          [
+            1,
+            63
+          ],
+          [
+            2,
+            19
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "source_dyck_semilength": 4,
+        "target_configurations": 440
+      },
+      {
+        "depth": 4,
+        "inverse_and_exact_formula_checks": 2244,
+        "marked_records": 2244,
+        "record_digest": "f771683a724212182e3e7896f4fb993203925e35f3dce8f861693c176d7a5a51",
+        "residual_histogram": [
+          [
+            -7,
+            5
+          ],
+          [
+            -6,
+            6
+          ],
+          [
+            -5,
+            16
+          ],
+          [
+            -4,
+            23
+          ],
+          [
+            -3,
+            46
+          ],
+          [
+            -2,
+            89
+          ],
+          [
+            -1,
+            204
+          ],
+          [
+            0,
+            1328
+          ],
+          [
+            1,
+            345
+          ],
+          [
+            2,
+            146
+          ],
+          [
+            3,
+            22
+          ],
+          [
+            4,
+            12
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "source_dyck_semilength": 5,
+        "target_configurations": 2244
+      }
+    ],
+    "total_marked_records": 5711
+  },
+  "exact_formula": {
+    "arbitrary_order_theorem": true,
+    "coordinates": "p=b(P), a=b(A); L,R are unchanged external left/right b-coordinates",
+    "delta_U": "U(target)-U(source)=DL+DR+H",
+    "depth_zero_reduction": "L=R=empty, H=c(P)+1, DL=DR=r=0",
+    "internal_dinv_cancellation": "the depth-zero ordered-pair identities persist after a common -d shift",
+    "penalty_step": "h(t)=2 for t<=0, h(1)=1, and h(t)=0 for t>1",
+    "residual": "r=c(P)+1-DL-DR-H"
+  },
+  "explicit_examples": {
+    "asymmetric_layers_with_zero_polynomial_defect": [
+      {
+        "Q_next": [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            14,
+            5
+          ],
+          [
+            15,
+            4
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            17,
+            2
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            19,
+            1
+          ]
+        ],
+        "d": 1,
+        "m": 5,
+        "marked_records": 75,
+        "pointwise_nonzero_residuals": 47,
+        "records_with_external_crossing": 70,
+        "records_with_penalty_different_from_depth_zero": 75,
+        "residual_histogram": [
+          [
+            -3,
+            4
+          ],
+          [
+            -2,
+            9
+          ],
+          [
+            -1,
+            9
+          ],
+          [
+            0,
+            28
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "residual_histogram_symmetric": false,
+        "source_words": 90,
+        "target_side_defect": [],
+        "target_words": 75,
+        "transport_digest": "ba30ff2eba59558323b667b6de6820d6426d7b52d9b9a7100fed6a293340e5d9",
+        "transported_polynomial": [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            14,
+            5
+          ],
+          [
+            15,
+            4
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            17,
+            2
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            19,
+            1
+          ]
+        ]
+      },
+      {
+        "Q_next": [
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            12,
+            3
+          ],
+          [
+            13,
+            3
+          ],
+          [
+            14,
+            4
+          ],
+          [
+            15,
+            4
+          ],
+          [
+            16,
+            4
+          ],
+          [
+            17,
+            3
+          ],
+          [
+            18,
+            3
+          ],
+          [
+            19,
+            2
+          ],
+          [
+            20,
+            2
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            22,
+            1
+          ]
+        ],
+        "d": 2,
+        "m": 5,
+        "marked_records": 35,
+        "pointwise_nonzero_residuals": 13,
+        "records_with_external_crossing": 35,
+        "records_with_penalty_different_from_depth_zero": 35,
+        "residual_histogram": [
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            4
+          ],
+          [
+            0,
+            22
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "residual_histogram_symmetric": false,
+        "source_words": 75,
+        "target_side_defect": [],
+        "target_words": 35,
+        "transport_digest": "94221e2f3245ec4b550c36222abf3f4f2fd5190b10807173e0d8127f347a22e4",
+        "transported_polynomial": [
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            12,
+            3
+          ],
+          [
+            13,
+            3
+          ],
+          [
+            14,
+            4
+          ],
+          [
+            15,
+            4
+          ],
+          [
+            16,
+            4
+          ],
+          [
+            17,
+            3
+          ],
+          [
+            18,
+            3
+          ],
+          [
+            19,
+            2
+          ],
+          [
+            20,
+            2
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            22,
+            1
+          ]
+        ]
+      }
+    ],
+    "negative_central_residual": {
+      "A": "10",
+      "P": "",
+      "S": "",
+      "central_penalty": 3,
+      "factors": [
+        "",
+        "1100",
+        ""
+      ],
+      "left_coordinates": [],
+      "left_crossing": 0,
+      "mark": 0,
+      "residual": -1,
+      "right_coordinates": [
+        0
+      ],
+      "right_crossing": -1,
+      "source": "011001",
+      "source_U": 4,
+      "target": "001101",
+      "target_U": 6,
+      "target_factors": [
+        "",
+        "",
+        "",
+        "10",
+        ""
+      ],
+      "transport_exponent": 5
+    },
+    "positive_external_residual": {
+      "A": "",
+      "P": "",
+      "S": "",
+      "central_penalty": 2,
+      "factors": [
+        "10",
+        "10",
+        ""
+      ],
+      "left_coordinates": [
+        1
+      ],
+      "left_crossing": -1,
+      "mark": 0,
+      "residual": 1,
+      "right_coordinates": [
+        0
+      ],
+      "right_crossing": -1,
+      "source": "100101",
+      "source_U": 5,
+      "target": "100011",
+      "target_U": 5,
+      "target_factors": [
+        "10",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "transport_exponent": 6
+    },
+    "smallest_B_two_defect_account": {
+      "B_base_defect": [
+        [
+          3,
+          -1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "B_lift_defect": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "B_two_defect_sum": [],
+      "d": 1,
+      "m": 2,
+      "warning": "B requires joint cancellation; the A cycle interface is not a B proof."
+    }
+  },
+  "finite_interface_census": [
+    {
+      "Q_next": [
+        [
+          1,
+          1
+        ]
+      ],
+      "d": 0,
+      "m": 1,
+      "marked_records": 1,
+      "pointwise_nonzero_residuals": 0,
+      "records_with_external_crossing": 0,
+      "records_with_penalty_different_from_depth_zero": 0,
+      "residual_histogram": [
+        [
+          0,
+          1
+        ]
+      ],
+      "residual_histogram_symmetric": true,
+      "source_words": 1,
+      "target_side_defect": [],
+      "target_words": 1,
+      "transport_digest": "d1642942f85a61396428590f9e464b3c419d6ad1de4b96d7a7bab105d004ee9e",
+      "transported_polynomial": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "Q_next": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "d": 0,
+      "m": 2,
+      "marked_records": 3,
+      "pointwise_nonzero_residuals": 0,
+      "records_with_external_crossing": 0,
+      "records_with_penalty_different_from_depth_zero": 0,
+      "residual_histogram": [
+        [
+          0,
+          3
+        ]
+      ],
+      "residual_histogram_symmetric": true,
+      "source_words": 2,
+      "target_side_defect": [],
+      "target_words": 3,
+      "transport_digest": "db10e61c96dd80a4ef4b2b367fb647f1b0a667fb65a4d463d1045cb007f20189",
+      "transported_polynomial": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "Q_next": [
+        [
+          4,
+          1
+        ]
+      ],
+      "d": 1,
+      "m": 2,
+      "marked_records": 1,
+      "pointwise_nonzero_residuals": 0,
+      "records_with_external_crossing": 1,
+      "records_with_penalty_different_from_depth_zero": 1,
+      "residual_histogram": [
+        [
+          0,
+          1
+        ]
+      ],
+      "residual_histogram_symmetric": true,
+      "source_words": 3,
+      "target_side_defect": [],
+      "target_words": 1,
+      "transport_digest": "8cb712f8f6d03b481aa0e54fbb7b050ba9c83bf792850d59a2d7f4c870056cb1",
+      "transported_polynomial": [
+        [
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "Q_next": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "d": 0,
+      "m": 3,
+      "marked_records": 9,
+      "pointwise_nonzero_residuals": 0,
+      "records_with_external_crossing": 0,
+      "records_with_penalty_different_from_depth_zero": 0,
+      "residual_histogram": [
+        [
+          0,
+          9
+        ]
+      ],
+      "residual_histogram_symmetric": true,
+      "source_words": 5,
+      "target_side_defect": [],
+      "target_words": 9,
+      "transport_digest": "d2361f39b3e7637a2bc2a6f7723aa6c17e0acd51ca32357eea3a7ebef0c06013",
+      "transported_polynomial": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ]
+    },
+    {
+      "Q_next": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "d": 1,
+      "m": 3,
+      "marked_records": 5,
+      "pointwise_nonzero_residuals": 2,
+      "records_with_external_crossing": 5,
+      "records_with_penalty_different_from_depth_zero": 5,
+      "residual_histogram": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "residual_histogram_symmetric": true,
+      "source_words": 9,
+      "target_side_defect": [],
+      "target_words": 5,
+      "transport_digest": "7d965c8124d4ae3c695d00e85f37d773b71cfa660530b07054cd52d3c20dd4d5",
+      "transported_polynomial": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ]
+    },
+    {
+      "Q_next": [
+        [
+          9,
+          1
+        ]
+      ],
+      "d": 2,
+      "m": 3,
+      "marked_records": 1,
+      "pointwise_nonzero_residuals": 0,
+      "records_with_external_crossing": 1,
+      "records_with_penalty_different_from_depth_zero": 1,
+      "residual_histogram": [
+        [
+          0,
+          1
+        ]
+      ],
+      "residual_histogram_symmetric": true,
+      "source_words": 5,
+      "target_side_defect": [],
+      "target_words": 1,
+      "transport_digest": "6d4ae8b0f9c1f0498a3400bbe44ea716ea8d0551c8faf3620c8252ca6d697169",
+      "transported_polynomial": [
+        [
+          9,
+          1
+        ]
+      ]
+    },
+    {
+      "Q_next": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "d": 0,
+      "m": 4,
+      "marked_records": 28,
+      "pointwise_nonzero_residuals": 0,
+      "records_with_external_crossing": 0,
+      "records_with_penalty_different_from_depth_zero": 0,
+      "residual_histogram": [
+        [
+          0,
+          28
+        ]
+      ],
+      "residual_histogram_symmetric": true,
+      "source_words": 14,
+      "target_side_defect": [],
+      "target_words": 28,
+      "transport_digest": "3b00db445de0516185ff8f12586685a02490c70b8c10871698c46014ee95aadd",
+      "transported_polynomial": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          1
+        ]
+      ]
+    },
+    {
+      "Q_next": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "d": 1,
+      "m": 4,
+      "marked_records": 20,
+      "pointwise_nonzero_residuals": 10,
+      "records_with_external_crossing": 19,
+      "records_with_penalty_different_from_depth_zero": 20,
+      "residual_histogram": [
+        [
+          -2,
+          2
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "residual_histogram_symmetric": true,
+      "source_words": 28,
+      "target_side_defect": [],
+      "target_words": 20,
+      "transport_digest": "02cf873844fb174de77b18ba8df548324a9700b295a55aa6d0b77587e46e7a70",
+      "transported_polynomial": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "Q_next": [
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          15,
+          1
+        ]
+      ],
+      "d": 2,
+      "m": 4,
+      "marked_records": 7,
+      "pointwise_nonzero_residuals": 2,
+      "records_with_external_crossing": 7,
+      "records_with_penalty_different_from_depth_zero": 7,
+      "residual_histogram": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "residual_histogram_symmetric": true,
+      "source_words": 20,
+      "target_side_defect": [],
+      "target_words": 7,
+      "transport_digest": "c04dcd821594a919d7ca62770c2a79fcc1d135d4150e70c40ba1c7321add23d9",
+      "transported_polynomial": [
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          15,
+          1
+        ]
+      ]
+    },
+    {
+      "Q_next": [
+        [
+          16,
+          1
+        ]
+      ],
+      "d": 3,
+      "m": 4,
+      "marked_records": 1,
+      "pointwise_nonzero_residuals": 0,
+      "records_with_external_crossing": 1,
+      "records_with_penalty_different_from_depth_zero": 1,
+      "residual_histogram": [
+        [
+          0,
+          1
+        ]
+      ],
+      "residual_histogram_symmetric": true,
+      "source_words": 7,
+      "target_side_defect": [],
+      "target_words": 1,
+      "transport_digest": "9052cb4c043b95879a919d6ec7461b341edba2d63d231ed2142a652b9783083b",
+      "transported_polynomial": [
+        [
+          16,
+          1
+        ]
+      ]
+    },
+    {
+      "Q_next": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          15,
+          1
+        ]
+      ],
+      "d": 0,
+      "m": 5,
+      "marked_records": 90,
+      "pointwise_nonzero_residuals": 0,
+      "records_with_external_crossing": 0,
+      "records_with_penalty_different_from_depth_zero": 0,
+      "residual_histogram": [
+        [
+          0,
+          90
+        ]
+      ],
+      "residual_histogram_symmetric": true,
+      "source_words": 42,
+      "target_side_defect": [],
+      "target_words": 90,
+      "transport_digest": "eb0ec8c12c517b675c699a09a4fecb5e5472b1bfcfc2ebad7d1dec7c924b86c6",
+      "transported_polynomial": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          15,
+          1
+        ]
+      ]
+    },
+    {
+      "Q_next": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          19,
+          1
+        ]
+      ],
+      "d": 1,
+      "m": 5,
+      "marked_records": 75,
+      "pointwise_nonzero_residuals": 47,
+      "records_with_external_crossing": 70,
+      "records_with_penalty_different_from_depth_zero": 75,
+      "residual_histogram": [
+        [
+          -3,
+          4
+        ],
+        [
+          -2,
+          9
+        ],
+        [
+          -1,
+          9
+        ],
+        [
+          0,
+          28
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "residual_histogram_symmetric": false,
+      "source_words": 90,
+      "target_side_defect": [],
+      "target_words": 75,
+      "transport_digest": "ba30ff2eba59558323b667b6de6820d6426d7b52d9b9a7100fed6a293340e5d9",
+      "transported_polynomial": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          19,
+          1
+        ]
+      ]
+    },
+    {
+      "Q_next": [
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          14,
+          4
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          18,
+          3
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          20,
+          2
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          22,
+          1
+        ]
+      ],
+      "d": 2,
+      "m": 5,
+      "marked_records": 35,
+      "pointwise_nonzero_residuals": 13,
+      "records_with_external_crossing": 35,
+      "records_with_penalty_different_from_depth_zero": 35,
+      "residual_histogram": [
+        [
+          -3,
+          1
+        ],
+        [
+          -2,
+          1
+        ],
+        [
+          -1,
+          4
+        ],
+        [
+          0,
+          22
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "residual_histogram_symmetric": false,
+      "source_words": 75,
+      "target_side_defect": [],
+      "target_words": 35,
+      "transport_digest": "94221e2f3245ec4b550c36222abf3f4f2fd5190b10807173e0d8127f347a22e4",
+      "transported_polynomial": [
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          14,
+          4
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          18,
+          3
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          20,
+          2
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          22,
+          1
+        ]
+      ]
+    },
+    {
+      "Q_next": [
+        [
+          16,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          22,
+          1
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          24,
+          1
+        ]
+      ],
+      "d": 3,
+      "m": 5,
+      "marked_records": 9,
+      "pointwise_nonzero_residuals": 2,
+      "records_with_external_crossing": 9,
+      "records_with_penalty_different_from_depth_zero": 9,
+      "residual_histogram": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "residual_histogram_symmetric": true,
+      "source_words": 35,
+      "target_side_defect": [],
+      "target_words": 9,
+      "transport_digest": "016d2815876a8793622d6c74be9aa1cab83c0a2a168ac772e43603cfb9e6247a",
+      "transported_polynomial": [
+        [
+          16,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          22,
+          1
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          24,
+          1
+        ]
+      ]
+    },
+    {
+      "Q_next": [
+        [
+          25,
+          1
+        ]
+      ],
+      "d": 4,
+      "m": 5,
+      "marked_records": 1,
+      "pointwise_nonzero_residuals": 0,
+      "records_with_external_crossing": 1,
+      "records_with_penalty_different_from_depth_zero": 1,
+      "residual_histogram": [
+        [
+          0,
+          1
+        ]
+      ],
+      "residual_histogram_symmetric": true,
+      "source_words": 9,
+      "target_side_defect": [],
+      "target_words": 1,
+      "transport_digest": "b5a9fbddba174438c8a1f8b6226bcf0fddb70b0d13280af9dfc8ae00a2302577",
+      "transported_polynomial": [
+        [
+          25,
+          1
+        ]
+      ]
+    },
+    {
+      "Q_next": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          18
+        ],
+        [
+          5,
+          24
+        ],
+        [
+          6,
+          27
+        ],
+        [
+          7,
+          30
+        ],
+        [
+          8,
+          29
+        ],
+        [
+          9,
+          28
+        ],
+        [
+          10,
+          25
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          12,
+          19
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          14,
+          12
+        ],
+        [
+          15,
+          10
+        ],
+        [
+          16,
+          7
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          18,
+          3
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          21,
+          1
+        ]
+      ],
+      "d": 0,
+      "m": 6,
+      "marked_records": 297,
+      "pointwise_nonzero_residuals": 0,
+      "records_with_external_crossing": 0,
+      "records_with_penalty_different_from_depth_zero": 0,
+      "residual_histogram": [
+        [
+          0,
+          297
+        ]
+      ],
+      "residual_histogram_symmetric": true,
+      "source_words": 132,
+      "target_side_defect": [],
+      "target_words": 297,
+      "transport_digest": "9c508b79a564a042ef73368e5856ae99c52f0f9f4af9f6f3f7f97c8fe5e39abe",
+      "transported_polynomial": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          18
+        ],
+        [
+          5,
+          24
+        ],
+        [
+          6,
+          27
+        ],
+        [
+          7,
+          30
+        ],
+        [
+          8,
+          29
+        ],
+        [
+          9,
+          28
+        ],
+        [
+          10,
+          25
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          12,
+          19
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          14,
+          12
+        ],
+        [
+          15,
+          10
+        ],
+        [
+          16,
+          7
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          18,
+          3
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          21,
+          1
+        ]
+      ]
+    },
+    {
+      "Q_next": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          10,
+          21
+        ],
+        [
+          11,
+          22
+        ],
+        [
+          12,
+          23
+        ],
+        [
+          13,
+          23
+        ],
+        [
+          14,
+          23
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          19,
+          11
+        ],
+        [
+          20,
+          9
+        ],
+        [
+          21,
+          6
+        ],
+        [
+          22,
+          5
+        ],
+        [
+          23,
+          3
+        ],
+        [
+          24,
+          2
+        ],
+        [
+          25,
+          1
+        ],
+        [
+          26,
+          1
+        ]
+      ],
+      "d": 1,
+      "m": 6,
+      "marked_records": 275,
+      "pointwise_nonzero_residuals": 185,
+      "records_with_external_crossing": 254,
+      "records_with_penalty_different_from_depth_zero": 275,
+      "residual_histogram": [
+        [
+          -4,
+          9
+        ],
+        [
+          -3,
+          22
+        ],
+        [
+          -2,
+          29
+        ],
+        [
+          -1,
+          26
+        ],
+        [
+          0,
+          90
+        ],
+        [
+          1,
+          42
+        ],
+        [
+          2,
+          39
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "residual_histogram_symmetric": false,
+      "source_words": 297,
+      "target_side_defect": [],
+      "target_words": 275,
+      "transport_digest": "bfbd107f40c59249cc4b0bdc8696c6aee875945ac5beafb3206c23406319f085",
+      "transported_polynomial": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          10,
+          21
+        ],
+        [
+          11,
+          22
+        ],
+        [
+          12,
+          23
+        ],
+        [
+          13,
+          23
+        ],
+        [
+          14,
+          23
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          19,
+          11
+        ],
+        [
+          20,
+          9
+        ],
+        [
+          21,
+          6
+        ],
+        [
+          22,
+          5
+        ],
+        [
+          23,
+          3
+        ],
+        [
+          24,
+          2
+        ],
+        [
+          25,
+          1
+        ],
+        [
+          26,
+          1
+        ]
+      ]
+    },
+    {
+      "Q_next": [
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          15,
+          11
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          17,
+          12
+        ],
+        [
+          18,
+          13
+        ],
+        [
+          19,
+          12
+        ],
+        [
+          20,
+          12
+        ],
+        [
+          21,
+          11
+        ],
+        [
+          22,
+          10
+        ],
+        [
+          23,
+          8
+        ],
+        [
+          24,
+          7
+        ],
+        [
+          25,
+          5
+        ],
+        [
+          26,
+          4
+        ],
+        [
+          27,
+          3
+        ],
+        [
+          28,
+          2
+        ],
+        [
+          29,
+          1
+        ],
+        [
+          30,
+          1
+        ]
+      ],
+      "d": 2,
+      "m": 6,
+      "marked_records": 154,
+      "pointwise_nonzero_residuals": 73,
+      "records_with_external_crossing": 152,
+      "records_with_penalty_different_from_depth_zero": 154,
+      "residual_histogram": [
+        [
+          -5,
+          1
+        ],
+        [
+          -4,
+          3
+        ],
+        [
+          -3,
+          5
+        ],
+        [
+          -2,
+          8
+        ],
+        [
+          -1,
+          13
+        ],
+        [
+          0,
+          81
+        ],
+        [
+          1,
+          29
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "residual_histogram_symmetric": false,
+      "source_words": 275,
+      "target_side_defect": [],
+      "target_words": 154,
+      "transport_digest": "6a7d60ecfbdd3c45d61174c3c019ed2dab3f252e92f9a6eae04a5f036f3a289f",
+      "transported_polynomial": [
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          15,
+          11
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          17,
+          12
+        ],
+        [
+          18,
+          13
+        ],
+        [
+          19,
+          12
+        ],
+        [
+          20,
+          12
+        ],
+        [
+          21,
+          11
+        ],
+        [
+          22,
+          10
+        ],
+        [
+          23,
+          8
+        ],
+        [
+          24,
+          7
+        ],
+        [
+          25,
+          5
+        ],
+        [
+          26,
+          4
+        ],
+        [
+          27,
+          3
+        ],
+        [
+          28,
+          2
+        ],
+        [
+          29,
+          1
+        ],
+        [
+          30,
+          1
+        ]
+      ]
+    },
+    {
+      "Q_next": [
+        [
+          16,
+          1
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          19,
+          3
+        ],
+        [
+          20,
+          3
+        ],
+        [
+          21,
+          4
+        ],
+        [
+          22,
+          4
+        ],
+        [
+          23,
+          5
+        ],
+        [
+          24,
+          5
+        ],
+        [
+          25,
+          5
+        ],
+        [
+          26,
+          4
+        ],
+        [
+          27,
+          4
+        ],
+        [
+          28,
+          3
+        ],
+        [
+          29,
+          3
+        ],
+        [
+          30,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          33,
+          1
+        ]
+      ],
+      "d": 3,
+      "m": 6,
+      "marked_records": 54,
+      "pointwise_nonzero_residuals": 17,
+      "records_with_external_crossing": 54,
+      "records_with_penalty_different_from_depth_zero": 54,
+      "residual_histogram": [
+        [
+          -3,
+          1
+        ],
+        [
+          -2,
+          1
+        ],
+        [
+          -1,
+          6
+        ],
+        [
+          0,
+          37
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "residual_histogram_symmetric": false,
+      "source_words": 154,
+      "target_side_defect": [],
+      "target_words": 54,
+      "transport_digest": "f9b4ddb357a1c24fd17d0be89e5d22edcccae4656a7297648c36779d14c16f56",
+      "transported_polynomial": [
+        [
+          16,
+          1
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          19,
+          3
+        ],
+        [
+          20,
+          3
+        ],
+        [
+          21,
+          4
+        ],
+        [
+          22,
+          4
+        ],
+        [
+          23,
+          5
+        ],
+        [
+          24,
+          5
+        ],
+        [
+          25,
+          5
+        ],
+        [
+          26,
+          4
+        ],
+        [
+          27,
+          4
+        ],
+        [
+          28,
+          3
+        ],
+        [
+          29,
+          3
+        ],
+        [
+          30,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          33,
+          1
+        ]
+      ]
+    },
+    {
+      "Q_next": [
+        [
+          25,
+          1
+        ],
+        [
+          26,
+          1
+        ],
+        [
+          27,
+          1
+        ],
+        [
+          28,
+          1
+        ],
+        [
+          29,
+          1
+        ],
+        [
+          30,
+          1
+        ],
+        [
+          31,
+          1
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          33,
+          1
+        ],
+        [
+          34,
+          1
+        ],
+        [
+          35,
+          1
+        ]
+      ],
+      "d": 4,
+      "m": 6,
+      "marked_records": 11,
+      "pointwise_nonzero_residuals": 2,
+      "records_with_external_crossing": 11,
+      "records_with_penalty_different_from_depth_zero": 11,
+      "residual_histogram": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "residual_histogram_symmetric": true,
+      "source_words": 54,
+      "target_side_defect": [],
+      "target_words": 11,
+      "transport_digest": "1145ce93a8a5181b5184f54456877653b5c6cca0e9268b807b629230e5bc3c51",
+      "transported_polynomial": [
+        [
+          25,
+          1
+        ],
+        [
+          26,
+          1
+        ],
+        [
+          27,
+          1
+        ],
+        [
+          28,
+          1
+        ],
+        [
+          29,
+          1
+        ],
+        [
+          30,
+          1
+        ],
+        [
+          31,
+          1
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          33,
+          1
+        ],
+        [
+          34,
+          1
+        ],
+        [
+          35,
+          1
+        ]
+      ]
+    },
+    {
+      "Q_next": [
+        [
+          36,
+          1
+        ]
+      ],
+      "d": 5,
+      "m": 6,
+      "marked_records": 1,
+      "pointwise_nonzero_residuals": 0,
+      "records_with_external_crossing": 1,
+      "records_with_penalty_different_from_depth_zero": 1,
+      "residual_histogram": [
+        [
+          0,
+          1
+        ]
+      ],
+      "residual_histogram_symmetric": true,
+      "source_words": 11,
+      "target_side_defect": [],
+      "target_words": 1,
+      "transport_digest": "ec07af36d420c5d6308f38a300493179135515367cf961e8ffd789128f82e79c",
+      "transported_polynomial": [
+        [
+          36,
+          1
+        ]
+      ]
+    }
+  ],
+  "residual_reversing_obstructions": {
+    "asymmetric_layers": [
+      {
+        "d": 1,
+        "m": 5,
+        "residual_histogram": [
+          [
+            -3,
+            4
+          ],
+          [
+            -2,
+            9
+          ],
+          [
+            -1,
+            9
+          ],
+          [
+            0,
+            28
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "target_side_defect": []
+      },
+      {
+        "d": 2,
+        "m": 5,
+        "residual_histogram": [
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            4
+          ],
+          [
+            0,
+            22
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "target_side_defect": []
+      },
+      {
+        "d": 1,
+        "m": 6,
+        "residual_histogram": [
+          [
+            -4,
+            9
+          ],
+          [
+            -3,
+            22
+          ],
+          [
+            -2,
+            29
+          ],
+          [
+            -1,
+            26
+          ],
+          [
+            0,
+            90
+          ],
+          [
+            1,
+            42
+          ],
+          [
+            2,
+            39
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "target_side_defect": []
+      },
+      {
+        "d": 2,
+        "m": 6,
+        "residual_histogram": [
+          [
+            -5,
+            1
+          ],
+          [
+            -4,
+            3
+          ],
+          [
+            -3,
+            5
+          ],
+          [
+            -2,
+            8
+          ],
+          [
+            -1,
+            13
+          ],
+          [
+            0,
+            81
+          ],
+          [
+            1,
+            29
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "target_side_defect": []
+      },
+      {
+        "d": 3,
+        "m": 6,
+        "residual_histogram": [
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            6
+          ],
+          [
+            0,
+            37
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "target_side_defect": []
+      }
+    ],
+    "scope": "On each listed finite target layer, no bijection can send every residual r to -r, because the residual histogram itself is asymmetric. This does not exclude U-weighted polynomial cancellation, other involutions, or other layers."
+  },
+  "round": 243,
+  "scope_boundary": "Arbitrary-order results are the generalized-cycle bijection, its exact left/right external-crossing and central-penalty residual formula, and the equivalent target-side defect interface for candidate 234.A. Depth zero reduces to the proved primitive-cycle law. General candidate 234.A is not proved: residual asymmetry does not refute its aggregate cancellation, and vanishing finite defects are not an arbitrary-order proof. Candidate 234.B still requires its base and lift defects jointly. Equality of the two marked polynomials, the arbitrary-k kernel formula, four-branch recursion, general marginal, natural area partner, and original problem remain unresolved. No round 244 is started.",
+  "section": 249,
+  "verification_summary": {
+    "all_finite_polynomial_defects_vanish": true,
+    "asymmetric_layers": 5,
+    "cycle_records": 5711,
+    "cycle_systems": 30,
+    "depth_zero_records": 131,
+    "finite_computation_is_not_arbitrary_order_weighted_proof": true,
+    "finite_interface_layers": 21,
+    "finite_interface_records": 1078
+  }
+}

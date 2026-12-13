@@ -1,0 +1,365 @@
+{
+  "arbitrary_order_results_within_proved_scope": {
+    "double_context_recursion": "For S-hat(Y,X;u,z)=sum_A u^|A|z^c(A)omega(YAX) and P=1Q0, J_E(P)S-hat(PY,X;u,z)=x^(c(Y)+c(X)-c(Q))S-hat(Y,XQ;u,xz).",
+    "first_return_system": "S_X(u,z)=omega(X)+u z x^c(X) sum_Q u^|Q|J_E(1Q0)^(-1)x^(-c(Q))S_(XQ)(u,xz), for every right context X. This is an infinite context-indexed formal-series system, not a finite scalar q-difference equation or its closed solution.",
+    "full_prefix_transport": "At p=j, Pi_j S-hat(R,empty;u,z)=x^alpha_j S-hat(empty,Q_1...Q_j;u,x^j z). The exponent uses p-i-1, not the rejected i-2 candidate.",
+    "normalized_transfer": "With omega(T)=x^(-(2d-1)|T|)w(T), the same law is J_E(P)omega(PY)=x^(c(Y)-c(X))omega(YX).",
+    "not_proved": "No closed suffix sum, all-component residual telescoping, arbitrary-k kernel formula, general marked-polynomial identity, Q_(m,d)+Q_(m,d+1) relation, four-branch recurrence, general marginal, or original-problem solution is claimed.",
+    "partial_prefix_transport": "For R=B_1...B_j, B_i=1Q_i0 and Pi_p=product_(i<=p)J_E(B_i), Pi_p omega(RA)=x^(alpha_p+p c(A))omega(B_(p+1)...B_j A Q_1...Q_p), where alpha_p=pj-p(p+1)/2+sum_(i=1)^p(p-i-1)c(Q_i).",
+    "primitive_transfer": "For every k>=2, d>=1, primitive P=1X0, Dyck Y and old-window environment E, J_E(P)w_(-1,E)(PY)=x^(2d-1+c(Y)-c(X))w_(-1,E)(YX), including the signed external linear form.",
+    "proof_location": "文档/定理/OblomkovRaney本原转移与双上下文后缀递归.md, Section 245",
+    "same_block_orbit": "If D=B_0...B_j has j+1 primitive components, then z_r=x^(-2d-j)w_(-1,E)(D) product_(u=0)^(r-1)J_E(B_u) for 1<=r<=j+1."
+  },
+  "evidence_summary": {
+    "all_finite_checks_passed": true,
+    "explicit_full_prefix_factor_counterexamples": 1,
+    "finite_computation_is_not_arbitrary_k_proof": true,
+    "first_return_direct_terms": 135,
+    "first_return_truncated_systems": 15,
+    "larger_direct_transfer_cases": 1620,
+    "partial_prefix_transport_terms": 352,
+    "prefix_transport_series_systems": 66,
+    "primitive_double_context_systems": 72,
+    "primitive_double_context_terms": 648,
+    "rejected_old_exponent_failures": 32,
+    "same_block_full_residuals": 220,
+    "same_block_orbits": 220,
+    "same_block_state_weights": 410,
+    "systematic_direct_and_normalized_transfer_cases": 2016
+  },
+  "first_return_regression": {
+    "direct_coefficient_terms": 135,
+    "failures": 0,
+    "finite_evidence_not_proof": true,
+    "first_return_system_matches": 15,
+    "maximum_A_semicount": 3,
+    "new_right_contexts_XQ_are_not_collapsed": true,
+    "nonempty_first_return_terms": 120,
+    "right_contexts": [
+      "",
+      "10",
+      "1100",
+      "1010",
+      "101010"
+    ]
+  },
+  "larger_primitive_transfer_regression": {
+    "Y_semicounts": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "direct_transfer_matches": 1620,
+    "failures": 0,
+    "finite_evidence_not_proof": true,
+    "primitive_semicounts": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "rows": [
+      {
+        "d": 1,
+        "k": 5,
+        "transfer_cases": 162
+      },
+      {
+        "d": 4,
+        "k": 5,
+        "transfer_cases": 162
+      },
+      {
+        "d": 5,
+        "k": 5,
+        "transfer_cases": 162
+      },
+      {
+        "d": 6,
+        "k": 5,
+        "transfer_cases": 162
+      },
+      {
+        "d": 10,
+        "k": 5,
+        "transfer_cases": 162
+      },
+      {
+        "d": 1,
+        "k": 6,
+        "transfer_cases": 162
+      },
+      {
+        "d": 5,
+        "k": 6,
+        "transfer_cases": 162
+      },
+      {
+        "d": 6,
+        "k": 6,
+        "transfer_cases": 162
+      },
+      {
+        "d": 7,
+        "k": 6,
+        "transfer_cases": 162
+      },
+      {
+        "d": 12,
+        "k": 6,
+        "transfer_cases": 162
+      }
+    ]
+  },
+  "metadata": {
+    "U_depth_recurrence_proved": false,
+    "all_component_discrete_derivative_sum_closed": false,
+    "arbitrary_k_inclusion_minimality_proved": false,
+    "arbitrary_k_kernel_formula_proved": false,
+    "construction_reads_target_coefficients": false,
+    "context_indexed_first_return_q_system_derived": true,
+    "corrected_partial_and_full_prefix_transport_proved": true,
+    "date": "2026-12-12",
+    "external_symbolic_package_used_in_certificate": false,
+    "full_repository_tests_run": false,
+    "general_marginal_theorem_proved": false,
+    "general_marked_return_polynomial_equality_proved": false,
+    "general_q_Raney_identities_proved": false,
+    "github_uploaded": false,
+    "natural_area_partner_constructed": false,
+    "next_round_started": false,
+    "normalized_double_context_recursion_proved": true,
+    "old_formal_witnesses_modified": false,
+    "original_problem_solved": false,
+    "primitive_transfer_law_proved": true,
+    "residual_telescoping_proved": false,
+    "round": 239,
+    "round236_237_238_code_modified": false,
+    "same_block_orbit_product_law_proved": true,
+    "saved_target_compared": false,
+    "section": 245,
+    "solver_used": false,
+    "suffix_generating_function_closed": false,
+    "target_file_read": false,
+    "title": "Primitive transfer, double-context suffix recursion, and the residual telescoping obstruction",
+    "update_package_created": false,
+    "witness_kind": "oblomkov-raney-primitive-transfer-round239-v1"
+  },
+  "prefix_transport_regression": {
+    "A_semicounts": [
+      0,
+      1,
+      2
+    ],
+    "R_semicounts": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "corrected_formula_failures": 0,
+    "finite_evidence_not_proof": true,
+    "first_old_exponent_failure": {
+      "A": "",
+      "R": "110010",
+      "corrected_exponent": 1,
+      "d": 1,
+      "k": 2,
+      "left": [
+        -3,
+        []
+      ],
+      "old_exponent": 0,
+      "unshifted_right": [
+        -4,
+        []
+      ]
+    },
+    "full_transport_cases": 144,
+    "partial_transport_matches_including_every_cut": 352,
+    "prefix_cases": 144,
+    "rejected_old_exponent_accidental_matches": 112,
+    "rejected_old_exponent_failures": 32
+  },
+  "primitive_transfer_regression": {
+    "Y_semicounts": [
+      0,
+      1,
+      2
+    ],
+    "direct_and_normalized_transfer_matches": 2016,
+    "environment_template_count": 7,
+    "failures": 0,
+    "finite_evidence_not_proof": true,
+    "identity_checks_per_case": 2,
+    "primitive_semicounts": [
+      1,
+      2,
+      3
+    ],
+    "rows": [
+      {
+        "depths": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "k": 2,
+        "transfer_cases": 448
+      },
+      {
+        "depths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "k": 3,
+        "transfer_cases": 672
+      },
+      {
+        "depths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "k": 4,
+        "transfer_cases": 896
+      }
+    ]
+  },
+  "residual_factor_obstruction": {
+    "J_E_of_unique_component": [
+      1,
+      [
+        [
+          "L",
+          4,
+          -1
+        ],
+        [
+          "R",
+          3,
+          -1
+        ]
+      ]
+    ],
+    "R": "1100",
+    "d": 4,
+    "full_residual_terms": [
+      {
+        "coefficient": -1,
+        "constant": 2,
+        "external_vector": []
+      },
+      {
+        "coefficient": 1,
+        "constant": 3,
+        "external_vector": [
+          [
+            "L",
+            4,
+            -1
+          ],
+          [
+            "R",
+            3,
+            -1
+          ]
+        ]
+      }
+    ],
+    "general_common_factor_claim": "F_R is divisible by the full prefix product Pi_j in the polynomial ring",
+    "general_common_factor_claim_valid": false,
+    "j": 1,
+    "k": 2,
+    "orbit_residual_factor": "F_R=x^2*(J_E(1100)-1)",
+    "prefix_products": {
+      "Pi_0": [
+        0,
+        []
+      ],
+      "Pi_1": [
+        1,
+        [
+          [
+            "L",
+            4,
+            -1
+          ],
+          [
+            "R",
+            3,
+            -1
+          ]
+        ]
+      ]
+    },
+    "reason": "Here Pi_1=J and F_R=x^2*(J-1). Every term of J has x-degree 1, whereas J-1 has the nonzero x-degree-0 term -1; no polynomial multiplier by J can produce that term. Formal Laurent division is still possible but leaves J^(-1), not a closed residual.",
+    "scope": "This refutes factoring out the full prefix product as a general polynomial telescoping step. It does not prove that every richer context-indexed summation method is impossible."
+  },
+  "residual_obstruction": {
+    "after_full_prefix_transport": "Pi_j S_R can be expressed by one right-context series, but the original summand is F_R S_R, not Pi_j S_R. Dividing by Pi_j leaves inverse suffix products product_(i=r)^jJ_E(B_i)^(-1) and product_(i=s)^jJ_E(B_i)^(-1).",
+    "not_a_route_negation": "This is a precise unresolved kernel and an explicit counterexample to one common-factor shortcut, not a proof that all telescoping or richer basis methods are impossible.",
+    "original_sum": "sum_R F_R S_R with S_R=sum_A x^(-1-c(A))w(RA) and F_R containing every partial product Pi_(r-1),Pi_(s-1).",
+    "remaining_cross_kernel": "The residual still couples the arbitrary right-context extension XQ in the first-return system to the p-dependent discrete-derivative coefficients. No common finite scalar state or cancellation of arbitrary signed external linear forms has been proved.",
+    "term_by_term_transport": "Transporting each partial product separately leaves S-hat(B_(p+1)...B_j,Q_1...Q_p;u,x^(p-1)) after the original specialization u=x^(2d-1),z=x^(-1). Its left remainder, right context and q-shift all depend on p=r-1 or p=s-1."
+  },
+  "same_block_orbit_regression": {
+    "D_semicounts": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "failures": 0,
+    "finite_evidence_not_proof": true,
+    "full_residual_matches": 220,
+    "k_depth_pairs": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "same_block_initial_matches": 220,
+    "same_block_orbits_checked": 220,
+    "same_block_state_weight_matches": 410
+  },
+  "scope_boundary": "The arbitrary-order theorem puts orbit jumps and single-block weights in one primitive transfer law and reduces suffix transport to a double-context q-shift system. It does not sum the system or telescope F_R. The old i-2 exponent candidate is corrected by a 32-case finite rejection and the arbitrary-index derivation; finite checks are not proof premises. Round 236's six central cycles plus two cross repairs remain distinct. No package, upload, full-repository test run, or round 240 is claimed.",
+  "transport_series_regression": {
+    "failures": 0,
+    "finite_evidence_not_proof": true,
+    "maximum_A_semicount_for_prefix_transport": 2,
+    "maximum_A_semicount_for_primitive_context_recursion": 3,
+    "partial_and_full_prefix_series_matches": 66,
+    "prefix_series_coefficient_terms": 264,
+    "primitive_double_context_coefficient_terms": 648,
+    "primitive_double_context_system_matches": 72,
+    "u_z_degrees_and_q_shifts_checked": true
+  }
+}
