@@ -1,16 +1,92 @@
 schema_version: 1
 snapshot:
-  through_round: 225
+  through_round: 250
   segment: 2
   base_volume: 主张登记.yaml
   base_through_round: 186
-  updated_on: "2026-12-11"
+  updated_on: "2026-12-13"
   original_problem_solved: false
   natural_target_independent_partner_found: false
   complete_stable_zone_proved: false
   complete_path_decomposition_for_general_n_proved: false
 notes:
-  - '第二卷从第187轮开始；第一卷主张登记.yaml固定覆盖第1—186轮、300条主张，原检查器继续按该封版口径运行。第二卷登记T287—T429，共143条，两卷合计443条；依赖检查时合并两卷编号，不把第一卷快照机械推进到225。'
+  - '第二卷从第187轮开始；第一卷主张登记.yaml固定覆盖第1—186轮、300条主张，原检查器继续按该封版口径运行。第二卷登记T287—T515，共229条，两卷合计529条；依赖检查时合并两卷编号，不把第一卷快照机械推进到250。'
+  - '第250轮任意阶闭合分量缺陷3的源侧：令q=x^(-1)，K_m(q)={m+1 choose 3}_q+q^(m-1){m choose 2}_q-q^(3m-6)(1+q)，则T_(m,m-3,a)=x^(binomial(m,2)+m-3+a)K_m(q)。十四类源轨道按超额半长e<=3分类，项数K_m(1)=m(m-1)(m+4)/6-2。'
+  - '第250轮证明中间10插入的U增量为N_1(X)+N_2(X)+N_1(Z)，中间S内插入保持残项且源／实际指数同增Delta_U+1；旧零缺陷必须先在每个固定Delta_U层成立才可提升，未分层总零缺陷不足。首本原分量为10且a=1时，任意Dyck字残项为c(D)-j。'
+  - '第250轮实际侧仅为有限证据：五至十二阶36组7518条记录与源闭式一致，28个相邻a单元满足实际平移；任意阶实际闭式、实际a平移及一般Delta分层零缺陷均未证明。(m,j)=(4,3)的残项直方图随a改变，正确判据是h=ell+residual的多重集。'
+  - '第250轮唯一见证3686218字节，SHA-256为179e168ed7fb844dbb73b156576bbbd731c4668a83388d4a2ee81eb51ac073fd；主模块、独立端和专项SHA-256分别为b413dd7612032f1045f0319a859aafc4a65e64641836b18645f12086238db333、2b00e2e4e2ec7e930f0b75f7a6a22229a16bc2a90d5201d818556af1d8cc538d、abd576eefcdbc5c30b1494901addde297f4689a49d9b101e65c211eb89e652ce。四端写后只读重放、九项专项双模式及第249轮定向回归通过，第236—249轮44份核心文件哈希不变。'
+  - '第249轮任意阶闭合j=m-2：令n=m-2、q=x^(-1)，则T_(m,m-2,a)=V_(m,m-2,a)=x^(binomial(m,2)+m-2+a)({m choose 2}_q+q^(m-1)[m-1]_q)。五类源轨道的面积亏量与精确残项表给出源亏量及实际截断亏量同一个高斯二项式加尾部。'
+  - '第249轮双1100轨道必须保留末分量例外：q=n时残项恒为0，q<n时才减去两个覆盖指示函数。实际恒等式由截断a望远镜与a=1高斯递归证明，并推出该切片的V_(m,m-2,a+1)=xV_(m,m-2,a)；不推出分量缺陷3以上或一般固定标记结论。'
+  - '第249轮见证覆盖四至十二阶45组2235条记录、36个实际平移单元及二至二十四阶276个代数截断单元。唯一见证1178542字节，SHA-256为4b5bcc10a778a47ab7bc03d3d8a524d40f8ec3823b5e19febf9c80f22cb31dfd；四端一致、八项专项双模式及第248轮定向回归通过，第236—248轮40份核心文件哈希不变。'
+  - '第248轮证明固定数值标记源多项式T_(m,j,a)=x^(j+a)sum_(D,c(D)>=j)x^U(D)，故T_(m,j,a+1)=xT_(m,j,a)；实际侧零缺陷精确等价于V_(m,j,a)=x^(j+a)F_(m,j)，但一般实际聚合平移尚未证明。'
+  - '第248轮任意阶闭合两条极值切片：T_(m,m,a)=V_(m,m,a)=x^(binomial(m,2)+m+a)，T_(m,m-1,a)=V_(m,m-1,a)=x^(binomial(m,2)+a)[m]_x。次极值由D_*及D_t的U公式、残项表和连续区间望远镜证明；j=m-2只有有限现象，不登记为定理。'
+  - '第248轮另证D=(10)^m,j=3时U(Psi2(D,3,2))-U(Psi2(D,3,1))=4-m，排除同源字相邻内标记逐点加1律，但不否定跨源字聚合相消。一般固定(j,a)、固定(j,a,S)、全局零缺陷和共同目标值仍未证明。'
+  - '第248轮唯一见证482527字节，SHA-256为416ea8bb528a79882475df543d7e89fa1182ffc33edd44c76bb81115e883d922；主模块、独立端和专项SHA-256分别为aae036688f65dc2d49fc0ddc69af5deb6a9a2221bbb602a0a35e4b1200f54665、be7700a27707ba8a93f1819ed7e84e35782e91de5b6be8e9fda160c8e2b18217、14c4f3b760d6baa4bf5fe749d867c62e10180726937775ccbc5282df1cb45b49。四端一致，八项专项双模式及第247轮定向回归通过；不打包、不合并、不上传、不集中执行全仓测试，不自动开始第249轮。'
+  - '第247轮把第252节三角的i>=2部分严格写成sum_D sum_(1<=a<j<=c(D))x^(U(D)+j+a)，并定义嵌套循环Psi^(2)(D,j,a)=R0S0P1A1B，其中D=P(1A0)S(1B0)R。逆映射恢复L=P(1A0)S、(D,j)=Psi^(-1)(R0L1B)和a=c(P)+1，故任意阶无重无漏覆盖全部深度二字。'
+  - '第247轮由第一次深度零权律与第249节d=1外部交叉公式证明r(D,j,a)=U(D)+j+a-U(y)=a-D_L-D_R-H，H=2N_1(p)+N_2(p)+N_1(a坐标)+2；严格等价于P_m=Q_(m,1)+Q_(m,2)当且仅当sum_y x^U(y)(x^r(y)-1)=0。'
+  - '第247轮有限复核一至九阶18277条记录：固定D和固定(D,j)分别有4037、8308个非零缺陷组，D=101010的缺陷为x^6-x^5；全局、120个固定数值(j,a)组和1398个固定中间字(j,a,S)组缺陷均为零。有限闭合不升级为任意阶目标值、候选234.A—B或一般共同脊椎定理。'
+  - '第247轮唯一见证6893238字节，SHA-256为f3bfcdc82f5a7ef9061078dce0f705975f35ef403767fc6da74df6522220a4b8；主模块、独立端和专项SHA-256分别为4d0f73563038fad398365cf58ae3123509e30ab05b4dba1d4caae460be5278d0、1868142b885a7387cc641697e255db8bae6fa08d97656da8f9d97f6050047585、982b05469c3ca8c923bae4cbd78fffd9ad44cdf7b1fc7b3c0bfe178be523ea1e。四端规范输出一致，八项专项双模式及第246轮九项定向回归通过；不打包、不合并、不上传、不集中执行全仓测试，不自动开始第248轮。'
+  - '第246轮证明固定Dyck字D上的深度一完整A／B标记闭合：固定j时两侧分别为x^(U(D)+j)[j]_x与x^(U(D)+2j-1)[c(D)-j+1]_x；对j求和后，剪切i=a+1、b=j-a-1使两边都成为sum_(1<=i<=j<=c(D))x^(U(D)+i+j-1)。'
+  - '第246轮推出A_scr_(m,1)=B_scr_(m,1)=P_m和A_(m+1,2)=xB_(m+1,1)。该剪切通常改变源字，不违反第245轮逐源字障碍；空P的C,Q切片在二阶有缺陷x^3-x^2，不能独立闭合。'
+  - '第246轮不证明共同值P_m等于Q_(m,1)+Q_(m,2)，故不自动闭合候选234.A—B的深度一目标值接口；一般共同脊椎和、任意k核公式、目标四支递归、一般边际、自然partner和原问题仍未解决。'
+  - '第246轮唯一见证101412字节，SHA-256为b901166a7de8b496c09adeb945877af3fa5c87687254786463e0c222ecf4fe7f；主模块与独立端SHA-256分别为317124c6e91a9fe1d5832460c4cdf4d29bf1b1f9036186e7caa2581d3d58d27e、b1ec2049df161a714458d9ada100a695ea1041d5f73a20d5c5008f1e343e1c07。四端规范输出一致，九项专项双模式通过；16795条循环记录、35072个三角项及有限目标吻合不替代任意阶目标值证明。不打包、不合并、不上传、不集中执行全仓测试；第247轮由用户另行明确授权。'
+  - '第245轮建立唯一／多重最低点的实际支表征和跨分支等价A_(m+1,d+1)=xB_(m+1,d)，并把完整A／B标记双射到共同Catalan脊椎(C,X,Y,Q)。两侧为A=Y0QC1X与B=YQ0C1X，完整指数分别为U(A)+c(Q)和U(B)+c(C)+r-1；B侧由首次最低点旋转、返回切口和同一标记顶点唯一逆恢复。'
+  - '第245轮将权差压成Dyck因子移过一个0的单0插入坐标核，给出完全坐标化的逐记录残项与共同脊椎带符号接口。该接口尚未证明为零；20222条非零逐点残项和36层有限零缺陷都不升级为一般证明或反例。第250节B联合接口保持独立，基层与提升缺陷不得分别置零。'
+  - '第245轮证明每个m>=2的深度一逐源字整多项式运输障碍：(01)^m的A签名为(m-1,m(m+1)/2)，唯一可能的最大返回分量B字(10)^(m-1)01的签名为(m-1,m(m-1)/2+1)，第二坐标恒差m-1。该障碍只排除整源字运输，不证伪跨源字拆分、聚合相等或候选234.A—B。'
+  - '第245轮唯一见证204889字节，SHA-256为fdfefa3592f8c512143f5f0978894e8c8c8acad1294db710485d8efc2dea9fed；主模块与独立端SHA-256分别为d3071dbd148a8a3354761ddd15ca05288cd7fc0a800502e50f8a61d8921d063c、d22d9d5c006d38caad539bd6f7e0cbe9a1a3c930311a329da5b49a1b0873c12c。四端规范输出一致，九项专项双模式通过；26181条共同脊椎记录及有限零缺陷不替代任意阶相消证明。不打包、不合并、不上传、不集中执行全仓测试、不开始第246轮。'
+  - '第244轮建立正确返回槽循环X P(1A0)S 0 C Y到X S 0 P 0 A 1 C Y的任意阶双射，局部坐标为(p,1,a+1,s)-e到(s,p-1,a-2,-1)-e。权差严格分解为内部dinv项I、左右外部交叉D_L,D_R和惩罚H_e；深度一有D_L=0、H_0=j+3+3N_1(a)+N_2(a)及显式右交叉。'
+  - '第244轮把候选234.B化为sum_z x^U(z)(x^c(C_z)-1)+sum_y x^U(y)(x^r_B(y)-1)=0的联合目标侧接口。该接口未证为零，基层与提升缺陷不得分别置零；第243轮A侧接口保持独立，不能混入B账。'
+  - '第244轮唯一见证158952字节，SHA-256为6ae2dda7add7fddf5ffbdbb85d4863b4f5ed94e3dab420b22300b04a44063f6c；主模块与独立端SHA-256分别为8f32355cfbbd93b5945acca9d2f50171a9bda5a9185c18e1aed888db0e099e4b、07c6e806f7e0b59cce960ff96ed5818462316a57f3d9209acaba8fb49ea0185d。四端规范输出一致，八项专项通过；24个系统、5580条公式记录及27个有限B层不替代任意阶相消证明。不打包、不上传、不集中执行全仓测试、不开始第245轮。'
+  - '第243轮建立广义本原循环X P(1A0)S Y到X S0P1A Y的任意阶双射，把权差精确分解为左右外部交叉D_L,D_R和中心惩罚H_d，并将候选234.A化为sum_y x^U(y)(x^r(y)-1)=0的目标侧接口；d=0严格恢复第235节权律，但一般候选仍未证明。'
+  - '第243轮正式撤回各检验层残项均对称的过强判断：一至六阶21个完整提升层中，(5,1),(5,2),(6,1),(6,2),(6,3)五层直方图不对称，排除这些有限层上的残项反转双射；同层多项式缺陷仍为零，故不证伪聚合候选。'
+  - '第243轮唯一见证62071字节，SHA-256为0440023a3fb108ad138c0ed188448594a184eb1b2635c2ddc7d6da6d3cc27243；主模块与独立端SHA-256分别为72add40d8994a0e1721c4da6a15349f2206c94d18e2220459c96bf99175aaa71、f645f48a8a018b51850b19211500166fc709f9094b58e5a5dc81744525260f61。四端规范输出一致，八项专项通过；30个系统、5711条公式记录和21个有限层不替代任意阶加权证明。不打包、不上传、不集中执行全仓测试、不开始第244轮。'
+  - '第242轮对任意固定Raney槽位建立未加权展开双射：把带标记本原分量P(1A0)S展开为P,A,S，逆映射恢复包装并由c(P)恢复标记。该构造保持总半长且覆盖全部下一深度配置，但不宣称逐字保U。'
+  - '第242轮把候选234.A精确化为A^(1)-Q_(m,d+1)=0；候选234.B因未标记项含x^c(C)，必须写成(B^(0)-Q_(m,d))+(B^(1)-Q_(m,d+1))=0。m=2,d=1时两项分别为x^4-x^3与x^3-x^4，均非零而相消，故不得漏掉基层缺陷或要求两项分别为零。'
+  - '第242轮保存中心100101→100011与返回1001→0011的逐点权值反例，只否定逐点运输，不证伪聚合相消。深度1的26条记录、120种固定五槽位置换及3120次比较无存活置换；该有限障碍不排除非置换、块内部重构、非局部或跨深度构造。'
+  - '第242轮唯一见证142059字节，SHA-256为c8b9c02d44c53a30f873aefe9abcfcf3fb6f630a9938dbbd6f8e3bb9beaad066；主模块与独立端SHA-256分别为21db20535865082f48357ce04f4dfc578802fb29065092f946ebc09aa36b55f1、c42232f875f65cae937096ab7121f63aff9da26e85f0b9b811d6c690a60778d7。四端规范输出一致，写后只读复验及八项专项通过；80个展开系统、3688条标记记录和27个有限缺陷层不替代任意阶加权证明。不打包、不上传、不集中执行全仓测试、不开始第243轮。'
+  - '第241轮在字分辨／坐标剖面提升中证明包装后缀、公共基底及本原残项族具有无限Q(x)-秩。阶梯坐标单项t_1...t_n唯一检出1^n0^n；间隔至少3的行族使单项式矩阵只有恒等置换达到最高总次数，故行列式含唯一最高项且非零。该结论不排除非线性、字编码或无限规则基底。'
+  - '第241轮严格区分坍缩层：完整[u^n z]系数通常含多个本原字，k=3,m=2,n=3时为x^(-20)+x^(-19)，不能替成阶梯单项x^(-20)。投影t_a=1可能降秩，故坍缩通用级数的Q(x)-秩未决；提升层行列式不直接下沉。'
+  - '第241轮在d=2、空环境、k>=3的真正原特化中证明S_m=x^(-4k+4)sum_A x^(g_m(A))，g_m=U+kappa(G_m,A)+2N_1+N_2。相邻差分唯一最低项为x^(-4k+2m+9)，本原残项差分唯一最低项为-x^(-4k+2m+11)。基底枢轴与严格递增增量枢轴证明完整S_m、O_m族及坍缩通用族均在Q上无限无关；不声称其Q(x)-秩。'
+  - '第241轮唯一见证35772字节，SHA-256为38927d65f30f23cfb79f877e512b9f98bf5ea60d7ead0af138af36865eb1b0f3；主模块与独立端SHA-256分别为3f0c27d961940e9161fdb6e539c931784eba37a3ec6920ba0693ef728129cfc5、5f271d6a214a2b83da604bf837f6fbf51b1b7ecf9c688058e74b9fa2b2af7efd。四端规范输出一致；69个权字、88组阶梯指数、6个行列式系统、4935个后缀字及9870次直接g核对均为有限复核。未求和剩余p或全体R，不否定跨R相消。不打包、不上传、不集中执行全仓测试、不开始第242轮。'
+  - '第240轮建立通用双上下文剖面分解S-hat(Y,X)=omega(YX)U(theta(Y,X))，其中theta_a同时记录左上下文坐标a,a+1与右上下文坐标a,a-1的重数。局部权满足eta(XY)=x^kappa(X,Y)eta(X)eta(Y)，外部线性形式完整保留。'
+  - '第240轮证明部分前缀运输的公共基底不变量：theta_a(Y_p,X_p)=x^(-p1_(a=1))theta_a(R,空)，而c(A)=N_1(A)，故z到x^pz的移位与坐标1替换严格抵消。所有切口共用K_R，第239轮表层上下文和q-移位的分裂在深层剖面中消去。'
+  - '第240轮将r,s双指标严格化为两个几何内层和，但未求和剩余p或全体R。另在d=1对任意k,m构造包装上下文：低坐标截断、半长、分量数、U和基底权均相同，完整u^(m+1)z系数最低x次数却分别为-2k与-2k+1，否决一般有限坐标截断状态。'
+  - '第240轮唯一见证24944字节，SHA-256为c1c243639cbd438c9425040376cf0cb9d4d246eea0ee47716bddb228e1cb559f；主模块与独立端SHA-256分别为0015f86733796f86c7be054043f7ebcf61b5db521bb66765869d8394f597cb16、e536c425cd7c33dfbe7b559cafea49e99548391269d4709383c82d8e058e7729。四端规范输出一致；92个分解系统、114个运输切口、36个双指标系统及16组完整系数反例均为有限复核。不打包、不上传、不集中执行全仓测试、不开始第241轮。'
+  - '第239轮任意阶证明本原转移J_E(P)w_(-1,E)(PY)=x^(2d-1+c(Y)-c(X))w_(-1,E)(YX)，其中P=1X0；首返统计量、tau_d有限差、环境交叉及有符号外部向量均逐项抵消。由此同块轨道z_r=x^(-2d-j)w_(-1,E)(D)乘积_(u=0)^(r-1)J_E(B_u)，不再以w(RA)为公共因子。'
+  - '第239轮建立双上下文后缀q-移位递归、部分及全前缀运输和首返上下文指标方程组。正确alpha_p=pj-p(p+1)/2+sum_(i=1)^p(p-i-1)c(Q_i)；探索候选i-2系数在144个全前缀情形中失败32组，修正式由任意阶指数求和证明。首返方程仍生成任意右上下文XQ，不能称为有限标量闭式。'
+  - '第239轮精确保留残项障碍：F_R含所有部分前缀乘积，各项运输后左余段、右上下文和q-移位均不同；全前缀抽出会留下逆后缀跳跃。R=1100时F_R=x^2(J-1)，在多项式环中不能被J整除，故公共全前缀因子捷径不成立，但不否定所有更丰富基底方法。'
+  - '第239轮唯一见证11200字节，SHA-256为fe2e3433e4c85a3afe2dbfc6cd50169e52b0485469292bf961d5ceea459cd80c；主模块与独立端SHA-256分别为d1442a05a8f3b6f7ab99b2bff2782e223dc9b01acb683314a798a1b781636c86、73aa5c6d1d84f8f93319472f361b9ac73be8022fc2177d4a9e9eafff18d1dd2f。四端规范输出一致；2016组系统转移、1620组较大转移、220条同块轨道、410个状态、352项部分运输及各截断系统均为有限复核。不打包、不上传、不集中执行全仓测试、不开始第240轮。'
+  - '第238轮任意阶证明初值单块律z_1=x^(-1-c(A))w_(-1,E)(RA)。特殊骨架tau_d(t)在t<d时为2d+1-2t、t=d时为1、t>d时为0，且sigma_(1,d)(t)=tau_d(t)-1_(t=1)；拼接统计量与消失的两块交叉精确抵消，环境和外部形式不变。'
+  - '第238轮建立D与(T,j)的零高度切口双射，证明z_r(T,j)=z_1(T,j)乘积_(u<r)J_E(P_u)，并把轨道残项严格分离为前缀轨道因子与后缀Dyck拼接和。后缀生成函数仍未闭合，故不把该归约称为任意k核证明。'
+  - '第238轮显式否决两条路线：本原分量循环旋转后不能直接套用r=1初值公式；半长、面积、U相同的R_1=1110100010与R_2=1101011000对后缀10的交叉数为3和4，在k=6,d=12时单块权常数分别为-10和-9，故(n,area,U)标量后缀状态信息不足。'
+  - '第238轮唯一见证9507字节，SHA-256为6b852cf3bdd5567d54b071697f020a07aa2c59170f47420806a0d50da41a0c6e；主模块与独立端SHA-256分别为2018279a85dcab677dea752170aaa2cfa8b2ecd474f658adccbd3cd3a282b55a、1aaef03e2653b409c043082bba6861dd9a26b2cc931e4e44e59f51e428bfb904。四端规范输出一致；1008组系统初值、260组较大初值、196个切口往返、410个前缀状态和220条残项恒等式均为有限复核。不打包、不上传、不集中执行全仓测试、不开始第239轮。'
+  - '第237轮任意阶证明k>=2、任意正深度和任意旧窗口环境的轨道相邻状态坐标跳跃律：常数含-c(E_-2)与两层深度截断面积，外部为L_(a+1)-L_(a+3)+R_a-R_(a+2)，左右环境坐标分别给出ell_x和rho_x有限差。公式与C,S,R′无关，稳定时phi_d(a)=min(a,2)。'
+  - '第237轮将跳跃律化为z_r=z_1乘积J_E(B_s)及O(D,E)=sum B_i(z_i-z_(i-1))，其中B_i=x^i[h_i]_x[c-h_i]_x；在所选位置i=p+2、c=p+q+2时为x^(p+2)[p+1]_x[q+1]_x。初值z_1生成函数和全分量序列求和仍未闭合，故任意k核公式仍未证明。'
+  - '第237轮唯一见证9843字节，SHA-256为5a4c8cbe129ff82b6238bb204bac4ae4b9037a5592d41362c5a1c2eab4d09e2b；主模块与独立端SHA-256分别为131cf1fdf5201ff4372459be7a7f79ee760fe518fc8ff02df5af93479e25759f、612ada09cd4ef247fe411e8204a505c850f440e5cecb0e4e3cbaa490bcab8117。四端规范输出一致。1512组系统跳跃、200组较大本原块、180组轨道跳跃及k=2,3,4外部向量分组均为有限复核，不是任意k核证明。不打包、不上传、不集中执行全仓测试、不开始第238轮。'
+  - '第236轮对1<=k<=5、任意深度和任意外部环境证明核缺陷K_k=x^(U_0+2kd-k(k-1))(1-x^(c(L)+c(T)))。稳定深度d>=2k使用纯整数坐标和任意外部线性形式，全部1<=d<2k由25个完整低深度分支闭合；五层稳定行数2,14,110,910,7752及残项2,12,88,700,5814均严格压缩为两项。'
+  - '第236轮由扩展引理和核归纳证明自然窗口Omega_k=[-k-1,k]恒等至k=5，并推出完整Raney窗口上总半长m<=5的两种标记多项式相等。任意k核公式仍只是候选；其任意k版本仅以条件定理登记，不能推出与Q_(m,d)+Q_(m,d+1)的一般相等。八对两块配对分解为六对中心本原循环和两对交叉修复，不构成任意粒子数配对。'
+  - '第236轮唯一见证84556字节，SHA-256为a8b5303d933f9fcf8ae104f5b19d48864eb37f4ab310c6e1951dbe35fbffdb61；主模块与独立端SHA-256分别为2fdbd6775e4696e83bd5ec496ea813a3e1552e28c0f69577222d6c4eddaaa3b4、77bbd5b1a1c6d0d20619393cc81e577c77056110ceb0a095296a1a0972ffc2b5。四端规范输出一致。任意k包含最小性、一般q-Raney候选、目标递归、一般边际和原问题仍未解决。不打包、不上传、不集中执行全仓测试、不开始第237轮。'
+  - '第235轮任意阶证明自然六窗口内总Dyck半长2的两种候选和在任意外部环境下相等。27种配置中14种逐字相消、13种活跃，16个带符号残项组成8对精确权值配对；d=3为直接基底，d>=4为纯整数二次坐标证明，d=1,2由完整窗口直接基底闭合。外部通用性使用左侧差异至多4而外部至少5、右侧差异至多3而外部至少4的坐标屏障，不依赖位置距离。'
+  - '第235轮任意阶证明六窗口的六个位置在包含意义下逐个必要，六种删位置统一缺陷由d=3,4直接基底及d>=5各20行整数证书闭合；这不证明一切通用窗口都包含六窗口，也不证明任意形状窗口的全局最小基数。唯一见证202572字节，SHA-256为269c3f2fafdc971d3497d92610087d6fbec7a63537e6c8aec99403ddc34974a9；四端规范输出一致。348组外部环境重放仅作有限复核。更高粒子数窗口律、一般递归接口和原问题仍未解决。不打包、不上传、不集中执行全仓测试、不开始第236轮。'
+  - '第234轮任意阶证明一块窗口缺陷A-B=x^(U0+2d)(1-x^chi)，chi=c(P)+c(S)，并刻划最小通用窗口为实际存在的P,R,C,S四联块；漏掉任一敏感邻块时，把该外块固定为10即得非零反例。'
+  - '第234轮以十四项整数坐标证书证明：固定下一外块T=10且窗口内半长为2时，同一四窗口缺陷为x^(d^2+6d-6)-x^(d^2+6d-5)。d=2,3为直接基底，d>=4为统一坐标证明；d=2的P=1100行实际U=7而统一公式给6，已单列。此结果只否定固定四窗口原样递归，不证伪一般q-Raney候选或一切扩大窗口。'
+  - '第234轮唯一见证558737字节，SHA-256为3905b1b0ba1ee8981bac353d2e91f8956ea7857ff5684e7db2d03741cfb2dc27；主模块与独立端SHA-256分别为01f13facbc921e391cab1b750a55d7be82560757fc05f47478e4bb0b4ace100e、ae655c5250e8fddc9d1ce96a51519fa015fd5ef3c155df0e9cef8ad138d5d24d。465组一块有限复核和d=4至9坐标回归均非任意阶证明前提。一般恒等式、目标递归和原问题仍未解决。不打包、不上传、不集中执行全仓测试、不开始第235轮。'
+  - '第233轮任意阶证明nu(D)=c(D)及正深度M=alpha，并给出余深度3完整配置分类、精确U层和候选234.A、234.B闭包。d>=5时，最低额外式、返回额外式与第231轮下一层目标的三个差式分子均为空；d<=4由直接分类闭合。有限枚举不是任意阶证明前提。'
+  - '第233轮唯一见证6448288字节，SHA-256为31655baa9874b73c3651889498fe32c80d2d47e6416d4faa264e4e45305b5bcb；主模块与独立端SHA-256分别为cd8ca38e834edfa1b259b9e19a6650bd15c23dcbf12b11224e2d47d9e51b7962、9d6c5f38749e2ce0b195cd537b6d53d887f01512c67a6d56802c2ccbba90afe1。显式证书覆盖24330字，三至九阶66188字穷举仅作无遗漏复核。一般余深度、目标递归、一般边际和原问题仍未解决。不打包、不上传、不集中执行全仓测试、不开始第234轮。'
+  - '第232轮任意阶证明任意Raney Dyck块配置的坐标和U算子：新坐标为v_i+b_r(D_i)，v_i=-i(i<=d)或i-2d(i>d)，旧坐标保持1-d,...,0；U=d^2加全部单块项与两两交叉项，无三元相互作用。后缀误用beta_i+s_i曾在100110上把正确坐标1错写为2，已作为推导反例保留。'
+  - '第232轮任意阶证明D_z=D_(d-1)、c_z=c(D_(d-1))、M=1+nu(D_d)，并把两条一般q-Raney候选精确归约为同一U权下带[c(D_d)+1]_x或x^nu(D_d)[c(D_(d-1))+1]_x的Raney配置和。余深度3在3<=m<=12的5645字上仍吻合，三至九阶66188字穷举确认1638个余深度三字无遗漏，但不登记余深度3定理。唯一见证1466539字节，SHA-256为7af2f6f18e23c461347c53b83ddff8efb84cc4aa0b755aae07bc310b57f95cb1。不打包、不上传、不集中执行全仓测试、不开始第233轮。'
+  - '第231轮由Raney块插入任意阶完整分类余深度2的m(2m-3)个字，给出单块与双块的精确U增量及Q_(m,m-2)=x^(d^2)(L_d+x^(2d+1)K_d)。先前对称梯形拟合被正式否定：m=3时实际系数为1,2,2,2,1,1而非1,2,2,2,2,1；正确系数右尾为...,2,2,1,1。'
+  - '第231轮任意阶证明候选234.A和234.B在d=m-2时都成立。最低标记的中心额外项覆盖每个相对指数2d+1,...,4d+3一次；返回标记的带符号边界项相消后得到同一区间。显式证书覆盖2<=m<=20的5111字，完整枚举二至九阶66194字核对436个余深度二字无遗漏；有限计算不是证明前提。唯一见证1603949字节，SHA-256为59683fdcc823dc0f8c5ecb612875b03ff5ba89b5d5aff08f37a09b38ace4d965。一般余深度、目标递归、一般边际和原问题仍未解决。不打包、不上传GitHub、不集中执行全仓测试、不开始第232轮。'
+  - '第230轮由典范Raney分解任意阶完整分类余深度1的2m-1个字，给出Q_(m,m-1)的显式三项公式、Q_(m,m)=x^(m^2)，并证明候选234.A和234.B在d=m-1时都逐系数成立。最低标记只有中心字多出一项；返回标记由倒数第二前缀字的c=1和中心字的M=2精确衔接。'
+  - '第230轮显式证书覆盖1<=m<=64的4096个余深度一字，并完整枚举一至九阶66196个平衡字核对无遗漏；有限计算不是任意阶证明前提。整体外循环在0101到1001上深度不升且U由3降为2，明确否定该推广。唯一见证2224128字节，SHA-256为e94cf4322838a66b915c554ff83d3efcfae4cac1fc76d580f9551bebc20fb05a；四端逐规范字节一致。一般深度或一般余深度候选、目标递归、一般边际和原问题仍未解决。不打包、不上传GitHub、不集中执行全仓测试、不开始第231轮。'
+  - '第229轮任意阶证明所有深度字的首次下降—最后上升典范Raney分解：w=D_0 0 D_1 0...0 D_d 1 D_(d+1) 1...1 D_(2d)， alpha(w)=c(D_d)+1，且W_d(u)=u^d C(u)^(2d+1)、W_(d+1)=(C-1)W_d。该分解给出统一Dyck因子坐标，但普通Catalan多项式乘法不保持U。'
+  - '第229轮构造带本原分量标记的Dyck字到深度1平衡字的循环双射Psi，证明dinv不变、A^-增加j、U增加j，从而任意阶闭合候选234.A的d=0基底。两条一般深度候选在一至十一阶956384字、1830269最低标记、1539759返回标记上逐系数吻合，仅属有限证据；只替换中心因子的两个反例否定直接推广。唯一见证684380字节，SHA-256为0ad162dc79b950444ec4c63e92e7c9b10bebb7cd1a1681efcb5dbb8af2898b06；四端研究阶段输出逐规范字节一致。目标递归、一般边际、自然partner和原问题仍未解决。不打包、不上传GitHub、不集中执行全仓测试、不开始第230轮。'
+  - '第228轮任意阶证明最低顶点标记与任意Dyck高度顶点的旋转双射及alpha平移；同深度合法切口由首次最低点前Dyck因子的零高度顶点穷尽，且第j个切口满足K=j，故B支化为x^(U+M-1)[c_z+1]_x。两类标记在x=1均由z^(2d)C(z^2)^(2d+2)给出，共同计数为q_(m,d)+q_(m,d+1)=(d+1)/(m+1)binomial(2m+2,m-d)。'
+  - '第228轮把目标四支递归充分归约为两条同阶q-Raney候选；一至十阶250952字、478191最低标记、395693返回标记及54个递归单元逐系数吻合，但一般x恒等式仍未证明。末本原分量嵌入在100101上深度提升而U增量0、所需增量1，明确否定保权希望。唯一见证624139字节，SHA-256为f5356088667b581577e2fbbddb73771ca054a756983dafbb168b3f080ebd4548；四端逐规范字节一致。目标递归、一般边际、自然partner和原问题仍未解决。不打包、不上传GitHub、不集中执行全仓测试、不开始第229轮。'
+  - '第227轮任意阶证明首次最低谷删除的完整逆像分类：父深度r-1时全部最低切口按j给出C=j，父深度r时仅首次旧最低点前的高度1-r切口合法且C=M+K。由此得到含alpha,M,K的精确A+B递归并无损扣出F支；另建立正深度字与末本原分量内标记Dyck顶点的旋转双射，证明b坐标循环移动减r及精确U增量、相邻高度计数公式。'
+  - '第227轮有限回归覆盖一至九阶66196字、285861个全切口、59279个逆像及同数标记Dyck顶点；二至七阶21个非平凡单元均否定所猜A/B直接配对，但只否定该分组，不否定实际总递归。唯一见证41915字节，SHA-256为9d0bcc52748c7dcdccb030a9422e55f8f4941275ab2d9e02cfb6707661f12eed；四端逐规范字节一致。目标四支递归、一般边际、自然partner和原问题仍未解决。不打包、不上传GitHub、不集中执行全仓测试、不开始第228轮。'
+  - '第226轮证明首次最低谷01删除的任意阶精确公式：新坐标m=1-r，父深度仅为r或r-1，Delta U=2r-1+C，C=N_m+N_(m+1)^before；同深度父字强制C>=1，零交叉恰为上一深度F像。普通Dyck层U=0/1分别由Z_m与E_(m,j)穷举分类。'
+  - '第226轮进一步证明每层最小U恰为r^2且最小字0^r1^n0^(n-r)唯一；对1<=r<n，U=r^2+1的全部字为1^(n-r)0^n1^r及0^r1^(n-j)01^j0^(n-r-1)，系数n-r。唯一见证41918字节，SHA-256为c343a5e5e848b429aa80417be3fdc4184580f9394039daa140d3a051763f7850；四端逐规范字节一致。完整Q_(n,r)递归及一般边际仍未证；深度层第二低项不等于面积目标个体第二指数。不打包、不上传GitHub、不集中执行全仓测试、不开始第227轮。'
   - '第225轮证明Oblomkov深度r=1-min b_i及一般成对插入公式：切口高度h处插入01/10分别新增b=h/h+1，旧坐标不变，U增量由新增A^-项与交叉dinv精确给出，深度不降低。首次最低点01插入给出深度增1、U增2r+1的保权单射，精确实现下降支。'
   - '第225轮另证明：保持旧坐标并新增旧最低坐标的任意插入至少有一个交叉dinv，故不能给同深度2r-1；首次最低点10插入增量为(2r-1)+N_m+N_(m+1)^before，恰为2r的源字集精确等于上一阶01嵌入像。完整Q_(n,r)递归及一般边际仍未证。唯一见证12484字节，SHA-256为624e69447bb3d601ad01aa014e839ca121d0686378bcf4f661acb5530d76192c；四端逐规范字节一致。不打包、不上传GitHub、不集中执行全仓测试、不开始第226轮。'
   - '第224轮研究Oblomkov U单变量边际，不重开固定AST_B接口。任意阶证明包括深度r=-min h、隧道未匹配D数等于深度、左旋深度增减律、b坐标律及U精确增量。目标侧正确q-ballot面积层R_(n,r)=q^(-rho)B_(n+r,n-r)满足二步递归；若实际Q_(n,r)满足同递归，则由Q_(n,0)=C_n归纳得到任意阶边际。该假设尚未证明，一般边际仍未决。'
@@ -3653,3 +3729,1638 @@ claims:
         sha256: "624e69447bb3d601ad01aa014e839ca121d0686378bcf4f661acb5530d76192c"
     depends_on: [T420, T421, T425, T426, T427, T428]
     boundary: "有限回归不是任意阶证明的逻辑前提。完整Q_(n,r)递归、一般阶边际、自然partner、实际个体第二指数、任意阶实际保存目标、完整目标分解和原问题均未解决。不打包、不上传GitHub、不集中执行全仓测试、不自动开始第226轮。"
+
+
+  - id: T430
+    title: Oblomkov首次最低谷01删除的父深度、精确权值与零交叉F支判据
+    type: arbitrary_order_theorem
+    status: proved_first_valley_deletion_coordinate_crossing_and_F_branch_formulas
+    orders: "所有n>=1、所有深度1<=r<=n的平衡字；空父字按B_0约定处理；一至十阶227239次删除仅作有限回归"
+    assumptions:
+      - "t为首次最低高度切口，删除其两侧01得到z；恢复切口前有k个1，m=1-r"
+      - "N_m统计z的全部m坐标，N_(m+1)^before只统计恢复切口之前的m+1坐标"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第232.1节定理232.1及公式232.1—232.5。最低性迫使谷底为01，父深度仅为r-1或r；一般插入公式化为Delta U=2r-1+C。父深度r时旧m坐标仍存在，故C>=1且Delta U>=2r。C=0等价于父深度r-1且切口为父字首次最低点，即w=F(z)。"
+    code: ["src/typeb/transport/oblomkov_valley_lowest_terms.py::first_valley_deletion_certificate", "src/typeb/transport/oblomkov_valley_lowest_terms.py::order_census", "测试/只读Oblomkov最低谷删除与最低两项验证.py::first_valley_deletion_certificate"]
+    witnesses:
+      - path: "见证/运输/oblomkov-valley-lowest-terms.json"
+        sha256: "c343a5e5e848b429aa80417be3fdc4184580f9394039daa140d3a051763f7850"
+    depends_on: [T425, T426, T427]
+    boundary: "删除只直接看到父深度r-1与r，未覆盖目标递归的旧深度r+1源支；高权项的切口与交叉项仍不能压成统一平移，完整递归未证。"
+
+  - id: T431
+    title: 普通Dyck层dinv一等于零与一的谷匹配穷举分类
+    type: arbitrary_order_theorem
+    status: proved_dyck_low_dinv_zero_and_one_classification
+    orders: "所有m>=1的U=0基底及所有m>=2的U=1基底；一至十阶Dyck字仅作有限回归"
+    assumptions:
+      - "深度0层为普通Dyck字，所有b_i>=1，故U=dinv_1"
+      - "Z_m=1^m0^m，E_(m,j)=1^(m-j)01^j0^(m-1)，1<=j<=m-1"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第232.2节定理232.2及公式232.6—232.9。每个01谷由通常Dyck匹配强制一个相等b坐标的dinv对，故dinv至少为谷数。无谷给Z_m；一谷字1^a0^b1^c0^d若b>=2则至少两个交叉对，故dinv=1强制b=1并恰为E_(m,j)，反向仅有一个对。"
+    code: ["src/typeb/transport/oblomkov_valley_lowest_terms.py::base_zero", "src/typeb/transport/oblomkov_valley_lowest_terms.py::base_second", "src/typeb/transport/oblomkov_valley_lowest_terms.py::dyck_low_dinv_certificate", "测试/只读Oblomkov最低谷删除与最低两项验证.py::dyck_low_dinv_certificate"]
+    witnesses:
+      - path: "见证/运输/oblomkov-valley-lowest-terms.json"
+        sha256: "c343a5e5e848b429aa80417be3fdc4184580f9394039daa140d3a051763f7850"
+    depends_on: [T416, T425]
+    boundary: "只分类普通Dyck层的最低两个dinv值，不给出一般普通Dyck多项式的第三项或完整系数公式。"
+
+  - id: T432
+    title: 每个Oblomkov深度层最小U等于r平方且最小字唯一
+    type: arbitrary_order_theorem
+    status: proved_layer_minimum_r_squared_and_unique_equality_word
+    orders: "所有n>=1及0<=r<=n；一至十阶65层仅作有限回归"
+    assumptions:
+      - "Q_(n,r)为深度r平衡字的U生成函数，Z_0为空字且F(空)=01"
+      - "w_(n,r)^min=0^r1^n0^(n-r)=F^r(Z_(n-r))"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第232.3节定理232.3及公式232.10—232.12。对首次最低谷删除归纳：同深度父字给U>=r^2+2r，降深度父字给U>=(r-1)^2+2r-1+C>=r^2。等号强制父字最小、C=0及w=F(z)，由父字唯一和F单射得到唯一性；显式F轨道给存在性。"
+    code: ["src/typeb/transport/oblomkov_valley_lowest_terms.py::minimum_word", "src/typeb/transport/oblomkov_valley_lowest_terms.py::check_lowest_f_orbits", "src/typeb/transport/oblomkov_valley_lowest_terms.py::order_census", "测试/只读Oblomkov最低谷删除与最低两项验证.py::minimum_word"]
+    witnesses:
+      - path: "见证/运输/oblomkov-valley-lowest-terms.json"
+        sha256: "c343a5e5e848b429aa80417be3fdc4184580f9394039daa140d3a051763f7850"
+    depends_on: [T430, T431]
+    boundary: "最低指数及唯一最小字不决定同层其余系数，也不单独推出完整深度递归、面积边际或自然partner。"
+
+  - id: T433
+    title: 正深度层第二低指数的完整显式等号字与n减r系数
+    type: arbitrary_order_theorem
+    status: proved_second_lowest_layer_term_complete_words_and_coefficient
+    orders: "所有1<=r<n；r=n时Q_(n,n)=x^(n^2)；一至十阶有限集合比较只作回归"
+    assumptions:
+      - "m=n-r>=1，A_(n,r)=1^m0^n1^r=F^(r-1)(Z_m01)"
+      - "B_(n,r,j)=0^r1^(n-j)01^j0^(m-1)=F^r(E_(m,j))，1<=j<=m-1"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第232.4节定理232.4及公式232.13—232.18。删除后同深度父字被r^2+2r排除，故1=(U(z)-(r-1)^2)+C。C=0递归上一深度第二项；C=1强制最小父字且只可能r=1末端高度0插入。反向构造均合法，确定性删除签名与F单射排除重复，故总数1+(m-1)=n-r。"
+    code: ["src/typeb/transport/oblomkov_valley_lowest_terms.py::exceptional_second_word", "src/typeb/transport/oblomkov_valley_lowest_terms.py::ordinary_second_word", "src/typeb/transport/oblomkov_valley_lowest_terms.py::expected_second_words", "src/typeb/transport/oblomkov_valley_lowest_terms.py::check_lowest_f_orbits", "测试/只读Oblomkov最低谷删除与最低两项验证.py::expected_second_words"]
+    witnesses:
+      - path: "见证/运输/oblomkov-valley-lowest-terms.json"
+        sha256: "c343a5e5e848b429aa80417be3fdc4184580f9394039daa140d3a051763f7850"
+    depends_on: [T430, T431, T432]
+    boundary: "这里解决的是U深度层生成函数的第二低指数，不是原Type B面积目标的实际个体第二指数；不推出完整Q_(n,r)递归或一般阶面积边际。"
+
+  - id: T434
+    title: 第226轮四端证据、六十五层最低两项普查与完整递归未决边界
+    type: engineering_certificate_with_finite_computation
+    status: verified_four_end_consistency_and_lowest_two_terms_with_unclosed_recurrence
+    orders: "一至十阶全部250952字、65个深度层、227239次最低谷删除及615次最低项F轨道回放"
+    assumptions:
+      - "主端调用既有Oblomkov统计、深度和插入接口；独立端只使用标准库并重新生成全部对象"
+      - "公共检查使用显式require；唯一见证只在四端一致后首次写入，不覆盖旧见证、不用--force"
+      - "只运行本轮聚焦专项及直接前序定向回归，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第232.7节及第226轮日志。逐字重放坐标、父深度、交叉项、零交叉F往返、最小字与第二项显式集合。唯一见证41918字节，SHA-256为c343a5e5e848b429aa80417be3fdc4184580f9394039daa140d3a051763f7850；主模块与独立端SHA-256分别为4b51c9da70d43d59bad19f282c2c5162eb2101c13db88e10ea20d36150640879、390e3ccc784aff37e5ab7090d128486a20394cf8c520ff5dc196a94ba7a3e0ba。"
+    code: ["src/typeb/transport/oblomkov_valley_lowest_terms.py::build_analysis", "src/typeb/transport/oblomkov_valley_lowest_terms.py::write_new", "src/typeb/transport/oblomkov_valley_lowest_terms.py::verify_witness", "测试/只读Oblomkov最低谷删除与最低两项验证.py::main", "测试/test_oblomkov_valley_lowest_terms.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-valley-lowest-terms.json"
+        sha256: "c343a5e5e848b429aa80417be3fdc4184580f9394039daa140d3a051763f7850"
+    depends_on: [T427, T429, T430, T431, T432, T433]
+    boundary: "有限回归不是任意阶证明的逻辑前提。完整Q_(n,r)递归、一般阶边际、自然partner、面积目标实际个体第二指数、任意阶实际保存目标、完整目标分解和原问题均未解决。不打包、不上传GitHub、不集中执行全仓测试、不自动开始第227轮。"
+
+
+  - id: T435
+    title: Oblomkov首次最低谷删除的两类完整逆像与最低切口权值律
+    type: arbitrary_order_theorem
+    status: proved_complete_inverse_classification_with_indexed_crossings
+    orders: "所有n>=1、1<=r<=n及全部父字切口；空父字按B_0约定；一至九阶285861个切口仅作有限回归"
+    assumptions:
+      - "父深度r-1时按最低高度切口顺序从0编号j，alpha(z)为最低切口总数"
+      - "父深度r时M=N_(1-r)，K=N_(2-r)^before，合法切口必须位于首次旧最低点之前且高度为1-r"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第233.1节定理233.1。插入只新添局部低谷；定理232.1强制父深度与恢复高度。父深度r-1时每个最低切口产生唯一新最低点，且第j个切口之前恰有j个次低坐标贡献，故Delta U=2r-1+j。父深度r时首次性等价于切口在首次旧最低点之前，Delta U=2r+M-1+K。必要性与充分性同时给出无重无漏分类。"
+    code: ["src/typeb/transport/oblomkov_valley_inverse_rotation.py::minimum_cuts", "src/typeb/transport/oblomkov_valley_inverse_rotation.py::same_depth_cuts", "src/typeb/transport/oblomkov_valley_inverse_rotation.py::inverse_insertion_certificate", "测试/只读Oblomkov最低谷逆像与旋转验证.py::inverse_insertion_certificate"]
+    witnesses:
+      - path: "见证/运输/oblomkov-valley-inverse-rotation.json"
+        sha256: "9d0bcc52748c7dcdccb030a9422e55f8f4941275ab2d9e02cfb6707661f12eed"
+    depends_on: [T425, T427, T430]
+    boundary: "完整逆像仍依赖最低切口与相邻坐标数据；同深度但非首次最低点的插入不属于该删除算子的逆像，不能混并为统一平移。"
+
+  - id: T436
+    title: 首次最低谷删除的精确A加B细化递归与F支无损扣除
+    type: arbitrary_order_theorem
+    status: proved_refined_actual_deletion_recursion_and_extra_A_formula
+    orders: "所有n>=1、1<=r<=n；越界层为零；一至九阶54个深度层仅作有限回归"
+    assumptions:
+      - "A/B分别按父深度r-1/r求和，T_r(z)为定理233.1的同深度合法切口集合"
+      - "多项式减法逐项非负；F支对应父深度下降类的j=0项"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第233.2节定理233.2及公式233.4—233.8。A=x^(2r-1)sum_z x^U(1+...+x^(alpha-1))，B=x^(2r)sum_z x^U sum_t x^(M-1+K)，且Q=A+B。A的j=0项恰为x^(2r-1)Q_(n-1,r-1)，故剩余额外A只含j>=1。空父字给Q_(1,1)=x。"
+    code: ["src/typeb/transport/oblomkov_valley_inverse_rotation.py::order_census", "src/typeb/transport/oblomkov_valley_inverse_rotation.py::subtract_counter", "测试/只读Oblomkov最低谷逆像与旋转验证.py::order_census"]
+    witnesses:
+      - path: "见证/运输/oblomkov-valley-inverse-rotation.json"
+        sha256: "9d0bcc52748c7dcdccb030a9422e55f8f4941275ab2d9e02cfb6707661f12eed"
+    depends_on: [T427, T430, T435]
+    boundary: "这是含alpha、M、K及切口集合的完整实际删除递归，不是目标四支二步递归；一般阶边际仍未证。"
+
+  - id: T437
+    title: 正深度平衡字与末本原分量标记Dyck顶点的旋转双射及坐标律
+    type: arbitrary_order_theorem
+    status: proved_marked_dyck_rotation_bijection_and_b_coordinate_law
+    orders: "所有n>=1及1<=r<=n；一至九阶59279个正深度字与标记顶点仅作有限回归"
+    assumptions:
+      - "M_(n,r)由Dyck字y及高度r切口j组成，且j后直到终端前严格正"
+      - "rho(y,j)=y[j:]+y[:j]，逆映射在首次最低点旋转；k为切口前1数"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第233.3节定理233.3及公式233.9—233.11。首次最低点旋转给Dyck字及严格正后缀，反向旋转深度为r且首次最低点在拼接处，两构造互逆。切口前k个1、ell个0满足k-ell=r；前后缀所有1的坐标均减r，顺序循环移动为b_(k+1),...,b_n,b_1,...,b_k。"
+    code: ["src/typeb/transport/oblomkov_valley_inverse_rotation.py::marked_cuts", "src/typeb/transport/oblomkov_valley_inverse_rotation.py::marked_dyck_certificate", "测试/只读Oblomkov最低谷逆像与旋转验证.py::marked_dyck_certificate"]
+    witnesses:
+      - path: "见证/运输/oblomkov-valley-inverse-rotation.json"
+        sha256: "9d0bcc52748c7dcdccb030a9422e55f8f4941275ab2d9e02cfb6707661f12eed"
+    depends_on: [T420, T425]
+    boundary: "唯一性来自首次最低点和标记切口，不声称任意循环轨道只有唯一Dyck代表；双射本身尚未给出目标ballot反演公式。"
+
+  - id: T438
+    title: 标记Dyck旋转的精确U增量与相邻高度计数公式
+    type: arbitrary_order_theorem
+    status: proved_rotation_U_delta_and_level_count_cross_formula
+    orders: "所有合法标记Dyck切口；一至九阶59279次旋转仅作有限回归"
+    assumptions:
+      - "X_j为旋转后减旋转前的跨切口dinv差，N_(<=r)与L_r统计原Dyck字b_i<=r"
+      - "a_h与T_h分别为切口前缀和全字中从高度h出发的1数"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第233.4节定理233.4及公式233.12—233.15。前缀和后缀内部dinv不变，跨切口差为X_j；负坐标恰来自b_i<=r，给2rN_(<=r)+L_r。相同高度跨切口贡献抵消，X_j=sum_h(a_h c_(h+1)-a_(h+1)c_h)，代入c=T-a并消去a_h a_(h+1)，得sum_h(a_hT_(h+1)-a_(h+1)T_h)。"
+    code: ["src/typeb/transport/oblomkov_valley_inverse_rotation.py::marked_dyck_certificate", "测试/只读Oblomkov最低谷逆像与旋转验证.py::marked_dyck_certificate"]
+    witnesses:
+      - path: "见证/运输/oblomkov-valley-inverse-rotation.json"
+        sha256: "9d0bcc52748c7dcdccb030a9422e55f8f4941275ab2d9e02cfb6707661f12eed"
+    depends_on: [T416, T437]
+    boundary: "精确逐字公式仍含切口和高度分层，不等于ballot普通反演，也不单独推出目标四支递归或一般阶面积边际。"
+
+  - id: T439
+    title: 删除两支与目标四支直接配对的二至七阶有限障碍
+    type: finite_combinatorial_obstruction
+    status: direct_A_B_pairing_fails_in_all_21_nontrivial_tested_cells
+    orders: "二至七阶27个递归单元；其中21个非平凡单元均失败，6个r=n平凡边界成立"
+    assumptions:
+      - "实际A/B按首次最低谷删除后的父深度分组"
+      - "比较对象仅为明确猜测A=down+up与B=two_same，不读取保存目标系数"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第233.5节。二阶r=1已有实际A=x+x^2、B=x^3，而猜测分别给x与x^2+x^3。完整有限重放记录27个单元；21个非平凡单元两种配对均不成立。该结果不排除其他分组，也不否定实际总递归。"
+    code: ["src/typeb/transport/oblomkov_valley_inverse_rotation.py::pairing_obstructions", "测试/只读Oblomkov最低谷逆像与旋转验证.py::pairing_obstructions"]
+    witnesses:
+      - path: "见证/运输/oblomkov-valley-inverse-rotation.json"
+        sha256: "9d0bcc52748c7dcdccb030a9422e55f8f4941275ab2d9e02cfb6707661f12eed"
+    depends_on: [T421, T430, T435, T436]
+    boundary: "仅是否定明确直接配对的有限证据，不是任意阶不可能性定理，不证伪实际Q_(n,r)二步递归或其他双射。"
+
+  - id: T440
+    title: 第227轮四端证据、全切口与标记旋转普查及目标递归未决边界
+    type: engineering_certificate_with_finite_computation
+    status: verified_four_end_consistency_inverse_rotation_and_unclosed_target_recurrence
+    orders: "一至九阶66196字、54层、285861个全切口、59279个逆像及59279个标记Dyck顶点；配对障碍二至七阶"
+    assumptions:
+      - "主端调用既有Oblomkov统计与深度接口；独立端只用标准库并重新生成全部对象"
+      - "公共检查使用显式require；唯一见证只在四端一致后首次写入，不覆盖旧见证、不用--force"
+      - "只运行本轮聚焦专项及直接前序定向回归，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第233.6节及第227轮日志。逐字检查合法与非法切口、删除往返、C=j、C=M+K、实际A/B与逆像重建、F支非负扣除、旋转双射、坐标律及U高度公式。唯一见证41915字节，SHA-256为9d0bcc52748c7dcdccb030a9422e55f8f4941275ab2d9e02cfb6707661f12eed；主模块与独立端SHA-256分别为dc13cd1195cbbc996214b9ad4d20694433c4372ad3e1b7506b57678f957212ed、c0adfe2234b4b0c525a86fbfa4cccb7e914bbddde3772943afd6bfb45b4961f9。"
+    code: ["src/typeb/transport/oblomkov_valley_inverse_rotation.py::build_analysis", "src/typeb/transport/oblomkov_valley_inverse_rotation.py::write_new", "src/typeb/transport/oblomkov_valley_inverse_rotation.py::verify_witness", "测试/只读Oblomkov最低谷逆像与旋转验证.py::main", "测试/test_oblomkov_valley_inverse_rotation.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-valley-inverse-rotation.json"
+        sha256: "9d0bcc52748c7dcdccb030a9422e55f8f4941275ab2d9e02cfb6707661f12eed"
+    depends_on: [T430, T434, T435, T436, T437, T438, T439]
+    boundary: "有限回归不是任意阶证明的逻辑前提。目标四支Q_(n,r)递归、一般阶边际、自然partner、实际个体第二指数、任意阶实际保存目标、完整目标分解和原问题均未解决。不打包、不上传GitHub、不集中执行全仓测试、不自动开始第228轮。"
+
+
+  - id: T441
+    title: 最低顶点标记与任意Dyck高度顶点的旋转双射及alpha平移
+    type: arbitrary_order_theorem
+    status: proved_all_minimum_marks_rotation_bijection_and_component_translation
+    orders: "所有m>=1、0<=d<=m及全部最低高度切口；一至十阶478191个标记仅作有限回归"
+    assumptions:
+      - "L_(m,d)记录平衡字及任一最低高度切口，V_(m,d)记录Dyck字及任一高度d顶点"
+      - "c(y)为普通Dyck字本原分量数；最低切口按原字顺序从0编号"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第234.1节定理234.1。最低顶点旋转把原后缀相对高度提高d并接原前缀，正反向均保持非负性或最低性且互逆；拼接顶点位置2m-t及高度d精确保持。零顶点循环次序给出编号公式。Dyck字的最低切口为全部零顶点，故alpha=c+1；正深度字在首次最低点旋转后，最低切口对应其余本原分量间零顶点，故alpha=c(y)。"
+    code: ["src/typeb/transport/oblomkov_marked_return_raney.py::minimum_marked_certificate", "src/typeb/transport/oblomkov_marked_return_raney.py::alpha_translation_certificate", "测试/只读Oblomkov标记返回与Raney验证.py::minimum_marked_certificate", "测试/test_oblomkov_marked_return_raney.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-marked-return-raney.json"
+        sha256: "f5356088667b581577e2fbbddb73771ca054a756983dafbb168b3f080ebd4548"
+    depends_on: [T425, T437]
+    boundary: "任意最低顶点标记不要求严格正后缀，与第227轮首次最低点的单字旋转标记集不同；双射本身不给出U加权恒等式或目标递归。"
+
+  - id: T442
+    title: 同深度返回Dyck因子分解、K等于切口编号与B支无损化简
+    type: arbitrary_order_theorem
+    status: proved_return_component_decomposition_and_complete_K_elimination
+    orders: "所有n>=1、1<=r<=n及深度d>=1父字；一至十阶395693个返回标记仅作有限回归"
+    assumptions:
+      - "tau为首次达到-d的顶点，s为首次达到1-d的顶点，D_z=z[s:tau-1]"
+      - "u_j为D_z的第j个零高度顶点，c_z为其本原分量数，M=N_(1-d)"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第234.2节定理234.2。D_z相对高度1-d非负并返回零，故为Dyck字；首次旧最低点之前高度1-d的合法切口恰为s+u_j。b=2-d坐标恰为从高度1-d出发的1，每个本原分量首步贡献且仅贡献一个，故K(z,s+u_j)=j。代入Delta U=2r+M-1+K得B=x^(2r)sum_z x^(U+M-1)[c_z+1]_x。"
+    code: ["src/typeb/transport/oblomkov_marked_return_raney.py::return_decomposition_certificate", "src/typeb/transport/oblomkov_marked_return_raney.py::order_census", "测试/只读Oblomkov标记返回与Raney验证.py::return_decomposition_certificate"]
+    witnesses:
+      - path: "见证/运输/oblomkov-marked-return-raney.json"
+        sha256: "f5356088667b581577e2fbbddb73771ca054a756983dafbb168b3f080ebd4548"
+    depends_on: [T430, T435, T436]
+    boundary: "消去K后仍保留U、M与返回分量数的联合加权和；该精确公式不是目标四支递归，也不证明候选234.B的一般x情形。"
+
+  - id: T443
+    title: 两类标记的任意阶未加权Catalan卷积恒等式
+    type: arbitrary_order_theorem
+    status: proved_common_unweighted_marked_generating_function_and_binomial_formula
+    orders: "最低顶点类所有0<=d<=m；返回标记类所有1<=d<=m；越界二项式与深度层按零处理"
+    assumptions:
+      - "C(u)为普通Catalan生成函数，F_a(z)=z^a C(z^2)^(a+1)"
+      - "q_(m,d)=binomial(2m,m+d)-binomial(2m,m+d+1)"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第234.3节定理234.3。高度d顶点把Dyck路径分成两个非负0到d路径，V_d=F_d^2=z^(2d)C(z^2)^(2d+2)。返回标记经首次最低点旋转化为任意Dyck前缀与最后本原分量1E0中高度d-1顶点和其后零顶点，生成函数z^2C^2F_(d-1)^2与V_d相同。Catalan卷积提取系数得binomial(2m,m+d)-binomial(2m,m+d+2)=(d+1)/(m+1)binomial(2m+2,m-d)=q_(m,d)+q_(m,d+1)。"
+    code: ["src/typeb/transport/oblomkov_marked_return_raney.py::marked_size", "src/typeb/transport/oblomkov_marked_return_raney.py::layer_size", "测试/只读Oblomkov标记返回与Raney验证.py::marked_size"]
+    witnesses:
+      - path: "见证/运输/oblomkov-marked-return-raney.json"
+        sha256: "f5356088667b581577e2fbbddb73771ca054a756983dafbb168b3f080ebd4548"
+    depends_on: [T441, T442]
+    boundary: "只证明x=1的任意阶恒等式；未加权生成函数相同不自动产生U保权双射，不证明两条一般q-Raney候选。"
+
+  - id: T444
+    title: 目标四支递归到两条同阶q-Raney恒等式的充分归约
+    type: conditional_arbitrary_order_reduction_with_finite_candidates
+    status: reduction_proved_general_x_candidates_remain_unproved
+    orders: "归约适用于所有n>=1、1<=r<=n；候选234.A—B仅在一至十阶54个递归单元逐系数核验"
+    assumptions:
+      - "候选234.A为sum_z x^U[alpha]_x=Q_(m,d)+Q_(m,d+1)，0<=d<=m"
+      - "候选234.B为sum_z x^(U+M-1)[c_z+1]_x=Q_(m,d)+Q_(m,d+1)，1<=d<=m"
+      - "定理234.3已证明两候选共同的x=1任意阶特例"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第234.4节定理234.4。候选234.A取m=n-1,d=r-1并乘x^(2r-1)，由精确A公式得到A=x^(2r-1)(Q_(n-1,r-1)+Q_(n-1,r))；候选234.B取m=n-1,d=r并乘x^(2r)，由T442得到B=x^(2r)(Q_(n-1,r)+Q_(n-1,r+1))。两式相加即目标四支Q递归。"
+    code: ["src/typeb/transport/oblomkov_marked_return_raney.py::order_census", "src/typeb/transport/oblomkov_marked_return_raney.py::branch_rearrangement_census", "测试/只读Oblomkov标记返回与Raney验证.py::branch_rearrangement_census"]
+    witnesses:
+      - path: "见证/运输/oblomkov-marked-return-raney.json"
+        sha256: "f5356088667b581577e2fbbddb73771ca054a756983dafbb168b3f080ebd4548"
+    depends_on: [T421, T436, T442, T443]
+    boundary: "已证的是条件归约，不是两条一般x候选或目标递归本身；十阶逐系数吻合及x=1任意阶公式均不能替代一般x证明。"
+
+  - id: T445
+    title: 第228轮四端证据、十阶q-Raney普查与末分量保权嵌入反例
+    type: engineering_certificate_with_finite_computation_and_failed_construction
+    status: verified_four_end_consistency_candidates_and_explicit_unclosed_weighted_boundary
+    orders: "一至十阶250952字、23713个Dyck字、478191最低顶点标记、395693返回标记、478191 Dyck高度顶点及54个递归单元"
+    assumptions:
+      - "主端调用既有Oblomkov统计接口；独立端只用标准库并重新生成全部对象"
+      - "公共检查使用显式require；唯一见证只在四端一致后首次写入，不覆盖旧见证、不用--force"
+      - "只运行本轮聚焦专项及直接前序定向回归，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第234.5—234.7节及第228轮日志。逐记录检查旋转、编号、alpha平移、返回Dyck因子、合法切口及K=j，逐系数比较两类完整标记多项式和分支重排。唯一见证624139字节，SHA-256为f5356088667b581577e2fbbddb73771ca054a756983dafbb168b3f080ebd4548；主模块与独立端SHA-256分别为550b8e384601622a7cb2f8d2e6f5323912b226d178036e56ac563198fa8e58b2、19529b525ebb8cddc14eedb4da8c3c687e2a5706f7fb30c752ede2a45d1474e4。100101的第二最低标记经候选嵌入给100011，深度提升但U均为5，实际增量0而非所需1，故不登记保权双射。"
+    code: ["src/typeb/transport/oblomkov_marked_return_raney.py::build_analysis", "src/typeb/transport/oblomkov_marked_return_raney.py::failed_last_component_embedding", "src/typeb/transport/oblomkov_marked_return_raney.py::write_new", "测试/只读Oblomkov标记返回与Raney验证.py::main", "测试/test_oblomkov_marked_return_raney.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-marked-return-raney.json"
+        sha256: "f5356088667b581577e2fbbddb73771ca054a756983dafbb168b3f080ebd4548"
+    depends_on: [T434, T440, T441, T442, T443, T444]
+    boundary: "有限回归不是任意阶证明的逻辑前提；失败只否定明确嵌入，不否定其他保权构造。两条一般x恒等式、目标递归、一般边际、自然partner、实际第二指数、保存目标、完整分解和原问题均未解决。不打包、不上传GitHub、不集中执行全仓测试、不自动开始第229轮。"
+
+
+  - id: T446
+    title: 首次下降—最后上升的典范Raney分解、中心分量与Catalan生成函数
+    type: arbitrary_order_theorem
+    status: proved_canonical_Raney_factorization_central_components_and_layer_generating_functions
+    orders: "所有m>=1、0<=d<=m；空Dyck字允许；一至十一阶逐字分解仅作有限回归"
+    assumptions:
+      - "w属于深度d平衡字，D_0,...,D_(2d)均为Dyck字，c(D_d)为中心因子的本原分量数"
+      - "前d个显示0依次为首次到达新最低高度的步，后d个显示1依次为相应高度的最后离开步"
+      - "C(u)=1+uC(u)^2，W_d(u)=sum_m |B_m^(d)|u^m"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第235.1节定理235.1及公式235.1—235.3。首次到达-k的d个下降步与最后离开-k的d个上升步唯一确定2d个特殊步；相邻特殊步之间的因子相对基准非负并返回零，故全为Dyck字。反向拼接恰给深度d，最低顶点恰为中心因子的零高度顶点，故alpha=c(D_d)+1。逐因子生成函数相乘并计入d个显示步，得到W_d=u^d C^(2d+1)及W_(d+1)=(C-1)W_d。"
+    code: ["src/typeb/transport/oblomkov_primitive_cycle_raney.py::raney_decomposition", "src/typeb/transport/oblomkov_primitive_cycle_raney.py::raney_rebuild", "src/typeb/transport/oblomkov_primitive_cycle_raney.py::raney_certificate", "测试/只读Oblomkov本原循环与Raney基底验证.py::raney_decomposition"]
+    witnesses:
+      - path: "见证/运输/oblomkov-primitive-cycle-raney.json"
+        sha256: "0ad162dc79b950444ec4c63e92e7c9b10bebb7cd1a1681efcb5dbb8af2898b06"
+    depends_on: [T420, T425]
+    boundary: "这是任意阶未加权结构分解，不是U加权Catalan乘法或目标四支递归；普通首返卷积已在二阶被排除。"
+
+  - id: T447
+    title: 本原分量循环双射、显式逆映射及dinv与A负权值律
+    type: arbitrary_order_theorem
+    status: proved_primitive_component_cycle_bijection_and_exact_U_shift
+    orders: "所有m>=1的Dyck字及1<=j<=c(D)；像穷尽同阶深度1平衡字；208011条循环记录仅作有限回归"
+    assumptions:
+      - "D=C_1...C_c且C_j=1A_j0，Psi(D,j)=C_(j+1)...C_c 0 C_1...C_(j-1) 1 A_j"
+      - "深度1字典范写为R0L1A，ell=b(L)、r=b(R)、a=b(A_j)"
+      - "K(x,y)计数坐标差属于{0,1}的有序跨块对"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第235.2节定理235.2及公式235.4—235.8。逆映射为Psi^(-1)(R0L1A)=(L(1A0)R,c(L)+1)，与循环构造逐分量互逆。源像b序列分别为(ell,1,a+1,r)和(r,ell-1,0,a)；五组非平凡交叉K逐项相等，其余交叉项为零，块内dinv不变，故总dinv不变。像中仅ell-1和末尾0可能非正，L中c(L)=j-1个坐标1各贡献1，末尾0再贡献1，故A^-增加j、U增加j。"
+    code: ["src/typeb/transport/oblomkov_primitive_cycle_raney.py::primitive_cycle", "src/typeb/transport/oblomkov_primitive_cycle_raney.py::primitive_cycle_inverse", "src/typeb/transport/oblomkov_primitive_cycle_raney.py::cycle_certificate", "测试/只读Oblomkov本原循环与Raney基底验证.py::primitive_cycle"]
+    witnesses:
+      - path: "见证/运输/oblomkov-primitive-cycle-raney.json"
+        sha256: "0ad162dc79b950444ec4c63e92e7c9b10bebb7cd1a1681efcb5dbb8af2898b06"
+    depends_on: [T446]
+    boundary: "双射只从Dyck字到深度1层；它不是任意深度提升，也不证明候选234.B或一般d的候选234.A。"
+
+  - id: T448
+    title: 候选234.A的d等于0任意阶加权Raney基底
+    type: arbitrary_order_theorem
+    status: proved_alpha_q_Raney_base_and_depth1_generating_identity
+    orders: "所有m>=1、d=0；1<=d<m仍未证明，d=m仅有越界零层的平凡边界"
+    assumptions:
+      - "[L]_x=1+x+...+x^(L-1)，Q_(m,d)为实际U深度层生成函数"
+      - "Dyck字第0个最低标记映到自身，第j>=1个额外标记映到Psi(D,j)"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第235.3节定理235.3及公式235.9—235.10。Dyck字alpha=c+1；第0标记贡献Q_(m,0)，其余c个标记由T447无重无漏映到深度1层，权值恰为x^(U+j)。因此sum_D x^U[c+1]_x=Q_(m,0)+Q_(m,1)，扣除第0标记得Q_(m,1)=sum_D x^(U+1)[c]_x。"
+    code: ["src/typeb/transport/oblomkov_primitive_cycle_raney.py::order_census", "src/typeb/transport/oblomkov_primitive_cycle_raney.py::build_analysis", "测试/只读Oblomkov本原循环与Raney基底验证.py::order_census"]
+    witnesses:
+      - path: "见证/运输/oblomkov-primitive-cycle-raney.json"
+        sha256: "0ad162dc79b950444ec4c63e92e7c9b10bebb7cd1a1681efcb5dbb8af2898b06"
+    depends_on: [T444, T446, T447]
+    boundary: "只闭合候选234.A的d=0切片；一般d、候选234.B、目标四支递归和一般阶边际均未因此得证。"
+
+  - id: T449
+    title: 第229轮四端证据、十一阶有限普查与普通卷积及中心提升反例
+    type: engineering_certificate_with_finite_computation_and_failed_constructions
+    status: verified_four_end_consistency_with_explicit_general_depth_boundary
+    arbitrary_order: false
+    orders: "一至十一阶956384个平衡字、82499个Dyck字、208011条深度1循环记录、1830269个最低顶点标记、1539759个返回标记"
+    assumptions:
+      - "主端调用既有Oblomkov统计接口；独立端只用标准库并重新生成全部对象"
+      - "公共检查使用显式require；唯一见证只在四端研究阶段输出一致后首次写入，不覆盖旧见证、不用--force"
+      - "主构造不读取保存目标、不调用求解器；只运行本轮聚焦专项和当前登记检查，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第235.4—235.5节及第229轮日志。逐字检查Raney分解、重构和中心分量，逐记录检查循环逆映射与dinv、A^-、U权值律，逐系数比较两条一般深度候选。唯一见证684380字节，SHA-256为0ad162dc79b950444ec4c63e92e7c9b10bebb7cd1a1681efcb5dbb8af2898b06；主模块与独立端SHA-256分别为25a6ef8e4c39df053846a9267bb1624f2f2441f937811ddf1fcc5bd4028f1bb5、acfacb524e324bb48aca81e01660807bd8f4d8a82efda7b5da59601b73cac12f。m=2时Q_(2,1)=x+x^2+x^3而普通卷积为2+x；100101到100011的U增量0、011001到001101的增量2，而所需均为1，故普通乘法及直接中心替换均不登记为保权构造。"
+    code: ["src/typeb/transport/oblomkov_primitive_cycle_raney.py::build_analysis", "src/typeb/transport/oblomkov_primitive_cycle_raney.py::direct_central_lift", "src/typeb/transport/oblomkov_primitive_cycle_raney.py::write_new", "测试/只读Oblomkov本原循环与Raney基底验证.py::main", "测试/test_oblomkov_primitive_cycle_raney.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-primitive-cycle-raney.json"
+        sha256: "0ad162dc79b950444ec4c63e92e7c9b10bebb7cd1a1681efcb5dbb8af2898b06"
+    depends_on: [T444, T446, T447, T448]
+    boundary: "有限回归不是任意阶证明；两个反例只否定明确构造，不否定其他非局部双射或候选本身。一般深度两条q-Raney恒等式、目标递归、一般边际、自然partner、实际第二指数、保存目标、完整分解和原问题均未解决。不打包、不上传GitHub、不集中执行全仓测试、不自动开始第230轮。"
+
+
+  - id: T450
+    title: 余深度一平衡字的Raney完整分类与显式U深度层公式
+    type: arbitrary_order_theorem
+    status: proved_codepth_one_classification_and_exact_Q_polynomials
+    orders: "所有m>=1、d=m-1；显式证书1<=m<=64与一至九阶穷举仅作复核"
+    assumptions:
+      - "P_(m,k)=0^k 1 0^(m-k) 1^(m-1)，0<=k<=m-1"
+      - "S_(m,t)=0^(m-1) 1^(t+1) 0 1^(m-1-t)，1<=t<=m-1"
+      - "空求和按0处理；Q_(m,m)为最高深度层"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第236.1节定理236.1及公式236.1—236.3。Raney分解给2m-1个Dyck因子，总余量1迫使恰一个因子为10，展开即P与S两类。P的b坐标为1-k接递增链2-m,...,0；S的坐标由2-m,...,0再加入v=t+2-m。逐类计算链的A^-、额外首坐标或重复坐标及dinv，得U(P_(m,k))=(m-1)^2+1+2k（k<m-1）、中心项m^2-1及U(S_(m,t))=m^2-1-2t。最高深度唯一字0^m1^m的U=m^2。"
+    code: ["src/typeb/transport/oblomkov_codepth_one_raney.py::explicit_rows", "src/typeb/transport/oblomkov_codepth_one_raney.py::closed_layer", "src/typeb/transport/oblomkov_codepth_one_raney.py::explicit_certificate", "测试/只读Oblomkov余深度一Raney验证.py::explicit_certificate"]
+    witnesses:
+      - path: "见证/运输/oblomkov-codepth-one-raney.json"
+        sha256: "e94cf4322838a66b915c554ff83d3efcfae4cac1fc76d580f9551bebc20fb05a"
+    depends_on: [T446]
+    boundary: "只分类余深度m-d=1，不给出固定深度随m变化或余深度2以上的分类，也不单独推出目标四支递归。"
+
+  - id: T451
+    title: 最低标记与返回标记两条q-Raney候选的余深度一任意阶闭包
+    type: arbitrary_order_theorem
+    status: proved_both_q_Raney_identities_at_d_equal_m_minus_one
+    orders: "候选234.A对所有m>=1；候选234.B对所有m>=2；均为d=m-1"
+    assumptions:
+      - "alpha为最低顶点数，M为最低b坐标数，c_z为第234.2节返回Dyck因子的本原分量数"
+      - "[L]_x=1+x+...+x^(L-1)，Q_(m,m)=x^(m^2)由T450给出"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第236.2—236.3节定理236.2—236.3。最低标记中仅中心字P_(m,m-1)有alpha=2，其额外权为x^(U+1)=x^(m^2)，故候选234.A左侧为Q_(m,m-1)+Q_(m,m)。返回标记中仅P_(m,m-2)有D_z=10、c=1且M=1，多给x^(m^2-1)；中心字M=2、c=0，把原x^(m^2-1)移为x^(m^2)；其余均为M=1、c=0。两项精确衔接，候选234.B左侧也为Q_(m,m-1)+Q_(m,m)。"
+    code: ["src/typeb/transport/oblomkov_codepth_one_raney.py::explicit_certificate", "src/typeb/transport/oblomkov_codepth_one_raney.py::build_analysis", "测试/只读Oblomkov余深度一Raney验证.py::explicit_certificate"]
+    witnesses:
+      - path: "见证/运输/oblomkov-codepth-one-raney.json"
+        sha256: "e94cf4322838a66b915c554ff83d3efcfae4cac1fc76d580f9551bebc20fb05a"
+    depends_on: [T442, T444, T450]
+    boundary: "这是两条候选共同的余深度一边界，不是固定d、一般余深度或完整目标递归的证明；m=1时候选234.B不适用。"
+
+  - id: T452
+    title: 第230轮四端证据、显式与穷举双重复核及整体外循环反例
+    type: engineering_certificate_with_finite_computation_and_failed_construction
+    status: verified_four_end_consistency_and_rejected_naive_external_wrap
+    arbitrary_order: false
+    orders: "显式1<=m<=64共4096字；穷举一至九阶66196个平衡字、81个余深度一字和9个最高深度字"
+    assumptions:
+      - "主端调用既有Oblomkov统计接口；独立端只用标准库并重新生成全部对象"
+      - "公共检查使用显式require；唯一见证在四端输出一致后首次写入，不覆盖旧见证、不用--force"
+      - "主构造不读取保存目标、不调用求解器；只运行本轮聚焦专项和当前登记检查，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第236.4—236.5节及第230轮日志。逐字重算深度、U、alpha、M、返回因子和c，逐系数比较两条标记多项式与Q_(m,m-1)+Q_(m,m)，并以完整低阶集合比较排除显式分类遗漏。唯一见证2224128字节，SHA-256为e94cf4322838a66b915c554ff83d3efcfae4cac1fc76d580f9551bebc20fb05a；主模块与独立端SHA-256分别为367b3265d092a99cdb33225701f5fc1a1a9a4d959e3d67d15743c75ffbc357e1、dc4c954cba5732b826f8b20546c5edc0c9e5e982f04743b50a70ff78ab128221。整体外循环RS0PL1A把0101映为1001，深度仍1且U由3降为2，所需深度2、增量1，故不登记为保权构造。"
+    code: ["src/typeb/transport/oblomkov_codepth_one_raney.py::build_analysis", "src/typeb/transport/oblomkov_codepth_one_raney.py::rejected_full_wrap", "src/typeb/transport/oblomkov_codepth_one_raney.py::write_new", "测试/只读Oblomkov余深度一Raney验证.py::main", "测试/test_oblomkov_codepth_one_raney.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-codepth-one-raney.json"
+        sha256: "e94cf4322838a66b915c554ff83d3efcfae4cac1fc76d580f9551bebc20fb05a"
+    depends_on: [T449, T450, T451]
+    boundary: "有限复核不是任意阶证明的逻辑前提；反例只否定明确整体外循环，不否定其他联合构造。一般两条q-Raney恒等式、目标递归、一般边际、自然partner、实际第二指数、保存目标、完整分解和原问题均未解决。不打包、不上传GitHub、不集中执行全仓测试、不自动开始第231轮。"
+
+  - id: T453
+    title: 余深度二Raney块插入、精确U增量与非对称层多项式
+    type: arbitrary_order_theorem_with_rejected_symmetric_fit
+    status: proved_codepth_two_classification_and_closed_layer
+    orders: "所有m>=2，d=m-2"
+    assumptions:
+      - "使用第235节典范Raney分解；总Dyck半长为2，故只有一个1100/1010因子或两个10因子"
+      - "空因子基字0^d1^d的U=d^2；新旧坐标交叉按第237.1节区间规则计算"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第237.1节引理237.1及定理237.1。令a_i=2i+1(i<d)、a_d=2d、a_i=4d-2i(i>d)。1010增量为2a_i+1，1100增量为2a_i-1-1_(1<=i<d)+1_(i=2d)；双10增量为a_i+a_j+g_ij，g_ij仅在前缀相邻或i+j属于{2d-1,2d}时为1。求和得Q_(m,m-2)=x^(d^2)(L_d+x^(2d+1)K_d)，L_d=1+(1+x)sum_(r=1..d)(r+1)x^(2r-1)，K_d=d+1+(1+x)sum_(s=1..d)(d+1-s)x^(2s-1)。m=3实际归一化系数1,2,2,2,1,1否定旧对称梯形拟合。"
+    code: ["src/typeb/transport/oblomkov_codepth_two_raney.py::base_increment", "src/typeb/transport/oblomkov_codepth_two_raney.py::single_increment", "src/typeb/transport/oblomkov_codepth_two_raney.py::double_increment", "src/typeb/transport/oblomkov_codepth_two_raney.py::closed_layer", "测试/只读Oblomkov余深度二Raney验证.py::closed_layer"]
+    witnesses:
+      - path: "见证/运输/oblomkov-codepth-two-raney.json"
+        sha256: "59683fdcc823dc0f8c5ecb612875b03ff5ba89b5d5aff08f37a09b38ace4d965"
+    depends_on: [T446, T450]
+    boundary: "只覆盖余深度2；正确层多项式不是对称梯形，不能外推为固定深度、一般余深度或目标四支递归。"
+
+  - id: T454
+    title: 最低标记与返回标记两条q-Raney候选的余深度二任意阶闭包
+    type: arbitrary_order_theorem
+    status: proved_both_q_Raney_identities_at_d_equal_m_minus_two
+    orders: "候选234.A对所有m>=2；候选234.B对所有m>=3；均为d=m-2"
+    assumptions:
+      - "alpha为中心Dyck因子的本原分量数加一；返回标记M,c_z按第234.2节定义"
+      - "余深度一目标Q_(m,m-1)由T450给出，归一化后恰为相对指数2d+1到4d+3各一次"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第237.2—237.3节定理237.2—237.3及引理237.2。最低标记中，中心1100、1010及中心10双块的额外项分别覆盖偶数、奇数和最高端点，合并后每个相对指数2d+1,...,4d+3恰一次。返回标记中，位置d-1决定非空返回因子，中心位置决定M增加；逐项相减后负项N_d=sum_(e=2d..4d+1)x^e，正项R_d=x^(2d)+2sum_(e=2d+1..4d+1)x^e+x^(4d+2)+x^(4d+3)，故R_d-N_d仍为同一连续区间。"
+    code: ["src/typeb/transport/oblomkov_codepth_two_raney.py::explicit_rows", "src/typeb/transport/oblomkov_codepth_two_raney.py::explicit_certificate", "测试/只读Oblomkov余深度二Raney验证.py::explicit_certificate"]
+    witnesses:
+      - path: "见证/运输/oblomkov-codepth-two-raney.json"
+        sha256: "59683fdcc823dc0f8c5ecb612875b03ff5ba89b5d5aff08f37a09b38ace4d965"
+    depends_on: [T442, T444, T450, T453]
+    boundary: "这是两条候选共同的余深度二边界，不是固定d、一般余深度或完整目标递归的证明；m=2时候选234.B不适用。"
+
+  - id: T455
+    title: 第231轮四端证据、双重复核与对称梯形猜想反例
+    type: engineering_certificate_with_finite_computation_and_rejected_conjecture
+    status: verified_four_end_consistency_and_rejected_symmetric_trapezoid
+    arbitrary_order: false
+    orders: "显式2<=m<=20共5111字；穷举二至九阶66194个平衡字、436个余深度二字和80个余深度一字"
+    assumptions:
+      - "主端调用既有Oblomkov统计接口；独立端只用标准库并重新生成全部对象"
+      - "公共检查使用显式require；唯一见证在四端输出一致后首次写入，不覆盖旧见证、不用--force"
+      - "主构造不读取保存目标、不调用求解器；只运行本轮聚焦专项和当前登记检查，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第237.4节及第231轮日志。逐字重算深度、U、alpha、M、返回因子和c，逐系数比较两条标记多项式与Q_(m,m-2)+Q_(m,m-1)，并以完整低阶集合比较排除显式分类遗漏。唯一见证1603949字节，SHA-256为59683fdcc823dc0f8c5ecb612875b03ff5ba89b5d5aff08f37a09b38ace4d965；主模块与独立端SHA-256分别为6d6fc27bf60212c7865d7430c9193fb009f09d29c2dae8bde3c5088f726ea51f、0728d9ad325a0ca4ebf48fda97cf10ebfb6fc4c83d418b736c730b6714976922。旧对称公式在m=3给10的总系数而实际只有9字，故仅保留为反例。"
+    code: ["src/typeb/transport/oblomkov_codepth_two_raney.py::build_analysis", "src/typeb/transport/oblomkov_codepth_two_raney.py::write_new", "测试/只读Oblomkov余深度二Raney验证.py::main", "测试/test_oblomkov_codepth_two_raney.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-codepth-two-raney.json"
+        sha256: "59683fdcc823dc0f8c5ecb612875b03ff5ba89b5d5aff08f37a09b38ace4d965"
+    depends_on: [T452, T453, T454]
+    boundary: "有限复核不是任意阶证明的逻辑前提；旧对称拟合已否定。一般两条q-Raney恒等式、目标递归、一般边际、自然partner、实际第二指数、保存目标、完整分解和原问题均未解决。不打包、不上传GitHub、不集中执行全仓测试、不自动开始第232轮。"
+
+  - id: T456
+    title: 任意Raney Dyck块配置的坐标与一般U交叉算子
+    type: arbitrary_order_theorem
+    status: proved_general_raney_block_U_operator
+    orders: "所有深度d>=0、所有Dyck因子配置"
+    assumptions:
+      - "使用第235节首次下降—最后上升Raney分解"
+      - "Dyck块局部坐标b_r=r-e_r；空骨架0^d1^d的U=d^2"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第238.1—238.2节引理238.1及定理238.1。第i因子第r个1的全局1序号为P_i+s_i+r，前置0数为P_i+min(i,d)+e_r，故新坐标为v_i+b_r，v_i=-i(i<=d)或i-2d(i>d)；旧坐标不变。单块项E计入块内dinv、负惩罚及新旧交叉，双块项C只计坐标差0/1。U=d^2+sum_iE_i+sum_(i<j)C_ij，因dinv逐对、A^-逐坐标而无更高阶相互作用。"
+    code: ["src/typeb/transport/oblomkov_raney_block_operator.py::coordinate_shift", "src/typeb/transport/oblomkov_raney_block_operator.py::single_increment", "src/typeb/transport/oblomkov_raney_block_operator.py::pair_cross", "src/typeb/transport/oblomkov_raney_block_operator.py::configuration_U", "测试/只读Oblomkov一般Raney块算子验证.py::configuration_U"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-block-operator.json"
+        sha256: "7af2f6f18e23c461347c53b83ddff8efb84cc4aa0b755aae07bc310b57f95cb1"
+    depends_on: [T446, T453]
+    boundary: "这是任意配置的精确权值算子，不直接给出固定余深度闭式、一般q-Raney恒等式或目标四支递归。"
+
+  - id: T457
+    title: 返回标记局部化与两条一般q-Raney候选的Raney配置归约
+    type: arbitrary_order_theorem_and_exact_reformulation
+    status: proved_marker_localization_and_configuration_equivalence
+    orders: "所有d>=1的返回标记；alpha为所有d>=0"
+    assumptions:
+      - "nu(D)为Dyck块中局部b坐标1的个数，c(D)为本原分量数"
+      - "一般恒等式本身不在本主张中假定或证明"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第238.3节定理238.2—238.3。首次高度1-d到首次最低点的返回截取恰为D_(d-1)，故D_z=D_(d-1)、c_z=c(D_(d-1))。新最低坐标只能来自中心块b_r=1，故M=1+nu(D_d)。结合T456，候选234.A等价于U权下带[c(D_d)+1]_x的Raney配置和，候选234.B等价于带x^nu(D_d)[c(D_(d-1))+1]_x的配置和。"
+    code: ["src/typeb/transport/oblomkov_raney_block_operator.py::configuration_markers", "src/typeb/transport/oblomkov_raney_block_operator.py::configuration_U", "测试/只读Oblomkov一般Raney块算子验证.py::configuration_markers"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-block-operator.json"
+        sha256: "7af2f6f18e23c461347c53b83ddff8efb84cc4aa0b755aae07bc310b57f95cb1"
+    depends_on: [T442, T446, T456]
+    boundary: "局部化和等价归约是任意阶定理，两条一般q-Raney恒等式仍未证明；余深度3有限吻合不属于本主张。"
+
+  - id: T458
+    title: 第232轮四端证据、通用算子复核与余深度三有限边界
+    type: engineering_certificate_with_finite_computation
+    status: verified_general_operator_and_codepth_three_finite_matches_only
+    arbitrary_order: false
+    orders: "算子0<=d<=6共441单块、4466双块及4898次返回检查；余深度3显式3<=m<=12共5645字；穷举三至九阶66188字"
+    assumptions:
+      - "主端调用既有Oblomkov统计接口；独立端只用标准库并重新生成全部对象"
+      - "公共检查使用显式require；唯一见证在四端输出一致后首次写入，不覆盖旧见证、不用--force"
+      - "主构造不读取保存目标、不调用求解器；只运行本轮聚焦专项和当前登记检查，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第238.4—238.5节及第232轮日志。逐配置重算坐标、U、alpha、M和返回因子，余深度3两条候选均逐系数吻合Q_(m,m-3)+Q_(m,m-2)，完整低阶集合确认1638个余深度三字无遗漏。唯一见证1466539字节，SHA-256为7af2f6f18e23c461347c53b83ddff8efb84cc4aa0b755aae07bc310b57f95cb1；主模块与独立端SHA-256分别为116cb537cf4b7c9d978c5a54f112c9afaf49a4b7471230bfb12eb22dc8861321、cd45921633e703dcfcd3f7b827e76639ababa78c4bc138ff503ff3da84786d4b。后缀错误平移在100110上的反例已保留。"
+    code: ["src/typeb/transport/oblomkov_raney_block_operator.py::operator_census", "src/typeb/transport/oblomkov_raney_block_operator.py::build_analysis", "测试/只读Oblomkov一般Raney块算子验证.py::main", "测试/test_oblomkov_raney_block_operator.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-block-operator.json"
+        sha256: "7af2f6f18e23c461347c53b83ddff8efb84cc4aa0b755aae07bc310b57f95cb1"
+    depends_on: [T455, T456, T457]
+    boundary: "余深度3吻合仅到m=12，不能升级为余深度3或一般恒等式。一般目标递归、一般边际、自然partner、实际第二指数、保存目标、完整分解和原问题均未解决。不打包、不上传GitHub、不集中执行全仓测试、不自动开始第233轮。"
+
+
+  - id: T459
+    title: Dyck坐标1重数、本原分量数与正深度M等于alpha
+    type: arbitrary_order_theorem
+    status: proved_nu_equals_components_and_M_equals_alpha
+    orders: "nu=c适用于所有Dyck字；M=alpha适用于所有正深度平衡字"
+    assumptions:
+      - "b_r(D)是第r个上升步之后的高度，c(D)是本原Dyck分量数"
+      - "正深度字的中心Raney因子及M、alpha沿用第238节局部化公式"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第239.1节定理239.1。每个本原分量恰有一个从高度0升至高度1的步，即首步；若另有这种步则此前已中间回零，违反本原性。因此nu(D)=c(D)。结合M=1+nu(D_d)与alpha=1+c(D_d)，得M=alpha，候选234.B的中心平移随之化为x^c(D_d)。"
+    code: ["src/typeb/transport/oblomkov_codepth_three_raney.py::dyck_marker_census", "src/typeb/transport/oblomkov_codepth_three_raney.py::configuration_markers", "测试/只读Oblomkov余深度三Raney验证.py::dyck_marker_census"]
+    witnesses:
+      - path: "见证/运输/oblomkov-codepth-three-raney.json"
+        sha256: "31655baa9874b73c3651889498fe32c80d2d47e6416d4faa264e4e45305b5bcb"
+    depends_on: [T446, T457]
+    boundary: "这是任意阶标记恒等式，不是一般q-Raney候选的证明；半长0至8的2056个Dyck字和59274次正深度检查仅为有限复核。"
+
+  - id: T460
+    title: 余深度三Raney完整分类、位置权与精确U层多项式
+    type: arbitrary_order_theorem
+    status: proved_codepth_three_classification_and_exact_Q_polynomials
+    orders: "所有m>=3、d=m-3；符号几何形式用于d>=5，d<=4由直接分类闭合"
+    assumptions:
+      - "使用第238节一般单块与两两交叉算子，不存在三元以上的新相互项"
+      - "余深度3配置为一个半长3块、一个半长2块加一个10、或三个不同位置的10"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第239.2节定理239.2。三类配置无重无漏，总数为m(2m-5)(2m-1)/3。单块给位置权和，半长2块与10按2g或g+k交叉修正，三个10由e_3、边和、二边楔与三角形inclusion-exclusion给出。所有通项都是几何有理式；五个低阶例外分别直接核算5、28、75、154、273字。"
+    code: ["src/typeb/transport/oblomkov_codepth_three_raney.py::layer_formula", "src/typeb/transport/oblomkov_codepth_three_raney.py::closed_layer", "src/typeb/transport/oblomkov_codepth_three_raney.py::explicit_certificate", "测试/只读Oblomkov余深度三Raney验证.py::layer_formula"]
+    witnesses:
+      - path: "见证/运输/oblomkov-codepth-three-raney.json"
+        sha256: "31655baa9874b73c3651889498fe32c80d2d47e6416d4faa264e4e45305b5bcb"
+    depends_on: [T453, T456]
+    boundary: "只闭合适深度m-3，不推出固定深度、一般余深度或目标四支递归；显式24330字与低阶全集枚举除五个基底外不是证明前提。"
+
+  - id: T461
+    title: 最低标记q-Raney候选234.A的余深度三任意阶闭包
+    type: arbitrary_order_theorem
+    status: proved_alpha_q_Raney_identity_at_d_equal_m_minus_three
+    orders: "所有m>=3、d=m-3"
+    assumptions:
+      - "下一层目标沿用第237节L_e、K_e，L_e系数为r+1"
+      - "高阶证书在Z[x,x^-1,y,d]中计算，y=x^d，分母仅为1-x^B的幂"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第239.3节定理239.3。中心非空配置按单块、双块、三块分解，额外项为AlphaExtra。令T_d=x^(2d+1)(L_(d+1)+x^(2d+3)K_(d+1))，纯整数证书在d>=5给出AlphaExtra-T_d的空分子；d<=4直接分类复核。因此左侧等于Q_(m,m-3)+Q_(m,m-2)。"
+    code: ["src/typeb/transport/oblomkov_codepth_three_raney.py::alpha_extra_formula", "src/typeb/transport/oblomkov_codepth_three_raney.py::target_extra_formula", "src/typeb/transport/oblomkov_codepth_three_raney.py::symbolic_certificate", "src/typeb/transport/oblomkov_codepth_three_raney.py::closed_alpha_marked"]
+    witnesses:
+      - path: "见证/运输/oblomkov-codepth-three-raney.json"
+        sha256: "31655baa9874b73c3651889498fe32c80d2d47e6416d4faa264e4e45305b5bcb"
+    depends_on: [T453, T454, T459, T460]
+    boundary: "这是候选234.A的余深度三切片，不是一般d或一般余深度恒等式；符号零差不依赖保存目标、求解器或外部符号软件。"
+
+  - id: T462
+    title: 返回标记q-Raney候选234.B的余深度三闭包与四端整数证书
+    type: arbitrary_order_theorem_and_engineering_certificate
+    status: proved_return_q_Raney_identity_and_verified_four_end_consistency
+    orders: "所有m>=4、d=m-3；显式3<=m<=17共24330字，穷举三至九阶66188字仅作复核"
+    assumptions:
+      - "量子整数[c+1]_x-1=x[c]_x，不使用普通整数c替代"
+      - "公共检查使用显式require；唯一见证在四端输出一致后首次写入，不覆盖旧见证、不用--force"
+      - "主构造不读取保存目标、不调用求解器；只运行本轮聚焦专项和当前登记检查，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第239.4—239.5节定理239.4。由M-1=c(D_d)及返回因子D_(d-1)，分别核算中心、前中心和其他位置的ReturnExtra；d>=5时ReturnExtra-AlphaExtra与ReturnExtra-T_d均为空分子，d=1,...,4直接闭合。唯一见证6448288字节，SHA-256为31655baa9874b73c3651889498fe32c80d2d47e6416d4faa264e4e45305b5bcb；主模块与独立端SHA-256分别为cd8ca38e834edfa1b259b9e19a6650bd15c23dcbf12b11224e2d47d9e51b7962、9d6c5f38749e2ce0b195cd537b6d53d887f01512c67a6d56802c2ccbba90afe1。四端规范输出一致。"
+    code: ["src/typeb/transport/oblomkov_codepth_three_raney.py::return_extra_formula", "src/typeb/transport/oblomkov_codepth_three_raney.py::closed_return_marked", "src/typeb/transport/oblomkov_codepth_three_raney.py::build_analysis", "测试/只读Oblomkov余深度三Raney验证.py::main", "测试/test_oblomkov_codepth_three_raney.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-codepth-three-raney.json"
+        sha256: "31655baa9874b73c3651889498fe32c80d2d47e6416d4faa264e4e45305b5bcb"
+    depends_on: [T459, T460, T461]
+    boundary: "m=3时返回标记未定义。有限复核不升级为一般余深度或一般深度定理；目标递归、一般边际、自然partner、实际第二指数、保存目标、完整分解和原问题均未解决。不打包、不上传GitHub、不集中执行全仓测试、不自动开始第234轮。"
+
+
+  - id: T463
+    title: 任意外部环境的一块Raney窗口缺陷与最小通用窗口
+    type: arbitrary_order_theorem
+    status: proved_exact_one_particle_defect_and_window_characterization
+    orders: "所有d>=1、所有包含R,C的窗口、所有固定外部环境、窗口内Dyck半长1"
+    assumptions:
+      - "P=D_(d-2)、R=D_(d-1)、C=D_d、S=D_(d+1)，不存在的P按空块处理"
+      - "F^0为窗口置空配置，U0=U(F^0)，chi=c(P)+c(S)在F^0中计算"
+      - "正深度M=alpha及nu=c沿用第239轮，不把有限枚举作为证明前提"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第240.2—240.3节定理240.1—240.2。中心10的新坐标1-d与所有外部块无交叉，旧骨架贡献2d；前中心新坐标2-d的旧骨架贡献2d-1，外部交叉仅来自P,S且各为c(P),c(S)。其余插入位置R,C均空而逐字相消，故A-B=x^(U0+2d)(1-x^chi)。窗口包含实际存在的P,S时chi=0；漏掉任一存在邻块并在外部固定10则chi>=1，因而最小通用窗口恰为实际存在的P,R,C,S。"
+    code: ["src/typeb/transport/oblomkov_raney_window_defect.py::one_particle_certificate", "src/typeb/transport/oblomkov_raney_window_defect.py::minimal_window", "src/typeb/transport/oblomkov_raney_window_defect.py::pair_window_counterexample", "测试/只读OblomkovRaney窗口缺陷验证.py::one_particle_certificate"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-window-defect.json"
+        sha256: "3905b1b0ba1ee8981bac353d2e91f8956ea7857ff5684e7db2d03741cfb2dc27"
+    depends_on: [T456, T457, T459]
+    boundary: "只处理窗口内一个Dyck粒子；不推出两块或任意多块递归，也不证明一般q-Raney恒等式。465组有限复核只是坐标证书的复现。"
+
+  - id: T464
+    title: 固定四窗口的两块十四项非零缺陷与递归边界
+    type: arbitrary_order_theorem_and_explicit_obstruction
+    status: proved_two_particle_obstruction_for_unchanged_four_window
+    orders: "所有d>=2；窗口P,R,C,S，固定T=D_(d+2)=10，窗口内Dyck半长2"
+    assumptions:
+      - "十四种配置为一个半长2块的8种选择与两个不同位置各放10的6种选择"
+      - "d=2,3采用直接整数基底；d>=4采用统一坐标分支，不使用有限插值"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第240.4节定理240.3。令V=d^2+6d。d>=4时所有新坐标写为-d+c、c<=4，符号和坐标差由整数区间计数确定，十四行权表给出A相对系数在-6,-5处为4,4，B为3,5，其余相同，故A-B=x^(V-6)-x^(V-5)。d=2,3直接得到x^10-x^11与x^21-x^22。d=2的P=1100行实际U=7而统一公式给6，已作为低阶例外单列，不影响直接基底。"
+    code: ["src/typeb/transport/oblomkov_raney_window_defect.py::small_symbolic_U", "src/typeb/transport/oblomkov_raney_window_defect.py::symbolic_two_particle_certificate", "src/typeb/transport/oblomkov_raney_window_defect.py::direct_two_particle_certificate", "src/typeb/transport/oblomkov_raney_window_defect.py::low_depth_exception"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-window-defect.json"
+        sha256: "3905b1b0ba1ee8981bac353d2e91f8956ea7857ff5684e7db2d03741cfb2dc27"
+    depends_on: [T456, T463]
+    boundary: "只否定同一固定四窗口不加修改地作为两块递归算子；不证伪候选234.A／234.B，不否定扩大窗口或增加边界信息的递归，一般递归接口仍开放。"
+
+  - id: T465
+    title: 第234轮四端整数证书、低阶例外与有限复核边界
+    type: engineering_certificate_with_finite_computation
+    status: verified_four_end_consistency_and_preserved_scope
+    arbitrary_order: false
+    orders: "一块深度1至5共465组，其中最小窗口87组；必要性反例9组；两配置反例深度1至8；两块直接基底d=2,3及符号回归d=4至9"
+    assumptions:
+      - "主端与独立端均只用标准库、整数坐标和稀疏整数多项式；独立端不导入项目模块"
+      - "公共检查使用显式require；四份规范输出一致后才首次写入唯一见证，不覆盖旧见证、不用--force"
+      - "主构造不读取保存目标、不调用求解器；只运行本轮聚焦专项和当前登记检查，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第240.5节及第234轮日志。主端普通／优化、独立端普通／优化输出逐字节一致。唯一见证558737字节，SHA-256为3905b1b0ba1ee8981bac353d2e91f8956ea7857ff5684e7db2d03741cfb2dc27；主模块与独立端SHA-256分别为01f13facbc921e391cab1b750a55d7be82560757fc05f47478e4bb0b4ace100e、ae655c5250e8fddc9d1ce96a51519fa015fd5ef3c155df0e9cef8ad138d5d24d。旧第232、233轮见证哈希在专项中锁定。"
+    code: ["src/typeb/transport/oblomkov_raney_window_defect.py::build_analysis", "src/typeb/transport/oblomkov_raney_window_defect.py::symbolic_regression", "测试/只读OblomkovRaney窗口缺陷验证.py::main", "测试/test_oblomkov_raney_window_defect.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-window-defect.json"
+        sha256: "3905b1b0ba1ee8981bac353d2e91f8956ea7857ff5684e7db2d03741cfb2dc27"
+    depends_on: [T463, T464]
+    boundary: "有限计算不升级为任意多块或一般余深度定理。一般q-Raney候选、目标递归、一般边际、自然partner、实际第二指数、保存目标、完整分解和原问题均未解决。不打包、不上传GitHub、不集中执行全仓测试、不自动开始第235轮。"
+
+
+  - id: T466
+    title: 任意外部环境下两块Raney自然六窗口的八对精确相消
+    type: arbitrary_order_theorem
+    status: proved_two_particle_six_window_identity_for_arbitrary_exterior
+    orders: "所有d>=1、所有固定外部环境、窗口内Dyck总半长2；d>=3时窗口偏移为-3,-2,-1,0,1,2"
+    assumptions:
+      - "Raney单块权、两两交叉权及候选标记沿用第238—240节，正深度M=alpha沿用第239节"
+      - "d=3使用完整27配置直接基底，d>=4使用纯整数二次坐标；d=1,2使用实际完整窗口直接基底"
+      - "外部坐标屏障比较交叉目标多重集，不以位置距离远近代替坐标证明"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第241.1—241.2节定理241.1—241.2。六位置总半长2共27种配置，R=C=空的14种逐字相消，其余13种活跃配置给出16个带符号残项并精确组成8对。八对权差依次为1,1,1,1,1,1,2,1，等于各自beta-alpha；d>=4时13种活跃配置的新坐标常数不超过4，坐标符号和差0或1的比较化为整数区间计数。左外块坐标常数至少5而左侧目标差异常数至多4，右外块坐标常数至少4而右侧目标差异常数至多3，故任意外部块均不改变八对权差，六窗口恒等成立。"
+    code: ["src/typeb/transport/oblomkov_raney_two_particle_window.py::direct_pairing_certificate", "src/typeb/transport/oblomkov_raney_two_particle_window.py::symbolic_pairing_certificate", "src/typeb/transport/oblomkov_raney_two_particle_window.py::low_depth_full_window_certificate", "测试/只读Oblomkov两块最小Raney窗口验证.py::symbolic_pairing_certificate"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-two-particle-window.json"
+        sha256: "269c3f2fafdc971d3497d92610087d6fbec7a63537e6c8aec99403ddc34974a9"
+    depends_on: [T456, T457, T459, T464]
+    boundary: "只证明窗口内总Dyck半长2的候选和恒等，不证明三块或任意k块窗口律，也未把固定两块恒等式转化为一般递归接口；348组外部环境重放不是任意阶证明前提。"
+
+  - id: T467
+    title: 两块自然六窗口六位置逐个必要与包含最小性
+    type: arbitrary_order_theorem
+    status: proved_inclusion_minimality_not_global_cardinality_minimality
+    orders: "所有d>=3的六种删位置窗口；d=1,2的全部实际删位置由完整直接反例闭合"
+    assumptions:
+      - "删除偏移-3或2时把删去位置的外部块固定为10，其余四种删除使用全空外部环境"
+      - "d=3,4为六种各20配置直接基底，d>=5为六种各20行统一整数符号证书"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第241.3节定理241.3。以B=d^2+4d或d^2+6d为基准，六种相对缺陷分别为[[-7,1],[-6,-1]]、[[-3,-1],[-2,1]]、[[-5,1],[-4,1],[-3,1],[-2,1],[-1,1],[1,1],[2,1]]、[[-5,-1],[-4,-1],[-3,-1],[-2,-1],[-1,-1],[0,-1],[1,-1]]、[[-2,-1],[-1,1]]、[[-6,1],[-5,-1]]，均非零。删中心公式含相对指数0而不含2，临时摘要错误已由直接坐标与符号证书共同纠正。六种情形的最大坐标常数不超过5，故d>=5统一成立。"
+    code: ["src/typeb/transport/oblomkov_raney_two_particle_window.py::direct_necessity_certificate", "src/typeb/transport/oblomkov_raney_two_particle_window.py::symbolic_necessity_certificate", "src/typeb/transport/oblomkov_raney_two_particle_window.py::necessity_regression", "测试/只读Oblomkov两块最小Raney窗口验证.py::symbolic_necessity_certificate"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-two-particle-window.json"
+        sha256: "269c3f2fafdc971d3497d92610087d6fbec7a63537e6c8aec99403ddc34974a9"
+    depends_on: [T466]
+    boundary: "只证明自然六窗口的任何真子窗口都不通用，即包含最小性；不证明每个通用窗口都必须包含这六位置，也不证明任意形状窗口中的全局最小基数。"
+
+  - id: T468
+    title: 第235轮四端封闭分账证书、防篡改与有限证据边界
+    type: engineering_certificate_with_finite_computation
+    status: verified_four_end_consistency_closed_accounting_and_preserved_scope
+    arbitrary_order: false
+    orders: "深度3至6、外部总半长至多3共348组重放；必要性d=3,4直接基底、d=5至9符号／直接回归；配对d=4至9回归"
+    assumptions:
+      - "主端与独立端均只用标准库和整数运算；独立端不导入项目模块"
+      - "公共检查使用显式require；四份规范输出一致后才首次写入唯一见证，不覆盖新旧见证、不用--force"
+      - "主构造不读取保存目标、不调用求解器；只运行本轮聚焦专项、四端只读复验和当前登记检查，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第241.5节及第235轮日志。主端普通／优化、独立端普通／优化输出逐字节一致。逐配置16个带符号残项与八对生成项作排序后的完整比较，而非只比较两个已相消的零多项式。唯一见证202572字节，SHA-256为269c3f2fafdc971d3497d92610087d6fbec7a63537e6c8aec99403ddc34974a9；主模块与独立端SHA-256分别为acf2714cab1841b0efbc34c0ba001a6f48a3dcfad7df5aaf03e5e4be8ceed19a、3fae632804715567c3f09ef90ebd00e359ede060a99abddf1945366f7cf6cead。第232—234轮旧见证哈希在专项中继续锁定。"
+    code: ["src/typeb/transport/oblomkov_raney_two_particle_window.py::build_analysis", "src/typeb/transport/oblomkov_raney_two_particle_window.py::verify_witness", "测试/只读Oblomkov两块最小Raney窗口验证.py::main", "测试/test_oblomkov_raney_two_particle_window.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-two-particle-window.json"
+        sha256: "269c3f2fafdc971d3497d92610087d6fbec7a63537e6c8aec99403ddc34974a9"
+    depends_on: [T466, T467]
+    boundary: "有限重放不升级为三块、任意k块、任意形状窗口最小性或一般递归定理。一般q-Raney候选、目标递归、一般边际、自然partner、实际第二指数、保存目标、完整分解和原问题均未解决。不打包、不上传GitHub、不集中执行全仓测试、不自动开始第236轮。"
+
+  - id: T469
+    title: 一至五块Raney旧窗口核缺陷的任意外部线性形式公式
+    type: arbitrary_order_theorem
+    status: proved_kernel_formula_for_k_one_through_five_at_arbitrary_depth_and_exterior
+    orders: "1<=k<=5、所有d>=1及所有固定外部环境；d>=2k为精确符号坐标，1<=d<2k为完整固定深度分支"
+    assumptions:
+      - "Raney单块权、两两交叉权及候选标记沿用第238—239节，外部坐标写成-d+e"
+      - "稳定分支不是有限点拟合；低深度分支保留任意外部坐标重数，不枚举有限外块"
+      - "不存在的新边界按空块处理，且该侧不存在时整个外部目标域必须省略"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第242.1—242.2节定理242.1—242.2。单配置残项为x^U([c(C)]-x^(c(C)+1)[c(R)])。令旧窗口为Omega_(k-1)，新边界为L,T，则K_k=x^(U_0+2kd-k(k-1))(1-x^(c(L)+c(T)))。左外坐标常数至少k+2、右外至少k+1；全部残项施加可达下界后只剩空正形式和含L_(k+2)+R_(k+1)的负形式。五层稳定行数2,14,110,910,7752及原始残项2,12,88,700,5814均压缩为两项，25个低深度分支全部闭合。"
+    code: ["src/typeb/transport/oblomkov_raney_kernel_recursion.py::stable_kernel_certificate", "src/typeb/transport/oblomkov_raney_kernel_recursion.py::low_depth_kernel_certificate", "src/typeb/transport/oblomkov_raney_kernel_recursion.py::reachable_external_targets", "测试/只读OblomkovRaney核递归验证.py::complete_kernel_certificate"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-kernel-recursion.json"
+        sha256: "a8b5303d933f9fcf8ae104f5b19d48864eb37f4ab310c6e1951dbe35fbffdb61"
+    depends_on: [T456, T459]
+    boundary: "只证明1<=k<=5的核公式，不外推任意k；稳定深度逐行直接回归及固定低深度计算不承担任意k证明，也不证明任意k窗口必要性。"
+
+  - id: T470
+    title: 五层自然Raney窗口恒等、扩展引理与总半长五以下完整窗口闭包
+    type: arbitrary_order_theorem
+    status: proved_natural_window_identities_and_full_marked_equality_through_total_semicount_five
+    orders: "1<=k<=5的自然窗口、任意d>=1和任意外部环境；完整Raney窗口上0<=m<=5"
+    assumptions:
+      - "核归纳按新边界L,T的总半长分解，非零边界质量支只调用已经闭合的较低自然恒等"
+      - "扩展引理把自然子窗口外全部块视为任意固定外部，不改变总半长分账"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第242.3节定理242.3。若自然恒等对总半长j<=m成立，则按自然子窗口内质量分解，可将恒等扩展到任何包含Omega_m的更大窗口。新边界非空时旧窗口质量小于k，由归纳和扩展引理相消；新边界为空时由T469核公式相消。因此Omega_k=[-k-1,k]对1<=k<=5均为通用恒等窗口，完整窗口上总半长m<=5的最低标记与返回标记多项式相等。"
+    code: ["src/typeb/transport/oblomkov_raney_kernel_recursion.py::natural_recursion_certificate", "测试/只读OblomkovRaney核递归验证.py::natural_recursion_certificate"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-kernel-recursion.json"
+        sha256: "a8b5303d933f9fcf8ae104f5b19d48864eb37f4ab310c6e1951dbe35fbffdb61"
+    depends_on: [T469]
+    boundary: "不证明k>5或任意m的恒等，也不证明两种多项式等于Q_(m,d)+Q_(m,d+1)；完整余深度三定理不能代替含外部质量的核接口。"
+
+  - id: T471
+    title: 任意k核公式推出一般自然窗口恒等与两种标记多项式相等的条件递归
+    type: conditional_arbitrary_order_theorem
+    status: proved_conditional_recursion_while_all_k_kernel_remains_unproved
+    orders: "若核公式对所有k>=1成立，则结论覆盖所有k、所有正深度和所有总Dyck半长"
+    assumptions:
+      - "唯一额外假设是任意k核公式；当前仅对1<=k<=5无条件证明"
+      - "使用T470同一扩展引理和核归纳，不额外假设目标Q多项式或四支递归"
+    reads_target_coefficients: false
+    conditional_target: true
+    proof: "第242.4节定理242.4。若任意k核公式成立，则逐层核归纳证明全部自然窗口恒等；固定任意总半长m后，对包含Omega_m的完整Raney窗口应用扩展引理，得到最低标记与返回标记多项式的一般相等。"
+    code: ["src/typeb/transport/oblomkov_raney_kernel_recursion.py::natural_recursion_certificate", "测试/只读OblomkovRaney核递归验证.py::natural_recursion_certificate"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-kernel-recursion.json"
+        sha256: "a8b5303d933f9fcf8ae104f5b19d48864eb37f4ab310c6e1951dbe35fbffdb61"
+    depends_on: [T470]
+    boundary: "这是条件定理，不是任意k核公式或一般标记恒等式已经证明；即使条件成立，也不自动识别Q_(m,d)+Q_(m,d+1)、目标四支递归、一般边际或原问题。"
+
+  - id: T472
+    title: 两块八对的六对中心本原循环与两对交叉修复生成结构
+    type: arbitrary_order_theorem
+    status: proved_six_primitive_cycle_pairs_and_two_cross_repairs_for_round235_pairs
+    orders: "第235轮八对配对的任意深度整数二次指数；结构分类固定为六对循环和两对交叉修复"
+    assumptions:
+      - "使用第235节本原循环Psi及精确U权值律，嵌入轨道函数H_E(D,r)=U_E(D,r)-r"
+      - "自然正项(r,s)与负项(s,r)相消当且仅当H_E(D,r)=H_E(D,s)"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第242.5节定理242.5。left_boundary、right_boundary、primitive_C_to_RS、split_R_first、split_R_second、split_C_second六对分别由D=1010,1010,110010,101010,101010,101010的中心循环生成。PC与CS的自然目标分别为PR和R1100，但指数不吻合；交换两个自然目标后均精确相消。101010与110010的H恒定，101100的H跳跃+1，P=10时1010的H跳跃-1，精确诊断失配。"
+    code: ["src/typeb/transport/oblomkov_raney_kernel_recursion.py::two_particle_structure_certificate", "src/typeb/transport/oblomkov_raney_kernel_recursion.py::cycle_state", "src/typeb/transport/oblomkov_raney_kernel_recursion.py::orbit_H", "测试/只读OblomkovRaney核递归验证.py::two_particle_structure_certificate"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-kernel-recursion.json"
+        sha256: "a8b5303d933f9fcf8ae104f5b19d48864eb37f4ab310c6e1951dbe35fbffdb61"
+    depends_on: [T447, T466]
+    boundary: "这是第235轮八对的生成结构，不是任意k配对或交叉修复规则；简单整体旋转、反转和补字路线之否定不排斥其他本原重排或生成函数证明。"
+
+  - id: T473
+    title: 第236轮四端核证书、低深度完整分支、防篡改与严格结论边界
+    type: engineering_certificate_with_finite_computation
+    status: verified_four_end_consistency_kernel_recursion_and_preserved_scope
+    arbitrary_order: false
+    orders: "五层稳定证书、25个低深度完整分支、旧四窗口及两个三块外部反例直算、四端普通／优化重放"
+    assumptions:
+      - "主端与独立端均只用标准库和整数运算；独立端不导入项目模块"
+      - "公共检查使用显式require；四份规范输出一致后才首次写入唯一见证，不覆盖新旧见证、不用--force"
+      - "主构造不读取保存目标、不调用求解器；只运行本轮聚焦专项、必要的定向旧回归和当前登记检查，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第242.7节及第236轮日志。主端普通／优化、独立端普通／优化输出逐字节一致。唯一见证84556字节，SHA-256为a8b5303d933f9fcf8ae104f5b19d48864eb37f4ab310c6e1951dbe35fbffdb61；主模块与独立端SHA-256分别为2fdbd6775e4696e83bd5ec496ea813a3e1552e28c0f69577222d6c4eddaaa3b4、77bbd5b1a1c6d0d20619393cc81e577c77056110ceb0a095296a1a0972ffc2b5。专项另直接复算x^(d^2+6d-6)-x^(d^2+6d-5)及d=7的x^92-x^93、x^93-x^94，第232—235轮旧见证哈希继续锁定。"
+    code: ["src/typeb/transport/oblomkov_raney_kernel_recursion.py::build_analysis", "src/typeb/transport/oblomkov_raney_kernel_recursion.py::verify_witness", "测试/只读OblomkovRaney核递归验证.py::main", "测试/test_oblomkov_raney_kernel_recursion.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-kernel-recursion.json"
+        sha256: "a8b5303d933f9fcf8ae104f5b19d48864eb37f4ab310c6e1951dbe35fbffdb61"
+    depends_on: [T469, T470, T471, T472]
+    boundary: "有限配置和固定深度计算不升级为任意k定理。一般q-Raney候选、目标递归、一般边际、自然partner、实际第二指数、保存目标、完整分解和原问题均未解决。不打包、不上传GitHub、不集中执行全仓测试、不自动开始第237轮。"
+
+
+  - id: T474
+    title: 任意深度与任意旧窗口环境的轨道相邻状态坐标跳跃律
+    type: arbitrary_order_theorem
+    status: proved_coordinate_jump_law_for_all_k_at_least_two_and_all_positive_depths
+    orders: "所有k>=2、所有d>=1、所有本原B=1A0、任意C,S,R'及旧窗口内任意固定环境E"
+    assumptions:
+      - "Raney单块权、两两交叉权和坐标写法沿用第238节，轨道H=U-r沿用第242节"
+      - "坐标统一写为-d+|o|+a；低深度按整侧存在性和e下界过滤外部线性形式"
+      - "环境E位于旧窗口且不含三个特殊偏移-1,0,1；不存在的位置省略"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第243.2—243.3节引理243.1与定理243.1。将单块骨架项写成sigma_(o,d)，将块间交叉写成只依赖坐标常数的K_(o,p)，并用b(XY)=b(X)并b(Y)、b(1A0)={1}并{a+1}展开三块转移。sigma_(0,d)(s+1)-sigma_(1,d)(s)=1_(s=1)与S交叉项精确抵消，C,R'及其余包装项亦相消。最终Phi_(k,d,E)(B)=-c(E_-2)+sum_a[phi_d(a)+L_(a+1)-L_(a+3)+R_a-R_(a+2)+环境ell_x或rho_x]，phi_d(a)=1_(1<=a<=d-1)+1_(2<=a<=d)，ell_x(a)=1_(a=x-1)-1_(a=x-3)，rho_x(a)=1_(a=x)-1_(a=x-2)。"
+    code: ["src/typeb/transport/oblomkov_raney_orbit_coordinate_jump.py::coordinate_jump_form", "src/typeb/transport/oblomkov_raney_orbit_coordinate_jump.py::actual_coordinate_jump", "src/typeb/transport/oblomkov_raney_orbit_coordinate_jump.py::weight_form", "测试/只读OblomkovRaney轨道坐标跳跃验证.py::coordinate_jump_form"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-orbit-coordinate-jump.json"
+        sha256: "5a4c8cbe129ff82b6238bb204bac4ae4b9037a5592d41362c5a1c2eab4d09e2b"
+    depends_on: [T456, T472]
+    boundary: "只证明相邻轨道状态的局部跳跃，不证明任意k核公式、初值z_1闭包或全轨道求和；有限直接跳跃复核不是任意阶证明前提。"
+
+  - id: T475
+    title: 轨道权的前缀乘积、对称后缀系数与分部求和残项接口
+    type: arbitrary_order_theorem
+    status: proved_prefix_product_and_summation_by_parts_interface_without_kernel_closure
+    orders: "所有k>=2、d>=1、任意有限本原分量序列及其轨道环境；代数恒等式对任意分量数c成立"
+    assumptions:
+      - "使用T474的Phi和J_E(B)=x^Phi，并令z_r=x^(H_E(D,r))"
+      - "轨道残项和单配置残项沿用第242节，本原循环U权增加r沿用第235节"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第243.4节定理243.2。由T474得z_r=z_1乘积_(s=2)^rJ_E(B_s)。轨道残项为sum_(s<r)x^(r+s-1)(z_r-z_s)=sum_rA_rz_r，其中A_r=x^r[r-1]_x-x^(2r)[c-r]_x且总和为0。后缀系数B_i=x^i[h_i]_x[c-h_i]_x，h_i=min(i-1,c-i+1)，Abel分部求和给O(D,E)=sum_(i=2)^cB_i(z_i-z_(i-1))=sum_iB_i z_(i-1)(J_E(B_i)-1)。i=p+2且c=p+q+2时B_i=x^(p+2)[p+1]_x[q+1]_x。"
+    code: ["src/typeb/transport/oblomkov_raney_orbit_coordinate_jump.py::direct_orbit_residual", "src/typeb/transport/oblomkov_raney_orbit_coordinate_jump.py::summation_by_parts_orbit_residual", "src/typeb/transport/oblomkov_raney_orbit_coordinate_jump.py::suffix_factor", "测试/只读OblomkovRaney轨道坐标跳跃验证.py::orbit_prefix_and_residual_regression"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-orbit-coordinate-jump.json"
+        sha256: "5a4c8cbe129ff82b6238bb204bac4ae4b9037a5592d41362c5a1c2eab4d09e2b"
+    depends_on: [T447, T469, T472, T474]
+    boundary: "这是生成函数化接口，不是核闭包；z_1生成函数、所有分量序列上的离散导数求和和任意外部变量自动相消仍未解决。"
+
+  - id: T476
+    title: 第237轮四端坐标证书、有限向量分组复核与严格结论边界
+    type: engineering_certificate_with_finite_computation
+    status: verified_four_end_consistency_coordinate_jump_and_preserved_scope
+    arbitrary_order: false
+    orders: "1512组系统跳跃、200组较大本原块、180组轨道相邻跳跃、144条轨道代数恒等式及k=2,3,4稳定外部向量分组"
+    assumptions:
+      - "主端与独立端均只用标准库和整数运算；独立端不导入项目模块"
+      - "公共检查使用显式require；四份规范输出一致后才首次写入唯一新见证，不覆盖新旧见证、不用--force"
+      - "主构造不读取保存目标、不调用求解器；只运行本轮聚焦专项、四端只读复验和当前登记检查，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第243.5—243.6节及第237轮日志。主端普通／优化、独立端普通／优化输出逐字节一致。唯一新见证9843字节，SHA-256为5a4c8cbe129ff82b6238bb204bac4ae4b9037a5592d41362c5a1c2eab4d09e2b；主模块与独立端SHA-256分别为131cf1fdf5201ff4372459be7a7f79ee760fe518fc8ff02df5af93479e25759f、612ada09cd4ef247fe411e8204a505c850f440e5cecb0e4e3cbaa490bcab8117。k=2,3,4按完整外部向量分组后，仅空向量正项与最低边界向量负项非零，其余向量组内分别为零；该行数为14,110,910且仅为有限现象。第236轮三份固定哈希在专项中继续锁定。"
+    code: ["src/typeb/transport/oblomkov_raney_orbit_coordinate_jump.py::build_analysis", "src/typeb/transport/oblomkov_raney_orbit_coordinate_jump.py::verify_witness", "测试/只读OblomkovRaney轨道坐标跳跃验证.py::main", "测试/test_oblomkov_raney_orbit_coordinate_jump.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-orbit-coordinate-jump.json"
+        sha256: "5a4c8cbe129ff82b6238bb204bac4ae4b9037a5592d41362c5a1c2eab4d09e2b"
+    depends_on: [T474, T475]
+    boundary: "有限计算不升级为任意k核公式或统一八对机制。一般标记多项式、Q候选、目标递归、一般边际、自然partner和原问题均未解决。不打包、不上传GitHub、不集中执行全仓测试、不自动开始第238轮。"
+
+
+  - id: T477
+    title: 任意深度与任意旧窗口环境的轨道初值单块配置权公式
+    type: arbitrary_order_theorem
+    status: proved_single_block_initial_weight_law_for_all_k_depths_and_environments
+    orders: "所有k>=2、所有d>=1、所有非空Dyck字D=(1A0)R及旧窗口内任意固定环境E"
+    assumptions:
+      - "Raney单块权、两两交叉权和归一化weight_form沿用第238、243节"
+      - "使用经第238轮校核的sigma坐标式，特别保留t=d时tau_d(t)=1"
+      - "外部线性形式继续按整侧存在性和可达坐标下界过滤"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第244.2—244.3节引理244.1与定理244.1。令T=RA，比较初态{-1:R,0:空,1:A}与单块{-1:T}。U(T)比U(R)+U(A)多出的kappa(R,A)恰等于初态中消失的两块交叉；sigma_(1,d)(a)-sigma_(-1,d)(a)=-1_(a=1)，坐标1重数即c(A)。环境交叉和外部目标因|offset|与相对次序不变而相同，故z_1=x^(-1-c(A))w_(-1,E)(RA)。显式坐标常数为u_0+U(T)+sum_tau_d(t)+K_E(T)-1-c(A)，其中tau_d(t)=2d+1-2t(t<d)、1(t=d)、0(t>d)，K_E(T)由坐标重数N_(x-1),N_(x-2)或N_(x-1),N_x给出。"
+    code: ["src/typeb/transport/oblomkov_raney_orbit_initial_zerocut.py::single_block_initial_form", "src/typeb/transport/oblomkov_raney_orbit_initial_zerocut.py::initial_coordinate_form", "src/typeb/transport/oblomkov_raney_orbit_initial_zerocut.py::initial_weight_regression", "测试/只读OblomkovRaney轨道初值与零切口验证.py::single_block_initial_form"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-orbit-initial-zerocut.json"
+        sha256: "6b852cf3bdd5567d54b071697f020a07aa2c59170f47420806a0d50da41a0c6e"
+    depends_on: [T456, T474]
+    boundary: "只闭合单个初值的配置权表达，不闭合对全部后缀A求和的生成函数，不证明任意k核公式；1008组系统复核与260组较大复核不是任意阶证明前提。"
+
+  - id: T478
+    title: 零高度切口前缀分解、后缀精确分离与标量后缀归约否决
+    type: arbitrary_order_theorem_and_explicit_obstruction
+    status: proved_zero_cut_prefix_factorization_and_refuted_n_area_U_scalar_suffix_state
+    orders: "所有Dyck字T=P_1...P_c、所有0<=j<=c、所有1<=r<=j+1及任意k>=2、d>=1、环境E；另给两组旋转反例和一对标量状态反例"
+    assumptions:
+      - "初值单块律采用T477，相邻跳跃与前缀乘积采用T474—T475"
+      - "D=(1P_(j+1)...P_c0)P_1...P_j；后缀分离只作代数恒等式，不预设后缀和可闭合"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第244.4—244.5节定理244.2—244.3。D与(T,j)双射且c(A)=c(T)-j、c(D)=j+1，所以z_1(T,j)=x^(u-1-c(T)+j)v。第r步前只经过P_1,...,P_(r-1)，故z_r=z_1乘积_(u<r)J_E(P_u)。于是总残项严格写成sum_R F_R sum_A x^(-1-c(A))w_(-1,E)(RA)，F_R只含前缀轨道因子。另一方面，R_1=1110100010与R_2=1101011000的半长、面积、U均为5,5,3，但对A=10的kappa分别为3,4，k=6,d=12时单块权常数为-10,-9，故(n,area,U)状态不足。k=2,d=4的两个例子还否决朴素循环旋转直接套初值公式。"
+    code: ["src/typeb/transport/oblomkov_raney_orbit_initial_zerocut.py::marked_zero_cut_word", "src/typeb/transport/oblomkov_raney_orbit_initial_zerocut.py::zero_cut_prefix_form", "src/typeb/transport/oblomkov_raney_orbit_initial_zerocut.py::suffix_separated_residual_form", "src/typeb/transport/oblomkov_raney_orbit_initial_zerocut.py::scalar_suffix_obstruction", "src/typeb/transport/oblomkov_raney_orbit_initial_zerocut.py::naive_rotation_obstructions"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-orbit-initial-zerocut.json"
+        sha256: "6b852cf3bdd5567d54b071697f020a07aa2c59170f47420806a0d50da41a0c6e"
+    depends_on: [T474, T475, T477]
+    boundary: "后缀和仍需坐标重数或等价剖面信息；标量状态不足不排斥更丰富的生成函数路线。当前没有全分量序列望远镜、任意k核公式或一般标记多项式恒等式。"
+
+  - id: T479
+    title: 第238轮四端初值—零切口证书、显式反例与严格证据边界
+    type: engineering_certificate_with_finite_computation
+    status: verified_four_end_consistency_initial_zero_cut_and_preserved_scope
+    arbitrary_order: false
+    orders: "1008组系统初值、260组较大初值、196个零切口往返、410个前缀状态权、220条完整残项恒等式及三组显式路线反例"
+    assumptions:
+      - "主端与独立端均只用标准库和整数运算；独立端不导入项目模块"
+      - "公共检查使用显式require；四份规范输出一致后才首次写入唯一新见证，不覆盖新旧见证、不用--force"
+      - "主构造不读取保存目标、不调用求解器；只运行本轮聚焦专项、四端只读复验、必要旧回归和当前登记检查，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第244.6节及第238轮日志。主端普通／优化、独立端普通／优化输出逐字节一致，均为9507字节，SHA-256为6b852cf3bdd5567d54b071697f020a07aa2c59170f47420806a0d50da41a0c6e；主模块与独立端SHA-256分别为2018279a85dcab677dea752170aaa2cfa8b2ecd474f658adccbd3cd3a282b55a、1aaef03e2653b409c043082bba6861dd9a26b2cc931e4e44e59f51e428bfb904。十项专项覆盖t=d边界、环境外部向量、零切口往返、完整带符号残项、两类否决、防覆盖及第236—237轮六份固定哈希。"
+    code: ["src/typeb/transport/oblomkov_raney_orbit_initial_zerocut.py::build_analysis", "src/typeb/transport/oblomkov_raney_orbit_initial_zerocut.py::verify_witness", "测试/只读OblomkovRaney轨道初值与零切口验证.py::main", "测试/test_oblomkov_raney_orbit_initial_zerocut.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-orbit-initial-zerocut.json"
+        sha256: "6b852cf3bdd5567d54b071697f020a07aa2c59170f47420806a0d50da41a0c6e"
+    depends_on: [T477, T478]
+    boundary: "有限计算不升级为任意k核公式或后缀闭包。一般标记多项式、Q候选、目标递归、一般边际、自然partner和原问题均未解决。不打包、不上传GitHub、不集中执行全仓测试、不自动开始第239轮。"
+
+
+  - id: T480
+    title: 本原转移恒等式与同块轨道乘积公式
+    type: arbitrary_order_theorem
+    status: proved_primitive_transfer_and_same_block_orbit_product_for_all_k_depths_and_environments
+    orders: "所有k>=2、d>=1、本原P=1X0、Dyck字Y、非空D=B_0...B_j、1<=r<=j+1及旧窗口内任意固定环境E"
+    assumptions:
+      - "轨道坐标跳跃采用T474—T475，初值单块律采用T477，特殊骨架tau_d保留t=d边界"
+      - "配置权包含有符号外部线性形式，并按整侧存在性和可达坐标下界过滤"
+      - "omega(T)=x^(-(2d-1)|T|)w(T)只是长度归一化，不丢弃坐标或环境信息"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第245.2—245.3节定理245.1—245.2。U(PY)=U(YX)+c(Y)，tau_d(a+1)-tau_d(a)=-phi_d(a)-1_(a=1)。左环境交叉差为c(E_-2)减跳跃环境有限差，右环境交叉差为跳跃相应项的负值；外部向量差也恰为-Phi_vector(P)，首坐标1经k>=2的下界过滤后无贡献。因此J_E(P)w(PY)=x^(2d-1+c(Y)-c(X))w(YX)。令D=B_0...B_j、B_0=1A0、R=B_1...B_j，结合z_1=x^(-1-c(A))w(RA)即得z_r=x^(-2d-j)w(D)乘积_(u=0)^(r-1)J_E(B_u)。"
+    code: ["src/typeb/transport/oblomkov_raney_primitive_transfer.py::primitive_transfer_forms", "src/typeb/transport/oblomkov_raney_primitive_transfer.py::normalized_primitive_transfer_forms", "src/typeb/transport/oblomkov_raney_primitive_transfer.py::same_block_orbit_forms", "测试/只读OblomkovRaney本原转移验证.py::primitive_transfer_forms"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-primitive-transfer.json"
+        sha256: "fe2e3433e4c85a3afe2dbfc6cd50169e52b0485469292bf961d5ceea459cd80c"
+    depends_on: [T474, T475, T477]
+    boundary: "只闭合单个本原转移及每条轨道的公共单块因子，不闭合对全部Dyck字或后缀A的总和。2016组系统、1620组较大转移和410个同块状态均为有限复核，不是任意阶证明前提。"
+
+  - id: T481
+    title: 双上下文后缀递归、修正前缀运输、首返方程组及残项非望远镜障碍
+    type: arbitrary_order_theorem_and_precise_obstruction
+    status: proved_double_context_q_shift_and_prefix_transport_but_no_suffix_closure_or_residual_telescoping
+    orders: "所有Dyck左右上下文、R=B_1...B_j、A、0<=p<=j及任意k>=2、d>=1、环境E；另给旧指数32组有限失败和一个公共因子反例"
+    assumptions:
+      - "S-hat(Y,X;u,z)=sum_A u^|A|z^c(A)omega(YAX)，形式 Laurent 逆只按有符号线性形式理解"
+      - "R=B_1...B_j且B_i=1Q_i0，Pi_p=product_(i<=p)J_E(B_i)"
+      - "不把首返迭代展开、有限截断或z到xz的移位本身当成闭式或望远镜化"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第245.4—245.7节定理245.3—245.4及(245.20)—(245.21)。逐A使用本原转移得J_E(1Q0)S-hat(PY,X;u,z)=x^(c(Y)+c(X)-c(Q))S-hat(Y,XQ;u,xz)。从左到右移除B_i的指数增量为(j-i)+c(A)+sum_(h<i)c(Q_h)-c(Q_i)，求和得alpha_p=pj-p(p+1)/2+sum_(i=1)^p(p-i-1)c(Q_i)，故Pi_p omega(RA)=x^(alpha_p+p c(A))omega(B_(p+1)...B_j A Q_1...Q_p)。首返A=(1Q0)Y给出S_X=omega(X)+uzx^c(X)sum_Q u^|Q|J_E(1Q0)^(-1)x^(-c(Q))S_(XQ)(u,xz)。残项含所有部分乘积；R=1100、k=2、d=4时F_R=x^2(J-1)，J各项x次数为1而J-1含非零0次项，故一般多项式公共因子断言失败。旧i-2指数候选在R=110010等32组保存情形中失败，正确系数由上述求和确定。"
+    code: ["src/typeb/transport/oblomkov_raney_primitive_transfer.py::primitive_context_recursion_truncated", "src/typeb/transport/oblomkov_raney_primitive_transfer.py::partial_prefix_transport_forms", "src/typeb/transport/oblomkov_raney_primitive_transfer.py::prefix_transport_alpha", "src/typeb/transport/oblomkov_raney_primitive_transfer.py::first_return_series_truncated", "src/typeb/transport/oblomkov_raney_primitive_transfer.py::residual_factor_obstruction"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-primitive-transfer.json"
+        sha256: "fe2e3433e4c85a3afe2dbfc6cd50169e52b0485469292bf961d5ceea459cd80c"
+    depends_on: [T475, T478, T480]
+    boundary: "首返方程仍以任意XQ为指标，残项的部分乘积运输留下不同左余段、右上下文和q-移位。尚未闭合后缀总和、全离散导数求和或外部线性形式消去；公共因子反例不否定所有更丰富基底方法。"
+
+  - id: T482
+    title: 第239轮四端本原转移证书、指数纠错与严格结论边界
+    type: engineering_certificate_with_finite_computation
+    status: verified_four_end_consistency_primitive_transfer_and_preserved_scope
+    arbitrary_order: false
+    orders: "2016组系统转移、1620组较大转移、220条同块轨道、410个状态、220条残项、352项部分运输、72个双上下文系统、66个前缀级数系统、15个首返系统及两组显式障碍"
+    assumptions:
+      - "主端与独立端均只用标准库和整数运算；独立端不导入项目模块"
+      - "公共检查使用显式require；四份规范输出一致后才首次写入唯一新见证，不覆盖新旧见证、不用--force"
+      - "主构造不读取保存目标、不调用求解器；只运行本轮聚焦专项、必要旧回归、四端只读复验和当前登记检查，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第245.8节及第239轮日志。主端普通／优化、独立端普通／优化输出逐字节一致，均为11200字节，SHA-256为fe2e3433e4c85a3afe2dbfc6cd50169e52b0485469292bf961d5ceea459cd80c；主模块与独立端SHA-256分别为d1442a05a8f3b6f7ab99b2bff2782e223dc9b01acb683314a798a1b781636c86、73aa5c6d1d84f8f93319472f361b9ac73be8022fc2177d4a9e9eafff18d1dd2f。十项专项覆盖低深度、外部向量、同块轨道、修正指数、双上下文与首返q-移位、公共因子反例、防覆盖、防篡改及第236—238轮九份固定哈希。"
+    code: ["src/typeb/transport/oblomkov_raney_primitive_transfer.py::build_analysis", "src/typeb/transport/oblomkov_raney_primitive_transfer.py::verify_witness", "测试/只读OblomkovRaney本原转移验证.py::main", "测试/test_oblomkov_raney_primitive_transfer.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-primitive-transfer.json"
+        sha256: "fe2e3433e4c85a3afe2dbfc6cd50169e52b0485469292bf961d5ceea459cd80c"
+    depends_on: [T480, T481]
+    boundary: "有限计算不升级为后缀闭式、残项望远镜或任意k核公式。一般标记多项式、Q候选、目标递归、一般边际、自然partner和原问题均未解决。不打包、不上传GitHub、不集中执行全仓测试、不自动开始第240轮。"
+
+
+  - id: T483
+    title: 通用双上下文剖面分解与部分前缀运输公共基底
+    type: arbitrary_order_theorem
+    status: proved_bilateral_profile_factorization_and_transport_invariant_suffix_basis
+    orders: "所有k>=2、d>=1、环境E、Dyck左右上下文Y,X、R=B_1...B_j及0<=p<=j"
+    assumptions:
+      - "eta_E(T)=B_E^(-1)omega_E(T)按有符号外部线性形式的Laurent单项式理解"
+      - "theta_a(Y,X)=x^(N_a(Y)+N_(a+1)(Y)+N_a(X)+N_(a-1)(X))，通用级数保留所有eta_E(A)外部形式"
+      - "R=B_1...B_j、B_i=1Q_i0、Y_p=B_(p+1)...B_j、X_p=Q_1...Q_p，alpha_p沿用T481修正式"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第246.2—246.3节定理246.1—246.2。拼接律eta(XY)=x^kappa(X,Y)eta(X)eta(Y)给出S-hat(Y,X;u,z)=omega(YX)U(theta(Y,X);u,z)。移动B_p时，包装坐标满足N_a(B_p)=1_(a=1)+N_(a-1)(Q_p)、N_(a+1)(B_p)=N_a(Q_p)，故左侧损失与右侧追加相消，只剩h_a减少1_(a=1)。于是theta_a(Y_p,X_p)=x^(-p1_(a=1))theta_a(R,空)。又因c(A)=N_1(A)，z到x^pz与t_1到x^(-p)t_1完全抵消，所有切口共用K_R，且Pi_p S-hat(R)=x^alpha_p omega(Y_pX_p)K_R。"
+    code: ["src/typeb/transport/oblomkov_raney_profile_transport.py::local_normalized_form", "src/typeb/transport/oblomkov_raney_profile_transport.py::profile_series_truncated", "src/typeb/transport/oblomkov_raney_profile_transport.py::profile_factorization_truncated", "src/typeb/transport/oblomkov_raney_profile_transport.py::profile_invariance_truncated", "src/typeb/transport/oblomkov_raney_profile_transport.py::common_prefix_transport_truncated"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-profile-transport.json"
+        sha256: "c1c243639cbd438c9425040376cf0cb9d4d246eea0ee47716bddb228e1cb559f"
+    depends_on: [T480, T481]
+    boundary: "只把不同双上下文及q-移位归并到同一个通用剖面级数，不求值该级数，不闭合后缀总和或任意k核公式。92个分解系统及114个运输切口只是有限复核。"
+
+  - id: T484
+    title: 双指标几何求和与任意有限坐标截断障碍
+    type: arbitrary_order_theorem_and_precise_obstruction
+    status: summed_discrete_derivative_indices_and_refuted_every_fixed_coordinate_truncation_at_depth_one
+    orders: "所有j及前缀C_p的双指标生成函数；截断反例对任意k>=2、m>=1在d=1、空环境成立"
+    assumptions:
+      - "C_p=x^alpha_p omega(Y_pX_p)，K_R为T483的公共剖面级数；只交换r,s求和，不求和剩余p或R"
+      - "包装种子G_0=110100、H_0=101100，G_m=1^mG_00^m、H_m=1^mH_00^m，检测字A_m=1^(m+1)0^(m+1)"
+      - "d=1时左右外部域均为空；完整u^(m+1)z系数包含全部同半长本原字，不能只比较单个检测字"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第246.4—246.5节定理246.3—246.4。正项令p=r-1、负项令p=s-1，双和严格化为sum_(p=1)^j C_p sum_(s=1)^p a^(p+1)b^s减sum_(p=0)^(j-1)C_p sum_(r=p+2)^(j+1)a^r b^(p+1)，内层均为几何级数。截断方面，G_m,H_m低坐标、半长、c、U和基底权相同。半长n的唯一零U Dyck字为1^n0^n；对任意半长n=m+1本原A和X=G_m,H_m有kappa(A,X)>=2n-1，而阶梯字分别取2n-1与2n。正系数最低项不抵消，故完整系数最低x次数分别为-2k和-2k+1。"
+    code: ["src/typeb/transport/oblomkov_raney_profile_transport.py::double_index_geometric_forms", "src/typeb/transport/oblomkov_raney_profile_transport.py::double_index_common_series_truncated", "src/typeb/transport/oblomkov_raney_profile_transport.py::wrapped_contexts", "src/typeb/transport/oblomkov_raney_profile_transport.py::truncation_obstruction_case"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-profile-transport.json"
+        sha256: "c1c243639cbd438c9425040376cf0cb9d4d246eea0ee47716bddb228e1cb559f"
+    depends_on: [T478, T481, T483]
+    boundary: "双指标求和不等于全残项望远镜化，剩余p、全体R及公共级数仍未求和。截断反例只否决有限坐标截断，不否定一切非坐标或抽象有限维基底。任意k核公式与原问题仍未解决。"
+
+  - id: T485
+    title: 第240轮四端剖面运输证书、完整最低系数反例与严格边界
+    type: engineering_certificate_with_finite_computation
+    status: verified_four_end_profile_transport_and_complete_coefficient_obstruction
+    arbitrary_order: false
+    orders: "92个双上下文分解系统共1220项、44个前缀系统上的114个切口、36个双指标系统及76对(r,s)、16组完整标量系数反例，另含零U唯一性复核"
+    assumptions:
+      - "主端与独立端均只用标准库和整数运算；独立端不导入项目模块"
+      - "四份规范输出逐字节一致后才首次写入唯一新见证，不覆盖新旧见证、不用--force"
+      - "主构造不读取保存目标、不调用求解器；只运行本轮聚焦专项、必要旧回归、四端只读复验和当前登记检查，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第246.6节及第240轮日志。主端普通／优化、独立端普通／优化输出逐字节一致，均为24944字节，SHA-256为c1c243639cbd438c9425040376cf0cb9d4d246eea0ee47716bddb228e1cb559f；主模块与独立端SHA-256分别为0015f86733796f86c7be054043f7ebcf61b5db521bb66765869d8394f597cb16、e536c425cd7c33dfbe7b559cafea49e99548391269d4709383c82d8e058e7729。首次专项发现嵌套元组与JSON列表的直接对象比较差异；仅把诊断键递归改为JSON原生列表，四端字节及见证哈希保持不变。十项专项覆盖剖面分解、运输不变量、公共前缀基底、双指标几何和、完整最低系数、零U唯一性、独立端、防覆盖、防篡改及第236—239轮十二份固定哈希。"
+    code: ["src/typeb/transport/oblomkov_raney_profile_transport.py::build_analysis", "src/typeb/transport/oblomkov_raney_profile_transport.py::verify_witness", "测试/只读OblomkovRaney剖面运输验证.py::main", "测试/test_oblomkov_raney_profile_transport.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-profile-transport.json"
+        sha256: "c1c243639cbd438c9425040376cf0cb9d4d246eea0ee47716bddb228e1cb559f"
+    depends_on: [T483, T484]
+    boundary: "有限计算不升级为通用剖面级数闭式、全残项望远镜或任意k核公式。一般标记多项式、Q候选、目标递归、一般边际、自然partner和原问题均未解决。不打包、不上传GitHub、不集中执行全仓测试、不自动开始第241轮。"
+
+
+  - id: T486
+    title: 字分辨提升残项族的无限Q(x)秩与坍缩系数防护
+    type: arbitrary_order_theorem_and_precise_measurement_obstruction
+    status: proved_infinite_Qx_rank_for_coordinate_resolved_lift_but_not_for_collapsed_series
+    orders: "所有k>=3、m>=2及间隔至少3的任意有限行子族；d=2、空环境；任意N阶阶梯坐标单项式测量"
+    assumptions:
+      - "G_m=1^m1101000^m，提升级数保留u、z及坐标单项prod_a t_a^(N_a(A))"
+      - "测量[u^n z t_1...t_n]作用于提升层；令所有t_a=1的坍缩投影不预设保秩"
+      - "完整坍缩[u^n z]系数必须对全部本原字求和，不以单个阶梯字替代"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第247.2—247.3节引理247.1与定理247.1。坐标多重集1,...,n及b_i<=i逐位迫使b_i=i，故阶梯坐标单项只检出1^n0^n。由kappa(G_m,A_n)分段公式得e(m,n)。对间隔至少3的行m_i，非对角次数均严格小于配给值-4k-2m_i-2m_j，恒等置换唯一达到最高总次数-4Nk-4sum_i m_i，行列式含不可抵消的+ x^Emax。乘以非零omega(G_m)或x^2(x^2-1)保持无关。k=3,m=2,n=3的完整坍缩系数为x^(-20)+x^(-19)，而阶梯仅给x^(-20)，故不把提升层Q(x)-秩下沉。"
+    code: ["src/typeb/transport/oblomkov_raney_residual_rank_obstruction.py::stair_coefficient_exponent", "src/typeb/transport/oblomkov_raney_residual_rank_obstruction.py::stair_coordinate_uniqueness", "src/typeb/transport/oblomkov_raney_residual_rank_obstruction.py::monomial_determinant_certificate", "src/typeb/transport/oblomkov_raney_residual_rank_obstruction.py::primitive_coefficient_direct", "测试/只读OblomkovRaney残项秩障碍验证.py::monomial_determinant_certificate"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-residual-rank-obstruction.json"
+        sha256: "38927d65f30f23cfb79f877e512b9f98bf5ea60d7ead0af138af36865eb1b0f3"
+    depends_on: [T483, T484]
+    boundary: "无限Q(x)-秩只属于字分辨／坐标剖面提升；坍缩通用级数的Q(x)-秩未决定。有限测量障碍不排除非线性、完整字编码、无限规则基底、跨R相消或其他扩大基底，不求和剩余p或R。"
+
+  - id: T487
+    title: 原特化完整残项的三角最低差异、无限Q秩及坍缩回传
+    type: arbitrary_order_theorem_and_finite_linear_measurement_obstruction
+    status: proved_original_specialized_and_collapsed_generic_infinite_Q_independence
+    orders: "所有k>=3、m>=2、所有Dyck后缀A及完整形式幂级数；d=2、空环境"
+    assumptions:
+      - "原后缀和采用S_m=x^(-1+3|G_m|)S-hat_m(x^3,x^-1)，本原原残项为O_m=x^2(x^2-1)S_m"
+      - "三角无关性以基底最低枢轴和严格递增的相邻差分最低枢轴证明，不把递增最低项单独当成无关性的省略证明"
+      - "回传只对Q-线性关系作u=x^3、z=x^-1特化，不提升为Q(x)-秩结论"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第247.4—247.5节引理247.2—247.3、定理247.2—247.4。特化指数为-4k+4+g_m(A)，g_m=U+kappa(G_m,A)+2N_1+N_2>=0。按max b(A)相对m分三类：低坐标逐项相消；临界类仅阶梯字在下一级取2m+5且本级为2m+6；更高类两侧均至少2m+8。故S_(m+1)-S_m=x^(-4k+2m+9)(1+xH_m)，O_(m+1)-O_m唯一最低项为-x^(-4k+2m+11)。S_2与O_2的基底枢轴更低，增量枢轴严格递增，单位三角变换证明两族Q无关。将任意Q关系特化即得坍缩S-hat_m、K_Gm及通用残项族的Q无关。"
+    code: ["src/typeb/transport/oblomkov_raney_residual_rank_obstruction.py::specialized_g", "src/typeb/transport/oblomkov_raney_residual_rank_obstruction.py::specialized_classification_case", "src/typeb/transport/oblomkov_raney_residual_rank_obstruction.py::adjacent_difference_truncated", "src/typeb/transport/oblomkov_raney_residual_rank_obstruction.py::primitive_residual_truncated", "测试/只读OblomkovRaney残项秩障碍验证.py::specialized_classification_case"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-residual-rank-obstruction.json"
+        sha256: "38927d65f30f23cfb79f877e512b9f98bf5ea60d7ead0af138af36865eb1b0f3"
+    depends_on: [T480, T484, T486]
+    boundary: "只证明所列本原子族在Q上的无限无关及有限Q-线性测量核，不声称原特化或坍缩层的Q(x)-秩，不否定全体R求和后的符号相消，不证明或证伪任意k核公式及Q接口。"
+
+  - id: T488
+    title: 第241轮四端残项秩证书、坍缩纠错与严格边界
+    type: engineering_certificate_with_finite_computation
+    status: verified_four_end_residual_rank_obstructions_and_preserved_projection_boundary
+    arbitrary_order: false
+    orders: "69个深度二权字、12组包装本原行、88组阶梯指数、8组坐标单项唯一性、6个最大5阶行列式、4935个后缀字上的9870次直接g核对及4组完整相邻差分"
+    assumptions:
+      - "主端与独立端均只用标准库和整数运算；独立端不导入项目模块"
+      - "四份规范输出逐字节一致后才首次写入唯一新见证，不覆盖新旧见证、不用--force"
+      - "主构造不读取保存目标、不调用求解器；只运行本轮聚焦专项、必要旧回归、四端只读复验和当前登记检查，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第247.6节及第241轮日志。主端普通／优化、独立端普通／优化输出逐字节一致，均为35772字节，SHA-256为38927d65f30f23cfb79f877e512b9f98bf5ea60d7ead0af138af36865eb1b0f3；主模块与独立端SHA-256分别为3f0c27d961940e9161fdb6e539c931784eba37a3ec6920ba0693ef728129cfc5、5f271d6a214a2b83da604bf837f6fbf51b1b7ecf9c688058e74b9fa2b2af7efd。九项专项覆盖直接配置权、提升测量、唯一最高置换、完整坍缩系数防护、三种坐标范围、相邻差分、四端输出、防覆盖、防篡改、唯一见证数量及第236—240轮十五份固定哈希。"
+    code: ["src/typeb/transport/oblomkov_raney_residual_rank_obstruction.py::build_analysis", "src/typeb/transport/oblomkov_raney_residual_rank_obstruction.py::verify_witness", "测试/只读OblomkovRaney残项秩障碍验证.py::main", "测试/test_oblomkov_raney_residual_rank_obstruction.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-residual-rank-obstruction.json"
+        sha256: "38927d65f30f23cfb79f877e512b9f98bf5ea60d7ead0af138af36865eb1b0f3"
+    depends_on: [T486, T487]
+    boundary: "有限计算不升级为剩余p或R求和、通用级数闭式或任意k核公式；坍缩Q(x)-秩仍未决。一般标记多项式、Q候选、目标递归、一般边际、自然partner和原问题均未解决。不打包、不上传GitHub、不集中执行全仓测试、不自动开始第242轮。"
+
+
+  - id: T489
+    title: 任意阶Raney槽位展开双射与A单缺陷、B双缺陷接口
+    type: arbitrary_order_bijection_and_exact_weight_transport_reformulation
+    status: proved_unweighted_slot_expansion_and_exact_defect_interfaces_without_weighted_closure
+    orders: "所有m、0<=d<=m、固定槽位偏移-d<=o<=d及全部合法本原分量标记；候选234.B限1<=d<=m"
+    assumptions:
+      - "Raney分解、中心C=F_d、返回R=F_(d-1)及c为本原分量数；alpha=c(C)+1、M=1+c(C)、c_z=c(R)沿用T457、T459"
+      - "Q_(m,m+1)=0；展开只声称未加权双射，不预设逐字保U或任何缺陷相消"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第248.2—248.4节定理248.1—248.3。将所选槽位唯一写为P(1A0)S，标记j为P之前的本原分量数，展开为P,A,S并外移其余槽位；逆映射恢复P(1A0)S且j=c(P)，总半长不变。候选234.A左侧严格为Q_(m,d)+A^(1)，其中A^(1)=sum_z sum_(j<c(C))x^(U+j+1)，经中心展开E_0与全部下一深度字双射，故候选等价于D^A=A^(1)-Q_(m,d+1)=sum_y(x^(lambda_A(y))-x^U(y))=0。候选234.B左侧严格为B^(0)+B^(1)，B^(0)=sum_zx^(U+c(C))、B^(1)=sum_zsum_(j<c(R))x^(U+c(C)+j+1)，经返回展开E_(-1)双射后，候选精确等价于(B^(0)-Q_(m,d))+(B^(1)-Q_(m,d+1))=0。"
+    code: ["src/typeb/transport/oblomkov_raney_slot_expansion.py::expand_factors", "src/typeb/transport/oblomkov_raney_slot_expansion.py::inverse_expanded_factors", "src/typeb/transport/oblomkov_raney_slot_expansion.py::defect_census", "测试/只读OblomkovRaney槽位展开验证.py::expand_factors"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-slot-expansion.json"
+        sha256: "c8b9c02d44c53a30f873aefe9abcfcf3fb6f630a9938dbbd6f8e3bb9beaad066"
+    depends_on: [T456, T457, T459]
+    boundary: "只证明未加权任意阶双射和精确等价接口，未证明一般x的缺陷相消、候选234.A—B或两种标记多项式的一般相等。任意k核公式不自动推出这些接口；有限缺陷普查不是任意阶证明前提。"
+
+  - id: T490
+    title: 展开逐点权律反例、B双缺陷相消防护与固定五槽位置换障碍
+    type: explicit_counterexamples_and_complete_finite_permutation_obstruction
+    status: refuted_pointwise_transport_and_all_120_fixed_five_slot_permutations_without_aggregate_refutation
+    arbitrary_order: false
+    orders: "两个显式展开反例；m=2,d=1双缺陷防护；深度1源Dyck总半长1至3的26条标记记录与全部120种固定五槽位置换"
+    assumptions:
+      - "置换只重排中心展开后的五个Raney槽位，不改变Dyck块内部结构"
+      - "比较所需运输指数与置换后目标U；有限穷举只用于所声明的置换类别"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第248.5—248.6节命题248.4。中心记录100101、j=0展开为100011，源与目标U均为5而所需指数为6；返回记录1001展开为0011，源U=2、c(C)=0、所需指数3而目标U=4，故两类展开均非逐点保权。m=2,d=1时B基层缺陷为x^4-x^3、提升缺陷为x^3-x^4，均非零但总和为零。26条深度1记录逐一比较120种置换，共3120次，存活数0；半长不超过2时仅剩(2,3,1,0,4)，加入F=(空,110010,空),j=1后所需指数10而置换U=11，排除最后候选。"
+    code: ["src/typeb/transport/oblomkov_raney_slot_expansion.py::depth_one_permutation_obstruction", "src/typeb/transport/oblomkov_raney_slot_expansion.py::explicit_defect_examples", "测试/只读OblomkovRaney槽位展开验证.py::depth_one_permutation_obstruction"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-slot-expansion.json"
+        sha256: "c8b9c02d44c53a30f873aefe9abcfcf3fb6f630a9938dbbd6f8e3bb9beaad066"
+    depends_on: [T489]
+    boundary: "逐点失败不证伪多项式总和相消；B不得化简为单提升缺陷或要求两个缺陷分别为零。固定置换障碍不排除非置换、块内部重构、非局部或跨深度构造，不是任意阶不存在性定理。"
+
+  - id: T491
+    title: 第242轮四端槽位展开证书、双缺陷纠错与严格边界
+    type: engineering_certificate_with_finite_computation
+    status: verified_four_end_slot_expansion_defects_and_preserved_weighted_scope
+    arbitrary_order: false
+    orders: "80个展开参数系统、3688条带标记记录、26条深度1记录、120种置换、3120次权值比较及一至六阶27个有限缺陷层"
+    assumptions:
+      - "主端与独立端均只用标准库和整数运算；独立端不导入项目模块"
+      - "四份规范输出逐字节一致后才首次写入唯一新见证，不覆盖第236—241轮见证、不用--force"
+      - "主构造不读取保存目标、不调用求解器；只运行本轮聚焦专项、必要旧回归、四端只读复验和当前登记检查，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第248.7—248.8节及第242轮日志。主端普通／优化、独立端普通／优化输出逐字节一致，均为142059字节，SHA-256为c8b9c02d44c53a30f873aefe9abcfcf3fb6f630a9938dbbd6f8e3bb9beaad066；主模块与独立端SHA-256分别为21db20535865082f48357ce04f4dfc578802fb29065092f946ebc09aa36b55f1、c42232f875f65cae937096ab7121f63aff9da26e85f0b9b811d6c690a60778d7。八项专项覆盖展开逆映射、A单缺陷、B双缺陷、逐点反例、固定置换障碍、四端输出、防覆盖、防篡改、唯一见证数量及第236—241轮十八份固定哈希；写后四端只读--verify通过。"
+    code: ["src/typeb/transport/oblomkov_raney_slot_expansion.py::build_analysis", "src/typeb/transport/oblomkov_raney_slot_expansion.py::verify_witness", "测试/只读OblomkovRaney槽位展开验证.py::main", "测试/test_oblomkov_raney_slot_expansion.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-slot-expansion.json"
+        sha256: "c8b9c02d44c53a30f873aefe9abcfcf3fb6f630a9938dbbd6f8e3bb9beaad066"
+    depends_on: [T489, T490]
+    boundary: "有限计算不升级为一般加权Q接口、任意k核公式或两种标记多项式的一般相等。目标四支递归、一般边际、剩余p与R求和、通用级数、自然partner和原问题均未解决。不打包、不上传GitHub、不集中执行全仓测试、不自动开始第243轮。"
+
+
+  - id: T492
+    title: 广义本原循环、外部交叉权差与候选A目标侧精确接口
+    type: arbitrary_order_bijection_and_exact_weighted_defect_interface
+    status: proved_external_crossing_formula_and_target_side_interface_without_aggregate_closure
+    orders: "所有0<=d<m、所有Raney配置及0<=j<c(F_d)；d=m为零边界；d=0恢复所有半长的深度零本原循环"
+    assumptions:
+      - "源字写为X P(1A0)S Y，j=c(P)；广义循环为X S0P1A Y，目标三个中心Raney因子为(S,P,A)"
+      - "ell,rho为不变的外部左右b坐标，p=b(P)、a=b(A)；N_t为重数，h(t)=2*1_(t<=0)+1_(t=1)"
+      - "候选234.A的基层Q_(m,d)已由T489分离；目标侧接口不预设逐点r=0、直方图对称或有限缺陷为零可外推"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第249.1—249.3节定理249.1、249.2、249.4及推论249.3。因子映射F[:d]+(P(1A0)S,)+F[d+1:]到F[:d]+(S,P,A)+F[d+1:]由逆读(S,P,A)和j=c(P)成双射。中心坐标由u-d=(p,1,a+1,s)-d变为v-d=(s,p-1,0,a)-d，共同平移保持T447的内部dinv对消；外部坐标不变。对标量坐标t降为t-1，左侧交叉差为N_(t-1)-N_(t+1)，右侧为N_(t-2)-N_t，逐块求和得D_L,D_R；A^-差由g(t-1)-g(t)=h(t)给出H_d。因此Delta_U=D_L+D_R+H_d，r=j+1-D_L-D_R-H_d，且A^(1)=sum_y x^(U(y)+r(y))、D^A=sum_y x^U(y)(x^r(y)-1)。d=0时外部为空，N_1(p)=j、其余中心惩罚只再贡献1，故H_0=j+1且r=0。"
+    code: ["src/typeb/transport/oblomkov_raney_cycle_transport_defect.py::cycle_data", "src/typeb/transport/oblomkov_raney_cycle_transport_defect.py::inverse_cycle_factors", "src/typeb/transport/oblomkov_raney_cycle_transport_defect.py::residual_components", "src/typeb/transport/oblomkov_raney_cycle_transport_defect.py::inverse_residual"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-cycle-transport-defect.json"
+        sha256: "0440023a3fb108ad138c0ed188448594a184eb1b2635c2ddc7d6da6d3cc27243"
+    depends_on: [T447, T489]
+    boundary: "只证明广义循环双射、精确权差和等价目标侧接口，未证明一般x的候选234.A或带符号和式相消。接口不自动推广到候选234.B、任意k核公式、目标四支递归或一般边际；有限回归不是任意阶证明前提。"
+
+  - id: T493
+    title: 残项不对称的有限障碍、显式交叉例子与B联合相消边界
+    type: explicit_finite_obstruction_and_counterexample_certificate
+    status: refuted_residual_reversing_bijections_on_five_finite_layers_without_refuting_aggregate_candidates
+    arbitrary_order: false
+    orders: "一至六阶21个非平凡提升层、1078条记录；五个不对称层(5,1),(5,2),(6,1),(6,2),(6,3)；另含两个显式分账例子和m=2,d=1的B账户"
+    assumptions:
+      - "残项r=U(z)+j+1-U(Gamma(z,j))；直方图比较不等于带U权重的多项式比较"
+      - "残项反转双射必须保持有限目标层集合并把r映为-r；有限障碍只针对该机制"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第249.4—249.5节。m=5,d=1的直方图为-3:4,-2:9,-1:9,0:28,1:15,2:7,3:2,4:1，正4有一条而负4没有，故该层不存在r到-r的双射；其余四层同样由直方图不对称排除，但21层的目标侧多项式缺陷均为空。100101到100011有D_L=D_R=-1、H_1=2、r=1；011001到001101有D_L=0、D_R=-1、H_1=3、r=-1，显示外部交叉不可省略。B在m=2,d=1的基层和提升缺陷分别为x^4-x^3与x^3-x^4，各自非零而相消。"
+    code: ["src/typeb/transport/oblomkov_raney_cycle_transport_defect.py::finite_interface_census", "src/typeb/transport/oblomkov_raney_cycle_transport_defect.py::explicit_examples", "测试/只读OblomkovRaney循环运输缺陷验证.py::explicit_examples"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-cycle-transport-defect.json"
+        sha256: "0440023a3fb108ad138c0ed188448594a184eb1b2635c2ddc7d6da6d3cc27243"
+    depends_on: [T492]
+    boundary: "正式撤回先前各检验层残项均对称的过强判断。五个有限层障碍不排除其他对合、非局部相消或一般候选；有限多项式缺陷为零也不构成任意阶证明。候选234.B仍须基层和提升缺陷联合处理，不得并入A的单提升接口。"
+
+  - id: T494
+    title: 第243轮四端循环运输证书、旧轮次防护与严格范围
+    type: engineering_certificate_with_finite_computation
+    status: verified_four_end_cycle_residual_interface_and_preserved_rounds_236_through_242
+    arbitrary_order: false
+    orders: "30个配置系统、5711条精确公式记录（含131条深度零记录）、21个完整有限层、1078条层内记录及五个不对称层"
+    assumptions:
+      - "主端与独立端均只用标准库和整数运算；独立端不导入项目模块"
+      - "四份规范输出逐字节一致后才首次写入唯一新见证，不覆盖第236—242轮见证、不用--force"
+      - "主构造不读取保存目标、不调用求解器；只运行本轮专项、必要旧回归、四端只读复验和当前登记检查，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第249.6节及第243轮日志。主端普通／优化、独立端普通／优化输出逐字节一致，均为62071字节，SHA-256为0440023a3fb108ad138c0ed188448594a184eb1b2635c2ddc7d6da6d3cc27243；主模块与独立端SHA-256分别为72add40d8994a0e1721c4da6a15349f2206c94d18e2220459c96bf99175aaa71、f645f48a8a018b51850b19211500166fc709f9094b58e5a5dc81744525260f61。八项专项覆盖双射逆映射、目标覆盖、精确权差、深度零回退、目标侧接口、有限相消、五个不对称层、B联合账、四端输出、防覆盖、防篡改、唯一见证及第236—242轮21份固定哈希；写后四端只读--verify通过。"
+    code: ["src/typeb/transport/oblomkov_raney_cycle_transport_defect.py::build_analysis", "src/typeb/transport/oblomkov_raney_cycle_transport_defect.py::verify_witness", "测试/只读OblomkovRaney循环运输缺陷验证.py::main", "测试/test_oblomkov_raney_cycle_transport_defect.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-cycle-transport-defect.json"
+        sha256: "0440023a3fb108ad138c0ed188448594a184eb1b2635c2ddc7d6da6d3cc27243"
+    depends_on: [T492, T493]
+    boundary: "有限计算不升级为一般加权Q接口、任意k核公式、两种标记多项式的一般相等或B联合相消证明。目标四支递归、一般边际、剩余通用级数、自然partner和原问题均未解决。不打包、不合并、不上传GitHub、不集中执行全仓测试、不自动开始第244轮。"
+
+  - id: T495
+    title: 正确返回槽循环、非零内部dinv权差与深度一闭式切片
+    type: arbitrary_order_bijection_and_exact_weight_transport
+    status: proved_return_cycle_with_internal_external_penalty_decomposition
+    arbitrary_order: true
+    orders: "任意源深度d>=1、任意Raney外部因子及返回本原标记；e=d-1；深度一为独立任意阶切片"
+    assumptions:
+      - "R=P(1A0)S为返回因子F_(d-1)，C=F_d，j=c(P)，Theta(XR0CY)=XS0P0A1CY"
+      - "p=b(P),a=b(A),s=b(S)；局部源坐标(p,1,a+1,s)-e变为(s,p-1,a-2,-1)-e"
+      - "K(x,y)计有序坐标差0或1；ell与rho分别为R左侧和从C开始的未变外部坐标"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第250.1—250.4节。因子替换F[:d-1]+(P(1A0)S,)+F[d:]到F[:d-1]+(S,P,A)+F[d:]给出深度增加1的双射，逆映射读取G[d-1:d+2]并恢复c(P)。内部dinv差为I=K(a-1,s)+K(a,p)-K(s,a)-K(p-1,a)+N1(a)+N2(a)-N2(p)-c(S)，一般非零。P、A和特殊坐标分别下降1、3、2，S与C不动，左右交叉由下降k公式L_k,R_k给出，A^-差由h的有限和给出H_e，故Delta_U=I+D_L+D_R+H_e，r_B=c(C)+j+1-I-D_L-D_R-H_e。d=1时ell为空，H_0=j+3+3N1(a)+N2(a)，D_R化为第250.14式。"
+    code: ["src/typeb/transport/oblomkov_raney_return_transport_defect.py::return_cycle_data", "src/typeb/transport/oblomkov_raney_return_transport_defect.py::inverse_return_cycle_factors", "src/typeb/transport/oblomkov_raney_return_transport_defect.py::residual_components"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-return-transport-defect.json"
+        sha256: "6ae2dda7add7fddf5ffbdbb85d4863b4f5ed94e3dab420b22300b04a44063f6c"
+    depends_on: [T447, T489]
+    boundary: "只证明返回循环双射、精确权差及深度一显式公式，不证明逐点保权或任何有限／一般层的聚合相消。内部dinv不可省略，错误的S0P1A0C骨架不得使用；有限记录不是任意阶证明前提。"
+
+  - id: T496
+    title: 候选234.B的带符号联合目标侧缺陷接口
+    type: arbitrary_order_exact_joint_defect_interface
+    status: proved_equivalent_joint_interface_but_not_its_vanishing
+    arbitrary_order: true
+    orders: "任意1<=d<=m；d=m时提升层为空；基层和提升缺陷始终联合保留"
+    assumptions:
+      - "B^(0)=sum_z x^(U(z)+c(C_z))，B^(1)=sum_z sum_j x^(U(z)+c(C_z)+j+1)"
+      - "对目标y用返回循环逆映射恢复(z,j)，定义r_B(y)=U(z)+c(C_z)+j+1-U(y)"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第250.5节。返回循环双射给出B^(1)=sum_y x^(U(y)+r_B(y))。分别减去Q_(m,d)=sum_z x^U(z)与Q_(m,d+1)=sum_y x^U(y)，候选234.B精确等价于D^B=sum_z x^U(z)(x^c(C_z)-1)+sum_y x^U(y)(x^r_B(y)-1)=0。第一项是基层缺陷，第二项是提升缺陷；m=2,d=1时二者为x^4-x^3和x^3-x^4，各自非零而相消。"
+    code: ["src/typeb/transport/oblomkov_raney_return_transport_defect.py::inverse_residual", "src/typeb/transport/oblomkov_raney_return_transport_defect.py::finite_joint_interface_census"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-return-transport-defect.json"
+        sha256: "6ae2dda7add7fddf5ffbdbb85d4863b4f5ed94e3dab420b22300b04a44063f6c"
+    depends_on: [T489, T495]
+    boundary: "只登记联合接口的任意阶等价性，未证明该接口为零，也不允许把两个缺陷分别设为零。有限联合缺陷消失不是一般候选234.B的证明，更不推出候选234.A、两种完整标记多项式的一般相等或任意k核公式。"
+
+  - id: T497
+    title: 第244轮四端返回运输证书、有限联合复核与旧轮次防护
+    type: engineering_certificate_with_finite_computation
+    status: verified_four_end_return_interface_and_preserved_rounds_236_through_243
+    arbitrary_order: false
+    orders: "24个局部配置系统、5580条精确权差记录（深度一376条、内部dinv非零2852条）；二至七阶27个B层、2652条运输记录"
+    assumptions:
+      - "主端与独立端均只用标准库和整数运算；独立端不导入项目模块"
+      - "四份规范输出逐字节一致后才首次写入唯一新见证，不覆盖第236—243轮见证、不用--force"
+      - "主构造不读取保存目标、不调用求解器；只运行本轮专项、必要旧回归、四端只读复验和当前登记检查，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第250.6节及第244轮日志。主端普通／优化、独立端普通／优化输出逐字节一致，均为158952字节，SHA-256为6ae2dda7add7fddf5ffbdbb85d4863b4f5ed94e3dab420b22300b04a44063f6c；主模块与独立端SHA-256分别为8f32355cfbbd93b5945acca9d2f50171a9bda5a9185c18e1aed888db0e099e4b、07c6e806f7e0b59cce960ff96ed5818462316a57f3d9209acaba8fb49ea0185d。八项专项覆盖正确骨架、目标Raney分解、深度增加1、逆映射、内部dinv、外部交叉、深度一切片、B联合接口、四端输出、防覆盖、防篡改、唯一见证及第236—243轮24份固定哈希；写后四端只读--verify通过。27个有限B层联合缺陷均为零，但21个基层和21个提升缺陷分别非零。"
+    code: ["src/typeb/transport/oblomkov_raney_return_transport_defect.py::build_analysis", "src/typeb/transport/oblomkov_raney_return_transport_defect.py::verify_witness", "测试/只读OblomkovRaney返回运输缺陷验证.py::main", "测试/test_oblomkov_raney_return_transport_defect.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-raney-return-transport-defect.json"
+        sha256: "6ae2dda7add7fddf5ffbdbb85d4863b4f5ed94e3dab420b22300b04a44063f6c"
+    depends_on: [T495, T496]
+    boundary: "有限计算不升级为一般联合相消、候选234.A、任意k核公式、两种标记多项式的一般相等、目标四支递归或一般边际。剩余通用级数、自然partner和原问题均未解决。不打包、不合并、不上传GitHub、不集中执行全仓测试、不自动开始第245轮。"
+
+
+
+  - id: T498
+    title: 最低顶点实际支、跨分支等价与共同Catalan脊椎双射
+    type: arbitrary_order_marked_bijection_and_cross_branch_equivalence
+    status: proved_common_spine_parameterization_without_pointwise_weight_preservation
+    arbitrary_order: true
+    orders: "所有1<=d<=m及n=m+1；C、P=XY、Q为Dyck字且h_|X|(P)=d-1；深度零不进入本接口"
+    assumptions:
+      - "Words(A_n,r)与Words(B_n,r)表示实际首次最低谷删除记录的字集，不是指数支撑"
+      - "A=Y0QC1X，B=YQ0C1X；r统计P在切点|X|及其后的零顶点并包含终端"
+      - "共同脊椎双射不预设逐点保权、纯旋转充分或共同带符号和已经为零"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第251.1—251.2节定理251.1—251.4及推论251.5。删除正深度字首次最低点两侧的01后，父深度下降1恰对应原字最低顶点唯一，父深度不变恰对应另有最低顶点，逆像分类给出穷尽性。结合A_(m+1,d+1)=x^(2d+1)A_scr_(m,d)与B_(m+1,d)=x^(2d)B_scr_(m,d)，得完整标记相等等价于A_(m+1,d+1)=xB_(m+1,d)。A侧Dyck代表C1P0Q在P=XY的切口旋转给Y0QC1X，最低标记编号c(Q)；B侧首次最低点代表C1XYQ0的返回切口|Y|编号r-1且M(B)-1=c(C)。B侧先分解E=PQ再分解P=XY即可唯一逆恢复，故E_A=U(A)+c(Q)、E_B=U(B)+c(C)+r-1。纯旋转保持循环最低顶点重数，不能直接识别两支。形式证明不依赖有限见证，共同工程见证在T500登记。"
+    code: ["src/typeb/transport/oblomkov_marked_catalan_spine.py::spine_formulas", "src/typeb/transport/oblomkov_marked_catalan_spine.py::a_mark_to_spine", "src/typeb/transport/oblomkov_marked_catalan_spine.py::b_mark_to_spine", "src/typeb/transport/oblomkov_marked_catalan_spine.py::branch_census"]
+    witnesses: []
+    depends_on: [T447, T489]
+    boundary: "只证明实际支表征、跨分支等价、共同脊椎逐标记双射及两种精确指数，不证明逐点保权或共同带符号和为零。签名障碍、候选234.A—B、任意k核公式、目标四支递归和一般边际均不由本条自动推出。"
+
+  - id: T499
+    title: 单0插入坐标核与共同脊椎带符号精确接口
+    type: arbitrary_order_coordinate_kernel_and_exact_signed_interface
+    status: proved_coordinate_residual_formula_but_not_aggregate_vanishing
+    arbitrary_order: true
+    orders: "所有共同脊椎参数(C,X,Y,Q)；W=Y0C1X=S0T，S=Y，T=C1X；Q为任意所插入Dyck因子"
+    assumptions:
+      - "显示的0之前高度为h，旧b坐标按S、T分为O^-、O^+；x=h+q"
+      - "坐标交叉严格采用项目dinv的前坐标减后坐标方向，a^-(x)=(1-2x)1_(x<=0)"
+      - "N_t表示坐标重数，N_1^>=k(P)统计切点及其后的坐标1上升步"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第251.2—251.3节引理251.6及式251.10—251.16。A=S0QT与B=SQ0T共享U(W)+dinv_1(Q)，插入位置的坐标分别为h-1+b(Q)与h+b(Q)。定义chi_s(q)为负坐标惩罚加左右旧坐标交叉，则U(A)-U(B)=sum_q(chi_(h-1)(q)-chi_h(q))。比较x与x-1得g_W,h(q)=2*1_(x<=0)+1_(x=1)+N_(x-1)(O^-)-N_(x+1)(O^-)+N_(x-2)(O^+)-N_x(O^+)。结合c(Q)=N_1(Q)、c(C)=N_1(C)和r-1=N_1^>=k(P)，得E_B-E_A=N_1(C)+N_1^>=k(P)-N_1(Q)-sum_q g_W,h(q)。共同脊椎逐项求和因此给出完整A／B标记相等的精确充要接口，但逐记录残项一般非零。形式证明不依赖有限见证，共同工程见证在T500登记。"
+    code: ["src/typeb/transport/oblomkov_marked_catalan_spine.py::coordinate_certificate", "src/typeb/transport/oblomkov_marked_catalan_spine.py::suffix_coordinate_ones", "src/typeb/transport/oblomkov_marked_catalan_spine.py::spine_census"]
+    witnesses: []
+    depends_on: [T496, T498]
+    boundary: "只登记坐标核和带符号接口的任意阶等价性，未证明其一般求和为零。有限层缺陷消失不是候选234.A—B证明；第250节B基层／提升联合接口保持独立，不能分别置零，也不能把左右交叉方向反转后继续使用。"
+
+  - id: T500
+    title: 最大分量任意阶签名障碍、四端共同脊椎证书与旧轮次防护
+    type: arbitrary_order_transport_obstruction_and_engineering_certificate
+    status: proved_depth_one_per_source_obstruction_and_verified_four_end_common_spine
+    orders: "障碍对所有m>=2的深度一层成立；有限复核为一至八阶36层、26181条共同脊椎记录、28个跨分支单元及二至二十阶19个显式签名证书"
+    assumptions:
+      - "签名障碍只针对一个源字的完整区间多项式整体运到另一个源字，允许拆分配对与跨源字相消"
+      - "主端与独立端只用标准库和整数运算，独立端不导入项目模块；主构造不读取保存目标、不调用求解器"
+      - "四份规范输出逐字节一致后才首次写入唯一新见证，不覆盖第236—244轮见证、不用--force，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第251.4—251.6节及第245轮日志。z_m=(01)^m的中心为(10)^(m-1)，A签名为(m-1,m(m+1)/2)。深度一B字若返回分量数也是m-1，这些本原分量耗尽总Dyck半长，故全为10且中心、后缀为空，字唯一为w_m=(10)^(m-1)01，其B签名为(m-1,m(m-1)/2+1)；第二坐标恒差m-1，故每个m>=2均无全体逐源字整多项式对应。主端普通／优化、独立端普通／优化输出逐字节一致，均为204889字节，SHA-256为fdfefa3592f8c512143f5f0978894e8c8c8acad1294db710485d8efc2dea9fed；主模块与独立端SHA-256分别为d3071dbd148a8a3354761ddd15ca05288cd7fc0a800502e50f8a61d8921d063c、d22d9d5c006d38caad539bd6f7e0cbe9a1a3c930311a329da5b49a1b0873c12c。九项专项双模式为66.284秒、69.308秒均OK，覆盖双向往返、坐标核、支表征、签名族、四端输出、防覆盖、防篡改、唯一见证及第236—244轮27份固定哈希；写后四端只读与-W error复验通过，第244、243轮必要回归双模式全部通过。"
+    code: ["src/typeb/transport/oblomkov_marked_catalan_spine.py::signature_certificate", "src/typeb/transport/oblomkov_marked_catalan_spine.py::build_analysis", "src/typeb/transport/oblomkov_marked_catalan_spine.py::verify_witness", "测试/只读Oblomkov标记Catalan脊椎验证.py::main", "测试/test_oblomkov_marked_catalan_spine.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-marked-catalan-spine.json"
+        sha256: "fdfefa3592f8c512143f5f0978894e8c8c8acad1294db710485d8efc2dea9fed"
+    depends_on: [T498, T499]
+    boundary: "逐源字签名障碍不证伪完整A／B多项式的聚合相等或候选234.A—B。26181条记录中20222条逐点残项非零，而36层有限带符号缺陷为空；两者都不是一般结论。候选、任意k核公式、目标四支递归、一般边际、剩余通用级数、自然partner和原问题均未解决。不打包、不合并、不上传GitHub、不集中执行全仓测试、不自动开始第246轮。"
+
+
+  - id: T501
+    title: 深度一本原循环的固定Dyck字分量三角与完整A／B标记闭合
+    type: arbitrary_order_component_shear_and_marked_polynomial_identity
+    status: proved_depth_one_per_dyck_aggregate_equality_with_explicit_common_value
+    arbitrary_order: true
+    orders: "任意m>=1、D为半长m的Dyck字、c=c(D)、1<=j<=c；随后对全部D与j求和"
+    assumptions:
+      - "Psi(D,j)为第235节本原循环，U(Psi(D,j))=U(D)+j"
+      - "z=Psi(D,j)=R0L1T时alpha(z)=j、M(z)-1=j-1、c_z=c(R)=c(D)-j"
+      - "固定源字多项式可以不同；定理只对每个固定D聚合全部j，不预设逐源字运输"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第252.1—252.2节引理252.1及定理252.2。固定D,j时A为x^(U(D)+j)[j]_x，B为x^(U(D)+2j-1)[c-j+1]_x。左侧项(j,a)经i=a+1变为指数U(D)+i+j-1且1<=i<=j<=c；右侧项(i,b)经j=i+b变为同一指数和同一三角域。等价跨源字剪切i=a+1、b=j-a-1有逆j=i+b、a=i-1。因此两侧对j求和均为x^U(D)T_c(D)，再对D求和得A_scr_(m,1)=B_scr_(m,1)=P_m，其中P_m=sum_D sum_(1<=i<=j<=c(D))x^(U(D)+i+j-1)。形式证明只使用本原循环和整数重排，不依赖有限见证。"
+    code: ["src/typeb/transport/oblomkov_depth_one_component_triangle.py::cycle_certificate", "src/typeb/transport/oblomkov_depth_one_component_triangle.py::triangle_polynomial", "src/typeb/transport/oblomkov_depth_one_component_triangle.py::shear_certificate", "src/typeb/transport/oblomkov_depth_one_component_triangle.py::order_census"]
+    witnesses: []
+    depends_on: [T447, T498]
+    boundary: "只证明深度一固定Dyck字聚合后的A／B相等及显式共同三角和，不证明固定源字相等，也不证明共同值等于Q_(m,1)+Q_(m,2)。一般深度共同脊椎和、候选234.A—B和任意k核公式不由此条自动推出。"
+
+  - id: T502
+    title: 深度一跨分支切片及空P、逐源字和共同目标值边界
+    type: arbitrary_order_cross_branch_corollary_with_exact_obstructions
+    status: proved_depth_one_cross_branch_slice_without_target_value_identification
+    arbitrary_order: true
+    orders: "任意m>=1的A_(m+1,2)=xB_(m+1,1)；空P反例在m=2；固定D=1010的两个源字用于说明聚合必要性"
+    assumptions:
+      - "使用第251.2节A_scr_(m,d)=B_scr_(m,d)当且仅当A_(m+1,d+1)=xB_(m+1,d)"
+      - "共同值P_m保持第252.9节的三角和形式，不替换成未经证明的Q层和"
+      - "空P切片是共同脊椎的加强子切片，其二阶非零缺陷不否定其他聚合"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第252.2节推论252.3在d=1代入T501，得A_(m+1,2)=xB_(m+1,1)，且A_(m+1,2)=x^3P_m、B_(m+1,1)=x^2P_m。第252.3节给出D=1010：j=1时A=x^2、B=x^2+x^3，j=2时A=x^3+x^4、B=x^4，相加后都为x^2+x^3+x^4，说明剪切必须跨源字。空P、X=Y为空且m=2时A=x^3+x^4、B=x^2+x^4，完整带符号缺陷为x^3-x^2，故固定P后的C,Q独立求和不闭合。"
+    code: ["src/typeb/transport/oblomkov_depth_one_component_triangle.py::branch_census", "src/typeb/transport/oblomkov_depth_one_component_triangle.py::empty_P_example"]
+    witnesses: []
+    depends_on: [T498, T501]
+    boundary: "跨分支等式只是一个深度切片，不是目标四支递归。空P反例只否定独立子切片闭合；逐源字不等不否定固定D聚合。共同值未证明为Q_(m,1)+Q_(m,2)，故本条不登记候选234.A—B的深度一目标值或一般形式已证。"
+
+  - id: T503
+    title: 第246轮四端分量三角证书、有限逐字复核与旧轮次防护
+    type: engineering_certificate_with_finite_computation
+    status: verified_four_end_component_triangle_and_preserved_rounds_236_through_245
+    arbitrary_order: false
+    orders: "一至九阶66196个平衡字、6917个Dyck字、16795条循环记录、35072个三角项；八个跨分支单元、三十个剪切证书"
+    assumptions:
+      - "主端用首返递归生成Dyck字，独立端过滤全部平衡字且均不导入项目模块；只用标准库整数运算"
+      - "四份规范输出一致后才首次写入唯一新见证，不覆盖第236—245轮见证、不用--force"
+      - "主构造不读取保存目标、不调用求解器；只运行本轮专项、直接依赖旧回归、四端只读复验和登记检查，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第252.4节及第246轮日志。主端普通／优化、独立端普通／优化输出逐字节一致，均为101412字节，SHA-256为b901166a7de8b496c09adeb945877af3fa5c87687254786463e0c222ecf4fe7f；主模块、独立端和专项SHA-256分别为317124c6e91a9fe1d5832460c4cdf4d29bf1b1f9036186e7caa2581d3d58d27e、b1ec2049df161a714458d9ada100a695ea1041d5f73a20d5c5008f1e343e1c07、db91a7ed6cc97980dc891e93f985b2ede16c74efde4b5674b2ecac208828b987。九项专项双模式为12.287秒、10.939秒均OK，覆盖循环逆映射、权律、返回计数、剪切及逆映射、逐D聚合、逐源字非闭合、空P缺陷、实际支、四端输出、防覆盖、防篡改、唯一见证及第236—245轮30份固定哈希。"
+    code: ["src/typeb/transport/oblomkov_depth_one_component_triangle.py::build_analysis", "src/typeb/transport/oblomkov_depth_one_component_triangle.py::verify_witness", "测试/只读Oblomkov深度一分量三角验证.py::main", "测试/test_oblomkov_depth_one_component_triangle.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-depth-one-component-triangle.json"
+        sha256: "b901166a7de8b496c09adeb945877af3fa5c87687254786463e0c222ecf4fe7f"
+    depends_on: [T501, T502]
+    boundary: "有限逐Dyck字零缺陷和有限目标值吻合不升级为任意阶目标值证明，逐源字14739条非相等也不证伪聚合定理。一般候选、任意k核公式、目标四支递归、一般边际、剩余通用级数、自然partner和原问题均未解决。不打包、不合并、不上传GitHub、不集中执行全仓测试；第247轮由用户另行明确授权。"
+
+  - id: T504
+    title: 深度二嵌套本原循环双射、显式逆映射与精确坐标残项
+    type: arbitrary_order_bijection_and_exact_coordinate_residual
+    status: proved_nested_depth_two_cycle_inverse_and_residual
+    arbitrary_order: true
+    orders: "任意m>=1、D属于D_m及1<=a<j<=c(D)；像无重无漏覆盖全部深度二平衡字"
+    assumptions:
+      - "z=Psi(D,j)=R0L1B且L=P(1A0)S，等价源分解为D=P(1A0)S(1B0)R"
+      - "正确运输指数为U(D)+j+a，不使用U(D)+j+a-1"
+      - "第二次循环在第249节取d=1，左外部为r、右外部为rho=(0,)+b"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第253.1—253.3节定理253.1—253.2。嵌套像为R0S0P1A1B，恰是深度二字典范Raney形式；逆映射恢复L=P(1A0)S、z=R0L1B、(D,j)=Psi^(-1)(z)及a=c(P)+1，且j=c(P)+c(S)+2，正反向代入互逆。第一次循环给出U(z)=U(D)+j；第二次循环的左右交叉D_L,D_R和H=2N_1(p)+N_2(p)+N_1(a坐标)+2给出U(y)=U(D)+j+D_L+D_R+H，故r(D,j,a)=U(D)+j+a-U(y)=a-D_L-D_R-H。"
+    code: ["src/typeb/transport/oblomkov_depth_two_nested_cycle.py::nested_cycle", "src/typeb/transport/oblomkov_depth_two_nested_cycle.py::nested_cycle_inverse", "src/typeb/transport/oblomkov_depth_two_nested_cycle.py::coordinate_residual", "src/typeb/transport/oblomkov_depth_two_nested_cycle.py::nested_certificate"]
+    witnesses: []
+    depends_on: [T447, T492, T501]
+    boundary: "任意阶结论是未加权双射和精确残项，不是逐记录保权，也不是全局或分层带符号和为零。残项不显含S不自动证明固定S后的多项式闭合；共同目标值、候选234.A—B及一般深度结论不由此条推出。"
+
+  - id: T505
+    title: 深度二带符号目标值接口、固定源字障碍与有限分层闭合边界
+    type: arbitrary_order_exact_interface_with_finite_stratified_evidence
+    status: proved_signed_interface_finite_closure_not_promoted
+    arbitrary_order: true
+    orders: "等价接口适用于任意m>=1；有限闭合只覆盖一至九阶18277条记录、120个固定数值标记组和1398个固定中间字组"
+    assumptions:
+      - "Q_(m,2)=sum_(y属于B_m^(2))x^U(y)，缺陷方向为运输目标多项式减实际U多项式"
+      - "固定数值(j,a)与固定中间字(j,a,S)是跨源字聚合，不要求固定D或固定(D,j)闭合"
+      - "有限零缺陷不是任意阶证明前提，残项不显含S也不替代固定S求和证明"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第253.4节定理253.3由T504改写得P_m-Q_(m,1)=sum_y x^(U(y)+r(y))，故P_m=Q_(m,1)+Q_(m,2)当且仅当D_m^(2)=sum_y x^U(y)(x^r(y)-1)=0。第253.5节固定D=101010给出target=x^6+x^7+x^8、actual=x^5+x^7+x^8及缺陷x^6-x^5；而m=3、(j,a)=(2,1)的三个源字两侧都为x^4+x^5+x^6。一至九阶固定D和固定(D,j)分别有4037、8308个非零缺陷组，全局、120个固定数值(j,a)组及1398个固定中间字(j,a,S)组的有限缺陷均为零。"
+    code: ["src/typeb/transport/oblomkov_depth_two_nested_cycle.py::order_census", "src/typeb/transport/oblomkov_depth_two_nested_cycle.py::explicit_examples", "src/typeb/transport/oblomkov_depth_two_nested_cycle.py::build_analysis"]
+    witnesses: []
+    depends_on: [T501, T504]
+    boundary: "只证明共同目标值与深度二带符号接口的任意阶等价，并保存有限分层现象和固定源字障碍。固定数值、固定中间字及全局零缺陷均未对任意阶证明，故不登记P_m=Q_(m,1)+Q_(m,2)、候选234.A—B、目标四支递归或一般共同脊椎和已证。"
+
+  - id: T506
+    title: 第247轮四端嵌套循环证书、有限分层复核与旧轮次防护
+    type: engineering_certificate_with_finite_computation
+    status: verified_four_end_nested_cycle_and_preserved_rounds_236_through_246
+    arbitrary_order: false
+    orders: "一至九阶66196个平衡字、6917个Dyck字、18277个深度二字及18277条嵌套记录；一至七阶直接重放1377条记录"
+    assumptions:
+      - "主端用首返递归生成Dyck字，独立端不导入项目模块并过滤排序全部平衡字；只用标准库整数运算"
+      - "四份规范输出一致后才首次写入唯一新见证，不覆盖第236—246轮见证、不用--force"
+      - "主构造不读取保存目标、不调用求解器；只运行本轮专项、直接依赖旧回归、四端只读复验和登记检查，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第253.6节及第247轮日志。主端普通／优化、独立端普通／优化输出逐字节一致，均为6893238字节，SHA-256为f3bfcdc82f5a7ef9061078dce0f705975f35ef403767fc6da74df6522220a4b8；主模块、独立端和专项SHA-256分别为4d0f73563038fad398365cf58ae3123509e30ab05b4dba1d4caae460be5278d0、1868142b885a7387cc641697e255db8bae6fa08d97656da8f9d97f6050047585、982b05469c3ca8c923bae4cbd78fffd9ad44cdf7b1fc7b3c0bfe178be523ea1e。八项专项普通／优化为16.076秒、11.887秒均OK，第246轮九项定向回归为11.195秒、11.823秒均OK；覆盖正逆映射、正确指数、18277条坐标残项、有限分层、显式反例、四端输出、防覆盖、防篡改、唯一见证及第236—246轮33份固定哈希。"
+    code: ["src/typeb/transport/oblomkov_depth_two_nested_cycle.py::build_analysis", "src/typeb/transport/oblomkov_depth_two_nested_cycle.py::verify_witness", "测试/只读Oblomkov深度二嵌套循环验证.py::main", "测试/test_oblomkov_depth_two_nested_cycle.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-depth-two-nested-cycle.json"
+        sha256: "f3bfcdc82f5a7ef9061078dce0f705975f35ef403767fc6da74df6522220a4b8"
+    depends_on: [T504, T505]
+    boundary: "有限全局及分层零缺陷不升级为任意阶目标值证明，逐源字反例也不证伪跨源字聚合。一般候选、任意k核公式、目标四支递归、一般边际、自然partner和原问题均未解决。不打包、不合并、不上传GitHub、不集中执行全仓测试；第248轮由用户另行明确授权。"
+
+
+  - id: T507
+    title: 深度二固定数值标记的源侧分量尾部与精确平移接口
+    type: arbitrary_order_source_tail_and_exact_reduction
+    status: proved_source_component_tail_and_a_shift_not_actual_general_shift
+    arbitrary_order: true
+    orders: "任意整数1<=a<j<=m；平移关系另要求a<j-1"
+    assumptions:
+      - "F_(m,j)=sum_(D属于D_m,c(D)>=j)x^U(D)，T与V分别为运输目标及实际嵌套像多项式"
+      - "固定(j,a)时每个满足c(D)>=j的Dyck字恰有一条记录，正确指数为U(D)+j+a"
+      - "实际侧平移只作为待证接口，不由源侧恒等式预设"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第254.1节定理254.1。提出共同因子x^(j+a)即得T_(m,j,a)=x^(j+a)F_(m,j)，故T_(m,j,a+1)=xT_(m,j,a)。固定切片的零缺陷精确等价于V_(m,j,a)=x^(j+a)F_(m,j)；固定(m,j)时，实际a平移加a=1边界与全部a切片闭合互为充要条件。证明只作对象计数和代数重排。"
+    code: ["src/typeb/transport/oblomkov_depth_two_marked_slices.py::source_slice", "src/typeb/transport/oblomkov_depth_two_marked_slices.py::slice_comparison", "测试/只读Oblomkov深度二标记切片验证.py::source_slice"]
+    witnesses: []
+    depends_on: [T504]
+    boundary: "本条不证明一般实际侧a平移、固定(j,a)或(j,a,S)零缺陷、全局零缺陷及共同目标值；一至九阶实际平移只是有限回归。"
+
+  - id: T508
+    title: 深度二最大与次最大外标记闭式、残项望远镜及逐点平移障碍
+    type: arbitrary_order_extreme_slice_identities_with_exact_obstruction
+    status: proved_j_equals_m_and_m_minus_one_closed_forms
+    arbitrary_order: true
+    orders: "j=m时任意m>=2、1<=a<m；j=m-1时任意m>=3、1<=a<=m-2；同源字反例任意m>=4"
+    assumptions:
+      - "使用第253节坐标残项r=a-D_L-D_R-H及[m]_x=1+x+...+x^(m-1)"
+      - "次极值源轨道为D_*=(10)^m和D_t=(10)^(t-1)1100(10)^(m-1-t)，1<=t<m"
+      - "多项式相等允许跨记录重排，不要求每条记录残项为零"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第254.2—254.4节定理254.2、引理254.3—254.4、定理254.5及命题254.6。j=m时唯一像0(10)^(m-a-1)0(10)^(a-1)11的U为binomial(m,2)+m+a。j=m-1时U(D_*)=binomial(m,2)、U(D_t)=binomial(m,2)-t；D_*残项为a，D_t在t<=a时为-1、t>a时为0。实际指数分为K、K+1..K+a、K+a-m+1..K-1，与目标同为连续区间，故两侧均为x^(binomial(m,2)+a)[m]_x。另有D=(10)^m,j=3的真实相邻内标记面积差4-m，排除同源字逐点加1。"
+    code: ["src/typeb/transport/oblomkov_depth_two_marked_slices.py::extreme_certificate", "src/typeb/transport/oblomkov_depth_two_marked_slices.py::next_extreme_certificate", "src/typeb/transport/oblomkov_depth_two_marked_slices.py::obstruction_certificate", "测试/只读Oblomkov深度二标记切片验证.py::next_extreme_certificate"]
+    witnesses: []
+    depends_on: [T504, T507]
+    boundary: "任意阶闭合仅限j=m和j=m-1；j=m-2及其他切片没有残项递归或任意阶证明。逐点障碍不否定聚合相消，也不推出固定中间字、全局接口或共同目标值已证。"
+
+  - id: T509
+    title: 第248轮四端标记切片证书、公式重放与旧轮次防护
+    type: engineering_certificate_with_finite_computation
+    status: verified_four_end_marked_slices_and_preserved_rounds_236_through_247
+    arbitrary_order: false
+    orders: "二至十二阶121组561条显式公式记录；一至九阶120组18277条有限记录；四至十二阶9条逐点障碍"
+    assumptions:
+      - "主端用首返递归生成Dyck字并直接计算U(D)，独立端过滤排序全部平衡字且不导入项目模块"
+      - "四份普通／优化规范输出一致后才首次写入唯一新见证，不覆盖第236—247轮见证、不用--force"
+      - "主构造不读取保存目标、不调用求解器；只运行本轮专项、直接依赖旧回归、四端只读复验和登记检查，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第254.5节及第248轮日志。主端普通／优化、独立端普通／优化输出逐字节一致，均为482527字节，SHA-256为416ea8bb528a79882475df543d7e89fa1182ffc33edd44c76bb81115e883d922；主模块、独立端和专项SHA-256分别为aae036688f65dc2d49fc0ddc69af5deb6a9a2221bbb602a0a35e4b1200f54665、be7700a27707ba8a93f1819ed7e84e35782e91de5b6be8e9fda160c8e2b18217、14c4f3b760d6baa4bf5fe749d867c62e10180726937775ccbc5282df1cb45b49。八项专项普通／优化为43.933秒、42.090秒均OK，第247轮八项定向回归双模式为11.700秒、17.455秒均OK；覆盖源侧平移、两条极值残项表、有限分层、逐点反例、四端输出、防覆盖、防篡改、唯一见证及第236—247轮36份固定哈希。"
+    code: ["src/typeb/transport/oblomkov_depth_two_marked_slices.py::build_analysis", "src/typeb/transport/oblomkov_depth_two_marked_slices.py::verify_witness", "测试/只读Oblomkov深度二标记切片验证.py::main", "测试/test_oblomkov_depth_two_marked_slices.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-depth-two-marked-slices.json"
+        sha256: "416ea8bb528a79882475df543d7e89fa1182ffc33edd44c76bb81115e883d922"
+    depends_on: [T507, T508]
+    boundary: "有限全切片零缺陷及j=m-2的有限a无关现象不升级为任意阶定理。一般固定标记、全局接口、共同目标值、候选234.A—B、任意k核公式、目标四支递归、一般边际、自然partner和原问题均未解决。不打包、不合并、不上传GitHub、不集中执行全仓测试；第249轮须另行明确授权。"
+
+
+  - id: T510
+    title: 深度二第三极值切片的五类源轨道、面积亏量与精确残项表
+    type: arbitrary_order_source_orbit_and_residual_classification
+    status: proved_five_source_orbits_defects_and_cut_residuals
+    arbitrary_order: true
+    orders: "所有m>=4，n=m-2，1<=a<=n-1"
+    assumptions:
+      - "使用第253节坐标残项r=a-D_L-D_R-H及第254节固定数值标记定义"
+      - "ell=binomial(m,2)-U(D)，h=ell+r；B=binomial(m,2)+n"
+      - "五类轨道为全10、一个1100、一个110100、一个111000及两个1100"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第255.1—255.3节引理255.1—255.4。五类轨道无重无漏，总数(n+1)(n+4)/2；亏量依次为0、t、2s、n+1+s、p+q，目标指数为B+a-ell。残项分别为2a、a-1_(t<=a)、-2*1_(s<=a)、-2*1_(s<=a)；双1100在q<n时为-1_(p<=a)-1_(q<=a)，而q=n时恒为0。实际指数为B+a-h，源亏量生成函数化为G_n={n+2 choose 2}_q+q^(n+1)[n+1]_q。"
+    code: ["src/typeb/transport/oblomkov_depth_two_second_next_slice.py::source_orbits", "src/typeb/transport/oblomkov_depth_two_second_next_slice.py::orbit_residual", "src/typeb/transport/oblomkov_depth_two_second_next_slice.py::raw_source_defect_polynomial", "测试/只读Oblomkov深度二第三切片验证.py::source_orbits"]
+    witnesses: []
+    depends_on: [T504, T507, T508]
+    boundary: "末分量双块不能套用通常覆盖公式；本表只覆盖分量缺陷至多2，不给出一般j下降律或delta>=3残项递归。"
+
+  - id: T511
+    title: 深度二j等于m减二的高斯二项式闭式与实际聚合平移
+    type: arbitrary_order_slice_identity_and_aggregate_shift
+    status: proved_j_equals_m_minus_two_closed_form_and_actual_a_shift
+    arbitrary_order: true
+    orders: "闭式所有m>=4、1<=a<=m-3；相邻平移所有m>=5、1<=a<=m-4"
+    assumptions:
+      - "q=x^(-1)，G_n(q)={n+2 choose 2}_q+q^(n+1)[n+1]_q"
+      - "实际截断多项式H_(n,a)=sum_D q^(ell+r)，允许跨记录重排"
+      - "高斯二项式由二行分拆定义，[r]_q=1+q+...+q^(r-1)"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第255.4—255.5节引理255.5—255.6、定理255.7及推论255.8。星号与110100轨道合成[n+1]_(q^2)；其余分块在a-1到a的增量由几何和完全抵消，故H_(n,a)与a无关。a=1基底与G_n满足同一递推H_(n,1)-H_(n-1,1)=q^(2n)+q^(n+1)[n+1]_q，故H=G。于是T_(m,m-2,a)=V_(m,m-2,a)=x^(binomial(m,2)+m-2+a)G_(m-2)(x^(-1))，并推出该切片V_(m,m-2,a+1)=xV_(m,m-2,a)。"
+    code: ["src/typeb/transport/oblomkov_depth_two_second_next_slice.py::actual_cut_polynomial", "src/typeb/transport/oblomkov_depth_two_second_next_slice.py::closed_defect_polynomial", "src/typeb/transport/oblomkov_depth_two_second_next_slice.py::closed_slice", "测试/只读Oblomkov深度二第三切片验证.py::actual_cut_polynomial"]
+    witnesses: []
+    depends_on: [T507, T510]
+    boundary: "任意阶闭式仅限j=m-2；不证明一般固定(j,a)或(j,a,S)、delta>=3、全局零缺陷、共同目标值、候选234.A—B、任意k核公式或目标四支递归。"
+
+  - id: T512
+    title: 第249轮四端第三切片证书、截断重放与旧轮次防护
+    type: engineering_certificate_with_finite_computation
+    status: verified_four_end_second_next_slice_and_preserved_rounds_236_through_248
+    arbitrary_order: false
+    orders: "四至十二阶45组2235条显式记录和36个平移单元；二至二十四阶276个代数截断单元、22步基底递推"
+    assumptions:
+      - "主端用首返递归并直接计算U(D)，独立端过滤排序全部平衡字且不导入项目模块"
+      - "四份普通／优化规范输出一致后才首次写入唯一新见证，不覆盖第236—248轮见证、不用--force"
+      - "主构造不读取保存目标、不调用求解器；只运行本轮专项、直接前序回归、四端只读复验和登记检查，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第255.6节及第249轮日志。主端普通／优化、独立端普通／优化输出逐字节一致，均为1178542字节，SHA-256为4b5bcc10a778a47ab7bc03d3d8a524d40f8ec3823b5e19febf9c80f22cb31dfd；主模块、独立端和专项SHA-256分别为feedd0d32540a8e3ff59db38505cbea15f3bf1696093b20b016b63948b203368、51cc6f5d2209c938a7d8bdc99ee0d14399b1768b2de6c474c059f63a765c6d54、8807a2144931aebc261d319db1b096e09f09e6e191680f7e553966aaaf7d81aa。八项专项普通／优化为43.709秒、40.932秒均OK，第248轮八项定向回归双模式为56.069秒、43.849秒均OK；覆盖五类轨道、残项末分量例外、截断望远镜、闭式、平移、四端输出、防覆盖、防篡改、唯一见证及第236—248轮40份固定哈希。"
+    code: ["src/typeb/transport/oblomkov_depth_two_second_next_slice.py::build_analysis", "src/typeb/transport/oblomkov_depth_two_second_next_slice.py::verify_witness", "测试/只读Oblomkov深度二第三切片验证.py::main", "测试/test_oblomkov_depth_two_second_next_slice.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-depth-two-second-next-slice.json"
+        sha256: "4b5bcc10a778a47ab7bc03d3d8a524d40f8ec3823b5e19febf9c80f22cb31dfd"
+    depends_on: [T510, T511]
+    boundary: "有限重放不是任意阶证明前提；新鲜对象元组与JSON列表差异已统一为原生列表，见证规范字节不变。一般固定标记、delta>=3、全局接口、共同目标值、候选234.A—B、任意k核公式、目标四支递归、一般边际、自然partner和原问题均未解决。不打包、不合并、不上传GitHub、不集中执行全仓测试；第250轮须另行明确授权。"
+
+
+  - id: T513
+    title: 深度二分量缺陷三的十四类源轨道、超额生成函数与源侧高斯闭式
+    type: arbitrary_order_source_orbit_and_closed_form
+    status: proved_component_defect_three_source_closed_form
+    arbitrary_order: true
+    orders: "源闭式所有m>=5、1<=a<m-3；K_m源侧基底m>=4"
+    assumptions:
+      - "ell=binomial(m,2)-U(D)，e=m-c(D)<=3，q=x^(-1)"
+      - "高斯二项式由盒子分拆定义，严格递增位置和为q^(k(k+1)/2){n choose k}_q"
+      - "K_m(q)={m+1 choose 3}_q+q^(m-1){m choose 2}_q-q^(3m-6)(1+q)"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第256.1—256.2节引理256.1—256.3及定理256.4。十四族轨道按超额半长无重无漏分类，给出全部面积亏量。第三超额层中110100／1100全有序位置和的对角修正与E_0精确合并；四层生成函数经高斯Pascal递归和几何和化为K_m。故T_(m,m-3,a)=x^(binomial(m,2)+m-3+a)K_m(x^(-1))，且K_m(1)=m(m-1)(m+4)/6-2。"
+    code: ["src/typeb/transport/oblomkov_depth_two_component_defect_three.py::source_orbits", "src/typeb/transport/oblomkov_depth_two_component_defect_three.py::explicit_excess_polynomial", "src/typeb/transport/oblomkov_depth_two_component_defect_three.py::closed_defect_polynomial", "测试/只读Oblomkov深度二分量缺陷三验证.py::source_orbits"]
+    witnesses: []
+    depends_on: [T507, T510]
+    boundary: "任意阶闭式只覆盖源侧j=m-3；五至十二阶实际一致性不是本定理的证明内容，不推出实际侧恒等式、一般固定标记、delta>=4或全局零缺陷。"
+
+  - id: T514
+    title: 中间10插入的精确权律、Delta分层提升与首分量10残项公式
+    type: arbitrary_order_local_coordinate_laws_and_stratified_lifting
+    status: proved_insertion_law_stratified_criterion_and_first_10_residual
+    arbitrary_order: true
+    orders: "插入律为任意阶分量边界；S内插入要求a+1<=k<=j-1；首分量10公式为任意Dyck字、1<j<=c(D)、a=1"
+    assumptions:
+      - "N_t统计b坐标中值t的重数，Delta=U(D^+)-U(D)"
+      - "使用第253节分解D=P(1A0)S(1B0)R及残项r=a-D_L-D_R-H"
+      - "截断亏量h=ell+r；固定(m,j)的实际聚合平移判断对象是h而非单独残项"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第256.3—256.5节引理256.5—256.6、命题256.7、定理256.8及例256.9。插入10新增一个坐标1，故Delta=N_1(X)+N_2(X)+N_1(Z)；S内插入保持R,P,A,B及残项，源／实际指数同增Delta+1。只有每个固定Delta层的旧带符号缺陷均为零才能提出公共权因子并提升。首分量10且a=1时A为空，D_L=-c(R)、D_R=-1、H=2且c(R)=c(D)-j，故r=c(D)-j。(4,3)反例显示残项直方图随a改变，而h直方图相同。"
+    code: ["src/typeb/transport/oblomkov_depth_two_component_defect_three.py::insertion_U_increment", "src/typeb/transport/oblomkov_depth_two_component_defect_three.py::insertion_certificate", "src/typeb/transport/oblomkov_depth_two_component_defect_three.py::baseline_residual_certificate", "src/typeb/transport/oblomkov_depth_two_component_defect_three.py::residual_histogram_obstruction"]
+    witnesses: []
+    depends_on: [T504]
+    boundary: "逐记录局部律不等于未分层归纳；有限Delta分层零缺陷不升级为任意阶定理。首分量特殊时不得套用c(D)-j。本主张不证明实际delta=3闭式、实际a平移或插入族完整覆盖。"
+
+  - id: T515
+    title: 第250轮四端分量缺陷三证书、有限实际重放与旧轮次防护
+    type: engineering_certificate_with_finite_computation
+    status: verified_four_end_component_defect_three_and_preserved_rounds_236_through_249
+    arbitrary_order: false
+    orders: "四至十二阶1260条源记录；四至四十阶37个代数单元；五至十二阶36组7518条实际记录及28个平移单元；三至九阶210组13378条插入记录；二至十阶16795条首分量残项记录"
+    assumptions:
+      - "主端分别构造轨道、原始超额和高斯闭式，实际多项式只从真实嵌套像生成；独立端过滤排序全部平衡字且不导入项目模块"
+      - "四份普通／优化规范输出一致后才首次写入唯一新见证，不覆盖第236—249轮见证、不用--force"
+      - "主构造不读取保存目标、不调用求解器；只运行本轮专项、直接前序回归、四端只读复验和登记检查，不集中执行全仓测试"
+    reads_target_coefficients: false
+    conditional_target: false
+    proof: "第256.6—256.7节及第250轮日志。主端普通／优化、独立端普通／优化输出逐字节一致，均为3686218字节，SHA-256为179e168ed7fb844dbb73b156576bbbd731c4668a83388d4a2ee81eb51ac073fd；主模块、独立端和专项SHA-256分别为b413dd7612032f1045f0319a859aafc4a65e64641836b18645f12086238db333、2b00e2e4e2ec7e930f0b75f7a6a22229a16bc2a90d5201d818556af1d8cc538d、abd576eefcdbc5c30b1494901addde297f4689a49d9b101e65c211eb89e652ce。九项专项普通／优化为19.852秒、17.644秒均OK，第249轮八项定向回归双模式为40.463秒、40.036秒均OK；覆盖十四类轨道、超额生成函数、高斯闭式、插入分层、首分量残项、两个反例、有限实际重放、四端输出、防覆盖、防篡改、唯一见证及第236—249轮44份固定哈希。"
+    code: ["src/typeb/transport/oblomkov_depth_two_component_defect_three.py::build_analysis", "src/typeb/transport/oblomkov_depth_two_component_defect_three.py::verify_witness", "测试/只读Oblomkov深度二分量缺陷三验证.py::main", "测试/test_oblomkov_depth_two_component_defect_three.py"]
+    witnesses:
+      - path: "见证/运输/oblomkov-depth-two-component-defect-three.json"
+        sha256: "179e168ed7fb844dbb73b156576bbbd731c4668a83388d4a2ee81eb51ac073fd"
+    depends_on: [T513, T514]
+    boundary: "五至十二阶实际相等和28个平移单元只是有限证据；任意阶实际闭式、实际a平移及一般Delta分层零缺陷均为false。一般固定标记、delta>=4、全局接口、共同目标值、候选234.A—B、任意k核公式、目标四支递归、一般边际、自然partner和原问题均未解决。不打包、不合并、不上传GitHub、不集中执行全仓测试；第251轮须另行明确授权。"
