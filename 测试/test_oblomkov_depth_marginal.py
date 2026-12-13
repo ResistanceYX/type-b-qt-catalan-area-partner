@@ -164,10 +164,10 @@ class Round224Test(unittest.TestCase):
                        "不打包、不上传 GitHub、不集中执行全仓测试"):
             self.assertIn(phrase, document)
         registry = yaml.safe_load((ROOT / "主张登记02.yaml").read_text(encoding="utf-8"))
-        self.assertEqual(registry["snapshot"]["through_round"], 225)
-        self.assertEqual(len(registry["claims"]), 143)
+        self.assertEqual(registry["snapshot"]["through_round"], 228)
+        self.assertEqual(len(registry["claims"]), 159)
         self.assertEqual([row["id"] for row in registry["claims"][-5:]],
-                         ["T425", "T426", "T427", "T428", "T429"])
+                         ["T441", "T442", "T443", "T444", "T445"])
         historical = [row for row in registry["claims"]
                       if row["id"] in {"T420", "T421", "T422", "T423", "T424"}]
         self.assertEqual([row["id"] for row in historical],
@@ -176,7 +176,7 @@ class Round224Test(unittest.TestCase):
             self.assertFalse(claim["reads_target_coefficients"])
             self.assertEqual(claim["witnesses"][0]["sha256"], EXPECTED_WITNESS_SHA256)
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
-        self.assertIn("两卷合计443条", readme)
+        self.assertIn("两卷合计459条", readme)
 
 
 if __name__ == "__main__":

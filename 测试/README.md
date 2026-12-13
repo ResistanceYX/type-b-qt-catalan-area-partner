@@ -1,5 +1,31 @@
 # 测试与验证
 
+## 第240轮聚焦入口
+
+正式正文为[第246节：Oblomkov Raney剖面运输与公共后缀基底](../文档/定理/OblomkovRaney剖面运输与公共后缀基底.md)，主模块为 `src/typeb/transport/oblomkov_raney_profile_transport.py`，独立入口为 `只读OblomkovRaney剖面运输验证.py`，专项为 `test_oblomkov_raney_profile_transport.py`。唯一正式见证为 `../见证/运输/oblomkov-raney-profile-transport.json`，24944字节，SHA-256为 `c1c243639cbd438c9425040376cf0cb9d4d246eea0ee47716bddb228e1cb559f`。
+
+主端与独立端均不读取保存目标、不调用求解器；独立端只使用标准库。四端完整输出逐规范字节一致，封版四端只读 `--verify` 全部通过。任意阶结论为通用双上下文剖面分解、所有部分前缀运输的公共后缀基底、双指标几何求和和任意有限坐标截断障碍；通用级数、剩余 \(p\) 指标及全体 \(R\) 仍未求和。92个双上下文系统（1220项）、44个前缀系统上的114个切口、36个双指标系统及76对 \((r,s)\)、16组完整标量系数反例均为有限复核。
+
+首次十项专项因JSON嵌套元组／列表类型而有一项失败，递归规范类型修复前后四端规范字节及见证完全不变；修复后首次完整通过为 `Ran 10 tests in 6.377s`、`OK`，封版复跑为 `Ran 10 tests in 6.200s`、`OK`。第239轮四端只读复验与十项定向专项也通过，后者为 `Ran 10 tests in 4.065s`、`OK`。登记实测300／199／499条主张、203条第二卷见证哈希记录，快照240且原问题未解决。详细命令与执行记录见[第240轮复现记录](../文档/复现02.md#第240轮聚焦验收记录)。最终登记复跑仍为300／199／499条主张、203条第二卷见证哈希记录、快照240且原问题未解决，墙钟约30.259秒。封版静态检查通过4份Python AST、2份YAML、1份规范JSON及新鲜构造读回一致性、16份文本控制字符检查、9份Markdown的1119个本地链接、3014对反斜线inline、319对display、9对美元inline数学定界符和第236—240轮15份固定哈希，错误为0；见证大小及哈希不变。
+
+## 第239轮聚焦入口
+
+正式正文为[第245节：Oblomkov Raney本原转移与双上下文后缀递归](../文档/定理/OblomkovRaney本原转移与双上下文后缀递归.md)，主模块为 `src/typeb/transport/oblomkov_raney_primitive_transfer.py`，独立入口为 `只读OblomkovRaney本原转移验证.py`，专项为 `test_oblomkov_raney_primitive_transfer.py`。唯一正式见证为 `../见证/运输/oblomkov-raney-primitive-transfer.json`，11200字节，SHA-256为 `fe2e3433e4c85a3afe2dbfc6cd50169e52b0485469292bf961d5ceea459cd80c`。
+
+主端与独立端均不读取保存目标、不调用求解器；独立端只使用标准库。四端完整输出逐规范字节一致。任意阶结论为本原转移、同块轨道乘积、双上下文递归、修正的部分／全前缀运输及首返上下文指标方程组；后缀总和与离散导数闭和仍未解决。2016组系统转移、1620组较大转移、220条同块轨道、410个状态、352项部分运输及各截断系统均为有限复核。旧指数有32组保存失败，全前缀公共因子另有显式反例。十项专项首次完整通过为 `Ran 10 tests in 4.245s`、`OK`，封版复跑为 `Ran 10 tests in 4.406s`、`OK`；封版四端只读 `--verify` 全部通过。第238轮四端只读复验与十项定向专项也通过，后者为 `Ran 10 tests in 1.189s`、`OK`。登记实测300／196／496条主张、200条第二卷见证哈希记录，快照239且原问题未解决。封版静态检查通过4份Python AST、2份YAML、1份规范JSON、8份Markdown的1105个本地链接和第236—239轮12份固定哈希，错误为0。详细命令见[第239轮复现记录](../文档/复现02.md#第239轮聚焦验收记录)。
+
+## 第238轮聚焦入口
+
+正式正文为[第244节：Oblomkov Raney轨道初值与零切口分解](../文档/定理/OblomkovRaney轨道初值与零切口分解.md)，主模块为 `src/typeb/transport/oblomkov_raney_orbit_initial_zerocut.py`，独立入口为 `只读OblomkovRaney轨道初值与零切口验证.py`，专项为 `test_oblomkov_raney_orbit_initial_zerocut.py`。唯一正式见证为 `../见证/运输/oblomkov-raney-orbit-initial-zerocut.json`，9507字节，SHA-256为 `6b852cf3bdd5567d54b071697f020a07aa2c59170f47420806a0d50da41a0c6e`。
+
+主端与独立端均不读取保存目标、不调用求解器；独立端只使用标准库。四端完整输出逐规范字节一致，封版四端只读 `--verify` 全部通过。任意阶结论是初值单块权、零切口双射、前缀因子化和后缀精确分离；1008组系统初值、260组较大初值、196个切口往返、410个前缀状态权和220条残项恒等式均为有限复核。后缀生成函数与任意 \(k\) 核公式未闭合，标量后缀状态及朴素旋转有显式反例。十项专项首次完整通过为 `Ran 10 tests in 1.257s`、`OK`，封版复跑为 `Ran 10 tests in 1.740s`、`OK`；登记实测300／193／493条主张、197条第二卷见证哈希记录，快照238且原问题未解决。详细命令见[第238轮复现记录](../文档/复现02.md#第238轮聚焦验收记录)。
+
+## 第237轮聚焦入口
+
+正式正文为[第243节：Oblomkov Raney轨道坐标跳跃律](../文档/定理/OblomkovRaney轨道坐标跳跃律.md)，主模块为 `src/typeb/transport/oblomkov_raney_orbit_coordinate_jump.py`，独立入口为 `只读OblomkovRaney轨道坐标跳跃验证.py`，专项为 `test_oblomkov_raney_orbit_coordinate_jump.py`。唯一正式见证为 `../见证/运输/oblomkov-raney-orbit-coordinate-jump.json`，9843字节，SHA-256为 `5a4c8cbe129ff82b6238bb204bac4ae4b9037a5592d41362c5a1c2eab4d09e2b`。
+
+主端与独立端均不读取保存目标、不调用求解器；独立端只使用标准库。四端完整输出逐规范字节一致。任意阶结论是坐标跳跃律及其代数接口；1512组系统跳跃、200组较大本原块、180组轨道跳跃和稳定外部向量分组均为有限证据。初值 \(z_1\) 与全轨道求和仍未闭合，任意 \(k\) 核公式、一般标记恒等式和原问题未解决。详细命令见[第237轮复现记录](../文档/复现02.md#第237轮聚焦验收记录)。
+
 ## 第224轮聚焦入口
 
 正式正文为[第230节：Oblomkov深度分层边际](../文档/定理/Oblomkov深度分层边际.md)，主模块为 `src/typeb/transport/oblomkov_depth_marginal.py`，独立入口为 `只读Oblomkov深度边际验证.py`，专项为 `test_oblomkov_depth_marginal.py`。唯一正式见证为 `../见证/运输/oblomkov-depth-marginal.json`，280327字节，SHA-256为 `47ef84d7a329e1f400897f401cb7fbdae6e5bc7ab691d453d526c5c440d441bd`。

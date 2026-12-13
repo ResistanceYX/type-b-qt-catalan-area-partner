@@ -187,18 +187,22 @@ class Round225Test(unittest.TestCase):
 
     def test_10_registry_navigation_and_old_claim_preservation(self) -> None:
         registry = yaml.safe_load((ROOT / "主张登记02.yaml").read_text(encoding="utf-8"))
-        self.assertEqual(registry["snapshot"]["through_round"], 225)
-        self.assertEqual(len(registry["claims"]), 143)
+        self.assertEqual(registry["snapshot"]["through_round"], 228)
+        self.assertEqual(len(registry["claims"]), 159)
         self.assertEqual([row["id"] for row in registry["claims"][-5:]],
+                         ["T441", "T442", "T443", "T444", "T445"])
+        historical = [row for row in registry["claims"]
+                      if row["id"] in {"T425", "T426", "T427", "T428", "T429"}]
+        self.assertEqual([row["id"] for row in historical],
                          ["T425", "T426", "T427", "T428", "T429"])
-        for claim in registry["claims"][-5:]:
+        for claim in historical:
             self.assertFalse(claim["reads_target_coefficients"])
             self.assertEqual(claim["witnesses"][0]["sha256"], EXPECTED_WITNESS_SHA256)
         old = next(row for row in registry["claims"] if row["id"] == "T424")
         self.assertEqual(old["witnesses"][0]["sha256"], EXPECTED_OLD_WITNESS_SHA256)
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
-        self.assertIn("两卷合计443条", readme)
-        self.assertIn("第225轮", readme)
+        self.assertIn("两卷合计459条", readme)
+        self.assertIn("第228轮", readme)
 
 
 if __name__ == "__main__":
