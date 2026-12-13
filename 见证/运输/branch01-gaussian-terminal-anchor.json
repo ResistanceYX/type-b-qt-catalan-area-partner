@@ -1,0 +1,2268 @@
+{
+  "claim_ids": [
+    "B01-T117",
+    "B01-T118"
+  ],
+  "claims": [
+    "Every representing subfamily meets the finite terminal anchor set S intersect [1,B_1]. Every inclusion-minimal representing subfamily lies in the explicit unified finite universe U_*, so all such families form a finite Sperner antichain with the corresponding binomial bound; infinite terminal type sets can coexist with finitely many minimal families.",
+    "All inclusion-minimal representing subfamilies are exactly the inclusion-minimal terminal-containing transversals of the single finite hypergraph H_* on U_* cut off at T_*. Grouping by the least terminal type recovers the general layers; the audit also preserves and corrects the isolated q=3 positive model-specific omission in the round-037 executable seed table without overwriting its witness."
+  ],
+  "construction_boundary": "Uses only proof-derived offset, onset, purity, anchor, universe, and tail bounds. Original rank scans, attainer scans, subset enumeration, private-order searches, infinite-model windows, and round-037 comparisons are finite target audits; no saved target or solver fitting.",
+  "independent_verifier": "测试/只读分支01第038轮高斯终端锚定验证.py",
+  "main_module": "src/typeb/transport/branch01_gaussian_terminal_anchor.py",
+  "no_git_metadata": "NO_GIT_METADATA: local commit not performed",
+  "previous_round_commit": null,
+  "previous_round_witness": "见证/运输/branch01-gaussian-minimal-transversal.json",
+  "previous_round_witness_sha256": "ea88e3084f6f1b0801f7f171e4c4cb563ccf1bcd730c4d5670e6a6b5f1178933",
+  "result": {
+    "antichain_checks": 5,
+    "cross_round_global_checks": 10,
+    "cross_round_global_matches": 9,
+    "cross_round_layer_checks": 12,
+    "deletion_failure_checks": 17,
+    "direct_attainer_checks": 96,
+    "direct_rank_checks": 96,
+    "infinite_terminal_type_replays": [
+      {
+        "all_minimal_families": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "checked_terminal_offsets": {
+          "1": -1,
+          "2": -1,
+          "3": -1,
+          "4": -1,
+          "5": -1,
+          "6": -1,
+          "7": -1,
+          "8": -1
+        },
+        "common_indispensable_type": null,
+        "finite_window_is_not_the_finitude_proof": true,
+        "integer_audit_exact_onsets": {
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 4,
+          "5": 5,
+          "6": 6,
+          "7": 7,
+          "8": 8
+        },
+        "late_integer_onsets_are_not_a_real_q_theorem": true,
+        "model": "infinite_tied_terminal",
+        "q": 2,
+        "terminal_type_set": "all positive integers (proved symbolically)"
+      },
+      {
+        "all_minimal_families": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "checked_terminal_offsets": {
+          "1": -1,
+          "2": -1,
+          "3": -1,
+          "4": -1,
+          "5": -1,
+          "6": -1,
+          "7": -1,
+          "8": -1
+        },
+        "common_indispensable_type": null,
+        "finite_window_is_not_the_finitude_proof": true,
+        "integer_audit_exact_onsets": {
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 4,
+          "5": 5,
+          "6": 6,
+          "7": 7,
+          "8": 8
+        },
+        "late_integer_onsets_are_not_a_real_q_theorem": true,
+        "model": "infinite_tied_terminal",
+        "q": 3,
+        "terminal_type_set": "all positive integers (proved symbolically)"
+      }
+    ],
+    "model_certificates": [
+      {
+        "affine_onset": 1,
+        "bounds_are_proof_derived_not_scan_fitted": true,
+        "model": "positive",
+        "offset": -1,
+        "q": 2,
+        "terminal_anchor_exact_onsets": {
+          "1": 1
+        },
+        "terminal_anchor_types": [
+          1
+        ],
+        "terminal_onsets_in_universe": {
+          "1": 1
+        },
+        "terminal_purity_start": 2,
+        "terminal_type_set_is_infinite": true,
+        "unified_tail_start": 2,
+        "unified_universe": [
+          1,
+          2
+        ],
+        "unified_universe_cutoff": 2
+      },
+      {
+        "affine_onset": 1,
+        "bounds_are_proof_derived_not_scan_fitted": true,
+        "model": "negative_height",
+        "offset": -1,
+        "q": 2,
+        "terminal_anchor_exact_onsets": {
+          "1": 1
+        },
+        "terminal_anchor_types": [
+          1
+        ],
+        "terminal_onsets_in_universe": {
+          "1": 1
+        },
+        "terminal_purity_start": 2,
+        "terminal_type_set_is_infinite": false,
+        "unified_tail_start": 2,
+        "unified_universe": [
+          1,
+          2
+        ],
+        "unified_universe_cutoff": 2
+      },
+      {
+        "affine_onset": 4,
+        "bounds_are_proof_derived_not_scan_fitted": true,
+        "model": "delayed_attainer",
+        "offset": 0,
+        "q": 2,
+        "terminal_anchor_exact_onsets": {
+          "2": 4
+        },
+        "terminal_anchor_types": [
+          2
+        ],
+        "terminal_onsets_in_universe": {
+          "2": 4
+        },
+        "terminal_purity_start": 4,
+        "terminal_type_set_is_infinite": false,
+        "unified_tail_start": 4,
+        "unified_universe": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "unified_universe_cutoff": 4
+      },
+      {
+        "affine_onset": 3,
+        "bounds_are_proof_derived_not_scan_fitted": true,
+        "model": "single_negative",
+        "offset": -3,
+        "q": 2,
+        "terminal_anchor_exact_onsets": {
+          "2": 3
+        },
+        "terminal_anchor_types": [
+          2
+        ],
+        "terminal_onsets_in_universe": {
+          "2": 3
+        },
+        "terminal_purity_start": 4,
+        "terminal_type_set_is_infinite": false,
+        "unified_tail_start": 4,
+        "unified_universe": [
+          2
+        ],
+        "unified_universe_cutoff": 4
+      },
+      {
+        "affine_onset": 1,
+        "bounds_are_proof_derived_not_scan_fitted": true,
+        "model": "tied_substitutes",
+        "offset": -1,
+        "q": 2,
+        "terminal_anchor_exact_onsets": {
+          "1": 1,
+          "2": 2
+        },
+        "terminal_anchor_types": [
+          1,
+          2
+        ],
+        "terminal_onsets_in_universe": {
+          "1": 1,
+          "2": 2
+        },
+        "terminal_purity_start": 2,
+        "terminal_type_set_is_infinite": false,
+        "unified_tail_start": 2,
+        "unified_universe": [
+          1,
+          2
+        ],
+        "unified_universe_cutoff": 2
+      },
+      {
+        "affine_onset": 2,
+        "bounds_are_proof_derived_not_scan_fitted": true,
+        "model": "transient_terminal_tie",
+        "offset": -2,
+        "q": 2,
+        "terminal_anchor_exact_onsets": {
+          "2": 2
+        },
+        "terminal_anchor_types": [
+          2
+        ],
+        "terminal_onsets_in_universe": {
+          "2": 2
+        },
+        "terminal_purity_start": 4,
+        "terminal_type_set_is_infinite": false,
+        "unified_tail_start": 4,
+        "unified_universe": [
+          1,
+          2
+        ],
+        "unified_universe_cutoff": 4
+      },
+      {
+        "affine_onset": 1,
+        "bounds_are_proof_derived_not_scan_fitted": true,
+        "model": "infinite_tied_terminal",
+        "offset": -1,
+        "q": 2,
+        "terminal_anchor_exact_onsets": {
+          "1": 1,
+          "2": 2
+        },
+        "terminal_anchor_types": [
+          1,
+          2
+        ],
+        "terminal_onsets_in_universe": {
+          "1": 1,
+          "2": 2
+        },
+        "terminal_purity_start": 2,
+        "terminal_type_set_is_infinite": true,
+        "unified_tail_start": 2,
+        "unified_universe": [
+          1,
+          2
+        ],
+        "unified_universe_cutoff": 2
+      },
+      {
+        "affine_onset": 1,
+        "bounds_are_proof_derived_not_scan_fitted": true,
+        "model": "positive",
+        "offset": -1,
+        "q": 3,
+        "terminal_anchor_exact_onsets": {
+          "1": 1,
+          "2": 2
+        },
+        "terminal_anchor_types": [
+          1,
+          2
+        ],
+        "terminal_onsets_in_universe": {
+          "1": 1,
+          "2": 2
+        },
+        "terminal_purity_start": 2,
+        "terminal_type_set_is_infinite": true,
+        "unified_tail_start": 2,
+        "unified_universe": [
+          1,
+          2
+        ],
+        "unified_universe_cutoff": 2
+      },
+      {
+        "affine_onset": 1,
+        "bounds_are_proof_derived_not_scan_fitted": true,
+        "model": "negative_height",
+        "offset": -1,
+        "q": 3,
+        "terminal_anchor_exact_onsets": {
+          "1": 1
+        },
+        "terminal_anchor_types": [
+          1
+        ],
+        "terminal_onsets_in_universe": {
+          "1": 1
+        },
+        "terminal_purity_start": 2,
+        "terminal_type_set_is_infinite": false,
+        "unified_tail_start": 2,
+        "unified_universe": [
+          1,
+          2
+        ],
+        "unified_universe_cutoff": 2
+      },
+      {
+        "affine_onset": 3,
+        "bounds_are_proof_derived_not_scan_fitted": true,
+        "model": "single_negative",
+        "offset": -3,
+        "q": 3,
+        "terminal_anchor_exact_onsets": {
+          "2": 3
+        },
+        "terminal_anchor_types": [
+          2
+        ],
+        "terminal_onsets_in_universe": {
+          "2": 3
+        },
+        "terminal_purity_start": 4,
+        "terminal_type_set_is_infinite": false,
+        "unified_tail_start": 4,
+        "unified_universe": [
+          2
+        ],
+        "unified_universe_cutoff": 4
+      },
+      {
+        "affine_onset": 1,
+        "bounds_are_proof_derived_not_scan_fitted": true,
+        "model": "tied_substitutes",
+        "offset": -1,
+        "q": 3,
+        "terminal_anchor_exact_onsets": {
+          "1": 1,
+          "2": 2
+        },
+        "terminal_anchor_types": [
+          1,
+          2
+        ],
+        "terminal_onsets_in_universe": {
+          "1": 1,
+          "2": 2
+        },
+        "terminal_purity_start": 2,
+        "terminal_type_set_is_infinite": false,
+        "unified_tail_start": 2,
+        "unified_universe": [
+          1,
+          2
+        ],
+        "unified_universe_cutoff": 2
+      },
+      {
+        "affine_onset": 1,
+        "bounds_are_proof_derived_not_scan_fitted": true,
+        "model": "infinite_tied_terminal",
+        "offset": -1,
+        "q": 3,
+        "terminal_anchor_exact_onsets": {
+          "1": 1,
+          "2": 2
+        },
+        "terminal_anchor_types": [
+          1,
+          2
+        ],
+        "terminal_onsets_in_universe": {
+          "1": 1,
+          "2": 2
+        },
+        "terminal_purity_start": 2,
+        "terminal_type_set_is_infinite": true,
+        "unified_tail_start": 2,
+        "unified_universe": [
+          1,
+          2
+        ],
+        "unified_universe_cutoff": 2
+      }
+    ],
+    "private_order_checks": 17,
+    "rank_replays": [
+      {
+        "certified_rank": 1,
+        "direct_rank": 1,
+        "inside_unified_tail": false,
+        "m": 1,
+        "model": "positive",
+        "nonbaseline_attainers": [],
+        "q": 2,
+        "terminal_pure": false
+      },
+      {
+        "certified_rank": 3,
+        "direct_rank": 3,
+        "inside_unified_tail": true,
+        "m": 2,
+        "model": "positive",
+        "nonbaseline_attainers": [
+          1
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 5,
+        "direct_rank": 5,
+        "inside_unified_tail": true,
+        "m": 3,
+        "model": "positive",
+        "nonbaseline_attainers": [
+          1,
+          3
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 7,
+        "direct_rank": 7,
+        "inside_unified_tail": true,
+        "m": 4,
+        "model": "positive",
+        "nonbaseline_attainers": [
+          1,
+          3,
+          4
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 9,
+        "direct_rank": 9,
+        "inside_unified_tail": true,
+        "m": 5,
+        "model": "positive",
+        "nonbaseline_attainers": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 11,
+        "direct_rank": 11,
+        "inside_unified_tail": true,
+        "m": 6,
+        "model": "positive",
+        "nonbaseline_attainers": [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 13,
+        "direct_rank": 13,
+        "inside_unified_tail": true,
+        "m": 7,
+        "model": "positive",
+        "nonbaseline_attainers": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 15,
+        "direct_rank": 15,
+        "inside_unified_tail": true,
+        "m": 8,
+        "model": "positive",
+        "nonbaseline_attainers": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 1,
+        "direct_rank": 1,
+        "inside_unified_tail": false,
+        "m": 1,
+        "model": "negative_height",
+        "nonbaseline_attainers": [],
+        "q": 2,
+        "terminal_pure": false
+      },
+      {
+        "certified_rank": 3,
+        "direct_rank": 3,
+        "inside_unified_tail": true,
+        "m": 2,
+        "model": "negative_height",
+        "nonbaseline_attainers": [
+          1
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 5,
+        "direct_rank": 5,
+        "inside_unified_tail": true,
+        "m": 3,
+        "model": "negative_height",
+        "nonbaseline_attainers": [
+          1
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 7,
+        "direct_rank": 7,
+        "inside_unified_tail": true,
+        "m": 4,
+        "model": "negative_height",
+        "nonbaseline_attainers": [
+          1
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 9,
+        "direct_rank": 9,
+        "inside_unified_tail": true,
+        "m": 5,
+        "model": "negative_height",
+        "nonbaseline_attainers": [
+          1
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 11,
+        "direct_rank": 11,
+        "inside_unified_tail": true,
+        "m": 6,
+        "model": "negative_height",
+        "nonbaseline_attainers": [
+          1
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 13,
+        "direct_rank": 13,
+        "inside_unified_tail": true,
+        "m": 7,
+        "model": "negative_height",
+        "nonbaseline_attainers": [
+          1
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 15,
+        "direct_rank": 15,
+        "inside_unified_tail": true,
+        "m": 8,
+        "model": "negative_height",
+        "nonbaseline_attainers": [
+          1
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 1,
+        "direct_rank": 1,
+        "inside_unified_tail": false,
+        "m": 1,
+        "model": "delayed_attainer",
+        "nonbaseline_attainers": [],
+        "q": 2,
+        "terminal_pure": false
+      },
+      {
+        "certified_rank": 3,
+        "direct_rank": 3,
+        "inside_unified_tail": false,
+        "m": 2,
+        "model": "delayed_attainer",
+        "nonbaseline_attainers": [
+          1,
+          2
+        ],
+        "q": 2,
+        "terminal_pure": false
+      },
+      {
+        "certified_rank": 5,
+        "direct_rank": 5,
+        "inside_unified_tail": false,
+        "m": 3,
+        "model": "delayed_attainer",
+        "nonbaseline_attainers": [
+          1,
+          2,
+          3
+        ],
+        "q": 2,
+        "terminal_pure": false
+      },
+      {
+        "certified_rank": 8,
+        "direct_rank": 8,
+        "inside_unified_tail": true,
+        "m": 4,
+        "model": "delayed_attainer",
+        "nonbaseline_attainers": [
+          2
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 10,
+        "direct_rank": 10,
+        "inside_unified_tail": true,
+        "m": 5,
+        "model": "delayed_attainer",
+        "nonbaseline_attainers": [
+          2
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 12,
+        "direct_rank": 12,
+        "inside_unified_tail": true,
+        "m": 6,
+        "model": "delayed_attainer",
+        "nonbaseline_attainers": [
+          2
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 14,
+        "direct_rank": 14,
+        "inside_unified_tail": true,
+        "m": 7,
+        "model": "delayed_attainer",
+        "nonbaseline_attainers": [
+          2
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 16,
+        "direct_rank": 16,
+        "inside_unified_tail": true,
+        "m": 8,
+        "model": "delayed_attainer",
+        "nonbaseline_attainers": [
+          2
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 1,
+        "direct_rank": 1,
+        "inside_unified_tail": false,
+        "m": 1,
+        "model": "single_negative",
+        "nonbaseline_attainers": [],
+        "q": 2,
+        "terminal_pure": false
+      },
+      {
+        "certified_rank": 2,
+        "direct_rank": 2,
+        "inside_unified_tail": false,
+        "m": 2,
+        "model": "single_negative",
+        "nonbaseline_attainers": [],
+        "q": 2,
+        "terminal_pure": false
+      },
+      {
+        "certified_rank": 3,
+        "direct_rank": 3,
+        "inside_unified_tail": false,
+        "m": 3,
+        "model": "single_negative",
+        "nonbaseline_attainers": [],
+        "q": 2,
+        "terminal_pure": false
+      },
+      {
+        "certified_rank": 5,
+        "direct_rank": 5,
+        "inside_unified_tail": true,
+        "m": 4,
+        "model": "single_negative",
+        "nonbaseline_attainers": [
+          2
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 7,
+        "direct_rank": 7,
+        "inside_unified_tail": true,
+        "m": 5,
+        "model": "single_negative",
+        "nonbaseline_attainers": [
+          2
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 9,
+        "direct_rank": 9,
+        "inside_unified_tail": true,
+        "m": 6,
+        "model": "single_negative",
+        "nonbaseline_attainers": [
+          2
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 11,
+        "direct_rank": 11,
+        "inside_unified_tail": true,
+        "m": 7,
+        "model": "single_negative",
+        "nonbaseline_attainers": [
+          2
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 13,
+        "direct_rank": 13,
+        "inside_unified_tail": true,
+        "m": 8,
+        "model": "single_negative",
+        "nonbaseline_attainers": [
+          2
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 1,
+        "direct_rank": 1,
+        "inside_unified_tail": false,
+        "m": 1,
+        "model": "tied_substitutes",
+        "nonbaseline_attainers": [],
+        "q": 2,
+        "terminal_pure": false
+      },
+      {
+        "certified_rank": 3,
+        "direct_rank": 3,
+        "inside_unified_tail": true,
+        "m": 2,
+        "model": "tied_substitutes",
+        "nonbaseline_attainers": [
+          1,
+          2
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 5,
+        "direct_rank": 5,
+        "inside_unified_tail": true,
+        "m": 3,
+        "model": "tied_substitutes",
+        "nonbaseline_attainers": [
+          1,
+          2
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 7,
+        "direct_rank": 7,
+        "inside_unified_tail": true,
+        "m": 4,
+        "model": "tied_substitutes",
+        "nonbaseline_attainers": [
+          1,
+          2
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 9,
+        "direct_rank": 9,
+        "inside_unified_tail": true,
+        "m": 5,
+        "model": "tied_substitutes",
+        "nonbaseline_attainers": [
+          1,
+          2
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 11,
+        "direct_rank": 11,
+        "inside_unified_tail": true,
+        "m": 6,
+        "model": "tied_substitutes",
+        "nonbaseline_attainers": [
+          1,
+          2
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 13,
+        "direct_rank": 13,
+        "inside_unified_tail": true,
+        "m": 7,
+        "model": "tied_substitutes",
+        "nonbaseline_attainers": [
+          1,
+          2
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 15,
+        "direct_rank": 15,
+        "inside_unified_tail": true,
+        "m": 8,
+        "model": "tied_substitutes",
+        "nonbaseline_attainers": [
+          1,
+          2
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 1,
+        "direct_rank": 1,
+        "inside_unified_tail": false,
+        "m": 1,
+        "model": "transient_terminal_tie",
+        "nonbaseline_attainers": [],
+        "q": 2,
+        "terminal_pure": false
+      },
+      {
+        "certified_rank": 2,
+        "direct_rank": 2,
+        "inside_unified_tail": false,
+        "m": 2,
+        "model": "transient_terminal_tie",
+        "nonbaseline_attainers": [],
+        "q": 2,
+        "terminal_pure": false
+      },
+      {
+        "certified_rank": 4,
+        "direct_rank": 4,
+        "inside_unified_tail": false,
+        "m": 3,
+        "model": "transient_terminal_tie",
+        "nonbaseline_attainers": [
+          1,
+          2
+        ],
+        "q": 2,
+        "terminal_pure": false
+      },
+      {
+        "certified_rank": 6,
+        "direct_rank": 6,
+        "inside_unified_tail": true,
+        "m": 4,
+        "model": "transient_terminal_tie",
+        "nonbaseline_attainers": [
+          2
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 8,
+        "direct_rank": 8,
+        "inside_unified_tail": true,
+        "m": 5,
+        "model": "transient_terminal_tie",
+        "nonbaseline_attainers": [
+          2
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 10,
+        "direct_rank": 10,
+        "inside_unified_tail": true,
+        "m": 6,
+        "model": "transient_terminal_tie",
+        "nonbaseline_attainers": [
+          2
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 12,
+        "direct_rank": 12,
+        "inside_unified_tail": true,
+        "m": 7,
+        "model": "transient_terminal_tie",
+        "nonbaseline_attainers": [
+          2
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 14,
+        "direct_rank": 14,
+        "inside_unified_tail": true,
+        "m": 8,
+        "model": "transient_terminal_tie",
+        "nonbaseline_attainers": [
+          2
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 1,
+        "direct_rank": 1,
+        "inside_unified_tail": false,
+        "m": 1,
+        "model": "infinite_tied_terminal",
+        "nonbaseline_attainers": [],
+        "q": 2,
+        "terminal_pure": false
+      },
+      {
+        "certified_rank": 3,
+        "direct_rank": 3,
+        "inside_unified_tail": true,
+        "m": 2,
+        "model": "infinite_tied_terminal",
+        "nonbaseline_attainers": [
+          1,
+          2
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 5,
+        "direct_rank": 5,
+        "inside_unified_tail": true,
+        "m": 3,
+        "model": "infinite_tied_terminal",
+        "nonbaseline_attainers": [
+          1,
+          2,
+          3
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 7,
+        "direct_rank": 7,
+        "inside_unified_tail": true,
+        "m": 4,
+        "model": "infinite_tied_terminal",
+        "nonbaseline_attainers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 9,
+        "direct_rank": 9,
+        "inside_unified_tail": true,
+        "m": 5,
+        "model": "infinite_tied_terminal",
+        "nonbaseline_attainers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 11,
+        "direct_rank": 11,
+        "inside_unified_tail": true,
+        "m": 6,
+        "model": "infinite_tied_terminal",
+        "nonbaseline_attainers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 13,
+        "direct_rank": 13,
+        "inside_unified_tail": true,
+        "m": 7,
+        "model": "infinite_tied_terminal",
+        "nonbaseline_attainers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 15,
+        "direct_rank": 15,
+        "inside_unified_tail": true,
+        "m": 8,
+        "model": "infinite_tied_terminal",
+        "nonbaseline_attainers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "q": 2,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 1,
+        "direct_rank": 1,
+        "inside_unified_tail": false,
+        "m": 1,
+        "model": "positive",
+        "nonbaseline_attainers": [],
+        "q": 3,
+        "terminal_pure": false
+      },
+      {
+        "certified_rank": 3,
+        "direct_rank": 3,
+        "inside_unified_tail": true,
+        "m": 2,
+        "model": "positive",
+        "nonbaseline_attainers": [
+          1,
+          2
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 5,
+        "direct_rank": 5,
+        "inside_unified_tail": true,
+        "m": 3,
+        "model": "positive",
+        "nonbaseline_attainers": [
+          1,
+          2,
+          3
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 7,
+        "direct_rank": 7,
+        "inside_unified_tail": true,
+        "m": 4,
+        "model": "positive",
+        "nonbaseline_attainers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 9,
+        "direct_rank": 9,
+        "inside_unified_tail": true,
+        "m": 5,
+        "model": "positive",
+        "nonbaseline_attainers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 11,
+        "direct_rank": 11,
+        "inside_unified_tail": true,
+        "m": 6,
+        "model": "positive",
+        "nonbaseline_attainers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 13,
+        "direct_rank": 13,
+        "inside_unified_tail": true,
+        "m": 7,
+        "model": "positive",
+        "nonbaseline_attainers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 15,
+        "direct_rank": 15,
+        "inside_unified_tail": true,
+        "m": 8,
+        "model": "positive",
+        "nonbaseline_attainers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 1,
+        "direct_rank": 1,
+        "inside_unified_tail": false,
+        "m": 1,
+        "model": "negative_height",
+        "nonbaseline_attainers": [],
+        "q": 3,
+        "terminal_pure": false
+      },
+      {
+        "certified_rank": 3,
+        "direct_rank": 3,
+        "inside_unified_tail": true,
+        "m": 2,
+        "model": "negative_height",
+        "nonbaseline_attainers": [
+          1
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 5,
+        "direct_rank": 5,
+        "inside_unified_tail": true,
+        "m": 3,
+        "model": "negative_height",
+        "nonbaseline_attainers": [
+          1
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 7,
+        "direct_rank": 7,
+        "inside_unified_tail": true,
+        "m": 4,
+        "model": "negative_height",
+        "nonbaseline_attainers": [
+          1
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 9,
+        "direct_rank": 9,
+        "inside_unified_tail": true,
+        "m": 5,
+        "model": "negative_height",
+        "nonbaseline_attainers": [
+          1
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 11,
+        "direct_rank": 11,
+        "inside_unified_tail": true,
+        "m": 6,
+        "model": "negative_height",
+        "nonbaseline_attainers": [
+          1
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 13,
+        "direct_rank": 13,
+        "inside_unified_tail": true,
+        "m": 7,
+        "model": "negative_height",
+        "nonbaseline_attainers": [
+          1
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 15,
+        "direct_rank": 15,
+        "inside_unified_tail": true,
+        "m": 8,
+        "model": "negative_height",
+        "nonbaseline_attainers": [
+          1
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 1,
+        "direct_rank": 1,
+        "inside_unified_tail": false,
+        "m": 1,
+        "model": "single_negative",
+        "nonbaseline_attainers": [],
+        "q": 3,
+        "terminal_pure": false
+      },
+      {
+        "certified_rank": 2,
+        "direct_rank": 2,
+        "inside_unified_tail": false,
+        "m": 2,
+        "model": "single_negative",
+        "nonbaseline_attainers": [],
+        "q": 3,
+        "terminal_pure": false
+      },
+      {
+        "certified_rank": 3,
+        "direct_rank": 3,
+        "inside_unified_tail": false,
+        "m": 3,
+        "model": "single_negative",
+        "nonbaseline_attainers": [],
+        "q": 3,
+        "terminal_pure": false
+      },
+      {
+        "certified_rank": 5,
+        "direct_rank": 5,
+        "inside_unified_tail": true,
+        "m": 4,
+        "model": "single_negative",
+        "nonbaseline_attainers": [
+          2
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 7,
+        "direct_rank": 7,
+        "inside_unified_tail": true,
+        "m": 5,
+        "model": "single_negative",
+        "nonbaseline_attainers": [
+          2
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 9,
+        "direct_rank": 9,
+        "inside_unified_tail": true,
+        "m": 6,
+        "model": "single_negative",
+        "nonbaseline_attainers": [
+          2
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 11,
+        "direct_rank": 11,
+        "inside_unified_tail": true,
+        "m": 7,
+        "model": "single_negative",
+        "nonbaseline_attainers": [
+          2
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 13,
+        "direct_rank": 13,
+        "inside_unified_tail": true,
+        "m": 8,
+        "model": "single_negative",
+        "nonbaseline_attainers": [
+          2
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 1,
+        "direct_rank": 1,
+        "inside_unified_tail": false,
+        "m": 1,
+        "model": "tied_substitutes",
+        "nonbaseline_attainers": [],
+        "q": 3,
+        "terminal_pure": false
+      },
+      {
+        "certified_rank": 3,
+        "direct_rank": 3,
+        "inside_unified_tail": true,
+        "m": 2,
+        "model": "tied_substitutes",
+        "nonbaseline_attainers": [
+          1,
+          2
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 5,
+        "direct_rank": 5,
+        "inside_unified_tail": true,
+        "m": 3,
+        "model": "tied_substitutes",
+        "nonbaseline_attainers": [
+          1,
+          2
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 7,
+        "direct_rank": 7,
+        "inside_unified_tail": true,
+        "m": 4,
+        "model": "tied_substitutes",
+        "nonbaseline_attainers": [
+          1,
+          2
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 9,
+        "direct_rank": 9,
+        "inside_unified_tail": true,
+        "m": 5,
+        "model": "tied_substitutes",
+        "nonbaseline_attainers": [
+          1,
+          2
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 11,
+        "direct_rank": 11,
+        "inside_unified_tail": true,
+        "m": 6,
+        "model": "tied_substitutes",
+        "nonbaseline_attainers": [
+          1,
+          2
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 13,
+        "direct_rank": 13,
+        "inside_unified_tail": true,
+        "m": 7,
+        "model": "tied_substitutes",
+        "nonbaseline_attainers": [
+          1,
+          2
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 15,
+        "direct_rank": 15,
+        "inside_unified_tail": true,
+        "m": 8,
+        "model": "tied_substitutes",
+        "nonbaseline_attainers": [
+          1,
+          2
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 1,
+        "direct_rank": 1,
+        "inside_unified_tail": false,
+        "m": 1,
+        "model": "infinite_tied_terminal",
+        "nonbaseline_attainers": [],
+        "q": 3,
+        "terminal_pure": false
+      },
+      {
+        "certified_rank": 3,
+        "direct_rank": 3,
+        "inside_unified_tail": true,
+        "m": 2,
+        "model": "infinite_tied_terminal",
+        "nonbaseline_attainers": [
+          1,
+          2
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 5,
+        "direct_rank": 5,
+        "inside_unified_tail": true,
+        "m": 3,
+        "model": "infinite_tied_terminal",
+        "nonbaseline_attainers": [
+          1,
+          2,
+          3
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 7,
+        "direct_rank": 7,
+        "inside_unified_tail": true,
+        "m": 4,
+        "model": "infinite_tied_terminal",
+        "nonbaseline_attainers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 9,
+        "direct_rank": 9,
+        "inside_unified_tail": true,
+        "m": 5,
+        "model": "infinite_tied_terminal",
+        "nonbaseline_attainers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 11,
+        "direct_rank": 11,
+        "inside_unified_tail": true,
+        "m": 6,
+        "model": "infinite_tied_terminal",
+        "nonbaseline_attainers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 13,
+        "direct_rank": 13,
+        "inside_unified_tail": true,
+        "m": 7,
+        "model": "infinite_tied_terminal",
+        "nonbaseline_attainers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "q": 3,
+        "terminal_pure": true
+      },
+      {
+        "certified_rank": 15,
+        "direct_rank": 15,
+        "inside_unified_tail": true,
+        "m": 8,
+        "model": "infinite_tied_terminal",
+        "nonbaseline_attainers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "q": 3,
+        "terminal_pure": true
+      }
+    ],
+    "round037_model_specific_errata": [
+      {
+        "coefficients": {
+          "1": "1",
+          "2": "3"
+        },
+        "complete_global_output": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "correct_common_indispensable_types": [],
+        "exact_onsets": {
+          "1": 1,
+          "2": 2
+        },
+        "final_offsets": {
+          "1": -1,
+          "2": -1
+        },
+        "general_layering_theorem_affected": false,
+        "missing_least_terminal_layer": 2,
+        "model": "positive",
+        "q": 3,
+        "reason": "At q=3, type 2 is terminal and singleton {2} represents all orders; the fixed layer-seed table omitted b=2.",
+        "round037_common_indispensable_claim": [
+          1
+        ],
+        "round037_global_output": [
+          [
+            1
+          ]
+        ],
+        "round037_witness_overwritten": false
+      }
+    ],
+    "scope": {
+      "arbitrary_infinite_coefficient_sequence_classified": false,
+      "every_minimal_subfamily_lies_in_one_explicit_finite_universe": true,
+      "every_representing_subfamily_contains_a_terminal_anchor": true,
+      "executable_q": "integer q >= 2 with exact rational arithmetic",
+      "infinite_terminal_types_imply_infinitely_many_minimal_families": false,
+      "mathematical_q": "real q > 1",
+      "minimal_subfamilies_form_a_finite_sperner_antichain": true,
+      "non_affine_eventual_rank_classified": false,
+      "original_problem_solved": false,
+      "round037_fixed_layer_seed_table_is_complete_for_all_audit_models": false,
+      "round037_general_layering_theorem_remains_valid": true,
+      "round037_witness_or_module_overwritten": false,
+      "single_finite_hypergraph_classifies_all_minimal_subfamilies": true,
+      "uniform_decision_algorithm_for_arbitrary_coefficients": false
+    },
+    "selected_subfamily_rank_checks": 136,
+    "terminal_anchor_checks": 29,
+    "terminal_purity_checks": 76,
+    "terminal_tail_checks": 111,
+    "unified_finite_kernel_replays": [
+      {
+        "actual_anchor_edge_at_purity_start": [
+          1
+        ],
+        "all_inclusion_minimal_representing_subfamilies": [
+          [
+            1
+          ]
+        ],
+        "antichain_verified": true,
+        "finite_constraints": [],
+        "matches_round037_global_classification": true,
+        "matches_round037_layer_classification": true,
+        "model": "positive",
+        "nonempty_layer_count": 1,
+        "q": 2,
+        "recovered_layers": [
+          {
+            "least_terminal_type": 1,
+            "minimal_families": [
+              [
+                1
+              ]
+            ]
+          }
+        ],
+        "sperner_bound": 2,
+        "terminal_anchors": [
+          1
+        ],
+        "terminal_types_in_universe": [
+          1
+        ],
+        "unified_tail_start": 2,
+        "unified_universe": [
+          1,
+          2
+        ]
+      },
+      {
+        "actual_anchor_edge_at_purity_start": [
+          1
+        ],
+        "all_inclusion_minimal_representing_subfamilies": [
+          [
+            1
+          ]
+        ],
+        "antichain_verified": true,
+        "finite_constraints": [],
+        "matches_round037_global_classification": true,
+        "matches_round037_layer_classification": true,
+        "model": "negative_height",
+        "nonempty_layer_count": 1,
+        "q": 2,
+        "recovered_layers": [
+          {
+            "least_terminal_type": 1,
+            "minimal_families": [
+              [
+                1
+              ]
+            ]
+          }
+        ],
+        "sperner_bound": 2,
+        "terminal_anchors": [
+          1
+        ],
+        "terminal_types_in_universe": [
+          1
+        ],
+        "unified_tail_start": 2,
+        "unified_universe": [
+          1,
+          2
+        ]
+      },
+      {
+        "actual_anchor_edge_at_purity_start": [
+          2
+        ],
+        "all_inclusion_minimal_representing_subfamilies": [
+          [
+            2
+          ]
+        ],
+        "antichain_verified": true,
+        "finite_constraints": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "matches_round037_global_classification": true,
+        "matches_round037_layer_classification": true,
+        "model": "delayed_attainer",
+        "nonempty_layer_count": 1,
+        "q": 2,
+        "recovered_layers": [
+          {
+            "least_terminal_type": 2,
+            "minimal_families": [
+              [
+                2
+              ]
+            ]
+          }
+        ],
+        "sperner_bound": 6,
+        "terminal_anchors": [
+          2
+        ],
+        "terminal_types_in_universe": [
+          2
+        ],
+        "unified_tail_start": 4,
+        "unified_universe": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "actual_anchor_edge_at_purity_start": [
+          2
+        ],
+        "all_inclusion_minimal_representing_subfamilies": [
+          [
+            2
+          ]
+        ],
+        "antichain_verified": true,
+        "finite_constraints": [],
+        "matches_round037_global_classification": true,
+        "matches_round037_layer_classification": true,
+        "model": "single_negative",
+        "nonempty_layer_count": 1,
+        "q": 2,
+        "recovered_layers": [
+          {
+            "least_terminal_type": 2,
+            "minimal_families": [
+              [
+                2
+              ]
+            ]
+          }
+        ],
+        "sperner_bound": 1,
+        "terminal_anchors": [
+          2
+        ],
+        "terminal_types_in_universe": [
+          2
+        ],
+        "unified_tail_start": 4,
+        "unified_universe": [
+          2
+        ]
+      },
+      {
+        "actual_anchor_edge_at_purity_start": [
+          1,
+          2
+        ],
+        "all_inclusion_minimal_representing_subfamilies": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "antichain_verified": true,
+        "finite_constraints": [],
+        "matches_round037_global_classification": true,
+        "matches_round037_layer_classification": true,
+        "model": "tied_substitutes",
+        "nonempty_layer_count": 2,
+        "q": 2,
+        "recovered_layers": [
+          {
+            "least_terminal_type": 1,
+            "minimal_families": [
+              [
+                1
+              ]
+            ]
+          },
+          {
+            "least_terminal_type": 2,
+            "minimal_families": [
+              [
+                2
+              ]
+            ]
+          }
+        ],
+        "sperner_bound": 2,
+        "terminal_anchors": [
+          1,
+          2
+        ],
+        "terminal_types_in_universe": [
+          1,
+          2
+        ],
+        "unified_tail_start": 2,
+        "unified_universe": [
+          1,
+          2
+        ]
+      },
+      {
+        "actual_anchor_edge_at_purity_start": [
+          2
+        ],
+        "all_inclusion_minimal_representing_subfamilies": [
+          [
+            2
+          ]
+        ],
+        "antichain_verified": true,
+        "finite_constraints": [
+          [
+            1,
+            2
+          ]
+        ],
+        "matches_round037_global_classification": true,
+        "matches_round037_layer_classification": true,
+        "model": "transient_terminal_tie",
+        "nonempty_layer_count": 1,
+        "q": 2,
+        "recovered_layers": [
+          {
+            "least_terminal_type": 2,
+            "minimal_families": [
+              [
+                2
+              ]
+            ]
+          }
+        ],
+        "sperner_bound": 2,
+        "terminal_anchors": [
+          2
+        ],
+        "terminal_types_in_universe": [
+          2
+        ],
+        "unified_tail_start": 4,
+        "unified_universe": [
+          1,
+          2
+        ]
+      },
+      {
+        "actual_anchor_edge_at_purity_start": [
+          1,
+          2
+        ],
+        "all_inclusion_minimal_representing_subfamilies": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "antichain_verified": true,
+        "finite_constraints": [],
+        "matches_round037_global_classification": null,
+        "matches_round037_layer_classification": null,
+        "model": "infinite_tied_terminal",
+        "nonempty_layer_count": 2,
+        "q": 2,
+        "recovered_layers": [
+          {
+            "least_terminal_type": 1,
+            "minimal_families": [
+              [
+                1
+              ]
+            ]
+          },
+          {
+            "least_terminal_type": 2,
+            "minimal_families": [
+              [
+                2
+              ]
+            ]
+          }
+        ],
+        "sperner_bound": 2,
+        "terminal_anchors": [
+          1,
+          2
+        ],
+        "terminal_types_in_universe": [
+          1,
+          2
+        ],
+        "unified_tail_start": 2,
+        "unified_universe": [
+          1,
+          2
+        ]
+      },
+      {
+        "actual_anchor_edge_at_purity_start": [
+          1,
+          2
+        ],
+        "all_inclusion_minimal_representing_subfamilies": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "antichain_verified": true,
+        "finite_constraints": [],
+        "matches_round037_global_classification": false,
+        "matches_round037_layer_classification": false,
+        "model": "positive",
+        "nonempty_layer_count": 2,
+        "q": 3,
+        "recovered_layers": [
+          {
+            "least_terminal_type": 1,
+            "minimal_families": [
+              [
+                1
+              ]
+            ]
+          },
+          {
+            "least_terminal_type": 2,
+            "minimal_families": [
+              [
+                2
+              ]
+            ]
+          }
+        ],
+        "sperner_bound": 2,
+        "terminal_anchors": [
+          1,
+          2
+        ],
+        "terminal_types_in_universe": [
+          1,
+          2
+        ],
+        "unified_tail_start": 2,
+        "unified_universe": [
+          1,
+          2
+        ]
+      },
+      {
+        "actual_anchor_edge_at_purity_start": [
+          1
+        ],
+        "all_inclusion_minimal_representing_subfamilies": [
+          [
+            1
+          ]
+        ],
+        "antichain_verified": true,
+        "finite_constraints": [],
+        "matches_round037_global_classification": true,
+        "matches_round037_layer_classification": true,
+        "model": "negative_height",
+        "nonempty_layer_count": 1,
+        "q": 3,
+        "recovered_layers": [
+          {
+            "least_terminal_type": 1,
+            "minimal_families": [
+              [
+                1
+              ]
+            ]
+          }
+        ],
+        "sperner_bound": 2,
+        "terminal_anchors": [
+          1
+        ],
+        "terminal_types_in_universe": [
+          1
+        ],
+        "unified_tail_start": 2,
+        "unified_universe": [
+          1,
+          2
+        ]
+      },
+      {
+        "actual_anchor_edge_at_purity_start": [
+          2
+        ],
+        "all_inclusion_minimal_representing_subfamilies": [
+          [
+            2
+          ]
+        ],
+        "antichain_verified": true,
+        "finite_constraints": [],
+        "matches_round037_global_classification": true,
+        "matches_round037_layer_classification": true,
+        "model": "single_negative",
+        "nonempty_layer_count": 1,
+        "q": 3,
+        "recovered_layers": [
+          {
+            "least_terminal_type": 2,
+            "minimal_families": [
+              [
+                2
+              ]
+            ]
+          }
+        ],
+        "sperner_bound": 1,
+        "terminal_anchors": [
+          2
+        ],
+        "terminal_types_in_universe": [
+          2
+        ],
+        "unified_tail_start": 4,
+        "unified_universe": [
+          2
+        ]
+      },
+      {
+        "actual_anchor_edge_at_purity_start": [
+          1,
+          2
+        ],
+        "all_inclusion_minimal_representing_subfamilies": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "antichain_verified": true,
+        "finite_constraints": [],
+        "matches_round037_global_classification": true,
+        "matches_round037_layer_classification": true,
+        "model": "tied_substitutes",
+        "nonempty_layer_count": 2,
+        "q": 3,
+        "recovered_layers": [
+          {
+            "least_terminal_type": 1,
+            "minimal_families": [
+              [
+                1
+              ]
+            ]
+          },
+          {
+            "least_terminal_type": 2,
+            "minimal_families": [
+              [
+                2
+              ]
+            ]
+          }
+        ],
+        "sperner_bound": 2,
+        "terminal_anchors": [
+          1,
+          2
+        ],
+        "terminal_types_in_universe": [
+          1,
+          2
+        ],
+        "unified_tail_start": 2,
+        "unified_universe": [
+          1,
+          2
+        ]
+      },
+      {
+        "actual_anchor_edge_at_purity_start": [
+          1,
+          2
+        ],
+        "all_inclusion_minimal_representing_subfamilies": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "antichain_verified": true,
+        "finite_constraints": [],
+        "matches_round037_global_classification": null,
+        "matches_round037_layer_classification": null,
+        "model": "infinite_tied_terminal",
+        "nonempty_layer_count": 2,
+        "q": 3,
+        "recovered_layers": [
+          {
+            "least_terminal_type": 1,
+            "minimal_families": [
+              [
+                1
+              ]
+            ]
+          },
+          {
+            "least_terminal_type": 2,
+            "minimal_families": [
+              [
+                2
+              ]
+            ]
+          }
+        ],
+        "sperner_bound": 2,
+        "terminal_anchors": [
+          1,
+          2
+        ],
+        "terminal_types_in_universe": [
+          1,
+          2
+        ],
+        "unified_tail_start": 2,
+        "unified_universe": [
+          1,
+          2
+        ]
+      }
+    ],
+    "unified_hitting_set_checks": 3,
+    "violations": 0
+  },
+  "round": 38,
+  "schema": "typeb.branch01.gaussian.terminal-anchor.witness.v1",
+  "theorem": "文档/分支01/定理/高斯终端锚定与统一有限横超核.md"
+}

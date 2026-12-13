@@ -1,0 +1,1574 @@
+{
+  "claim_ids": [
+    "B01-T110",
+    "B01-T111"
+  ],
+  "claims": [
+    "For an arbitrary Gaussian family, fixed finite-prefix existence, eventual fixed-prefix representation, eventual affine full rank of slope two, and finite excess activation above the maximal final offset are equivalent; an explicit all-order prefix cutoff is constructed.",
+    "Finiteness of negative final-height types is sufficient but not necessary: A_1=1 and A_d=q^(-d^2) for d>=2 have infinitely many negative-height types but the singleton prefix {1} gives rank 2m-1 for every m."
+  ],
+  "construction_boundary": "Uses only final offsets, exact attainer onsets, certified excess times, and the proved cutoff. Direct active-family scans and finite excess searches are audits only; no saved target or solver fitting.",
+  "independent_verifier": "测试/只读分支01第035轮高斯激活判据验证.py",
+  "main_module": "src/typeb/transport/branch01_gaussian_activation_criterion.py",
+  "no_git_metadata": "NO_GIT_METADATA: local commit not performed",
+  "previous_round_commit": null,
+  "previous_round_witness": "见证/运输/branch01-gaussian-infinite-root-boundary.json",
+  "previous_round_witness_sha256": "1d70021351e90d610481bc1b3b9c80971ae9c8aba63a0904abfdf1af482504b9",
+  "result": {
+    "active_type_pass_checks": 194,
+    "constructed_prefix_rank_checks": 56,
+    "direct_full_rank_checks": 56,
+    "direct_prefix_rank_checks": 56,
+    "excess_activation_events": 2,
+    "excess_activation_replays": [
+      {
+        "d": 2,
+        "final_line": 1,
+        "fixed_rank": 2,
+        "m": 2,
+        "model": "single_negative",
+        "q": 2
+      },
+      {
+        "d": 2,
+        "final_line": 1,
+        "fixed_rank": 2,
+        "m": 2,
+        "model": "single_negative",
+        "q": 3
+      }
+    ],
+    "final_offset_checks": 42,
+    "final_offset_replays": [
+      {
+        "coefficient": "1",
+        "d": 1,
+        "final_height": 0,
+        "final_offset": -1,
+        "model": "positive",
+        "q": 2
+      },
+      {
+        "coefficient": "1",
+        "d": 2,
+        "final_height": 0,
+        "final_offset": -2,
+        "model": "positive",
+        "q": 2
+      },
+      {
+        "coefficient": "16",
+        "d": 3,
+        "final_height": 2,
+        "final_offset": -1,
+        "model": "positive",
+        "q": 2
+      },
+      {
+        "coefficient": "1024",
+        "d": 4,
+        "final_height": 3,
+        "final_offset": -1,
+        "model": "positive",
+        "q": 2
+      },
+      {
+        "coefficient": "262144",
+        "d": 5,
+        "final_height": 4,
+        "final_offset": -1,
+        "model": "positive",
+        "q": 2
+      },
+      {
+        "coefficient": "268435456",
+        "d": 6,
+        "final_height": 5,
+        "final_offset": -1,
+        "model": "positive",
+        "q": 2
+      },
+      {
+        "coefficient": "1099511627776",
+        "d": 7,
+        "final_height": 6,
+        "final_offset": -1,
+        "model": "positive",
+        "q": 2
+      },
+      {
+        "coefficient": "18014398509481984",
+        "d": 8,
+        "final_height": 7,
+        "final_offset": -1,
+        "model": "positive",
+        "q": 2
+      },
+      {
+        "coefficient": "1",
+        "d": 1,
+        "final_height": 0,
+        "final_offset": -1,
+        "model": "negative_height",
+        "q": 2
+      },
+      {
+        "coefficient": "1/16",
+        "d": 2,
+        "final_height": -1,
+        "final_offset": -3,
+        "model": "negative_height",
+        "q": 2
+      },
+      {
+        "coefficient": "1/512",
+        "d": 3,
+        "final_height": -2,
+        "final_offset": -5,
+        "model": "negative_height",
+        "q": 2
+      },
+      {
+        "coefficient": "1/65536",
+        "d": 4,
+        "final_height": -3,
+        "final_offset": -7,
+        "model": "negative_height",
+        "q": 2
+      },
+      {
+        "coefficient": "1/33554432",
+        "d": 5,
+        "final_height": -4,
+        "final_offset": -9,
+        "model": "negative_height",
+        "q": 2
+      },
+      {
+        "coefficient": "1/68719476736",
+        "d": 6,
+        "final_height": -5,
+        "final_offset": -11,
+        "model": "negative_height",
+        "q": 2
+      },
+      {
+        "coefficient": "1/562949953421312",
+        "d": 7,
+        "final_height": -6,
+        "final_offset": -13,
+        "model": "negative_height",
+        "q": 2
+      },
+      {
+        "coefficient": "1/18446744073709551616",
+        "d": 8,
+        "final_height": -7,
+        "final_offset": -15,
+        "model": "negative_height",
+        "q": 2
+      },
+      {
+        "coefficient": "1",
+        "d": 1,
+        "final_height": 0,
+        "final_offset": -1,
+        "model": "delayed_attainer",
+        "q": 2
+      },
+      {
+        "coefficient": "5",
+        "d": 2,
+        "final_height": 2,
+        "final_offset": 0,
+        "model": "delayed_attainer",
+        "q": 2
+      },
+      {
+        "coefficient": "16",
+        "d": 3,
+        "final_height": 2,
+        "final_offset": -1,
+        "model": "delayed_attainer",
+        "q": 2
+      },
+      {
+        "coefficient": "1024",
+        "d": 4,
+        "final_height": 3,
+        "final_offset": -1,
+        "model": "delayed_attainer",
+        "q": 2
+      },
+      {
+        "coefficient": "262144",
+        "d": 5,
+        "final_height": 4,
+        "final_offset": -1,
+        "model": "delayed_attainer",
+        "q": 2
+      },
+      {
+        "coefficient": "268435456",
+        "d": 6,
+        "final_height": 5,
+        "final_offset": -1,
+        "model": "delayed_attainer",
+        "q": 2
+      },
+      {
+        "coefficient": "1099511627776",
+        "d": 7,
+        "final_height": 6,
+        "final_offset": -1,
+        "model": "delayed_attainer",
+        "q": 2
+      },
+      {
+        "coefficient": "18014398509481984",
+        "d": 8,
+        "final_height": 7,
+        "final_offset": -1,
+        "model": "delayed_attainer",
+        "q": 2
+      },
+      {
+        "coefficient": "1/8",
+        "d": 2,
+        "final_height": -1,
+        "final_offset": -3,
+        "model": "single_negative",
+        "q": 2
+      },
+      {
+        "coefficient": "1",
+        "d": 1,
+        "final_height": 0,
+        "final_offset": -1,
+        "model": "positive",
+        "q": 3
+      },
+      {
+        "coefficient": "3",
+        "d": 2,
+        "final_height": 1,
+        "final_offset": -1,
+        "model": "positive",
+        "q": 3
+      },
+      {
+        "coefficient": "243",
+        "d": 3,
+        "final_height": 2,
+        "final_offset": -1,
+        "model": "positive",
+        "q": 3
+      },
+      {
+        "coefficient": "177147",
+        "d": 4,
+        "final_height": 3,
+        "final_offset": -1,
+        "model": "positive",
+        "q": 3
+      },
+      {
+        "coefficient": "1162261467",
+        "d": 5,
+        "final_height": 4,
+        "final_offset": -1,
+        "model": "positive",
+        "q": 3
+      },
+      {
+        "coefficient": "68630377364883",
+        "d": 6,
+        "final_height": 5,
+        "final_offset": -1,
+        "model": "positive",
+        "q": 3
+      },
+      {
+        "coefficient": "36472996377170786403",
+        "d": 7,
+        "final_height": 6,
+        "final_offset": -1,
+        "model": "positive",
+        "q": 3
+      },
+      {
+        "coefficient": "174449211009120179071170507",
+        "d": 8,
+        "final_height": 7,
+        "final_offset": -1,
+        "model": "positive",
+        "q": 3
+      },
+      {
+        "coefficient": "1",
+        "d": 1,
+        "final_height": 0,
+        "final_offset": -1,
+        "model": "negative_height",
+        "q": 3
+      },
+      {
+        "coefficient": "1/81",
+        "d": 2,
+        "final_height": -1,
+        "final_offset": -3,
+        "model": "negative_height",
+        "q": 3
+      },
+      {
+        "coefficient": "1/19683",
+        "d": 3,
+        "final_height": -2,
+        "final_offset": -5,
+        "model": "negative_height",
+        "q": 3
+      },
+      {
+        "coefficient": "1/43046721",
+        "d": 4,
+        "final_height": -3,
+        "final_offset": -7,
+        "model": "negative_height",
+        "q": 3
+      },
+      {
+        "coefficient": "1/847288609443",
+        "d": 5,
+        "final_height": -4,
+        "final_offset": -9,
+        "model": "negative_height",
+        "q": 3
+      },
+      {
+        "coefficient": "1/150094635296999121",
+        "d": 6,
+        "final_height": -5,
+        "final_offset": -11,
+        "model": "negative_height",
+        "q": 3
+      },
+      {
+        "coefficient": "1/239299329230617529590083",
+        "d": 7,
+        "final_height": -6,
+        "final_offset": -13,
+        "model": "negative_height",
+        "q": 3
+      },
+      {
+        "coefficient": "1/3433683820292512484657849089281",
+        "d": 8,
+        "final_height": -7,
+        "final_offset": -15,
+        "model": "negative_height",
+        "q": 3
+      },
+      {
+        "coefficient": "1/27",
+        "d": 2,
+        "final_height": -1,
+        "final_offset": -3,
+        "model": "single_negative",
+        "q": 3
+      }
+    ],
+    "model_certificates": [
+      {
+        "affine_onset": 1,
+        "attainer": 1,
+        "attainer_exact_onset": 1,
+        "cutoff_from_affine_onset": 1,
+        "cutoff_from_excess_activation": 1,
+        "last_excess": {},
+        "minimal_cutoff_claimed": false,
+        "minimal_prefix_claimed": false,
+        "model": "positive",
+        "offset": -1,
+        "prefix_types": [
+          1
+        ],
+        "q": 2
+      },
+      {
+        "affine_onset": 1,
+        "attainer": 1,
+        "attainer_exact_onset": 1,
+        "cutoff_from_affine_onset": 1,
+        "cutoff_from_excess_activation": 1,
+        "last_excess": {},
+        "minimal_cutoff_claimed": false,
+        "minimal_prefix_claimed": false,
+        "model": "negative_height",
+        "offset": -1,
+        "prefix_types": [
+          1
+        ],
+        "q": 2
+      },
+      {
+        "affine_onset": 4,
+        "attainer": 2,
+        "attainer_exact_onset": 4,
+        "cutoff_from_affine_onset": 4,
+        "cutoff_from_excess_activation": 4,
+        "last_excess": {},
+        "minimal_cutoff_claimed": false,
+        "minimal_prefix_claimed": false,
+        "model": "delayed_attainer",
+        "offset": 0,
+        "prefix_types": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "q": 2
+      },
+      {
+        "affine_onset": 3,
+        "attainer": 2,
+        "attainer_exact_onset": 3,
+        "cutoff_from_affine_onset": 3,
+        "cutoff_from_excess_activation": 3,
+        "last_excess": {
+          "2": 2
+        },
+        "minimal_cutoff_claimed": false,
+        "minimal_prefix_claimed": false,
+        "model": "single_negative",
+        "offset": -3,
+        "prefix_types": [
+          2
+        ],
+        "q": 2
+      },
+      {
+        "affine_onset": 1,
+        "attainer": 1,
+        "attainer_exact_onset": 1,
+        "cutoff_from_affine_onset": 1,
+        "cutoff_from_excess_activation": 1,
+        "last_excess": {},
+        "minimal_cutoff_claimed": false,
+        "minimal_prefix_claimed": false,
+        "model": "positive",
+        "offset": -1,
+        "prefix_types": [
+          1
+        ],
+        "q": 3
+      },
+      {
+        "affine_onset": 1,
+        "attainer": 1,
+        "attainer_exact_onset": 1,
+        "cutoff_from_affine_onset": 1,
+        "cutoff_from_excess_activation": 1,
+        "last_excess": {},
+        "minimal_cutoff_claimed": false,
+        "minimal_prefix_claimed": false,
+        "model": "negative_height",
+        "offset": -1,
+        "prefix_types": [
+          1
+        ],
+        "q": 3
+      },
+      {
+        "affine_onset": 3,
+        "attainer": 2,
+        "attainer_exact_onset": 3,
+        "cutoff_from_affine_onset": 3,
+        "cutoff_from_excess_activation": 3,
+        "last_excess": {
+          "2": 2
+        },
+        "minimal_cutoff_claimed": false,
+        "minimal_prefix_claimed": false,
+        "model": "single_negative",
+        "offset": -3,
+        "prefix_types": [
+          2
+        ],
+        "q": 3
+      }
+    ],
+    "negative_final_height_replays": 14,
+    "negative_height_replays": [
+      {
+        "d": 2,
+        "final_height": -1,
+        "final_offset": -3,
+        "q": 2
+      },
+      {
+        "d": 3,
+        "final_height": -2,
+        "final_offset": -5,
+        "q": 2
+      },
+      {
+        "d": 4,
+        "final_height": -3,
+        "final_offset": -7,
+        "q": 2
+      },
+      {
+        "d": 5,
+        "final_height": -4,
+        "final_offset": -9,
+        "q": 2
+      },
+      {
+        "d": 6,
+        "final_height": -5,
+        "final_offset": -11,
+        "q": 2
+      },
+      {
+        "d": 7,
+        "final_height": -6,
+        "final_offset": -13,
+        "q": 2
+      },
+      {
+        "d": 8,
+        "final_height": -7,
+        "final_offset": -15,
+        "q": 2
+      },
+      {
+        "d": 2,
+        "final_height": -1,
+        "final_offset": -3,
+        "q": 3
+      },
+      {
+        "d": 3,
+        "final_height": -2,
+        "final_offset": -5,
+        "q": 3
+      },
+      {
+        "d": 4,
+        "final_height": -3,
+        "final_offset": -7,
+        "q": 3
+      },
+      {
+        "d": 5,
+        "final_height": -4,
+        "final_offset": -9,
+        "q": 3
+      },
+      {
+        "d": 6,
+        "final_height": -5,
+        "final_offset": -11,
+        "q": 3
+      },
+      {
+        "d": 7,
+        "final_height": -6,
+        "final_offset": -13,
+        "q": 3
+      },
+      {
+        "d": 8,
+        "final_height": -7,
+        "final_offset": -15,
+        "q": 3
+      }
+    ],
+    "postonset_line_checks": 49,
+    "preonset_rows": 7,
+    "quadratic_offset_replays": [
+      {
+        "coefficient": "2",
+        "d": 1,
+        "final_offset": 0,
+        "q": 2
+      },
+      {
+        "coefficient": "256",
+        "d": 2,
+        "final_offset": 2,
+        "q": 2
+      },
+      {
+        "coefficient": "134217728",
+        "d": 3,
+        "final_offset": 6,
+        "q": 2
+      },
+      {
+        "coefficient": "18446744073709551616",
+        "d": 4,
+        "final_offset": 12,
+        "q": 2
+      },
+      {
+        "coefficient": "42535295865117307932921825928971026432",
+        "d": 5,
+        "final_offset": 20,
+        "q": 2
+      },
+      {
+        "coefficient": "105312291668557186697918027683670432318895095400549111254310977536",
+        "d": 6,
+        "final_offset": 30,
+        "q": 2
+      },
+      {
+        "coefficient": "17917957937422433684459538244547554224973163977877196279199912807710334969441287563047019946172856926208",
+        "d": 7,
+        "final_offset": 42,
+        "q": 2
+      },
+      {
+        "coefficient": "13407807929942597099574024998205846127479365820592393377723561443721764030073546976801874298166903427690031858186486050853753882811946569946433649006084096",
+        "d": 8,
+        "final_offset": 56,
+        "q": 2
+      },
+      {
+        "coefficient": "3",
+        "d": 1,
+        "final_offset": 0,
+        "q": 3
+      },
+      {
+        "coefficient": "6561",
+        "d": 2,
+        "final_offset": 2,
+        "q": 3
+      },
+      {
+        "coefficient": "7625597484987",
+        "d": 3,
+        "final_offset": 6,
+        "q": 3
+      },
+      {
+        "coefficient": "3433683820292512484657849089281",
+        "d": 4,
+        "final_offset": 12,
+        "q": 3
+      },
+      {
+        "coefficient": "436673502879206784130402698570834024654748577491697818855443",
+        "d": 5,
+        "final_offset": 20,
+        "q": 3
+      },
+      {
+        "coefficient": "11433811272836884826665874049685357613602127080237382571153151471568389249023393608050222706416077770721",
+        "d": 6,
+        "final_offset": 30,
+        "q": 3
+      },
+      {
+        "coefficient": "44935581777924999704181427036132920669201551947414825857294325676926460044859591780950643756450152378523524574913023716238598282243547251135483449791579228771959627",
+        "d": 7,
+        "final_offset": 42,
+        "q": 3
+      },
+      {
+        "coefficient": "19323349832288915105454068722019581055401465761603328550184537628902466746415537000017939429786029354390082329294586119505153509101332940884098040478728639542560550133727399482778062322407372338121043399668242276591791504658985882995272436541441",
+        "d": 8,
+        "final_offset": 56,
+        "q": 3
+      }
+    ],
+    "quadratic_unbounded_offset_replays": 16,
+    "rank_replays": [
+      {
+        "active_types": [
+          1
+        ],
+        "certified_rank": 1,
+        "constructed_prefix_rank": 1,
+        "direct_full_rank": 1,
+        "direct_prefix_rank": 1,
+        "m": 1,
+        "model": "positive",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1,
+          2
+        ],
+        "certified_rank": 3,
+        "constructed_prefix_rank": 3,
+        "direct_full_rank": 3,
+        "direct_prefix_rank": 3,
+        "m": 2,
+        "model": "positive",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3
+        ],
+        "certified_rank": 5,
+        "constructed_prefix_rank": 5,
+        "direct_full_rank": 5,
+        "direct_prefix_rank": 5,
+        "m": 3,
+        "model": "positive",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "certified_rank": 7,
+        "constructed_prefix_rank": 7,
+        "direct_full_rank": 7,
+        "direct_prefix_rank": 7,
+        "m": 4,
+        "model": "positive",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "certified_rank": 9,
+        "constructed_prefix_rank": 9,
+        "direct_full_rank": 9,
+        "direct_prefix_rank": 9,
+        "m": 5,
+        "model": "positive",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "certified_rank": 11,
+        "constructed_prefix_rank": 11,
+        "direct_full_rank": 11,
+        "direct_prefix_rank": 11,
+        "m": 6,
+        "model": "positive",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "certified_rank": 13,
+        "constructed_prefix_rank": 13,
+        "direct_full_rank": 13,
+        "direct_prefix_rank": 13,
+        "m": 7,
+        "model": "positive",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "certified_rank": 15,
+        "constructed_prefix_rank": 15,
+        "direct_full_rank": 15,
+        "direct_prefix_rank": 15,
+        "m": 8,
+        "model": "positive",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1
+        ],
+        "certified_rank": 1,
+        "constructed_prefix_rank": 1,
+        "direct_full_rank": 1,
+        "direct_prefix_rank": 1,
+        "m": 1,
+        "model": "negative_height",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1,
+          2
+        ],
+        "certified_rank": 3,
+        "constructed_prefix_rank": 3,
+        "direct_full_rank": 3,
+        "direct_prefix_rank": 3,
+        "m": 2,
+        "model": "negative_height",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3
+        ],
+        "certified_rank": 5,
+        "constructed_prefix_rank": 5,
+        "direct_full_rank": 5,
+        "direct_prefix_rank": 5,
+        "m": 3,
+        "model": "negative_height",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "certified_rank": 7,
+        "constructed_prefix_rank": 7,
+        "direct_full_rank": 7,
+        "direct_prefix_rank": 7,
+        "m": 4,
+        "model": "negative_height",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "certified_rank": 9,
+        "constructed_prefix_rank": 9,
+        "direct_full_rank": 9,
+        "direct_prefix_rank": 9,
+        "m": 5,
+        "model": "negative_height",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "certified_rank": 11,
+        "constructed_prefix_rank": 11,
+        "direct_full_rank": 11,
+        "direct_prefix_rank": 11,
+        "m": 6,
+        "model": "negative_height",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "certified_rank": 13,
+        "constructed_prefix_rank": 13,
+        "direct_full_rank": 13,
+        "direct_prefix_rank": 13,
+        "m": 7,
+        "model": "negative_height",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "certified_rank": 15,
+        "constructed_prefix_rank": 15,
+        "direct_full_rank": 15,
+        "direct_prefix_rank": 15,
+        "m": 8,
+        "model": "negative_height",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1
+        ],
+        "certified_rank": 1,
+        "constructed_prefix_rank": 1,
+        "direct_full_rank": 1,
+        "direct_prefix_rank": 1,
+        "m": 1,
+        "model": "delayed_attainer",
+        "postonset": false,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1,
+          2
+        ],
+        "certified_rank": 3,
+        "constructed_prefix_rank": 3,
+        "direct_full_rank": 3,
+        "direct_prefix_rank": 3,
+        "m": 2,
+        "model": "delayed_attainer",
+        "postonset": false,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3
+        ],
+        "certified_rank": 5,
+        "constructed_prefix_rank": 5,
+        "direct_full_rank": 5,
+        "direct_prefix_rank": 5,
+        "m": 3,
+        "model": "delayed_attainer",
+        "postonset": false,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "certified_rank": 8,
+        "constructed_prefix_rank": 8,
+        "direct_full_rank": 8,
+        "direct_prefix_rank": 8,
+        "m": 4,
+        "model": "delayed_attainer",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "certified_rank": 10,
+        "constructed_prefix_rank": 10,
+        "direct_full_rank": 10,
+        "direct_prefix_rank": 10,
+        "m": 5,
+        "model": "delayed_attainer",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "certified_rank": 12,
+        "constructed_prefix_rank": 12,
+        "direct_full_rank": 12,
+        "direct_prefix_rank": 12,
+        "m": 6,
+        "model": "delayed_attainer",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "certified_rank": 14,
+        "constructed_prefix_rank": 14,
+        "direct_full_rank": 14,
+        "direct_prefix_rank": 14,
+        "m": 7,
+        "model": "delayed_attainer",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "certified_rank": 16,
+        "constructed_prefix_rank": 16,
+        "direct_full_rank": 16,
+        "direct_prefix_rank": 16,
+        "m": 8,
+        "model": "delayed_attainer",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [],
+        "certified_rank": 1,
+        "constructed_prefix_rank": 1,
+        "direct_full_rank": 1,
+        "direct_prefix_rank": 1,
+        "m": 1,
+        "model": "single_negative",
+        "postonset": false,
+        "q": 2
+      },
+      {
+        "active_types": [
+          2
+        ],
+        "certified_rank": 2,
+        "constructed_prefix_rank": 2,
+        "direct_full_rank": 2,
+        "direct_prefix_rank": 2,
+        "m": 2,
+        "model": "single_negative",
+        "postonset": false,
+        "q": 2
+      },
+      {
+        "active_types": [
+          2
+        ],
+        "certified_rank": 3,
+        "constructed_prefix_rank": 3,
+        "direct_full_rank": 3,
+        "direct_prefix_rank": 3,
+        "m": 3,
+        "model": "single_negative",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          2
+        ],
+        "certified_rank": 5,
+        "constructed_prefix_rank": 5,
+        "direct_full_rank": 5,
+        "direct_prefix_rank": 5,
+        "m": 4,
+        "model": "single_negative",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          2
+        ],
+        "certified_rank": 7,
+        "constructed_prefix_rank": 7,
+        "direct_full_rank": 7,
+        "direct_prefix_rank": 7,
+        "m": 5,
+        "model": "single_negative",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          2
+        ],
+        "certified_rank": 9,
+        "constructed_prefix_rank": 9,
+        "direct_full_rank": 9,
+        "direct_prefix_rank": 9,
+        "m": 6,
+        "model": "single_negative",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          2
+        ],
+        "certified_rank": 11,
+        "constructed_prefix_rank": 11,
+        "direct_full_rank": 11,
+        "direct_prefix_rank": 11,
+        "m": 7,
+        "model": "single_negative",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          2
+        ],
+        "certified_rank": 13,
+        "constructed_prefix_rank": 13,
+        "direct_full_rank": 13,
+        "direct_prefix_rank": 13,
+        "m": 8,
+        "model": "single_negative",
+        "postonset": true,
+        "q": 2
+      },
+      {
+        "active_types": [
+          1
+        ],
+        "certified_rank": 1,
+        "constructed_prefix_rank": 1,
+        "direct_full_rank": 1,
+        "direct_prefix_rank": 1,
+        "m": 1,
+        "model": "positive",
+        "postonset": true,
+        "q": 3
+      },
+      {
+        "active_types": [
+          1,
+          2
+        ],
+        "certified_rank": 3,
+        "constructed_prefix_rank": 3,
+        "direct_full_rank": 3,
+        "direct_prefix_rank": 3,
+        "m": 2,
+        "model": "positive",
+        "postonset": true,
+        "q": 3
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3
+        ],
+        "certified_rank": 5,
+        "constructed_prefix_rank": 5,
+        "direct_full_rank": 5,
+        "direct_prefix_rank": 5,
+        "m": 3,
+        "model": "positive",
+        "postonset": true,
+        "q": 3
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "certified_rank": 7,
+        "constructed_prefix_rank": 7,
+        "direct_full_rank": 7,
+        "direct_prefix_rank": 7,
+        "m": 4,
+        "model": "positive",
+        "postonset": true,
+        "q": 3
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "certified_rank": 9,
+        "constructed_prefix_rank": 9,
+        "direct_full_rank": 9,
+        "direct_prefix_rank": 9,
+        "m": 5,
+        "model": "positive",
+        "postonset": true,
+        "q": 3
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "certified_rank": 11,
+        "constructed_prefix_rank": 11,
+        "direct_full_rank": 11,
+        "direct_prefix_rank": 11,
+        "m": 6,
+        "model": "positive",
+        "postonset": true,
+        "q": 3
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "certified_rank": 13,
+        "constructed_prefix_rank": 13,
+        "direct_full_rank": 13,
+        "direct_prefix_rank": 13,
+        "m": 7,
+        "model": "positive",
+        "postonset": true,
+        "q": 3
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "certified_rank": 15,
+        "constructed_prefix_rank": 15,
+        "direct_full_rank": 15,
+        "direct_prefix_rank": 15,
+        "m": 8,
+        "model": "positive",
+        "postonset": true,
+        "q": 3
+      },
+      {
+        "active_types": [
+          1
+        ],
+        "certified_rank": 1,
+        "constructed_prefix_rank": 1,
+        "direct_full_rank": 1,
+        "direct_prefix_rank": 1,
+        "m": 1,
+        "model": "negative_height",
+        "postonset": true,
+        "q": 3
+      },
+      {
+        "active_types": [
+          1,
+          2
+        ],
+        "certified_rank": 3,
+        "constructed_prefix_rank": 3,
+        "direct_full_rank": 3,
+        "direct_prefix_rank": 3,
+        "m": 2,
+        "model": "negative_height",
+        "postonset": true,
+        "q": 3
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3
+        ],
+        "certified_rank": 5,
+        "constructed_prefix_rank": 5,
+        "direct_full_rank": 5,
+        "direct_prefix_rank": 5,
+        "m": 3,
+        "model": "negative_height",
+        "postonset": true,
+        "q": 3
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "certified_rank": 7,
+        "constructed_prefix_rank": 7,
+        "direct_full_rank": 7,
+        "direct_prefix_rank": 7,
+        "m": 4,
+        "model": "negative_height",
+        "postonset": true,
+        "q": 3
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "certified_rank": 9,
+        "constructed_prefix_rank": 9,
+        "direct_full_rank": 9,
+        "direct_prefix_rank": 9,
+        "m": 5,
+        "model": "negative_height",
+        "postonset": true,
+        "q": 3
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "certified_rank": 11,
+        "constructed_prefix_rank": 11,
+        "direct_full_rank": 11,
+        "direct_prefix_rank": 11,
+        "m": 6,
+        "model": "negative_height",
+        "postonset": true,
+        "q": 3
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "certified_rank": 13,
+        "constructed_prefix_rank": 13,
+        "direct_full_rank": 13,
+        "direct_prefix_rank": 13,
+        "m": 7,
+        "model": "negative_height",
+        "postonset": true,
+        "q": 3
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "certified_rank": 15,
+        "constructed_prefix_rank": 15,
+        "direct_full_rank": 15,
+        "direct_prefix_rank": 15,
+        "m": 8,
+        "model": "negative_height",
+        "postonset": true,
+        "q": 3
+      },
+      {
+        "active_types": [],
+        "certified_rank": 1,
+        "constructed_prefix_rank": 1,
+        "direct_full_rank": 1,
+        "direct_prefix_rank": 1,
+        "m": 1,
+        "model": "single_negative",
+        "postonset": false,
+        "q": 3
+      },
+      {
+        "active_types": [
+          2
+        ],
+        "certified_rank": 2,
+        "constructed_prefix_rank": 2,
+        "direct_full_rank": 2,
+        "direct_prefix_rank": 2,
+        "m": 2,
+        "model": "single_negative",
+        "postonset": false,
+        "q": 3
+      },
+      {
+        "active_types": [
+          2
+        ],
+        "certified_rank": 3,
+        "constructed_prefix_rank": 3,
+        "direct_full_rank": 3,
+        "direct_prefix_rank": 3,
+        "m": 3,
+        "model": "single_negative",
+        "postonset": true,
+        "q": 3
+      },
+      {
+        "active_types": [
+          2
+        ],
+        "certified_rank": 5,
+        "constructed_prefix_rank": 5,
+        "direct_full_rank": 5,
+        "direct_prefix_rank": 5,
+        "m": 4,
+        "model": "single_negative",
+        "postonset": true,
+        "q": 3
+      },
+      {
+        "active_types": [
+          2
+        ],
+        "certified_rank": 7,
+        "constructed_prefix_rank": 7,
+        "direct_full_rank": 7,
+        "direct_prefix_rank": 7,
+        "m": 5,
+        "model": "single_negative",
+        "postonset": true,
+        "q": 3
+      },
+      {
+        "active_types": [
+          2
+        ],
+        "certified_rank": 9,
+        "constructed_prefix_rank": 9,
+        "direct_full_rank": 9,
+        "direct_prefix_rank": 9,
+        "m": 6,
+        "model": "single_negative",
+        "postonset": true,
+        "q": 3
+      },
+      {
+        "active_types": [
+          2
+        ],
+        "certified_rank": 11,
+        "constructed_prefix_rank": 11,
+        "direct_full_rank": 11,
+        "direct_prefix_rank": 11,
+        "m": 7,
+        "model": "single_negative",
+        "postonset": true,
+        "q": 3
+      },
+      {
+        "active_types": [
+          2
+        ],
+        "certified_rank": 13,
+        "constructed_prefix_rank": 13,
+        "direct_full_rank": 13,
+        "direct_prefix_rank": 13,
+        "m": 8,
+        "model": "single_negative",
+        "postonset": true,
+        "q": 3
+      }
+    ],
+    "scope": {
+      "arbitrary_infinite_coefficient_sequence_classified": false,
+      "eventual_prefix_implies_all_order_prefix": true,
+      "executable_q": "integer q >= 2 with exact rational arithmetic",
+      "finite_excess_activation_criterion": true,
+      "finite_negative_height_necessary": false,
+      "finite_negative_height_sufficient": true,
+      "fixed_prefix_iff_eventual_affine_rank": true,
+      "mathematical_q": "real q > 1",
+      "minimal_prefix_classified": false,
+      "non_affine_eventual_rank_classified": false,
+      "original_problem_solved": false,
+      "uniform_decision_algorithm_for_arbitrary_coefficients": false
+    },
+    "violations": 0
+  },
+  "round": 35,
+  "schema": "typeb.branch01.gaussian.activation-criterion.witness.v1",
+  "theorem": "文档/分支01/定理/高斯固定前缀的激活时刻判据.md"
+}

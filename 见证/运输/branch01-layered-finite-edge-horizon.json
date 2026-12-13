@@ -1,0 +1,221 @@
+{
+  "claim_ids": [
+    "B01-T131",
+    "B01-T132"
+  ],
+  "claims": [
+    "On an arbitrary nonempty ground set, allow each order to carry an arbitrary family of nonempty finite constraint edges, with empty layers and an empty global family permitted. An empty global family has optimal cutoff 1. Otherwise let E be the inclusion-minimal global basis and t_C the first occurrence of C in E. For every positive integer T, all prefix hitting families equal all global hitting families iff every t_C<T; the same holds for inclusion-minimal hitting sets by the finite-edge minimization theorem B01-T119. A missing C gives the explicit early-admissible global failure U\\C. Thus the exact finite cutoff is 1+sup_C t_C when the supremum is finite, and no positive integer cutoff is exact when it is infinite.",
+    "Under the additional assumption that every layer is finite, the following are equivalent: some positive integer cutoff is exact; the essential basis E is finite; its union V is finite; and the first-occurrence supremum is finite. Global membership then depends only on restriction to V, and every minimal global transversal is contained in V. An infinite initial layer of singleton finite edges has infinite E and V but optimal cutoff 1, so the finite-layer premise cannot be dropped from this equivalence. Retimed infinite tails have no complete essential basis and no minimal global transversal, so deleting the finite-edge/essentialization hypotheses invalidates the unguarded formula."
+  ],
+  "construction_boundary": "Only explicit layers, inclusion normalization, first occurrences, essential-kernel union, and complements of missing essential edges construct the cutoff and certificates. Finite subset searches are separately named audits. Infinite examples use symbolic predicates and explicit failure orders. No saved target, solver, witness fitting, or coefficient search is used.",
+  "independent_verifier": "测试/只读分支01第045轮有限边分层截断验证.py",
+  "main_module": "src/typeb/transport/branch01_layered_finite_edge_horizon.py",
+  "no_git_metadata": "NO_GIT_METADATA: local commit not performed",
+  "previous_round_commit": null,
+  "previous_round_witness": "见证/运输/branch01-essential-edge-horizon.json",
+  "previous_round_witness_sha256": "f7143b04623cc3ced66c8e56b142566354c94050b3c41f4678810b84b8e0a3af",
+  "result": {
+    "external_vertex_kernel": {
+      "all_minimal_transversals_contained_in_kernel": true,
+      "candidate_membership_checks": 8,
+      "essential_kernel": [
+        1,
+        2
+      ],
+      "global_hitting_families": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "global_minimal_basis": [
+        [
+          1,
+          2
+        ]
+      ],
+      "outside_kernel_vertex": 3,
+      "outside_vertex_is_freely_addable": true,
+      "universe": [
+        1,
+        2,
+        3
+      ]
+    },
+    "finite_layered_presentations": {
+      "audited_horizons": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "candidate_membership_checks": 10320,
+      "empty_global_presentation_count": 2,
+      "empty_layers_allowed": true,
+      "exact_horizon_checks": 2160,
+      "examples": {
+        "empty_global_constraints": {
+          "essential_edges": [],
+          "essential_kernel": [],
+          "global_minimal_basis": [
+            []
+          ],
+          "optimal_horizon": 1,
+          "universe": [
+            1
+          ]
+        },
+        "simultaneous_redundant_initial_layer": {
+          "essential_edges": [
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "essential_kernel": [
+            1,
+            2
+          ],
+          "first_occurrences": {
+            "[1]": 0,
+            "[2]": 1
+          },
+          "global_minimal_basis": [
+            [
+              1,
+              2
+            ]
+          ],
+          "initial_layer": [
+            [
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "optimal_horizon": 2,
+          "premature_witness_at_T1": {
+            "first_occurrence": 1,
+            "horizon": 1,
+            "maximal_early_admissible_nonrepresenting_family": [
+              1
+            ],
+            "missing_essential_edge": [
+              2
+            ],
+            "proper_superset_cannot_replace_essential_edge": true
+          },
+          "universe": [
+            1,
+            2
+          ]
+        }
+      },
+      "finite_audits_replace_arbitrary_ground_set_proof": false,
+      "finite_layer_equivalence_checks": 520,
+      "horizon_checks": 2600,
+      "kernel_membership_checks": 2064,
+      "maximal_failure_certificate_checks": 440,
+      "optimal_horizon_one_count": 202,
+      "optimal_horizon_three_count": 122,
+      "optimal_horizon_two_count": 196,
+      "premature_horizon_checks": 440,
+      "premature_minimal_witness_checks": 440,
+      "presentation_count": 520,
+      "presentation_scheme": "all layer families at orders 0,1,2, including all-empty input",
+      "universe_sizes": [
+        1,
+        2
+      ],
+      "violation_count": 0
+    },
+    "infinite_boundaries": {
+      "infinite_initial_layer_of_finite_edges": {
+        "early_and_global_transversals": "only N_0",
+        "essential_basis_finite": false,
+        "essential_kernel_finite": false,
+        "every_edge_finite": true,
+        "every_layer_finite": false,
+        "finite_exact_horizon_exists": true,
+        "first_occurrence_supremum": 0,
+        "layer_at_order_zero": "{{n}: n in N_0}",
+        "optimal_horizon": 1,
+        "refutes_finite_horizon_implies_finite_basis_without_finite_layers": true,
+        "universe": "N_0"
+      },
+      "infinite_sets_enumerated": false,
+      "infinite_tail_edges": {
+        "checked_premature_horizons": [
+          1,
+          2,
+          3,
+          5,
+          8
+        ],
+        "complete_essentialization": false,
+        "early_admissible_global_failure": "{T-1}",
+        "edge_at_order_m": "{m,m+1,...}",
+        "essential_basis_empty": true,
+        "every_edge_finite": false,
+        "global_minimal_transversal_exists": false,
+        "global_transversals": "all infinite subsets of N_0",
+        "symbolic_failure_checks": 5,
+        "universe": "N_0",
+        "vacuous_empty_essential_condition_is_not_a_valid_exactness_proof": true
+      },
+      "unbounded_singleton_finite_layers": {
+        "checked_premature_horizons": [
+          1,
+          2,
+          3,
+          5,
+          8
+        ],
+        "essential_basis_finite": false,
+        "essential_kernel_finite": false,
+        "every_edge_finite": true,
+        "every_layer_finite": true,
+        "failure_certificate": "N_0\\{T} at each positive horizon T",
+        "finite_exact_horizon_exists": false,
+        "first_occurrence_supremum": "infinity",
+        "layer_at_order_m": "{{m}}",
+        "symbolic_failure_checks": 5,
+        "universe": "N_0"
+      },
+      "violation_count": 0
+    },
+    "scope": {
+      "all_hitting_family_first_occurrence_formula_proved": true,
+      "arbitrary_infinite_coefficient_sequence_algorithm_claimed": false,
+      "complete_essentialization_automatic_for_finite_edges": true,
+      "constraint_layers": "arbitrary indexed families of nonempty finite edges",
+      "empty_global_hypergraph_handled": true,
+      "extended_infinite_horizon_classified": true,
+      "finite_audits_replace_general_proofs": false,
+      "finite_kernel_reduction_proved": true,
+      "finite_layer_finite_horizon_iff_finite_essential_basis": true,
+      "finite_layer_finite_horizon_iff_finite_essential_kernel": true,
+      "ground_set": "arbitrary nonempty, with no finiteness assumption",
+      "infinite_edges_covered_without_complete_essentialization": false,
+      "minimal_transversal_equivalence_proved_using_B01_T119": true,
+      "non_affine_eventual_rank_classified": false,
+      "order_zero_terminal_constraint_required": false,
+      "original_ballot_problem_solved": false,
+      "round044_finite_universe_single_edge_theorem_recovered": true
+    },
+    "violation_count": 0
+  },
+  "round": 45,
+  "schema": "typeb.branch01.layered-finite-edge-horizon.witness.v1",
+  "theorem": "文档/分支01/定理/任意基集有限边分层计时超图的截断与有限核.md"
+}

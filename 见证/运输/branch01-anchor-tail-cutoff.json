@@ -1,0 +1,474 @@
+{
+  "claim_ids": [
+    "B01-T127",
+    "B01-T128"
+  ],
+  "claims": [
+    "For any finite certified universe with terminal purity at b and a nonempty anchor A_b, b+1 always gives the same minimal admissible transversals as the global minimal representing families. Horizon b works exactly when every early admissible transversal meets A_b, equivalently when every edge of any generating set of the early admissible upset meets A_b. Thus the least purity-certified horizon is b or b+1; the old maximum of all terminal effective onsets is sufficient but need not be numerically optimal.",
+    "For arbitrary real q>1, let b=M_2^sharp for A_2=q^6 and choose 0<epsilon<min(1/(q+1),q^2-q) small enough that A_1=q+epsilon has M_1^sharp>b. The Gaussian two-type family has R(1)=2, R(m)=2m for 2<=m<b, and R(m)=2m+1 for m>=b, unique global minimal representing family {1,2}, and exact optimal horizon b+1. The old round-038 T_* equals M_1^sharp, so it can strictly exceed b+1 and the excess is unbounded as epsilon tends to zero; its old sufficient classification theorem remains valid. Integer-q audits have b=2 and horizon 3."
+  ],
+  "construction_boundary": "Only generator-anchor incidence and proof-derived onset formulas construct horizons. Finite systems, transversals, exact-onset replay, coefficient instances, and original rank scans are separately named audits. No saved target, solver, or witness fitting is used.",
+  "independent_verifier": "测试/只读分支01第043轮锚定封尾最优截断验证.py",
+  "main_module": "src/typeb/transport/branch01_anchor_tail_cutoff.py",
+  "no_git_metadata": "NO_GIT_METADATA: local commit not performed",
+  "previous_round_commit": null,
+  "previous_round_witness": "见证/运输/branch01-trace-bottleneck.json",
+  "previous_round_witness_sha256": "80d5ae5bd3843eed3432ad0ab25f7d21cef34f7d49666338ef3673e5247370a3",
+  "result": {
+    "abstract_anchor_horizon": {
+      "candidate_minimality_checks": 570,
+      "direct_exact_horizon_checks": 396,
+      "effective_onset_range": [
+        2,
+        3,
+        4
+      ],
+      "examples": {
+        "anchor_forced_at_purity": {
+          "anchor": [
+            1
+          ],
+          "early_generators": [
+            [
+              1
+            ]
+          ],
+          "global_basis": [
+            [
+              1
+            ]
+          ],
+          "old_tail_start": 4,
+          "optimal_horizon": 2
+        },
+        "old_bound_tight_after_purity": {
+          "anchor": [
+            1
+          ],
+          "early_generators": [
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "global_basis": [
+            [
+              1
+            ]
+          ],
+          "old_tail_start": 3,
+          "optimal_horizon": 3
+        }
+      },
+      "global_minimality_checks": 236,
+      "horizon_after_purity_count": 134,
+      "horizon_at_purity_count": 64,
+      "old_bound_strictly_excessive_count": 107,
+      "old_bound_sufficiency_checks": 198,
+      "old_bound_tight_count": 91,
+      "pre_purity_horizons_classified": false,
+      "purity_start": 2,
+      "system_count": 198,
+      "universe_sizes": [
+        1,
+        2,
+        3
+      ],
+      "violation_count": 0
+    },
+    "gaussian_counterexamples": {
+      "arbitrary_real_q_family_proved": true,
+      "delay_condition": "It suffices that epsilon<=(q-1)/(q^b-1), where b=M_2^sharp",
+      "direct_attainer_checks": 37,
+      "direct_rank_order_checks": 37,
+      "direct_rank_value_checks": 253,
+      "epsilon_interval": "0<epsilon<min(1/(q+1),q^2-q), with epsilon small enough that M_1>M_2",
+      "finite_windows_replace_all_order_proof": false,
+      "integer_q_audited_optimal_horizon_equals_three": true,
+      "integer_q_audited_purity_equals_two": true,
+      "integer_q_rational_audit_only": true,
+      "model_count": 6,
+      "model_rows": [
+        {
+          "A1": "9/4",
+          "A2": "64",
+          "affine_onset": 2,
+          "attainer_rule": "T(1)={1}; T(m)={2} for 2<=m<M_1; T(m)={1,2} for m>=M_1",
+          "direct_audit_last_order": 4,
+          "early_generators_at_purity": [
+            [
+              1
+            ]
+          ],
+          "epsilon": "1/4",
+          "eventual_offsets": {
+            "1": 1,
+            "2": 1
+          },
+          "exact_onsets": {
+            "1": 3,
+            "2": 2
+          },
+          "full_rank_rule": "R(1)=2; R(m)=2m+1 for every m>=2",
+          "global_minimal_basis": [
+            [
+              1,
+              2
+            ]
+          ],
+          "minimal_admissible_at_T1": [
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "minimal_admissible_at_T2": [
+            [
+              1
+            ]
+          ],
+          "minimal_admissible_at_T3": [
+            [
+              1,
+              2
+            ]
+          ],
+          "old_bound_strictly_excessive": false,
+          "old_minus_optimal_gap": 0,
+          "old_tail_start": 3,
+          "old_universe_cutoff": 3,
+          "optimal_certified_horizon": 3,
+          "optimal_horizon_over_all_positive_T_in_this_model": 3,
+          "purity_anchor": [
+            2
+          ],
+          "purity_start": 2,
+          "q": 2,
+          "zero_offset_ratio_checks": 3
+        },
+        {
+          "A1": "17/8",
+          "A2": "64",
+          "affine_onset": 2,
+          "attainer_rule": "T(1)={1}; T(m)={2} for 2<=m<M_1; T(m)={1,2} for m>=M_1",
+          "direct_audit_last_order": 5,
+          "early_generators_at_purity": [
+            [
+              1
+            ]
+          ],
+          "epsilon": "1/8",
+          "eventual_offsets": {
+            "1": 1,
+            "2": 1
+          },
+          "exact_onsets": {
+            "1": 4,
+            "2": 2
+          },
+          "full_rank_rule": "R(1)=2; R(m)=2m+1 for every m>=2",
+          "global_minimal_basis": [
+            [
+              1,
+              2
+            ]
+          ],
+          "minimal_admissible_at_T1": [
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "minimal_admissible_at_T2": [
+            [
+              1
+            ]
+          ],
+          "minimal_admissible_at_T3": [
+            [
+              1,
+              2
+            ]
+          ],
+          "old_bound_strictly_excessive": true,
+          "old_minus_optimal_gap": 1,
+          "old_tail_start": 4,
+          "old_universe_cutoff": 4,
+          "optimal_certified_horizon": 3,
+          "optimal_horizon_over_all_positive_T_in_this_model": 3,
+          "purity_anchor": [
+            2
+          ],
+          "purity_start": 2,
+          "q": 2,
+          "zero_offset_ratio_checks": 4
+        },
+        {
+          "A1": "33/16",
+          "A2": "64",
+          "affine_onset": 2,
+          "attainer_rule": "T(1)={1}; T(m)={2} for 2<=m<M_1; T(m)={1,2} for m>=M_1",
+          "direct_audit_last_order": 6,
+          "early_generators_at_purity": [
+            [
+              1
+            ]
+          ],
+          "epsilon": "1/16",
+          "eventual_offsets": {
+            "1": 1,
+            "2": 1
+          },
+          "exact_onsets": {
+            "1": 5,
+            "2": 2
+          },
+          "full_rank_rule": "R(1)=2; R(m)=2m+1 for every m>=2",
+          "global_minimal_basis": [
+            [
+              1,
+              2
+            ]
+          ],
+          "minimal_admissible_at_T1": [
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "minimal_admissible_at_T2": [
+            [
+              1
+            ]
+          ],
+          "minimal_admissible_at_T3": [
+            [
+              1,
+              2
+            ]
+          ],
+          "old_bound_strictly_excessive": true,
+          "old_minus_optimal_gap": 2,
+          "old_tail_start": 5,
+          "old_universe_cutoff": 5,
+          "optimal_certified_horizon": 3,
+          "optimal_horizon_over_all_positive_T_in_this_model": 3,
+          "purity_anchor": [
+            2
+          ],
+          "purity_start": 2,
+          "q": 2,
+          "zero_offset_ratio_checks": 5
+        },
+        {
+          "A1": "129/64",
+          "A2": "64",
+          "affine_onset": 2,
+          "attainer_rule": "T(1)={1}; T(m)={2} for 2<=m<M_1; T(m)={1,2} for m>=M_1",
+          "direct_audit_last_order": 8,
+          "early_generators_at_purity": [
+            [
+              1
+            ]
+          ],
+          "epsilon": "1/64",
+          "eventual_offsets": {
+            "1": 1,
+            "2": 1
+          },
+          "exact_onsets": {
+            "1": 7,
+            "2": 2
+          },
+          "full_rank_rule": "R(1)=2; R(m)=2m+1 for every m>=2",
+          "global_minimal_basis": [
+            [
+              1,
+              2
+            ]
+          ],
+          "minimal_admissible_at_T1": [
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "minimal_admissible_at_T2": [
+            [
+              1
+            ]
+          ],
+          "minimal_admissible_at_T3": [
+            [
+              1,
+              2
+            ]
+          ],
+          "old_bound_strictly_excessive": true,
+          "old_minus_optimal_gap": 4,
+          "old_tail_start": 7,
+          "old_universe_cutoff": 7,
+          "optimal_certified_horizon": 3,
+          "optimal_horizon_over_all_positive_T_in_this_model": 3,
+          "purity_anchor": [
+            2
+          ],
+          "purity_start": 2,
+          "q": 2,
+          "zero_offset_ratio_checks": 7
+        },
+        {
+          "A1": "301/100",
+          "A2": "729",
+          "affine_onset": 2,
+          "attainer_rule": "T(1)={1}; T(m)={2} for 2<=m<M_1; T(m)={1,2} for m>=M_1",
+          "direct_audit_last_order": 6,
+          "early_generators_at_purity": [
+            [
+              1
+            ]
+          ],
+          "epsilon": "1/100",
+          "eventual_offsets": {
+            "1": 1,
+            "2": 1
+          },
+          "exact_onsets": {
+            "1": 5,
+            "2": 2
+          },
+          "full_rank_rule": "R(1)=2; R(m)=2m+1 for every m>=2",
+          "global_minimal_basis": [
+            [
+              1,
+              2
+            ]
+          ],
+          "minimal_admissible_at_T1": [
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "minimal_admissible_at_T2": [
+            [
+              1
+            ]
+          ],
+          "minimal_admissible_at_T3": [
+            [
+              1,
+              2
+            ]
+          ],
+          "old_bound_strictly_excessive": true,
+          "old_minus_optimal_gap": 2,
+          "old_tail_start": 5,
+          "old_universe_cutoff": 5,
+          "optimal_certified_horizon": 3,
+          "optimal_horizon_over_all_positive_T_in_this_model": 3,
+          "purity_anchor": [
+            2
+          ],
+          "purity_start": 2,
+          "q": 3,
+          "zero_offset_ratio_checks": 5
+        },
+        {
+          "A1": "3001/1000",
+          "A2": "729",
+          "affine_onset": 2,
+          "attainer_rule": "T(1)={1}; T(m)={2} for 2<=m<M_1; T(m)={1,2} for m>=M_1",
+          "direct_audit_last_order": 8,
+          "early_generators_at_purity": [
+            [
+              1
+            ]
+          ],
+          "epsilon": "1/1000",
+          "eventual_offsets": {
+            "1": 1,
+            "2": 1
+          },
+          "exact_onsets": {
+            "1": 7,
+            "2": 2
+          },
+          "full_rank_rule": "R(1)=2; R(m)=2m+1 for every m>=2",
+          "global_minimal_basis": [
+            [
+              1,
+              2
+            ]
+          ],
+          "minimal_admissible_at_T1": [
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "minimal_admissible_at_T2": [
+            [
+              1
+            ]
+          ],
+          "minimal_admissible_at_T3": [
+            [
+              1,
+              2
+            ]
+          ],
+          "old_bound_strictly_excessive": true,
+          "old_minus_optimal_gap": 4,
+          "old_tail_start": 7,
+          "old_universe_cutoff": 7,
+          "optimal_certified_horizon": 3,
+          "optimal_horizon_over_all_positive_T_in_this_model": 3,
+          "purity_anchor": [
+            2
+          ],
+          "purity_start": 2,
+          "q": 3,
+          "zero_offset_ratio_checks": 7
+        }
+      ],
+      "old_classification_theorem_remains_sufficient": true,
+      "old_minus_new_gap_unbounded_as_epsilon_tends_to_zero": true,
+      "old_tail_start_equals_M1": true,
+      "optimal_certified_horizon_equals_purity_plus_one": true,
+      "strict_old_bound_counterexample_count": 5,
+      "violation_count": 0
+    },
+    "scope": {
+      "abstract_finite_universe": "arbitrary",
+      "arbitrary_infinite_coefficient_sequence_algorithm_claimed": false,
+      "finite_audits_replace_general_proofs": false,
+      "non_affine_eventual_rank_classified": false,
+      "optimal_horizon_range": "integer T>=B_1; B_1 or B_1+1 exactly",
+      "original_ballot_problem_solved": false,
+      "pre_purity_horizons_classified_in_general": false,
+      "round038_tail_start_numerically_optimal_in_general": false,
+      "round038_tail_start_optimality_within_pure_certificate_classified": true,
+      "round038_tail_start_sufficiency_preserved": true,
+      "terminal_purity_certificate": "fixed but arbitrary"
+    },
+    "violation_count": 0
+  },
+  "round": 43,
+  "schema": "typeb.branch01.anchor-tail-cutoff.witness.v1",
+  "theorem": "文档/分支01/定理/终端纯化超图的最优封尾截断与旧界反例.md"
+}

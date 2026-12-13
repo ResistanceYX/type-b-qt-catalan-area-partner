@@ -1,0 +1,848 @@
+{
+  "claim": "Under a finite geometric root envelope, the exact least admissible permanent onset of the arbitrary family's eventual rank line is the last finite prefix defect plus one.",
+  "claim_id": "B01-T107",
+  "construction_boundary": "Uses only the uniform prefix, fixed windows, fixed onsets, and the proved finite defect interval; full original-rank scans are audit-only; no saved target or solver fitting.",
+  "independent_verifier": "测试/只读分支01第033轮高斯最小起点验证.py",
+  "main_module": "src/typeb/transport/branch01_gaussian_minimal_onset.py",
+  "no_git_metadata": "NO_GIT_METADATA: local commit not performed",
+  "previous_round_commit": null,
+  "previous_round_witness": "见证/运输/branch01-gaussian-uniform-prefix.json",
+  "previous_round_witness_sha256": "48e2a295d569a21a4521f0c97a7027af47fa4b2270b129fdd23c44eb33e59ca5",
+  "result": {
+    "admissible_initial_defect_checks": 14,
+    "envelope_independence_rank_checks": 6,
+    "envelope_independence_replay": {
+      "loose": {
+        "beta": "4",
+        "minimal": 1,
+        "prefix_types": [
+          1,
+          2,
+          3
+        ],
+        "sufficient": 3
+      },
+      "tight": {
+        "beta": "1",
+        "minimal": 1,
+        "prefix_types": [
+          1,
+          2
+        ],
+        "sufficient": 2
+      }
+    },
+    "family_rank_checks": 59,
+    "inadmissible_line_checks": 5,
+    "minimal_onset_certificates": {
+      "early_counterexample:old": {
+        "admissible_onset_lower_bound": 1,
+        "beta": "3",
+        "finite_sufficient_onset": 2,
+        "global_offset": 1,
+        "independent_of_envelope_choice": true,
+        "initial_defective_points": [
+          1
+        ],
+        "initial_defects": [
+          {
+            "defect": -1,
+            "eventual_rank": 3,
+            "line_admissible": true,
+            "m": 1,
+            "prefix_rank": 2
+          }
+        ],
+        "last_defective_point": 1,
+        "minimal_onset": 2,
+        "minimal_within_admissible_ray": true,
+        "prefix_exact_onsets": {
+          "1": 2,
+          "2": 2
+        },
+        "prefix_final_offsets": {
+          "1": 1,
+          "2": -2
+        },
+        "q": 2,
+        "uniform_prefix": {
+          "beta": "3",
+          "cutoff": 2,
+          "earliest_lower_offset": 0,
+          "earliest_type": 1,
+          "m_independent": true,
+          "prefix_coefficients": {
+            "1": "3",
+            "2": "1"
+          },
+          "prefix_types": [
+            1,
+            2
+          ],
+          "q": 2,
+          "root_ceiling": 2
+        }
+      },
+      "negative_critical_infinite:old": {
+        "admissible_onset_lower_bound": 2,
+        "beta": "1",
+        "finite_sufficient_onset": 3,
+        "global_offset": -2,
+        "independent_of_envelope_choice": true,
+        "initial_defective_points": [],
+        "initial_defects": [
+          {
+            "defect": 0,
+            "eventual_rank": 2,
+            "line_admissible": true,
+            "m": 2,
+            "prefix_rank": 2
+          }
+        ],
+        "last_defective_point": null,
+        "minimal_onset": 2,
+        "minimal_within_admissible_ray": true,
+        "prefix_exact_onsets": {
+          "1": 2,
+          "2": 2,
+          "3": 3
+        },
+        "prefix_final_offsets": {
+          "1": -2,
+          "2": -2,
+          "3": -3
+        },
+        "q": 2,
+        "uniform_prefix": {
+          "beta": "1",
+          "cutoff": 3,
+          "earliest_lower_offset": -2,
+          "earliest_type": 1,
+          "m_independent": true,
+          "prefix_coefficients": {
+            "1": "1/4",
+            "2": "1",
+            "3": "1"
+          },
+          "prefix_types": [
+            1,
+            2,
+            3
+          ],
+          "q": 2,
+          "root_ceiling": 1
+        }
+      },
+      "noncritical_geometric:old": {
+        "admissible_onset_lower_bound": 1,
+        "beta": "3/2",
+        "finite_sufficient_onset": 1,
+        "global_offset": 0,
+        "independent_of_envelope_choice": true,
+        "initial_defective_points": [],
+        "initial_defects": [],
+        "last_defective_point": null,
+        "minimal_onset": 1,
+        "minimal_within_admissible_ray": true,
+        "prefix_exact_onsets": {
+          "1": 1
+        },
+        "prefix_final_offsets": {
+          "1": 0
+        },
+        "q": 3,
+        "uniform_prefix": {
+          "beta": "3/2",
+          "cutoff": 1,
+          "earliest_lower_offset": 0,
+          "earliest_type": 1,
+          "m_independent": true,
+          "prefix_coefficients": {
+            "1": "3/2"
+          },
+          "prefix_types": [
+            1
+          ],
+          "q": 3,
+          "root_ceiling": 1
+        }
+      },
+      "root_change_infinite:new": {
+        "admissible_onset_lower_bound": 1,
+        "beta": "3",
+        "finite_sufficient_onset": 4,
+        "global_offset": 0,
+        "independent_of_envelope_choice": true,
+        "initial_defective_points": [
+          1
+        ],
+        "initial_defects": [
+          {
+            "defect": -1,
+            "eventual_rank": 2,
+            "line_admissible": true,
+            "m": 1,
+            "prefix_rank": 1
+          },
+          {
+            "defect": 0,
+            "eventual_rank": 4,
+            "line_admissible": true,
+            "m": 2,
+            "prefix_rank": 4
+          },
+          {
+            "defect": 0,
+            "eventual_rank": 6,
+            "line_admissible": true,
+            "m": 3,
+            "prefix_rank": 6
+          }
+        ],
+        "last_defective_point": 1,
+        "minimal_onset": 2,
+        "minimal_within_admissible_ray": true,
+        "prefix_exact_onsets": {
+          "1": 2,
+          "2": 2,
+          "3": 3,
+          "4": 4
+        },
+        "prefix_final_offsets": {
+          "1": -2,
+          "2": 0,
+          "3": -2,
+          "4": -4
+        },
+        "q": 2,
+        "uniform_prefix": {
+          "beta": "3",
+          "cutoff": 4,
+          "earliest_lower_offset": -2,
+          "earliest_type": 1,
+          "m_independent": true,
+          "prefix_coefficients": {
+            "1": "1/4",
+            "2": "8",
+            "3": "2",
+            "4": "1/5"
+          },
+          "prefix_types": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "q": 2,
+          "root_ceiling": 2
+        }
+      },
+      "root_change_infinite:old": {
+        "admissible_onset_lower_bound": 1,
+        "beta": "16",
+        "finite_sufficient_onset": 4,
+        "global_offset": 3,
+        "independent_of_envelope_choice": true,
+        "initial_defective_points": [],
+        "initial_defects": [
+          {
+            "defect": 0,
+            "eventual_rank": 5,
+            "line_admissible": true,
+            "m": 1,
+            "prefix_rank": 5
+          },
+          {
+            "defect": 0,
+            "eventual_rank": 7,
+            "line_admissible": true,
+            "m": 2,
+            "prefix_rank": 7
+          },
+          {
+            "defect": 0,
+            "eventual_rank": 9,
+            "line_admissible": true,
+            "m": 3,
+            "prefix_rank": 9
+          }
+        ],
+        "last_defective_point": null,
+        "minimal_onset": 1,
+        "minimal_within_admissible_ray": true,
+        "prefix_exact_onsets": {
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 4
+        },
+        "prefix_final_offsets": {
+          "1": 3,
+          "2": -1,
+          "3": -2,
+          "4": -3
+        },
+        "q": 2,
+        "uniform_prefix": {
+          "beta": "16",
+          "cutoff": 4,
+          "earliest_lower_offset": 0,
+          "earliest_type": 1,
+          "m_independent": true,
+          "prefix_coefficients": {
+            "1": "16",
+            "2": "4/3",
+            "3": "2",
+            "4": "16/5"
+          },
+          "prefix_types": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "q": 2,
+          "root_ceiling": 4
+        }
+      },
+      "root_change_infinite:old:excluded-1-2-4": {
+        "admissible_onset_lower_bound": 2,
+        "beta": "2",
+        "finite_sufficient_onset": 3,
+        "global_offset": -2,
+        "independent_of_envelope_choice": true,
+        "initial_defective_points": [],
+        "initial_defects": [
+          {
+            "defect": 0,
+            "eventual_rank": 2,
+            "line_admissible": true,
+            "m": 2,
+            "prefix_rank": 2
+          }
+        ],
+        "last_defective_point": null,
+        "minimal_onset": 2,
+        "minimal_within_admissible_ray": true,
+        "prefix_exact_onsets": {
+          "3": 3
+        },
+        "prefix_final_offsets": {
+          "3": -2
+        },
+        "q": 2,
+        "uniform_prefix": {
+          "beta": "2",
+          "cutoff": 3,
+          "earliest_lower_offset": -2,
+          "earliest_type": 3,
+          "m_independent": true,
+          "prefix_coefficients": {
+            "3": "2"
+          },
+          "prefix_types": [
+            3
+          ],
+          "q": 2,
+          "root_ceiling": 1
+        }
+      },
+      "single_negative_transient:old": {
+        "admissible_onset_lower_bound": 2,
+        "beta": "1/2",
+        "finite_sufficient_onset": 4,
+        "global_offset": -2,
+        "independent_of_envelope_choice": true,
+        "initial_defective_points": [
+          2,
+          3
+        ],
+        "initial_defects": [
+          {
+            "defect": 1,
+            "eventual_rank": 2,
+            "line_admissible": true,
+            "m": 2,
+            "prefix_rank": 3
+          },
+          {
+            "defect": 1,
+            "eventual_rank": 4,
+            "line_admissible": true,
+            "m": 3,
+            "prefix_rank": 5
+          }
+        ],
+        "last_defective_point": 3,
+        "minimal_onset": 4,
+        "minimal_within_admissible_ray": true,
+        "prefix_exact_onsets": {
+          "1": 4
+        },
+        "prefix_final_offsets": {
+          "1": -2
+        },
+        "q": 2,
+        "uniform_prefix": {
+          "beta": "1/2",
+          "cutoff": 3,
+          "earliest_lower_offset": -2,
+          "earliest_type": 1,
+          "m_independent": true,
+          "prefix_coefficients": {
+            "1": "9/20"
+          },
+          "prefix_types": [
+            1
+          ],
+          "q": 2,
+          "root_ceiling": 1
+        }
+      },
+      "subcritical_even:old": {
+        "admissible_onset_lower_bound": 3,
+        "beta": "1/2",
+        "finite_sufficient_onset": 5,
+        "global_offset": -3,
+        "independent_of_envelope_choice": true,
+        "initial_defective_points": [],
+        "initial_defects": [
+          {
+            "defect": 0,
+            "eventual_rank": 3,
+            "line_admissible": true,
+            "m": 3,
+            "prefix_rank": 3
+          },
+          {
+            "defect": 0,
+            "eventual_rank": 5,
+            "line_admissible": true,
+            "m": 4,
+            "prefix_rank": 5
+          }
+        ],
+        "last_defective_point": null,
+        "minimal_onset": 3,
+        "minimal_within_admissible_ray": true,
+        "prefix_exact_onsets": {
+          "2": 3,
+          "4": 5
+        },
+        "prefix_final_offsets": {
+          "2": -3,
+          "4": -5
+        },
+        "q": 2,
+        "uniform_prefix": {
+          "beta": "1/2",
+          "cutoff": 4,
+          "earliest_lower_offset": -3,
+          "earliest_type": 2,
+          "m_independent": true,
+          "prefix_coefficients": {
+            "2": "1/12",
+            "4": "1/80"
+          },
+          "prefix_types": [
+            2,
+            4
+          ],
+          "q": 2,
+          "root_ceiling": 1
+        }
+      },
+      "unit_infinite:old": {
+        "admissible_onset_lower_bound": 1,
+        "beta": "1",
+        "finite_sufficient_onset": 2,
+        "global_offset": -1,
+        "independent_of_envelope_choice": true,
+        "initial_defective_points": [],
+        "initial_defects": [
+          {
+            "defect": 0,
+            "eventual_rank": 1,
+            "line_admissible": true,
+            "m": 1,
+            "prefix_rank": 1
+          }
+        ],
+        "last_defective_point": null,
+        "minimal_onset": 1,
+        "minimal_within_admissible_ray": true,
+        "prefix_exact_onsets": {
+          "1": 1,
+          "2": 2
+        },
+        "prefix_final_offsets": {
+          "1": -1,
+          "2": -2
+        },
+        "q": 2,
+        "uniform_prefix": {
+          "beta": "1",
+          "cutoff": 2,
+          "earliest_lower_offset": -1,
+          "earliest_type": 1,
+          "m_independent": true,
+          "prefix_coefficients": {
+            "1": "1",
+            "2": "1"
+          },
+          "prefix_types": [
+            1,
+            2
+          ],
+          "q": 2,
+          "root_ceiling": 1
+        }
+      }
+    },
+    "minimal_onset_minimality_checks": 9,
+    "minimal_onset_replays": [
+      {
+        "constructed_rank": 1,
+        "defect": 0,
+        "direct_rank": 1,
+        "eventual_rank": 1,
+        "line_admissible": true,
+        "listed_initial_defect": false,
+        "m": 1,
+        "model": "unit_infinite:old",
+        "prefix_rank": 1,
+        "q": 2
+      },
+      {
+        "constructed_rank": 11,
+        "defect": 0,
+        "direct_rank": 11,
+        "eventual_rank": 11,
+        "line_admissible": true,
+        "listed_initial_defect": false,
+        "m": 6,
+        "model": "unit_infinite:old",
+        "prefix_rank": 11,
+        "q": 2
+      },
+      {
+        "constructed_rank": 1,
+        "defect": 1,
+        "direct_rank": 1,
+        "eventual_rank": 0,
+        "line_admissible": false,
+        "listed_initial_defect": false,
+        "m": 1,
+        "model": "negative_critical_infinite:old",
+        "prefix_rank": 1,
+        "q": 2
+      },
+      {
+        "constructed_rank": 2,
+        "defect": 0,
+        "direct_rank": 2,
+        "eventual_rank": 2,
+        "line_admissible": true,
+        "listed_initial_defect": false,
+        "m": 2,
+        "model": "negative_critical_infinite:old",
+        "prefix_rank": 2,
+        "q": 2
+      },
+      {
+        "constructed_rank": 10,
+        "defect": 0,
+        "direct_rank": 10,
+        "eventual_rank": 10,
+        "line_admissible": true,
+        "listed_initial_defect": false,
+        "m": 6,
+        "model": "negative_critical_infinite:old",
+        "prefix_rank": 10,
+        "q": 2
+      },
+      {
+        "constructed_rank": 2,
+        "defect": 0,
+        "direct_rank": 2,
+        "eventual_rank": 2,
+        "line_admissible": true,
+        "listed_initial_defect": false,
+        "m": 1,
+        "model": "noncritical_geometric:old",
+        "prefix_rank": 2,
+        "q": 3
+      },
+      {
+        "constructed_rank": 12,
+        "defect": 0,
+        "direct_rank": 12,
+        "eventual_rank": 12,
+        "line_admissible": true,
+        "listed_initial_defect": false,
+        "m": 6,
+        "model": "noncritical_geometric:old",
+        "prefix_rank": 12,
+        "q": 3
+      },
+      {
+        "constructed_rank": 5,
+        "defect": 0,
+        "direct_rank": 5,
+        "eventual_rank": 5,
+        "line_admissible": true,
+        "listed_initial_defect": false,
+        "m": 1,
+        "model": "root_change_infinite:old",
+        "prefix_rank": 5,
+        "q": 2
+      },
+      {
+        "constructed_rank": 15,
+        "defect": 0,
+        "direct_rank": 15,
+        "eventual_rank": 15,
+        "line_admissible": true,
+        "listed_initial_defect": false,
+        "m": 6,
+        "model": "root_change_infinite:old",
+        "prefix_rank": 15,
+        "q": 2
+      },
+      {
+        "constructed_rank": 1,
+        "defect": -1,
+        "direct_rank": 1,
+        "eventual_rank": 2,
+        "line_admissible": true,
+        "listed_initial_defect": true,
+        "m": 1,
+        "model": "root_change_infinite:new",
+        "prefix_rank": 1,
+        "q": 2
+      },
+      {
+        "constructed_rank": 4,
+        "defect": 0,
+        "direct_rank": 4,
+        "eventual_rank": 4,
+        "line_admissible": true,
+        "listed_initial_defect": false,
+        "m": 2,
+        "model": "root_change_infinite:new",
+        "prefix_rank": 4,
+        "q": 2
+      },
+      {
+        "constructed_rank": 12,
+        "defect": 0,
+        "direct_rank": 12,
+        "eventual_rank": 12,
+        "line_admissible": true,
+        "listed_initial_defect": false,
+        "m": 6,
+        "model": "root_change_infinite:new",
+        "prefix_rank": 12,
+        "q": 2
+      },
+      {
+        "constructed_rank": 1,
+        "defect": 1,
+        "direct_rank": 1,
+        "eventual_rank": 0,
+        "line_admissible": false,
+        "listed_initial_defect": false,
+        "m": 1,
+        "model": "root_change_infinite:old:excluded-1-2-4",
+        "prefix_rank": 1,
+        "q": 2
+      },
+      {
+        "constructed_rank": 2,
+        "defect": 0,
+        "direct_rank": 2,
+        "eventual_rank": 2,
+        "line_admissible": true,
+        "listed_initial_defect": false,
+        "m": 2,
+        "model": "root_change_infinite:old:excluded-1-2-4",
+        "prefix_rank": 2,
+        "q": 2
+      },
+      {
+        "constructed_rank": 10,
+        "defect": 0,
+        "direct_rank": 10,
+        "eventual_rank": 10,
+        "line_admissible": true,
+        "listed_initial_defect": false,
+        "m": 6,
+        "model": "root_change_infinite:old:excluded-1-2-4",
+        "prefix_rank": 10,
+        "q": 2
+      },
+      {
+        "constructed_rank": 1,
+        "defect": 2,
+        "direct_rank": 1,
+        "eventual_rank": -1,
+        "line_admissible": false,
+        "listed_initial_defect": false,
+        "m": 1,
+        "model": "subcritical_even:old",
+        "prefix_rank": 1,
+        "q": 2
+      },
+      {
+        "constructed_rank": 2,
+        "defect": 1,
+        "direct_rank": 2,
+        "eventual_rank": 1,
+        "line_admissible": false,
+        "listed_initial_defect": false,
+        "m": 2,
+        "model": "subcritical_even:old",
+        "prefix_rank": 2,
+        "q": 2
+      },
+      {
+        "constructed_rank": 3,
+        "defect": 0,
+        "direct_rank": 3,
+        "eventual_rank": 3,
+        "line_admissible": true,
+        "listed_initial_defect": false,
+        "m": 3,
+        "model": "subcritical_even:old",
+        "prefix_rank": 3,
+        "q": 2
+      },
+      {
+        "constructed_rank": 9,
+        "defect": 0,
+        "direct_rank": 9,
+        "eventual_rank": 9,
+        "line_admissible": true,
+        "listed_initial_defect": false,
+        "m": 6,
+        "model": "subcritical_even:old",
+        "prefix_rank": 9,
+        "q": 2
+      },
+      {
+        "constructed_rank": 2,
+        "defect": -1,
+        "direct_rank": 2,
+        "eventual_rank": 3,
+        "line_admissible": true,
+        "listed_initial_defect": true,
+        "m": 1,
+        "model": "early_counterexample:old",
+        "prefix_rank": 2,
+        "q": 2
+      },
+      {
+        "constructed_rank": 5,
+        "defect": 0,
+        "direct_rank": 5,
+        "eventual_rank": 5,
+        "line_admissible": true,
+        "listed_initial_defect": false,
+        "m": 2,
+        "model": "early_counterexample:old",
+        "prefix_rank": 5,
+        "q": 2
+      },
+      {
+        "constructed_rank": 13,
+        "defect": 0,
+        "direct_rank": 13,
+        "eventual_rank": 13,
+        "line_admissible": true,
+        "listed_initial_defect": false,
+        "m": 6,
+        "model": "early_counterexample:old",
+        "prefix_rank": 13,
+        "q": 2
+      },
+      {
+        "constructed_rank": 1,
+        "defect": 1,
+        "direct_rank": 1,
+        "eventual_rank": 0,
+        "line_admissible": false,
+        "listed_initial_defect": false,
+        "m": 1,
+        "model": "single_negative_transient:old",
+        "prefix_rank": 1,
+        "q": 2
+      },
+      {
+        "constructed_rank": 3,
+        "defect": 1,
+        "direct_rank": 3,
+        "eventual_rank": 2,
+        "line_admissible": true,
+        "listed_initial_defect": true,
+        "m": 2,
+        "model": "single_negative_transient:old",
+        "prefix_rank": 3,
+        "q": 2
+      },
+      {
+        "constructed_rank": 5,
+        "defect": 1,
+        "direct_rank": 5,
+        "eventual_rank": 4,
+        "line_admissible": true,
+        "listed_initial_defect": true,
+        "m": 3,
+        "model": "single_negative_transient:old",
+        "prefix_rank": 5,
+        "q": 2
+      },
+      {
+        "constructed_rank": 6,
+        "defect": 0,
+        "direct_rank": 6,
+        "eventual_rank": 6,
+        "line_admissible": true,
+        "listed_initial_defect": false,
+        "m": 4,
+        "model": "single_negative_transient:old",
+        "prefix_rank": 6,
+        "q": 2
+      },
+      {
+        "constructed_rank": 10,
+        "defect": 0,
+        "direct_rank": 10,
+        "eventual_rank": 10,
+        "line_admissible": true,
+        "listed_initial_defect": false,
+        "m": 6,
+        "model": "single_negative_transient:old",
+        "prefix_rank": 10,
+        "q": 2
+      }
+    ],
+    "negative_initial_defects": 2,
+    "positive_initial_defects": 2,
+    "postonset_line_checks": 50,
+    "scope": {
+      "all_positive_integer_m_defects": true,
+      "arbitrary_nonempty_type_set": true,
+      "finite_geometric_envelope_required": true,
+      "infinite_root_case_included": false,
+      "minimal_permanent_onset_classified": true,
+      "minimal_prefix_claimed": false
+    },
+    "sufficient_bounds_strictly_improved": 6,
+    "sufficient_ray_fixed_type_checks": 20,
+    "violations": 0,
+    "zero_initial_defects": 10
+  },
+  "round": 33,
+  "schema": "typeb.branch01.gaussian.minimal-onset.witness.v1",
+  "theorem": "文档/分支01/定理/高斯有限根族最小起点与最后缺陷.md"
+}

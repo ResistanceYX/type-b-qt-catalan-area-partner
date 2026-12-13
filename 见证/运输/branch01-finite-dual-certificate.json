@@ -1,0 +1,235 @@
+{
+  "claim_ids": [
+    "B01-T123",
+    "B01-T124"
+  ],
+  "claims": [
+    "For an upward family in the power set of an arbitrary ground set, existence of a finite generator consisting of finite sets, finite complete finite minimal bases, finite complete cofinite maximal nonmembers, and a finite two-sided certificate are equivalent. The minimal members and complements of maximal nonmembers give the canonical pair; each is the unique inclusion-minimal generator on its side.",
+    "The canonical representing and blocker bases are mutual minimal transversal families, have the same finite support, and satisfy a private-edge deletion criterion. The common support is forced in every upward generating representation and exterior vertices are inert. Singletons on N, the single infinite edge N, and the tail hypergraph separate objectwise minimalization, maximal cover, finiteness, and finite edge hypotheses."
+  ],
+  "construction_boundary": "Only elementary finite-input normalization and membership predicates are constructions. Exhaustive presentations, subset enumeration, transversal minimization, and generator-uniqueness searches are finite target audits. Infinite examples are symbolic consequences of proofs. No saved target, witness fitting, solver, Gaussian formula, or rank scan is used.",
+  "independent_verifier": "测试/只读分支01第041轮有限对偶证书验证.py",
+  "main_module": "src/typeb/transport/branch01_finite_dual_certificate.py",
+  "no_git_metadata": "NO_GIT_METADATA: local commit not performed",
+  "previous_round_commit": null,
+  "previous_round_witness": "见证/运输/branch01-gaussian-nonrepresenting-downset.json",
+  "previous_round_witness_sha256": "1671a4aff8cac135034019f8c4c9f8904cb04b0d4ab4644aaf940bc0e4db3346",
+  "result": {
+    "abstract_example": {
+      "canonical_basis": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "common_support": [
+        1,
+        2,
+        3
+      ],
+      "generator_uniqueness": {
+        "canonical_basis": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "canonical_maxima": [
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "downward_generating_family_count": 256,
+        "input": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "minimal_blockers": [
+          [
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "unique_inclusion_minimal_downward_generator": true,
+        "unique_inclusion_minimal_upward_generator": true,
+        "universe": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "upward_generating_family_count": 16
+      },
+      "inert_vertices": [
+        4
+      ],
+      "minimal_blockers": [
+        [
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "nonrepresenting_count": 10,
+      "representing_count": 6,
+      "round_trip_returns_canonical_basis": true
+    },
+    "arbitrary_ground_set_proof_not_replaced_by_finite_audit": true,
+    "degenerate_cases": {
+      "empty_edge_basis": {
+        "canonical_basis": [
+          []
+        ],
+        "canonical_maxima": [],
+        "downward_generating_family_count": 1,
+        "input": [
+          []
+        ],
+        "minimal_blockers": [],
+        "unique_inclusion_minimal_downward_generator": true,
+        "unique_inclusion_minimal_upward_generator": true,
+        "universe": [
+          1,
+          2
+        ],
+        "upward_generating_family_count": 8
+      },
+      "empty_upward_basis": {
+        "canonical_basis": [],
+        "canonical_maxima": [
+          [
+            1,
+            2
+          ]
+        ],
+        "downward_generating_family_count": 8,
+        "input": [],
+        "minimal_blockers": [
+          []
+        ],
+        "unique_inclusion_minimal_downward_generator": true,
+        "unique_inclusion_minimal_upward_generator": true,
+        "universe": [
+          1,
+          2
+        ],
+        "upward_generating_family_count": 1
+      }
+    },
+    "exhaustive_small_presentations": {
+      "blocker_private_checks": 124295,
+      "candidate_membership_checks": 1050698,
+      "common_support_checks": 65814,
+      "inert_exterior_checks": 667044,
+      "involution_checks": 65814,
+      "presentation_count": 65814,
+      "universe_rows": [
+        {
+          "blocker_private_checks": 1,
+          "candidate_membership_checks": 2,
+          "common_support_checks": 2,
+          "inert_exterior_checks": 0,
+          "involution_checks": 2,
+          "presentation_count": 2,
+          "universe_size": 0
+        },
+        {
+          "blocker_private_checks": 3,
+          "candidate_membership_checks": 8,
+          "common_support_checks": 4,
+          "inert_exterior_checks": 3,
+          "involution_checks": 4,
+          "presentation_count": 4,
+          "universe_size": 1
+        },
+        {
+          "blocker_private_checks": 17,
+          "candidate_membership_checks": 64,
+          "common_support_checks": 16,
+          "inert_exterior_checks": 35,
+          "involution_checks": 16,
+          "presentation_count": 16,
+          "universe_size": 2
+        },
+        {
+          "blocker_private_checks": 369,
+          "candidate_membership_checks": 2048,
+          "common_support_checks": 256,
+          "inert_exterior_checks": 1263,
+          "involution_checks": 256,
+          "presentation_count": 256,
+          "universe_size": 3
+        },
+        {
+          "blocker_private_checks": 123905,
+          "candidate_membership_checks": 1048576,
+          "common_support_checks": 65536,
+          "inert_exterior_checks": 665743,
+          "involution_checks": 65536,
+          "presentation_count": 65536,
+          "universe_size": 4
+        }
+      ],
+      "violation_count": 0
+    },
+    "infinite_boundaries": {
+      "arbitrary_infinite_sequence_decidability_claimed": false,
+      "infinite_raw_presentation_can_still_normalize_finitely": true,
+      "scope": "Exact symbolic consequences on N; finite truncations are not used as proof.",
+      "single_infinite_edge": {
+        "all_maximal_nonmembers_cofinite": true,
+        "every_nonmember_contained_in_a_maximal_nonmember": true,
+        "finite_two_sided_certificate": false,
+        "maximal_nonmembers": "{N minus {n}: n>=1}",
+        "maximal_nonmembers_finite": false,
+        "upset": "{N}"
+      },
+      "singletons_on_natural_numbers": {
+        "all_maximal_nonmembers_cofinite": false,
+        "every_member_contains_a_minimal_member": true,
+        "finite_two_sided_certificate": false,
+        "maximal_nonmembers": "{empty set}",
+        "minimal_basis": "{{n}: n>=1}",
+        "minimal_basis_finite": false,
+        "upset": "all nonempty subsets"
+      },
+      "tail_hypergraph": {
+        "every_member_contains_a_minimal_member": false,
+        "every_nonmember_contained_in_a_maximal_nonmember": false,
+        "maximal_nonmembers_empty_but_nonmembers_nonempty": true,
+        "minimal_basis_empty_but_upset_nonempty": true,
+        "upset": "all infinite subsets"
+      }
+    },
+    "no_gaussian_or_ballot_hypothesis_in_abstract_theorems": true,
+    "violation_count": 0
+  },
+  "round": 41,
+  "schema": "typeb.branch01.finite-dual-certificate.witness.v1",
+  "theorem": "文档/分支01/定理/有限上升集的规范对偶基与双侧证书判据.md"
+}

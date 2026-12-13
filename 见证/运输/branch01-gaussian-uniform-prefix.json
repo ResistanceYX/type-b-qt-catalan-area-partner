@@ -1,0 +1,905 @@
+{
+  "branch": "01",
+  "date": "2026-12-13",
+  "model_audit": {
+    "early_counterexample_rank_checks": 8,
+    "early_counterexample_replays": [
+      {
+        "actual_rank": 2,
+        "m": 1,
+        "rejected_final_line_prefix_candidate": 3,
+        "uniform_prefix_rank": 2
+      },
+      {
+        "actual_rank": 5,
+        "m": 2,
+        "uniform_prefix_rank": 5
+      },
+      {
+        "actual_rank": 7,
+        "m": 3,
+        "uniform_prefix_rank": 7
+      },
+      {
+        "actual_rank": 9,
+        "m": 4,
+        "uniform_prefix_rank": 9
+      },
+      {
+        "actual_rank": 11,
+        "m": 5,
+        "uniform_prefix_rank": 11
+      },
+      {
+        "actual_rank": 13,
+        "m": 6,
+        "uniform_prefix_rank": 13
+      },
+      {
+        "actual_rank": 17,
+        "m": 8,
+        "uniform_prefix_rank": 17
+      },
+      {
+        "actual_rank": 25,
+        "m": 12,
+        "uniform_prefix_rank": 25
+      }
+    ],
+    "empty_prefix_checks": 3,
+    "finite_envelope_audit_checks": 87,
+    "prefix_fixed_type_rank_checks": 129,
+    "removed_high_type_checks": 157,
+    "scope": {
+      "all_small_m_included": true,
+      "finite_geometric_envelope_required": true,
+      "infinite_root_case_included": false,
+      "minimal_family_onset_classified": false,
+      "minimal_prefix_claimed": false,
+      "optimal_envelope_required": false
+    },
+    "strict_high_type_dominance_checks": 157,
+    "uniform_prefix_certificates": {
+      "early_counterexample:old": {
+        "beta": "3",
+        "cutoff": 2,
+        "earliest_lower_offset": 0,
+        "earliest_type": 1,
+        "m_independent": true,
+        "prefix_coefficients": {
+          "1": "3",
+          "2": "1"
+        },
+        "prefix_types": [
+          1,
+          2
+        ],
+        "q": 2,
+        "root_ceiling": 2
+      },
+      "negative_critical_infinite:old": {
+        "beta": "1",
+        "cutoff": 3,
+        "earliest_lower_offset": -2,
+        "earliest_type": 1,
+        "m_independent": true,
+        "prefix_coefficients": {
+          "1": "1/4",
+          "2": "1",
+          "3": "1"
+        },
+        "prefix_types": [
+          1,
+          2,
+          3
+        ],
+        "q": 2,
+        "root_ceiling": 1
+      },
+      "noncritical_geometric:old": {
+        "beta": "3/2",
+        "cutoff": 1,
+        "earliest_lower_offset": 0,
+        "earliest_type": 1,
+        "m_independent": true,
+        "prefix_coefficients": {
+          "1": "3/2"
+        },
+        "prefix_types": [
+          1
+        ],
+        "q": 3,
+        "root_ceiling": 1
+      },
+      "root_change_infinite:new": {
+        "beta": "3",
+        "cutoff": 4,
+        "earliest_lower_offset": -2,
+        "earliest_type": 1,
+        "m_independent": true,
+        "prefix_coefficients": {
+          "1": "1/4",
+          "2": "8",
+          "3": "2",
+          "4": "1/5"
+        },
+        "prefix_types": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "q": 2,
+        "root_ceiling": 2
+      },
+      "root_change_infinite:old": {
+        "beta": "16",
+        "cutoff": 4,
+        "earliest_lower_offset": 0,
+        "earliest_type": 1,
+        "m_independent": true,
+        "prefix_coefficients": {
+          "1": "16",
+          "2": "4/3",
+          "3": "2",
+          "4": "16/5"
+        },
+        "prefix_types": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "q": 2,
+        "root_ceiling": 4
+      },
+      "root_change_infinite:old:excluded-1-2-4": {
+        "beta": "2",
+        "cutoff": 3,
+        "earliest_lower_offset": -2,
+        "earliest_type": 3,
+        "m_independent": true,
+        "prefix_coefficients": {
+          "3": "2"
+        },
+        "prefix_types": [
+          3
+        ],
+        "q": 2,
+        "root_ceiling": 1
+      },
+      "subcritical_even:old": {
+        "beta": "1/2",
+        "cutoff": 4,
+        "earliest_lower_offset": -3,
+        "earliest_type": 2,
+        "m_independent": true,
+        "prefix_coefficients": {
+          "2": "1/12",
+          "4": "1/80"
+        },
+        "prefix_types": [
+          2,
+          4
+        ],
+        "q": 2,
+        "root_ceiling": 1
+      },
+      "unit_infinite:old": {
+        "beta": "1",
+        "cutoff": 2,
+        "earliest_lower_offset": -1,
+        "earliest_type": 1,
+        "m_independent": true,
+        "prefix_coefficients": {
+          "1": "1",
+          "2": "1"
+        },
+        "prefix_types": [
+          1,
+          2
+        ],
+        "q": 2,
+        "root_ceiling": 1
+      }
+    },
+    "uniform_prefix_rank_checks": 64,
+    "uniform_prefix_replays": [
+      {
+        "direct_rank": 1,
+        "full_active_types": [
+          1
+        ],
+        "growing_active_rank": 1,
+        "m": 1,
+        "model": "unit_infinite:old",
+        "prefix_active_types": [
+          1
+        ],
+        "prefix_fixed_type_ranks": {
+          "1": 1
+        },
+        "q": 2,
+        "removed_high_types": [],
+        "strict_dominance_gaps": {},
+        "uniform_prefix_rank": 1
+      },
+      {
+        "direct_rank": 5,
+        "full_active_types": [
+          1,
+          2,
+          3
+        ],
+        "growing_active_rank": 5,
+        "m": 3,
+        "model": "unit_infinite:old",
+        "prefix_active_types": [
+          1,
+          2
+        ],
+        "prefix_fixed_type_ranks": {
+          "1": 5,
+          "2": 4
+        },
+        "q": 2,
+        "removed_high_types": [
+          3
+        ],
+        "strict_dominance_gaps": {
+          "3": 2
+        },
+        "uniform_prefix_rank": 5
+      },
+      {
+        "direct_rank": 11,
+        "full_active_types": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "growing_active_rank": 11,
+        "m": 6,
+        "model": "unit_infinite:old",
+        "prefix_active_types": [
+          1,
+          2
+        ],
+        "prefix_fixed_type_ranks": {
+          "1": 11,
+          "2": 10
+        },
+        "q": 2,
+        "removed_high_types": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "strict_dominance_gaps": {
+          "3": 2,
+          "4": 3,
+          "5": 4,
+          "6": 5
+        },
+        "uniform_prefix_rank": 11
+      },
+      {
+        "direct_rank": 1,
+        "full_active_types": [
+          1
+        ],
+        "growing_active_rank": 1,
+        "m": 1,
+        "model": "negative_critical_infinite:old",
+        "prefix_active_types": [
+          1
+        ],
+        "prefix_fixed_type_ranks": {
+          "1": 1
+        },
+        "q": 2,
+        "removed_high_types": [],
+        "strict_dominance_gaps": {},
+        "uniform_prefix_rank": 1
+      },
+      {
+        "direct_rank": 4,
+        "full_active_types": [
+          1,
+          2,
+          3
+        ],
+        "growing_active_rank": 4,
+        "m": 3,
+        "model": "negative_critical_infinite:old",
+        "prefix_active_types": [
+          1,
+          2,
+          3
+        ],
+        "prefix_fixed_type_ranks": {
+          "1": 4,
+          "2": 4,
+          "3": 3
+        },
+        "q": 2,
+        "removed_high_types": [],
+        "strict_dominance_gaps": {},
+        "uniform_prefix_rank": 4
+      },
+      {
+        "direct_rank": 10,
+        "full_active_types": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "growing_active_rank": 10,
+        "m": 6,
+        "model": "negative_critical_infinite:old",
+        "prefix_active_types": [
+          1,
+          2,
+          3
+        ],
+        "prefix_fixed_type_ranks": {
+          "1": 10,
+          "2": 10,
+          "3": 9
+        },
+        "q": 2,
+        "removed_high_types": [
+          4,
+          5,
+          6
+        ],
+        "strict_dominance_gaps": {
+          "4": 2,
+          "5": 3,
+          "6": 4
+        },
+        "uniform_prefix_rank": 10
+      },
+      {
+        "direct_rank": 2,
+        "full_active_types": [
+          1
+        ],
+        "growing_active_rank": 2,
+        "m": 1,
+        "model": "noncritical_geometric:old",
+        "prefix_active_types": [
+          1
+        ],
+        "prefix_fixed_type_ranks": {
+          "1": 2
+        },
+        "q": 3,
+        "removed_high_types": [],
+        "strict_dominance_gaps": {},
+        "uniform_prefix_rank": 2
+      },
+      {
+        "direct_rank": 6,
+        "full_active_types": [
+          1,
+          2,
+          3
+        ],
+        "growing_active_rank": 6,
+        "m": 3,
+        "model": "noncritical_geometric:old",
+        "prefix_active_types": [
+          1
+        ],
+        "prefix_fixed_type_ranks": {
+          "1": 6
+        },
+        "q": 3,
+        "removed_high_types": [
+          2,
+          3
+        ],
+        "strict_dominance_gaps": {
+          "2": 1,
+          "3": 2
+        },
+        "uniform_prefix_rank": 6
+      },
+      {
+        "direct_rank": 12,
+        "full_active_types": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "growing_active_rank": 12,
+        "m": 6,
+        "model": "noncritical_geometric:old",
+        "prefix_active_types": [
+          1
+        ],
+        "prefix_fixed_type_ranks": {
+          "1": 12
+        },
+        "q": 3,
+        "removed_high_types": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "strict_dominance_gaps": {
+          "2": 1,
+          "3": 2,
+          "4": 3,
+          "5": 4,
+          "6": 5
+        },
+        "uniform_prefix_rank": 12
+      },
+      {
+        "direct_rank": 24,
+        "full_active_types": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "growing_active_rank": 24,
+        "m": 12,
+        "model": "noncritical_geometric:old",
+        "prefix_active_types": [
+          1
+        ],
+        "prefix_fixed_type_ranks": {
+          "1": 24
+        },
+        "q": 3,
+        "removed_high_types": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "strict_dominance_gaps": {
+          "10": 9,
+          "11": 10,
+          "12": 11,
+          "2": 1,
+          "3": 2,
+          "4": 3,
+          "5": 4,
+          "6": 5,
+          "7": 6,
+          "8": 7,
+          "9": 8
+        },
+        "uniform_prefix_rank": 24
+      },
+      {
+        "direct_rank": 5,
+        "full_active_types": [
+          1
+        ],
+        "growing_active_rank": 5,
+        "m": 1,
+        "model": "root_change_infinite:old",
+        "prefix_active_types": [
+          1
+        ],
+        "prefix_fixed_type_ranks": {
+          "1": 5
+        },
+        "q": 2,
+        "removed_high_types": [],
+        "strict_dominance_gaps": {},
+        "uniform_prefix_rank": 5
+      },
+      {
+        "direct_rank": 9,
+        "full_active_types": [
+          1,
+          2,
+          3
+        ],
+        "growing_active_rank": 9,
+        "m": 3,
+        "model": "root_change_infinite:old",
+        "prefix_active_types": [
+          1,
+          2,
+          3
+        ],
+        "prefix_fixed_type_ranks": {
+          "1": 9,
+          "2": 5,
+          "3": 4
+        },
+        "q": 2,
+        "removed_high_types": [],
+        "strict_dominance_gaps": {},
+        "uniform_prefix_rank": 9
+      },
+      {
+        "direct_rank": 15,
+        "full_active_types": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "growing_active_rank": 15,
+        "m": 6,
+        "model": "root_change_infinite:old",
+        "prefix_active_types": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "prefix_fixed_type_ranks": {
+          "1": 15,
+          "2": 11,
+          "3": 10,
+          "4": 9
+        },
+        "q": 2,
+        "removed_high_types": [
+          5,
+          6
+        ],
+        "strict_dominance_gaps": {
+          "5": 7,
+          "6": 8
+        },
+        "uniform_prefix_rank": 15
+      },
+      {
+        "direct_rank": 1,
+        "full_active_types": [
+          1
+        ],
+        "growing_active_rank": 1,
+        "m": 1,
+        "model": "root_change_infinite:new",
+        "prefix_active_types": [
+          1
+        ],
+        "prefix_fixed_type_ranks": {
+          "1": 1
+        },
+        "q": 2,
+        "removed_high_types": [],
+        "strict_dominance_gaps": {},
+        "uniform_prefix_rank": 1
+      },
+      {
+        "direct_rank": 6,
+        "full_active_types": [
+          1,
+          2,
+          3
+        ],
+        "growing_active_rank": 6,
+        "m": 3,
+        "model": "root_change_infinite:new",
+        "prefix_active_types": [
+          1,
+          2,
+          3
+        ],
+        "prefix_fixed_type_ranks": {
+          "1": 4,
+          "2": 6,
+          "3": 4
+        },
+        "q": 2,
+        "removed_high_types": [],
+        "strict_dominance_gaps": {},
+        "uniform_prefix_rank": 6
+      },
+      {
+        "direct_rank": 12,
+        "full_active_types": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "growing_active_rank": 12,
+        "m": 6,
+        "model": "root_change_infinite:new",
+        "prefix_active_types": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "prefix_fixed_type_ranks": {
+          "1": 10,
+          "2": 12,
+          "3": 10,
+          "4": 8
+        },
+        "q": 2,
+        "removed_high_types": [
+          5,
+          6
+        ],
+        "strict_dominance_gaps": {
+          "5": 2,
+          "6": 3
+        },
+        "uniform_prefix_rank": 12
+      },
+      {
+        "direct_rank": 1,
+        "full_active_types": [],
+        "growing_active_rank": 1,
+        "m": 1,
+        "model": "root_change_infinite:old:excluded-1-2-4",
+        "prefix_active_types": [],
+        "prefix_fixed_type_ranks": {},
+        "q": 2,
+        "removed_high_types": [],
+        "strict_dominance_gaps": {},
+        "uniform_prefix_rank": 1
+      },
+      {
+        "direct_rank": 4,
+        "full_active_types": [
+          3
+        ],
+        "growing_active_rank": 4,
+        "m": 3,
+        "model": "root_change_infinite:old:excluded-1-2-4",
+        "prefix_active_types": [
+          3
+        ],
+        "prefix_fixed_type_ranks": {
+          "3": 4
+        },
+        "q": 2,
+        "removed_high_types": [],
+        "strict_dominance_gaps": {},
+        "uniform_prefix_rank": 4
+      },
+      {
+        "direct_rank": 10,
+        "full_active_types": [
+          3,
+          5,
+          6
+        ],
+        "growing_active_rank": 10,
+        "m": 6,
+        "model": "root_change_infinite:old:excluded-1-2-4",
+        "prefix_active_types": [
+          3
+        ],
+        "prefix_fixed_type_ranks": {
+          "3": 10
+        },
+        "q": 2,
+        "removed_high_types": [
+          5,
+          6
+        ],
+        "strict_dominance_gaps": {
+          "5": 2,
+          "6": 3
+        },
+        "uniform_prefix_rank": 10
+      },
+      {
+        "direct_rank": 1,
+        "full_active_types": [],
+        "growing_active_rank": 1,
+        "m": 1,
+        "model": "subcritical_even:old",
+        "prefix_active_types": [],
+        "prefix_fixed_type_ranks": {},
+        "q": 2,
+        "removed_high_types": [],
+        "strict_dominance_gaps": {},
+        "uniform_prefix_rank": 1
+      },
+      {
+        "direct_rank": 3,
+        "full_active_types": [
+          2
+        ],
+        "growing_active_rank": 3,
+        "m": 3,
+        "model": "subcritical_even:old",
+        "prefix_active_types": [
+          2
+        ],
+        "prefix_fixed_type_ranks": {
+          "2": 3
+        },
+        "q": 2,
+        "removed_high_types": [],
+        "strict_dominance_gaps": {},
+        "uniform_prefix_rank": 3
+      },
+      {
+        "direct_rank": 9,
+        "full_active_types": [
+          2,
+          4,
+          6
+        ],
+        "growing_active_rank": 9,
+        "m": 6,
+        "model": "subcritical_even:old",
+        "prefix_active_types": [
+          2,
+          4
+        ],
+        "prefix_fixed_type_ranks": {
+          "2": 9,
+          "4": 7
+        },
+        "q": 2,
+        "removed_high_types": [
+          6
+        ],
+        "strict_dominance_gaps": {
+          "6": 3
+        },
+        "uniform_prefix_rank": 9
+      },
+      {
+        "direct_rank": 2,
+        "full_active_types": [
+          1
+        ],
+        "growing_active_rank": 2,
+        "m": 1,
+        "model": "early_counterexample:old",
+        "prefix_active_types": [
+          1
+        ],
+        "prefix_fixed_type_ranks": {
+          "1": 2
+        },
+        "q": 2,
+        "removed_high_types": [],
+        "strict_dominance_gaps": {},
+        "uniform_prefix_rank": 2
+      },
+      {
+        "direct_rank": 7,
+        "full_active_types": [
+          1,
+          2,
+          3
+        ],
+        "growing_active_rank": 7,
+        "m": 3,
+        "model": "early_counterexample:old",
+        "prefix_active_types": [
+          1,
+          2
+        ],
+        "prefix_fixed_type_ranks": {
+          "1": 7,
+          "2": 4
+        },
+        "q": 2,
+        "removed_high_types": [
+          3
+        ],
+        "strict_dominance_gaps": {
+          "3": 4
+        },
+        "uniform_prefix_rank": 7
+      },
+      {
+        "direct_rank": 13,
+        "full_active_types": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "growing_active_rank": 13,
+        "m": 6,
+        "model": "early_counterexample:old",
+        "prefix_active_types": [
+          1,
+          2
+        ],
+        "prefix_fixed_type_ranks": {
+          "1": 13,
+          "2": 10
+        },
+        "q": 2,
+        "removed_high_types": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "strict_dominance_gaps": {
+          "3": 4,
+          "4": 5,
+          "5": 6,
+          "6": 7
+        },
+        "uniform_prefix_rank": 13
+      }
+    ],
+    "violations": 0
+  },
+  "previous_round_commit": null,
+  "previous_round_witness_sha256": "fb18b21d502bf4957ad88d25aba07ae015970962e3a79aca39d33a4d05dfa093",
+  "round": 32,
+  "scope": {
+    "all_positive_integer_m": true,
+    "arbitrary_nonempty_type_set_with_finite_geometric_envelope": true,
+    "arbitrary_positive_coefficients_under_envelope": true,
+    "executable_q": "integer q >= 2 with rational coefficients and envelope",
+    "finite_audits_replace_general_proof": false,
+    "mathematical_q": "real q > 1",
+    "optimal_root_envelope_required": false
+  },
+  "source_sha256": {
+    "branch01_gaussian_active_window": "f475b9017b4f849082eca49b799a8d8fb56bd51f177103ebed7f9cda0cde98d8",
+    "branch01_gaussian_infinite_offset": "aca365d93a372547f7ce9218cfa91f54cd1f56e9eeaedf6151f945c681938b7f",
+    "branch01_gaussian_limit_offset": "6721de0ef63eaaee291e09a1cb47b4595c0a6d2309c0f2fafd27daa12df31da3",
+    "branch01_gaussian_offset_onset": "8373a06096bb364a3ebbffcf1fca2cac07b442bbd553b390c7163253b26106dc",
+    "branch01_gaussian_pointwise_window": "4b3ae0c02a9546f0c6d17a51a798d3bdff4b7d25b37299498a7cb227298262d0",
+    "branch01_gaussian_second_model": "301a320d044810c55c585d12164312241dc7dfdea0bf992323bbf4d54388f10b",
+    "branch01_gaussian_uniform_prefix": "e585b005703f8b93ea0b98d39df672efc0230b6a6385794ffbcb7ee7b817d729"
+  },
+  "theorem_ids": [
+    "B01-T106"
+  ],
+  "theorem_status": {
+    "gaussian_arbitrary_family_active_window_rank_classified": true,
+    "gaussian_arbitrary_family_uniform_finite_representation_classified": false,
+    "gaussian_arbitrary_infinite_coefficient_sequence_classified": false,
+    "gaussian_finite_root_family_uniform_finite_prefix_classified": true,
+    "gaussian_infinite_family_pointwise_first_rank_classified": true,
+    "gaussian_infinite_root_envelope_classified": false,
+    "gaussian_minimal_family_onset_classified": false,
+    "original_problem_solved": false,
+    "second_independent_model_pointwise_first_rank_classified": true
+  },
+  "violations": 0
+}

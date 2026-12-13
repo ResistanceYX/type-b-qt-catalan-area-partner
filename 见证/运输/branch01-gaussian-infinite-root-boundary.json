@@ -1,0 +1,946 @@
+{
+  "claim_ids": [
+    "B01-T108",
+    "B01-T109"
+  ],
+  "claims": [
+    "An explicit infinite-root Gaussian family with a saturated first type has rank 2m-1 for every m and is represented by the singleton prefix {1}.",
+    "For A_d=q^(d^3), the full rank is exactly m^2+m after the explicit product-margin onset, so no fixed finite prefix can represent the family eventually."
+  ],
+  "construction_boundary": "Uses only proved formulas and exponent margins; direct active-family scans and Gaussian-ratio evaluations are finite audits; no saved target or solver fitting.",
+  "independent_verifier": "测试/只读分支01第034轮高斯无限根边界验证.py",
+  "main_module": "src/typeb/transport/branch01_gaussian_infinite_root_boundary.py",
+  "no_git_metadata": "NO_GIT_METADATA: local commit not performed",
+  "previous_round_commit": null,
+  "previous_round_witness": "见证/运输/branch01-gaussian-minimal-onset.json",
+  "previous_round_witness_sha256": "85c8d7a88c4fc57284024abe7a6c1679c795bd640598f2b3d5d0796f7f1846cc",
+  "result": {
+    "finite_prefix_obstruction_replays": [
+      {
+        "m": 8,
+        "prefix_rank": 16,
+        "prefix_types": [
+          1
+        ],
+        "q": 2,
+        "quadratic_rank": 72,
+        "strict_gap": 56
+      },
+      {
+        "m": 8,
+        "prefix_rank": 18,
+        "prefix_types": [
+          2
+        ],
+        "q": 2,
+        "quadratic_rank": 72,
+        "strict_gap": 54
+      },
+      {
+        "m": 8,
+        "prefix_rank": 22,
+        "prefix_types": [
+          3
+        ],
+        "q": 2,
+        "quadratic_rank": 72,
+        "strict_gap": 50
+      },
+      {
+        "m": 8,
+        "prefix_rank": 28,
+        "prefix_types": [
+          4
+        ],
+        "q": 2,
+        "quadratic_rank": 72,
+        "strict_gap": 44
+      },
+      {
+        "m": 8,
+        "prefix_rank": 18,
+        "prefix_types": [
+          1,
+          2
+        ],
+        "q": 2,
+        "quadratic_rank": 72,
+        "strict_gap": 54
+      },
+      {
+        "m": 8,
+        "prefix_rank": 22,
+        "prefix_types": [
+          1,
+          3
+        ],
+        "q": 2,
+        "quadratic_rank": 72,
+        "strict_gap": 50
+      },
+      {
+        "m": 8,
+        "prefix_rank": 28,
+        "prefix_types": [
+          1,
+          4
+        ],
+        "q": 2,
+        "quadratic_rank": 72,
+        "strict_gap": 44
+      },
+      {
+        "m": 8,
+        "prefix_rank": 22,
+        "prefix_types": [
+          2,
+          3
+        ],
+        "q": 2,
+        "quadratic_rank": 72,
+        "strict_gap": 50
+      },
+      {
+        "m": 8,
+        "prefix_rank": 28,
+        "prefix_types": [
+          2,
+          4
+        ],
+        "q": 2,
+        "quadratic_rank": 72,
+        "strict_gap": 44
+      },
+      {
+        "m": 8,
+        "prefix_rank": 28,
+        "prefix_types": [
+          3,
+          4
+        ],
+        "q": 2,
+        "quadratic_rank": 72,
+        "strict_gap": 44
+      },
+      {
+        "m": 8,
+        "prefix_rank": 22,
+        "prefix_types": [
+          1,
+          2,
+          3
+        ],
+        "q": 2,
+        "quadratic_rank": 72,
+        "strict_gap": 50
+      },
+      {
+        "m": 8,
+        "prefix_rank": 28,
+        "prefix_types": [
+          1,
+          2,
+          4
+        ],
+        "q": 2,
+        "quadratic_rank": 72,
+        "strict_gap": 44
+      },
+      {
+        "m": 8,
+        "prefix_rank": 28,
+        "prefix_types": [
+          1,
+          3,
+          4
+        ],
+        "q": 2,
+        "quadratic_rank": 72,
+        "strict_gap": 44
+      },
+      {
+        "m": 8,
+        "prefix_rank": 28,
+        "prefix_types": [
+          2,
+          3,
+          4
+        ],
+        "q": 2,
+        "quadratic_rank": 72,
+        "strict_gap": 44
+      },
+      {
+        "m": 8,
+        "prefix_rank": 28,
+        "prefix_types": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "q": 2,
+        "quadratic_rank": 72,
+        "strict_gap": 44
+      },
+      {
+        "m": 8,
+        "prefix_rank": 16,
+        "prefix_types": [
+          1
+        ],
+        "q": 3,
+        "quadratic_rank": 72,
+        "strict_gap": 56
+      },
+      {
+        "m": 8,
+        "prefix_rank": 18,
+        "prefix_types": [
+          2
+        ],
+        "q": 3,
+        "quadratic_rank": 72,
+        "strict_gap": 54
+      },
+      {
+        "m": 8,
+        "prefix_rank": 22,
+        "prefix_types": [
+          3
+        ],
+        "q": 3,
+        "quadratic_rank": 72,
+        "strict_gap": 50
+      },
+      {
+        "m": 8,
+        "prefix_rank": 28,
+        "prefix_types": [
+          4
+        ],
+        "q": 3,
+        "quadratic_rank": 72,
+        "strict_gap": 44
+      },
+      {
+        "m": 8,
+        "prefix_rank": 18,
+        "prefix_types": [
+          1,
+          2
+        ],
+        "q": 3,
+        "quadratic_rank": 72,
+        "strict_gap": 54
+      },
+      {
+        "m": 8,
+        "prefix_rank": 22,
+        "prefix_types": [
+          1,
+          3
+        ],
+        "q": 3,
+        "quadratic_rank": 72,
+        "strict_gap": 50
+      },
+      {
+        "m": 8,
+        "prefix_rank": 28,
+        "prefix_types": [
+          1,
+          4
+        ],
+        "q": 3,
+        "quadratic_rank": 72,
+        "strict_gap": 44
+      },
+      {
+        "m": 8,
+        "prefix_rank": 22,
+        "prefix_types": [
+          2,
+          3
+        ],
+        "q": 3,
+        "quadratic_rank": 72,
+        "strict_gap": 50
+      },
+      {
+        "m": 8,
+        "prefix_rank": 28,
+        "prefix_types": [
+          2,
+          4
+        ],
+        "q": 3,
+        "quadratic_rank": 72,
+        "strict_gap": 44
+      },
+      {
+        "m": 8,
+        "prefix_rank": 28,
+        "prefix_types": [
+          3,
+          4
+        ],
+        "q": 3,
+        "quadratic_rank": 72,
+        "strict_gap": 44
+      },
+      {
+        "m": 8,
+        "prefix_rank": 22,
+        "prefix_types": [
+          1,
+          2,
+          3
+        ],
+        "q": 3,
+        "quadratic_rank": 72,
+        "strict_gap": 50
+      },
+      {
+        "m": 8,
+        "prefix_rank": 28,
+        "prefix_types": [
+          1,
+          2,
+          4
+        ],
+        "q": 3,
+        "quadratic_rank": 72,
+        "strict_gap": 44
+      },
+      {
+        "m": 8,
+        "prefix_rank": 28,
+        "prefix_types": [
+          1,
+          3,
+          4
+        ],
+        "q": 3,
+        "quadratic_rank": 72,
+        "strict_gap": 44
+      },
+      {
+        "m": 8,
+        "prefix_rank": 28,
+        "prefix_types": [
+          2,
+          3,
+          4
+        ],
+        "q": 3,
+        "quadratic_rank": 72,
+        "strict_gap": 44
+      },
+      {
+        "m": 8,
+        "prefix_rank": 28,
+        "prefix_types": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "q": 3,
+        "quadratic_rank": 72,
+        "strict_gap": 44
+      }
+    ],
+    "finite_prefix_subset_obstructions": 30,
+    "model_certificates": {
+      "2": {
+        "positive_margin": 2,
+        "product_lower_bound": "5080387969125/17592186044416",
+        "root_replays": {
+          "degrees": [
+            2,
+            3,
+            4,
+            6,
+            8
+          ],
+          "positive_log_q_roots": [
+            "0",
+            "4/3",
+            "5/2",
+            "14/3",
+            "27/4"
+          ],
+          "positive_unbounded_proof": "d-1-margin/d tends to infinity",
+          "quadratic_log_q_roots": [
+            "4",
+            "9",
+            "16",
+            "36",
+            "64"
+          ],
+          "quadratic_unbounded_proof": "d^2 tends to infinity"
+        },
+        "strict_margin_value": "5080387969125/4398046511104"
+      },
+      "3": {
+        "positive_margin": 1,
+        "product_lower_bound": "551595862296749670400/984770902183611232881",
+        "root_replays": {
+          "degrees": [
+            2,
+            3,
+            4,
+            6,
+            8
+          ],
+          "positive_log_q_roots": [
+            "1/2",
+            "5/3",
+            "11/4",
+            "29/6",
+            "55/8"
+          ],
+          "positive_unbounded_proof": "d-1-margin/d tends to infinity",
+          "quadratic_log_q_roots": [
+            "4",
+            "9",
+            "16",
+            "36",
+            "64"
+          ],
+          "quadratic_unbounded_proof": "d^2 tends to infinity"
+        },
+        "strict_margin_value": "551595862296749670400/328256967394537077627"
+      },
+      "5": {
+        "positive_margin": 1,
+        "product_lower_bound": "4321991558931475280381897342976/5684341886080801486968994140625",
+        "root_replays": {
+          "degrees": [
+            2,
+            3,
+            4,
+            6,
+            8
+          ],
+          "positive_log_q_roots": [
+            "1/2",
+            "5/3",
+            "11/4",
+            "29/6",
+            "55/8"
+          ],
+          "positive_unbounded_proof": "d-1-margin/d tends to infinity",
+          "quadratic_log_q_roots": [
+            "4",
+            "9",
+            "16",
+            "36",
+            "64"
+          ],
+          "quadratic_unbounded_proof": "d^2 tends to infinity"
+        },
+        "strict_margin_value": "4321991558931475280381897342976/1136868377216160297393798828125"
+      }
+    },
+    "positive_active_type_pass_checks": 234,
+    "positive_direct_rank_checks": 36,
+    "positive_rank_replays": [
+      {
+        "constructed_rank": 1,
+        "direct_rank": 1,
+        "m": 1,
+        "margin": 2,
+        "q": 2,
+        "single_type_prefix_rank": 1
+      },
+      {
+        "constructed_rank": 3,
+        "direct_rank": 3,
+        "m": 2,
+        "margin": 2,
+        "q": 2,
+        "single_type_prefix_rank": 3
+      },
+      {
+        "constructed_rank": 5,
+        "direct_rank": 5,
+        "m": 3,
+        "margin": 2,
+        "q": 2,
+        "single_type_prefix_rank": 5
+      },
+      {
+        "constructed_rank": 7,
+        "direct_rank": 7,
+        "m": 4,
+        "margin": 2,
+        "q": 2,
+        "single_type_prefix_rank": 7
+      },
+      {
+        "constructed_rank": 9,
+        "direct_rank": 9,
+        "m": 5,
+        "margin": 2,
+        "q": 2,
+        "single_type_prefix_rank": 9
+      },
+      {
+        "constructed_rank": 11,
+        "direct_rank": 11,
+        "m": 6,
+        "margin": 2,
+        "q": 2,
+        "single_type_prefix_rank": 11
+      },
+      {
+        "constructed_rank": 13,
+        "direct_rank": 13,
+        "m": 7,
+        "margin": 2,
+        "q": 2,
+        "single_type_prefix_rank": 13
+      },
+      {
+        "constructed_rank": 15,
+        "direct_rank": 15,
+        "m": 8,
+        "margin": 2,
+        "q": 2,
+        "single_type_prefix_rank": 15
+      },
+      {
+        "constructed_rank": 17,
+        "direct_rank": 17,
+        "m": 9,
+        "margin": 2,
+        "q": 2,
+        "single_type_prefix_rank": 17
+      },
+      {
+        "constructed_rank": 19,
+        "direct_rank": 19,
+        "m": 10,
+        "margin": 2,
+        "q": 2,
+        "single_type_prefix_rank": 19
+      },
+      {
+        "constructed_rank": 21,
+        "direct_rank": 21,
+        "m": 11,
+        "margin": 2,
+        "q": 2,
+        "single_type_prefix_rank": 21
+      },
+      {
+        "constructed_rank": 23,
+        "direct_rank": 23,
+        "m": 12,
+        "margin": 2,
+        "q": 2,
+        "single_type_prefix_rank": 23
+      },
+      {
+        "constructed_rank": 1,
+        "direct_rank": 1,
+        "m": 1,
+        "margin": 1,
+        "q": 3,
+        "single_type_prefix_rank": 1
+      },
+      {
+        "constructed_rank": 3,
+        "direct_rank": 3,
+        "m": 2,
+        "margin": 1,
+        "q": 3,
+        "single_type_prefix_rank": 3
+      },
+      {
+        "constructed_rank": 5,
+        "direct_rank": 5,
+        "m": 3,
+        "margin": 1,
+        "q": 3,
+        "single_type_prefix_rank": 5
+      },
+      {
+        "constructed_rank": 7,
+        "direct_rank": 7,
+        "m": 4,
+        "margin": 1,
+        "q": 3,
+        "single_type_prefix_rank": 7
+      },
+      {
+        "constructed_rank": 9,
+        "direct_rank": 9,
+        "m": 5,
+        "margin": 1,
+        "q": 3,
+        "single_type_prefix_rank": 9
+      },
+      {
+        "constructed_rank": 11,
+        "direct_rank": 11,
+        "m": 6,
+        "margin": 1,
+        "q": 3,
+        "single_type_prefix_rank": 11
+      },
+      {
+        "constructed_rank": 13,
+        "direct_rank": 13,
+        "m": 7,
+        "margin": 1,
+        "q": 3,
+        "single_type_prefix_rank": 13
+      },
+      {
+        "constructed_rank": 15,
+        "direct_rank": 15,
+        "m": 8,
+        "margin": 1,
+        "q": 3,
+        "single_type_prefix_rank": 15
+      },
+      {
+        "constructed_rank": 17,
+        "direct_rank": 17,
+        "m": 9,
+        "margin": 1,
+        "q": 3,
+        "single_type_prefix_rank": 17
+      },
+      {
+        "constructed_rank": 19,
+        "direct_rank": 19,
+        "m": 10,
+        "margin": 1,
+        "q": 3,
+        "single_type_prefix_rank": 19
+      },
+      {
+        "constructed_rank": 21,
+        "direct_rank": 21,
+        "m": 11,
+        "margin": 1,
+        "q": 3,
+        "single_type_prefix_rank": 21
+      },
+      {
+        "constructed_rank": 23,
+        "direct_rank": 23,
+        "m": 12,
+        "margin": 1,
+        "q": 3,
+        "single_type_prefix_rank": 23
+      },
+      {
+        "constructed_rank": 1,
+        "direct_rank": 1,
+        "m": 1,
+        "margin": 1,
+        "q": 5,
+        "single_type_prefix_rank": 1
+      },
+      {
+        "constructed_rank": 3,
+        "direct_rank": 3,
+        "m": 2,
+        "margin": 1,
+        "q": 5,
+        "single_type_prefix_rank": 3
+      },
+      {
+        "constructed_rank": 5,
+        "direct_rank": 5,
+        "m": 3,
+        "margin": 1,
+        "q": 5,
+        "single_type_prefix_rank": 5
+      },
+      {
+        "constructed_rank": 7,
+        "direct_rank": 7,
+        "m": 4,
+        "margin": 1,
+        "q": 5,
+        "single_type_prefix_rank": 7
+      },
+      {
+        "constructed_rank": 9,
+        "direct_rank": 9,
+        "m": 5,
+        "margin": 1,
+        "q": 5,
+        "single_type_prefix_rank": 9
+      },
+      {
+        "constructed_rank": 11,
+        "direct_rank": 11,
+        "m": 6,
+        "margin": 1,
+        "q": 5,
+        "single_type_prefix_rank": 11
+      },
+      {
+        "constructed_rank": 13,
+        "direct_rank": 13,
+        "m": 7,
+        "margin": 1,
+        "q": 5,
+        "single_type_prefix_rank": 13
+      },
+      {
+        "constructed_rank": 15,
+        "direct_rank": 15,
+        "m": 8,
+        "margin": 1,
+        "q": 5,
+        "single_type_prefix_rank": 15
+      },
+      {
+        "constructed_rank": 17,
+        "direct_rank": 17,
+        "m": 9,
+        "margin": 1,
+        "q": 5,
+        "single_type_prefix_rank": 17
+      },
+      {
+        "constructed_rank": 19,
+        "direct_rank": 19,
+        "m": 10,
+        "margin": 1,
+        "q": 5,
+        "single_type_prefix_rank": 19
+      },
+      {
+        "constructed_rank": 21,
+        "direct_rank": 21,
+        "m": 11,
+        "margin": 1,
+        "q": 5,
+        "single_type_prefix_rank": 21
+      },
+      {
+        "constructed_rank": 23,
+        "direct_rank": 23,
+        "m": 12,
+        "margin": 1,
+        "q": 5,
+        "single_type_prefix_rank": 23
+      }
+    ],
+    "positive_single_type_prefix_checks": 36,
+    "quadratic_active_type_pass_checks": 109,
+    "quadratic_direct_rank_checks": 20,
+    "quadratic_exact_formula_checks": 19,
+    "quadratic_nonlatest_margin_checks": 90,
+    "quadratic_preonset_audit_rows": 1,
+    "quadratic_previous_rank_failure_checks": 19,
+    "quadratic_rank_replays": [
+      {
+        "certified": false,
+        "constructed_rank": null,
+        "direct_rank": 2,
+        "latest_previous_ratio": null,
+        "m": 1,
+        "margin": 2,
+        "q": 2
+      },
+      {
+        "certified": true,
+        "constructed_rank": 6,
+        "direct_rank": 6,
+        "latest_previous_ratio": "155",
+        "m": 2,
+        "margin": 2,
+        "q": 2
+      },
+      {
+        "certified": true,
+        "constructed_rank": 12,
+        "direct_rank": 12,
+        "latest_previous_ratio": "50955971",
+        "m": 3,
+        "margin": 2,
+        "q": 2
+      },
+      {
+        "certified": true,
+        "constructed_rank": 20,
+        "direct_rank": 20,
+        "latest_previous_ratio": "3747802679431278579",
+        "m": 4,
+        "margin": 2,
+        "q": 2
+      },
+      {
+        "certified": true,
+        "constructed_rank": 30,
+        "direct_rank": 30,
+        "latest_previous_ratio": "4460434249960202694969787836120595027",
+        "m": 5,
+        "margin": 2,
+        "q": 2
+      },
+      {
+        "certified": true,
+        "constructed_rank": 42,
+        "direct_rank": 42,
+        "latest_previous_ratio": "5609397302150403597860786981942387374841381777003946815782797075",
+        "m": 6,
+        "margin": 2,
+        "q": 2
+      },
+      {
+        "certified": true,
+        "constructed_rank": 56,
+        "direct_rank": 56,
+        "latest_previous_ratio": "480952186716307148626446839756404331557844039615461849477893494436044445052578447433668684874481043603",
+        "m": 7,
+        "margin": 2,
+        "q": 2
+      },
+      {
+        "certified": true,
+        "constructed_rank": 72,
+        "direct_rank": 72,
+        "latest_previous_ratio": "180651245468735707950150224306689053543754809839995242397643670711051421283740533837351105151502644928521936657193522864213769075915981651027379139517331",
+        "m": 8,
+        "margin": 2,
+        "q": 2
+      },
+      {
+        "certified": true,
+        "constructed_rank": 90,
+        "direct_rank": 90,
+        "latest_previous_ratio": "19062027174917625711562686173583949569928186918100187127655857593024368928077764834950124455137379048757796749615374128934317514436619919155598347414928689839978092667475477775555825506123485523936425336658858195632531",
+        "m": 9,
+        "margin": 2,
+        "q": 2
+      },
+      {
+        "certified": true,
+        "constructed_rank": 110,
+        "direct_rank": 110,
+        "latest_previous_ratio": "36198638529300066291679292807079020469429472694549325418270625139004495413705528315414903162243470179744315901411504225959690080957451267822041323200195052151869455347978360704428788015129437507362341631118391912013781027712644524643578163577690757207109048135315479355594662328626925090968442473875",
+        "m": 10,
+        "margin": 2,
+        "q": 2
+      },
+      {
+        "certified": true,
+        "constructed_rank": 2,
+        "direct_rank": 2,
+        "latest_previous_ratio": "1",
+        "m": 1,
+        "margin": 1,
+        "q": 3
+      },
+      {
+        "certified": true,
+        "constructed_rank": 6,
+        "direct_rank": 6,
+        "latest_previous_ratio": "1210",
+        "m": 2,
+        "margin": 1,
+        "q": 3
+      },
+      {
+        "certified": true,
+        "constructed_rank": 12,
+        "direct_rank": 12,
+        "latest_previous_ratio": "494894285941",
+        "m": 3,
+        "margin": 1,
+        "q": 3
+      },
+      {
+        "certified": true,
+        "constructed_rank": 20,
+        "direct_rank": 20,
+        "latest_previous_ratio": "75215006575885931519565302404",
+        "m": 4,
+        "margin": 1,
+        "q": 3
+      },
+      {
+        "certified": true,
+        "constructed_rank": 30,
+        "direct_rank": 30,
+        "latest_previous_ratio": "3201626776992214873598160217399790621378479158829937915467",
+        "m": 5,
+        "margin": 1,
+        "q": 3
+      },
+      {
+        "certified": true,
+        "constructed_rank": 42,
+        "direct_rank": 42,
+        "latest_previous_ratio": "27982066046641856032099647682115310266266237089834289690401397237688112996596275213714497911755600900",
+        "m": 6,
+        "margin": 1,
+        "q": 3
+      },
+      {
+        "certified": true,
+        "constructed_rank": 56,
+        "direct_rank": 56,
+        "latest_previous_ratio": "36673849416377017466945032260183416303066134124829822523114835824719274239026834498616084740079626065552026259267047622641877154756869407397057269131543919329293",
+        "m": 7,
+        "margin": 1,
+        "q": 3
+      },
+      {
+        "certified": true,
+        "constructed_rank": 72,
+        "direct_rank": 72,
+        "latest_previous_ratio": "5257671994830333718580901101098671414706215649180640603156261555859771080270225594024056267614196504012998914074655619001180632703590045218587439170713071670798524847654005855759348183065244996053208600869595827075866324861086271738201824776",
+        "m": 8,
+        "margin": 1,
+        "q": 3
+      },
+      {
+        "certified": true,
+        "constructed_rank": 90,
+        "direct_rank": 90,
+        "latest_previous_ratio": "60118283648607305165376877631897311177108863795803720366802474919084493621125751695706601331632418157061433563635488937580912674447063847246492078154304853195357395336097677146766372220799324847539384716846822915895152630019776213259517948386389920270339129024474476687607405680026628797625523357684907943761265109230003655786349880592955981031",
+        "m": 9,
+        "margin": 1,
+        "q": 3
+      },
+      {
+        "certified": true,
+        "constructed_rank": 110,
+        "direct_rank": 110,
+        "latest_previous_ratio": "39971707650162594970683782079977230660555812262672245256220382773751037941759590495265310566916086167873034617832807866300758083263269067879727804522168327614550776878964503529113155498519362035007715588510915297586362786842186665348057791213541815814645001937456292731132648211949868573802686058144025265679806831514995963845833909120622739931913053413415041380424600224610404813344990157805519256750721784616216826088059775284296222630374558323097397567702190464888957750",
+        "m": 10,
+        "margin": 1,
+        "q": 3
+      }
+    ],
+    "root_growth_certificate_sets": 3,
+    "scope": {
+      "executable_q": "integer q >= 2 with exact rational arithmetic",
+      "finite_geometric_envelope_is_necessary_for_prefix": false,
+      "general_activation_criterion_classified": false,
+      "general_infinite_root_classified": false,
+      "mathematical_q": "real q > 1",
+      "original_problem_solved": false,
+      "positive_model_all_m": true,
+      "positive_model_single_type_prefix": true,
+      "quadratic_model_eventual_exact_rank": true,
+      "quadratic_model_has_fixed_finite_prefix": false
+    },
+    "violations": 0
+  },
+  "round": 34,
+  "schema": "typeb.branch01.gaussian.infinite-root-boundary.witness.v1",
+  "theorem": "文档/分支01/定理/高斯无限根固定前缀的正反边界.md"
+}

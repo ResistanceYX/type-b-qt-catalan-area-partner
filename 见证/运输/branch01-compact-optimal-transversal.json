@@ -1,0 +1,483 @@
+{
+  "claim_ids": [
+    "B01-T135",
+    "B01-T136"
+  ],
+  "claims": [
+    "For every hypergraph on an arbitrary nonempty ground set whose edges are nonempty and finite, with arbitrary nonnegative real additive weights and finite global infimum mu, the global minimum is attained. Compactness of the product space, closedness of each finite-edge hitting constraint, and lower semicontinuity of the nonnegative sum give attainment without a finite essential basis. Every optimal transversal contains an inclusion-minimal optimal transversal, all excess vertices have zero weight, and conversely arbitrary zero-weight expansions of minimal optimal transversals give exactly the global optimal set. Thus the separate attainment hypothesis in round 46 is redundant for finite edges.",
+    "For arbitrary real q>1, disjoint edges {a_n,b_n} revealed at time n with weights q^(-n),2q^(-n) have attained unique global optimum q/(q-1) but infinite essential basis and infinite value, optimal-level, and full horizons; the initial left segment through T-1 has first blocking time T. With the single infinite edge N_0 and singleton costs q^(-(n+1)), the global infimum is zero but is not attained, so finite edges are indispensable. These are existence and boundary results, not algorithms for arbitrary infinite coefficient sequences."
+  ],
+  "construction_boundary": "Only explicit zero-weight expansions, equal-cost excess certificates, and exact geometric-sum certificates are constructed. Finite hypergraph, subset, and weight enumeration is separately named audit code. No saved target, solver, witness fitting, or coefficient search is used; compactness gives existence, not a uniform algorithm.",
+  "independent_verifier": "测试/只读分支01第047轮紧致最优横超验证.py",
+  "main_module": "src/typeb/transport/branch01_compact_optimal_transversal.py",
+  "no_git_metadata": "NO_GIT_METADATA: local commit not performed",
+  "previous_round_commit": null,
+  "previous_round_witness": "见证/运输/branch01-weighted-optimum-horizon.json",
+  "previous_round_witness_sha256": "3ab9aed05ab11116dd177453b25555a72ce14300b85c797ef9c70a3d2f6172c8",
+  "result": {
+    "finite_optimal_structure": {
+      "closure_candidate_count": 5140,
+      "examples": {
+        "empty_hypergraph_zero_weights": {
+          "global_minimizers": [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "global_optimum": 0,
+          "minimal_minimizers": [
+            []
+          ]
+        },
+        "positive_weights_no_zero_expansion": {
+          "global_minimizers": [
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          "global_optimum": 1,
+          "minimal_minimizers": [
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "finite_audits_replace_arbitrary_ground_set_proof": false,
+      "hypergraph_count": 138,
+      "minimal_minimizer_count": 3888,
+      "minimal_transversal_count": 4677,
+      "multiple_minimal_minimizer_instances": 345,
+      "multiple_minimizer_instances": 1246,
+      "nontrivial_zero_expansion_instances": 901,
+      "optimal_set_checks": 3534,
+      "optimal_witness_checks": 5140,
+      "positive_optimum_instances": 2790,
+      "positive_weight_excess_rejections": 1,
+      "subset_membership_checks": 27948,
+      "transversal_count": 10125,
+      "universe_sizes": [
+        1,
+        2,
+        3
+      ],
+      "violation_count": 0,
+      "weighted_instance_count": 3534,
+      "weights_audited": [
+        0,
+        1,
+        2
+      ],
+      "zero_optimum_instances": 744
+    },
+    "geometric_boundaries": {
+      "arbitrary_parameter": "real q>1",
+      "attainment_implies_finite_stabilization": false,
+      "finite_edge_hypothesis_removable": false,
+      "infinite_edge_checks": 15,
+      "infinite_edge_infimum_formula": "0",
+      "infinite_edge_models": [
+        {
+          "all_transversals_nonempty": true,
+          "edge_finite": false,
+          "global_infimum": "0",
+          "global_minimum_attained": false,
+          "index": 0,
+          "next_singleton_cost": "1/4",
+          "q": "2",
+          "singleton_cost": "1/2"
+        },
+        {
+          "all_transversals_nonempty": true,
+          "edge_finite": false,
+          "global_infimum": "0",
+          "global_minimum_attained": false,
+          "index": 1,
+          "next_singleton_cost": "1/8",
+          "q": "2",
+          "singleton_cost": "1/4"
+        },
+        {
+          "all_transversals_nonempty": true,
+          "edge_finite": false,
+          "global_infimum": "0",
+          "global_minimum_attained": false,
+          "index": 2,
+          "next_singleton_cost": "1/16",
+          "q": "2",
+          "singleton_cost": "1/8"
+        },
+        {
+          "all_transversals_nonempty": true,
+          "edge_finite": false,
+          "global_infimum": "0",
+          "global_minimum_attained": false,
+          "index": 3,
+          "next_singleton_cost": "1/32",
+          "q": "2",
+          "singleton_cost": "1/16"
+        },
+        {
+          "all_transversals_nonempty": true,
+          "edge_finite": false,
+          "global_infimum": "0",
+          "global_minimum_attained": false,
+          "index": 4,
+          "next_singleton_cost": "1/64",
+          "q": "2",
+          "singleton_cost": "1/32"
+        },
+        {
+          "all_transversals_nonempty": true,
+          "edge_finite": false,
+          "global_infimum": "0",
+          "global_minimum_attained": false,
+          "index": 0,
+          "next_singleton_cost": "4/9",
+          "q": "3/2",
+          "singleton_cost": "2/3"
+        },
+        {
+          "all_transversals_nonempty": true,
+          "edge_finite": false,
+          "global_infimum": "0",
+          "global_minimum_attained": false,
+          "index": 1,
+          "next_singleton_cost": "8/27",
+          "q": "3/2",
+          "singleton_cost": "4/9"
+        },
+        {
+          "all_transversals_nonempty": true,
+          "edge_finite": false,
+          "global_infimum": "0",
+          "global_minimum_attained": false,
+          "index": 2,
+          "next_singleton_cost": "16/81",
+          "q": "3/2",
+          "singleton_cost": "8/27"
+        },
+        {
+          "all_transversals_nonempty": true,
+          "edge_finite": false,
+          "global_infimum": "0",
+          "global_minimum_attained": false,
+          "index": 3,
+          "next_singleton_cost": "32/243",
+          "q": "3/2",
+          "singleton_cost": "16/81"
+        },
+        {
+          "all_transversals_nonempty": true,
+          "edge_finite": false,
+          "global_infimum": "0",
+          "global_minimum_attained": false,
+          "index": 4,
+          "next_singleton_cost": "64/729",
+          "q": "3/2",
+          "singleton_cost": "32/243"
+        },
+        {
+          "all_transversals_nonempty": true,
+          "edge_finite": false,
+          "global_infimum": "0",
+          "global_minimum_attained": false,
+          "index": 0,
+          "next_singleton_cost": "1/25",
+          "q": "5",
+          "singleton_cost": "1/5"
+        },
+        {
+          "all_transversals_nonempty": true,
+          "edge_finite": false,
+          "global_infimum": "0",
+          "global_minimum_attained": false,
+          "index": 1,
+          "next_singleton_cost": "1/125",
+          "q": "5",
+          "singleton_cost": "1/25"
+        },
+        {
+          "all_transversals_nonempty": true,
+          "edge_finite": false,
+          "global_infimum": "0",
+          "global_minimum_attained": false,
+          "index": 2,
+          "next_singleton_cost": "1/625",
+          "q": "5",
+          "singleton_cost": "1/125"
+        },
+        {
+          "all_transversals_nonempty": true,
+          "edge_finite": false,
+          "global_infimum": "0",
+          "global_minimum_attained": false,
+          "index": 3,
+          "next_singleton_cost": "1/3125",
+          "q": "5",
+          "singleton_cost": "1/625"
+        },
+        {
+          "all_transversals_nonempty": true,
+          "edge_finite": false,
+          "global_infimum": "0",
+          "global_minimum_attained": false,
+          "index": 4,
+          "next_singleton_cost": "1/15625",
+          "q": "5",
+          "singleton_cost": "1/3125"
+        }
+      ],
+      "infinite_edge_singleton_cost_formula": "q^(-(n+1))",
+      "infinite_sets_enumerated": false,
+      "pair_model_checks": 15,
+      "pair_model_early_optimum_formula": "sum_{n=0}^{T-1}q^(-n)",
+      "pair_model_global_optimum_formula": "q/(q-1)",
+      "pair_model_tail_formula": "q^(1-T)/(q-1)",
+      "pair_models": [
+        {
+          "early_optimum": "1",
+          "early_witness_first_blocking_time": 1,
+          "essential_basis_finite": false,
+          "full_horizon": "infinity",
+          "global_minimizer_unique": true,
+          "global_minimum_attained_by_all_left_choices": true,
+          "global_optimum": "2",
+          "horizon": 1,
+          "optimal_level_horizon": "infinity",
+          "q": "2",
+          "remaining_tail": "1",
+          "value_horizon": "infinity"
+        },
+        {
+          "early_optimum": "3/2",
+          "early_witness_first_blocking_time": 2,
+          "essential_basis_finite": false,
+          "full_horizon": "infinity",
+          "global_minimizer_unique": true,
+          "global_minimum_attained_by_all_left_choices": true,
+          "global_optimum": "2",
+          "horizon": 2,
+          "optimal_level_horizon": "infinity",
+          "q": "2",
+          "remaining_tail": "1/2",
+          "value_horizon": "infinity"
+        },
+        {
+          "early_optimum": "7/4",
+          "early_witness_first_blocking_time": 3,
+          "essential_basis_finite": false,
+          "full_horizon": "infinity",
+          "global_minimizer_unique": true,
+          "global_minimum_attained_by_all_left_choices": true,
+          "global_optimum": "2",
+          "horizon": 3,
+          "optimal_level_horizon": "infinity",
+          "q": "2",
+          "remaining_tail": "1/4",
+          "value_horizon": "infinity"
+        },
+        {
+          "early_optimum": "15/8",
+          "early_witness_first_blocking_time": 4,
+          "essential_basis_finite": false,
+          "full_horizon": "infinity",
+          "global_minimizer_unique": true,
+          "global_minimum_attained_by_all_left_choices": true,
+          "global_optimum": "2",
+          "horizon": 4,
+          "optimal_level_horizon": "infinity",
+          "q": "2",
+          "remaining_tail": "1/8",
+          "value_horizon": "infinity"
+        },
+        {
+          "early_optimum": "31/16",
+          "early_witness_first_blocking_time": 5,
+          "essential_basis_finite": false,
+          "full_horizon": "infinity",
+          "global_minimizer_unique": true,
+          "global_minimum_attained_by_all_left_choices": true,
+          "global_optimum": "2",
+          "horizon": 5,
+          "optimal_level_horizon": "infinity",
+          "q": "2",
+          "remaining_tail": "1/16",
+          "value_horizon": "infinity"
+        },
+        {
+          "early_optimum": "1",
+          "early_witness_first_blocking_time": 1,
+          "essential_basis_finite": false,
+          "full_horizon": "infinity",
+          "global_minimizer_unique": true,
+          "global_minimum_attained_by_all_left_choices": true,
+          "global_optimum": "3",
+          "horizon": 1,
+          "optimal_level_horizon": "infinity",
+          "q": "3/2",
+          "remaining_tail": "2",
+          "value_horizon": "infinity"
+        },
+        {
+          "early_optimum": "5/3",
+          "early_witness_first_blocking_time": 2,
+          "essential_basis_finite": false,
+          "full_horizon": "infinity",
+          "global_minimizer_unique": true,
+          "global_minimum_attained_by_all_left_choices": true,
+          "global_optimum": "3",
+          "horizon": 2,
+          "optimal_level_horizon": "infinity",
+          "q": "3/2",
+          "remaining_tail": "4/3",
+          "value_horizon": "infinity"
+        },
+        {
+          "early_optimum": "19/9",
+          "early_witness_first_blocking_time": 3,
+          "essential_basis_finite": false,
+          "full_horizon": "infinity",
+          "global_minimizer_unique": true,
+          "global_minimum_attained_by_all_left_choices": true,
+          "global_optimum": "3",
+          "horizon": 3,
+          "optimal_level_horizon": "infinity",
+          "q": "3/2",
+          "remaining_tail": "8/9",
+          "value_horizon": "infinity"
+        },
+        {
+          "early_optimum": "65/27",
+          "early_witness_first_blocking_time": 4,
+          "essential_basis_finite": false,
+          "full_horizon": "infinity",
+          "global_minimizer_unique": true,
+          "global_minimum_attained_by_all_left_choices": true,
+          "global_optimum": "3",
+          "horizon": 4,
+          "optimal_level_horizon": "infinity",
+          "q": "3/2",
+          "remaining_tail": "16/27",
+          "value_horizon": "infinity"
+        },
+        {
+          "early_optimum": "211/81",
+          "early_witness_first_blocking_time": 5,
+          "essential_basis_finite": false,
+          "full_horizon": "infinity",
+          "global_minimizer_unique": true,
+          "global_minimum_attained_by_all_left_choices": true,
+          "global_optimum": "3",
+          "horizon": 5,
+          "optimal_level_horizon": "infinity",
+          "q": "3/2",
+          "remaining_tail": "32/81",
+          "value_horizon": "infinity"
+        },
+        {
+          "early_optimum": "1",
+          "early_witness_first_blocking_time": 1,
+          "essential_basis_finite": false,
+          "full_horizon": "infinity",
+          "global_minimizer_unique": true,
+          "global_minimum_attained_by_all_left_choices": true,
+          "global_optimum": "5/4",
+          "horizon": 1,
+          "optimal_level_horizon": "infinity",
+          "q": "5",
+          "remaining_tail": "1/4",
+          "value_horizon": "infinity"
+        },
+        {
+          "early_optimum": "6/5",
+          "early_witness_first_blocking_time": 2,
+          "essential_basis_finite": false,
+          "full_horizon": "infinity",
+          "global_minimizer_unique": true,
+          "global_minimum_attained_by_all_left_choices": true,
+          "global_optimum": "5/4",
+          "horizon": 2,
+          "optimal_level_horizon": "infinity",
+          "q": "5",
+          "remaining_tail": "1/20",
+          "value_horizon": "infinity"
+        },
+        {
+          "early_optimum": "31/25",
+          "early_witness_first_blocking_time": 3,
+          "essential_basis_finite": false,
+          "full_horizon": "infinity",
+          "global_minimizer_unique": true,
+          "global_minimum_attained_by_all_left_choices": true,
+          "global_optimum": "5/4",
+          "horizon": 3,
+          "optimal_level_horizon": "infinity",
+          "q": "5",
+          "remaining_tail": "1/100",
+          "value_horizon": "infinity"
+        },
+        {
+          "early_optimum": "156/125",
+          "early_witness_first_blocking_time": 4,
+          "essential_basis_finite": false,
+          "full_horizon": "infinity",
+          "global_minimizer_unique": true,
+          "global_minimum_attained_by_all_left_choices": true,
+          "global_optimum": "5/4",
+          "horizon": 4,
+          "optimal_level_horizon": "infinity",
+          "q": "5",
+          "remaining_tail": "1/500",
+          "value_horizon": "infinity"
+        },
+        {
+          "early_optimum": "781/625",
+          "early_witness_first_blocking_time": 5,
+          "essential_basis_finite": false,
+          "full_horizon": "infinity",
+          "global_minimizer_unique": true,
+          "global_minimum_attained_by_all_left_choices": true,
+          "global_optimum": "5/4",
+          "horizon": 5,
+          "optimal_level_horizon": "infinity",
+          "q": "5",
+          "remaining_tail": "1/2500",
+          "value_horizon": "infinity"
+        }
+      ]
+    },
+    "scope": {
+      "arbitrary_infinite_coefficient_sequence_algorithm_claimed": false,
+      "arbitrary_nonempty_finite_edges": true,
+      "arbitrary_nonempty_ground_set": true,
+      "arbitrary_nonnegative_real_weights": true,
+      "compactness_argument_is_constructive_algorithm": false,
+      "finite_audits_replace_general_proofs": false,
+      "finite_essential_basis_required_for_attainment": false,
+      "finite_global_infimum_implies_attainment": true,
+      "non_affine_eventual_rank_classified": false,
+      "optimal_set_is_zero_weight_expansion_of_minimal_minimizers": true,
+      "original_ballot_problem_solved": false,
+      "round046_attainment_hypothesis_is_redundant_for_finite_edges": true
+    },
+    "violation_count": 0
+  },
+  "round": 47,
+  "schema": "typeb.branch01.compact-optimal-transversal.witness.v1",
+  "theorem": "文档/分支01/定理/有限边横超的紧致达到性与零权扩张.md"
+}

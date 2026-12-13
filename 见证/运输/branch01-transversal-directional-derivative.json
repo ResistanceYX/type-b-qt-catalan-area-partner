@@ -1,0 +1,82 @@
+{
+  "claim_ids": [
+    "B01-T141",
+    "B01-T142"
+  ],
+  "claims": [
+    "On an arbitrary nonempty ground set, fix a hypergraph whose actual edges are nonempty and finite, and base weights with finite optimum. For every nonnegative ell-one direction v, the right derivative of the optimal value is the minimum of v(M) over base optimal transversals. Whenever w+t*v remains nonnegative on a two-sided interval, the left derivative is the maximum of v(M). Hence a two-sided derivative exists exactly when v is constant on the base optimal set, and always exists if the base minimizer is unique. The proof uses compactness, lower semicontinuity of base cost, and continuity of the ell-one direction cost; it does not assert convergence of minimizer selections.",
+    "For arbitrary positive c,r,R with r<R, one edge {a,b}, equal base costs c, and direction costs r,R give value c+t*r for t>=0 and c+t*R for -c/R<=t<=0, so the right and left derivatives are r and R with gap R-r. Separately, for arbitrary positive c,d, infinitely many pairs {p,a_n} with base costs c,0 and direction costs 0,d have finite-N right derivative N*d but infinite-support value c for every t>0 and base value 0; the secant is c/t and the right derivative is infinite. The direction has sup norm d but infinite ell-one norm, so the ell-one hypothesis is necessary for the finite derivative rule."
+  ],
+  "construction_boundary": "Only exact one-edge kink and finite-or-infinite common-point certificates are constructed. Finite hypergraph, subset, weight-direction, and secant enumeration is separately named audit code. No saved target, solver, witness fitting, or coefficient search is used; the general theorem covers arbitrary ground sets and nonnegative ell-one directions.",
+  "independent_verifier": "测试/只读分支01第050轮横超方向导数验证.py",
+  "main_module": "src/typeb/transport/branch01_transversal_directional_derivative.py",
+  "no_git_metadata": "NO_GIT_METADATA: local commit not performed",
+  "previous_round_commit": null,
+  "previous_round_witness": "见证/运输/branch01-weight-perturbation-stability.json",
+  "previous_round_witness_sha256": "2eac1683f53d63d7b16b944364d6d7f5e14d02bc204338f647d6c1dc7d507f53",
+  "result": {
+    "directional_derivative_theorem": {
+      "all_actual_edges_nonempty_and_finite": true,
+      "arbitrary_nonempty_ground_set": true,
+      "arbitrary_nonnegative_ell_one_direction": true,
+      "arbitrary_nonnegative_real_base_weights": true,
+      "direction_cost_is_continuous_on_product_space": true,
+      "left_derivative_rule": "maximum direction cost among base minimizers when two-sided admissible",
+      "minimizer_selection_convergence_claimed": false,
+      "right_derivative_rule": "minimum direction cost among base minimizers",
+      "two_sided_derivative_iff_direction_constant_on_base_minimizers": true,
+      "unique_base_minimizer_gives_two_sided_derivative": true
+    },
+    "finite_derivative_audit": {
+      "base_minimizer_total": 5140,
+      "baseline_instance_count": 3534,
+      "constant_on_base_optimal_count": 70396,
+      "direct_optimization_call_count": 125460,
+      "directional_gap_max": 6,
+      "final_left_minimizer_total": 33778,
+      "final_right_minimizer_total": 106723,
+      "finite_enumeration_replaces_general_proof": false,
+      "hypergraph_count": 138,
+      "left_eventual_minimizer_check_count": 27948,
+      "left_minimizer_set_change_count": 1820,
+      "left_secant_check_count": 27948,
+      "left_step_denominator_max": 7,
+      "nonconstant_on_base_optimal_count": 23582,
+      "right_direction_count": 93978,
+      "right_eventual_minimizer_check_count": 93978,
+      "right_minimizer_set_change_count": 23582,
+      "right_secant_check_count": 93978,
+      "right_step_denominator_max": 7,
+      "two_sided_admissible_direction_count": 27948,
+      "two_sided_kink_direction_count": 1820,
+      "two_sided_smooth_direction_count": 26128,
+      "unique_base_minimizer_instance_count": 2288,
+      "violation_count": 0
+    },
+    "non_ell_one_boundary": {
+      "bounded_sup_norm_direction_suffices": false,
+      "finite_N_right_derivative_rule": "N*d",
+      "infinite_right_derivative_possible": true,
+      "infinite_right_secant_rule": "c/t",
+      "mechanism_is_infinite_support_not_infinite_edges": true
+    },
+    "scope": {
+      "nonaffine_eventual_rank_classified": false,
+      "original_ballot_problem_solved": false,
+      "uniform_algorithm_for_arbitrary_infinite_inputs": false
+    },
+    "symbolic_boundaries": {
+      "finite_common_point_derivative_check_count": 25,
+      "finite_common_point_derivative_max": "25/2",
+      "infinite_common_point_derivative_check_count": 5,
+      "kink_check_count": 6,
+      "non_ell_one_direction_mechanism": "infinite support; sup norm need not bound cost derivatives",
+      "strict_kink_gap_min": "1",
+      "violation_count": 0
+    },
+    "violation_count": 0
+  },
+  "round": 50,
+  "schema": "typeb.branch01.transversal-directional-derivative.witness.v1",
+  "theorem": "文档/分支01/定理/有限边横超最优值的方向导数.md"
+}

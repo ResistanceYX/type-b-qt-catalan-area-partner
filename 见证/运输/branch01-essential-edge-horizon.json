@@ -1,0 +1,430 @@
+{
+  "claim_ids": [
+    "B01-T129",
+    "B01-T130"
+  ],
+  "claims": [
+    "On any finite nonempty universe with a nonempty order-zero terminal constraint and arbitrary nonempty timed constraints, let E be the inclusion-minimal global constraint basis and t_C the first occurrence of C in E. The prefix before a positive integer T has exactly the global hitting families, equivalently the same inclusion-minimal hitting sets, if and only if t_C<T for every C in E. The absolute optimal cutoff is 1+max_C t_C. If T is premature and C is missing, U\\C is early admissible but globally nonrepresenting, and every inclusion-minimal early admissible subfamily of it is an explicit premature witness. Earlier proper supersets cannot replace C.",
+    "For arbitrary real q>1, the Gaussian infinite-tied terminal model has unified universe {1,2}, global minimal representing families {1} and {2}, and every nonbaseline trace contains both vertices. Its order-zero terminal edge {1,2} is the only essential constraint, so the absolute optimal cutoff is 1, strictly below the purity-certified optimum 2. In the round-043 two-type family, the essential edges {1} and {2} first occur at orders 1 and b=M_2^sharp, so the same formula gives b+1 and preserves the sharpness of the pure upper bound. Integer-q finite rank scans audit these symbolic claims only."
+  ],
+  "construction_boundary": "Only explicit timed edges, inclusion normalization, first occurrences, and the complement of a missing essential edge construct the cutoff and failure certificate. Finite hitting-set searches, minimal-transversal comparisons, coefficient instances, and original Gaussian rank scans are separately named audits. No saved target, solver, or witness fitting is used.",
+  "independent_verifier": "测试/只读分支01第044轮本质约束边最优截断验证.py",
+  "main_module": "src/typeb/transport/branch01_essential_edge_horizon.py",
+  "no_git_metadata": "NO_GIT_METADATA: local commit not performed",
+  "previous_round_commit": null,
+  "previous_round_witness": "见证/运输/branch01-anchor-tail-cutoff.json",
+  "previous_round_witness_sha256": "4206efe30163c298934b46bb1a25bb9c75ffc299f90ee0baefc7584a6d55dd59",
+  "result": {
+    "abstract_temporal_hypergraphs": {
+      "audited_horizons": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "candidate_membership_checks": 18920,
+      "essential_transversal_involution_checks": 500,
+      "exact_horizon_checks": 1934,
+      "examples": {
+        "early_compression_through_redundant_supersets": {
+          "essential_edges": [
+            [
+              1
+            ]
+          ],
+          "first_occurrence_of_essential_edge": 0,
+          "global_minimal_basis": [
+            [
+              1
+            ]
+          ],
+          "optimal_horizon": 1,
+          "positive_edges_are_proper_supersets": true,
+          "terminal_edge": [
+            1
+          ],
+          "universe": [
+            1,
+            2
+          ]
+        },
+        "latest_essential_edge": {
+          "essential_edges": [
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "first_occurrences": {
+            "[1]": 1,
+            "[2]": 2
+          },
+          "global_minimal_basis": [
+            [
+              1,
+              2
+            ]
+          ],
+          "optimal_horizon": 3,
+          "premature_witness_at_T2": {
+            "first_occurrence": 2,
+            "horizon": 2,
+            "maximal_early_admissible_nonrepresenting_family": [
+              1
+            ],
+            "missing_essential_edge": [
+              2
+            ],
+            "proper_superset_cannot_replace_essential_edge": true
+          },
+          "terminal_edge": [
+            1,
+            2
+          ],
+          "universe": [
+            1,
+            2
+          ]
+        }
+      },
+      "finite_audits_replace_arbitrary_finite_universe_proof": false,
+      "horizon_checks": 2500,
+      "maximal_failure_certificate_checks": 566,
+      "optimal_horizon_one_count": 132,
+      "optimal_horizon_three_count": 198,
+      "optimal_horizon_two_count": 170,
+      "positive_order_presentations": "orders 1 and 2 are arbitrary; order 3 repeats order 2",
+      "premature_horizon_checks": 566,
+      "premature_minimal_witness_checks": 566,
+      "system_count": 500,
+      "universe_sizes": [
+        1,
+        2,
+        3
+      ],
+      "violation_count": 0
+    },
+    "gaussian_essential_horizons": {
+      "all_infinite_tied_absolute_optima_equal_one": true,
+      "all_two_type_absolute_optima_equal_purity_plus_one": true,
+      "arbitrary_real_q_infinite_tied_absolute_optimum": 1,
+      "arbitrary_real_q_infinite_tied_purity_certified_optimum": 2,
+      "arbitrary_real_q_infinite_tied_strict_pre_purity_compression": true,
+      "direct_attainer_checks": 53,
+      "direct_rank_order_checks": 53,
+      "direct_rank_value_checks": 193,
+      "finite_windows_replace_all_order_proof": false,
+      "horizon_checks": 61,
+      "infinite_tied_integer_q_model_count": 2,
+      "integer_q_rational_audit_only": true,
+      "model_count": 8,
+      "model_rows": [
+        {
+          "absolute_optimal_horizon": 3,
+          "direct_audit_last_order": 4,
+          "epsilon": "1/4",
+          "essential_edges": [
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "family": "round043_two_type",
+          "first_occurrences": {
+            "[1]": 1,
+            "[2]": 2
+          },
+          "global_minimal_basis": [
+            [
+              1,
+              2
+            ]
+          ],
+          "old_tail_start": 3,
+          "premature_maximal_failure_at_purity": {
+            "first_occurrence": 2,
+            "horizon": 2,
+            "maximal_early_admissible_nonrepresenting_family": [
+              1
+            ],
+            "missing_essential_edge": [
+              2
+            ],
+            "proper_superset_cannot_replace_essential_edge": true
+          },
+          "purity_start": 2,
+          "q": 2
+        },
+        {
+          "absolute_optimal_horizon": 3,
+          "direct_audit_last_order": 5,
+          "epsilon": "1/8",
+          "essential_edges": [
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "family": "round043_two_type",
+          "first_occurrences": {
+            "[1]": 1,
+            "[2]": 2
+          },
+          "global_minimal_basis": [
+            [
+              1,
+              2
+            ]
+          ],
+          "old_tail_start": 4,
+          "premature_maximal_failure_at_purity": {
+            "first_occurrence": 2,
+            "horizon": 2,
+            "maximal_early_admissible_nonrepresenting_family": [
+              1
+            ],
+            "missing_essential_edge": [
+              2
+            ],
+            "proper_superset_cannot_replace_essential_edge": true
+          },
+          "purity_start": 2,
+          "q": 2
+        },
+        {
+          "absolute_optimal_horizon": 3,
+          "direct_audit_last_order": 6,
+          "epsilon": "1/16",
+          "essential_edges": [
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "family": "round043_two_type",
+          "first_occurrences": {
+            "[1]": 1,
+            "[2]": 2
+          },
+          "global_minimal_basis": [
+            [
+              1,
+              2
+            ]
+          ],
+          "old_tail_start": 5,
+          "premature_maximal_failure_at_purity": {
+            "first_occurrence": 2,
+            "horizon": 2,
+            "maximal_early_admissible_nonrepresenting_family": [
+              1
+            ],
+            "missing_essential_edge": [
+              2
+            ],
+            "proper_superset_cannot_replace_essential_edge": true
+          },
+          "purity_start": 2,
+          "q": 2
+        },
+        {
+          "absolute_optimal_horizon": 3,
+          "direct_audit_last_order": 8,
+          "epsilon": "1/64",
+          "essential_edges": [
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "family": "round043_two_type",
+          "first_occurrences": {
+            "[1]": 1,
+            "[2]": 2
+          },
+          "global_minimal_basis": [
+            [
+              1,
+              2
+            ]
+          ],
+          "old_tail_start": 7,
+          "premature_maximal_failure_at_purity": {
+            "first_occurrence": 2,
+            "horizon": 2,
+            "maximal_early_admissible_nonrepresenting_family": [
+              1
+            ],
+            "missing_essential_edge": [
+              2
+            ],
+            "proper_superset_cannot_replace_essential_edge": true
+          },
+          "purity_start": 2,
+          "q": 2
+        },
+        {
+          "absolute_optimal_horizon": 3,
+          "direct_audit_last_order": 6,
+          "epsilon": "1/100",
+          "essential_edges": [
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "family": "round043_two_type",
+          "first_occurrences": {
+            "[1]": 1,
+            "[2]": 2
+          },
+          "global_minimal_basis": [
+            [
+              1,
+              2
+            ]
+          ],
+          "old_tail_start": 5,
+          "premature_maximal_failure_at_purity": {
+            "first_occurrence": 2,
+            "horizon": 2,
+            "maximal_early_admissible_nonrepresenting_family": [
+              1
+            ],
+            "missing_essential_edge": [
+              2
+            ],
+            "proper_superset_cannot_replace_essential_edge": true
+          },
+          "purity_start": 2,
+          "q": 3
+        },
+        {
+          "absolute_optimal_horizon": 3,
+          "direct_audit_last_order": 8,
+          "epsilon": "1/1000",
+          "essential_edges": [
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "family": "round043_two_type",
+          "first_occurrences": {
+            "[1]": 1,
+            "[2]": 2
+          },
+          "global_minimal_basis": [
+            [
+              1,
+              2
+            ]
+          ],
+          "old_tail_start": 7,
+          "premature_maximal_failure_at_purity": {
+            "first_occurrence": 2,
+            "horizon": 2,
+            "maximal_early_admissible_nonrepresenting_family": [
+              1
+            ],
+            "missing_essential_edge": [
+              2
+            ],
+            "proper_superset_cannot_replace_essential_edge": true
+          },
+          "purity_start": 2,
+          "q": 3
+        },
+        {
+          "absolute_optimal_horizon": 1,
+          "direct_audit_last_order": 8,
+          "essential_edges": [
+            [
+              1,
+              2
+            ]
+          ],
+          "family": "infinite_tied_terminal",
+          "first_occurrences": {
+            "[1, 2]": 0
+          },
+          "global_minimal_basis": [
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "old_tail_start": 2,
+          "purity_start": 2,
+          "q": 2
+        },
+        {
+          "absolute_optimal_horizon": 1,
+          "direct_audit_last_order": 8,
+          "essential_edges": [
+            [
+              1,
+              2
+            ]
+          ],
+          "family": "infinite_tied_terminal",
+          "first_occurrences": {
+            "[1, 2]": 0
+          },
+          "global_minimal_basis": [
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "old_tail_start": 2,
+          "purity_start": 2,
+          "q": 3
+        }
+      ],
+      "premature_horizon_checks": 12,
+      "pure_certificate_horizon_is_not_always_absolute": true,
+      "round043_family_absolute_optimum_formula": "b+1 for every b=M_2^sharp",
+      "round043_two_type_model_count": 6,
+      "round043_upper_bound_remains_sharp": true,
+      "singleton_representation_rank_checks": 32,
+      "violation_count": 0
+    },
+    "scope": {
+      "arbitrary_infinite_coefficient_sequence_algorithm_claimed": false,
+      "essential_first_occurrence_formula_proved": true,
+      "finite_audits_replace_general_proofs": false,
+      "non_affine_eventual_rank_classified": false,
+      "optimal_horizon_range": "every positive integer T",
+      "original_ballot_problem_solved": false,
+      "premature_maximal_failure_witness_proved": true,
+      "round038_pre_purity_tail_horizon_classified_under_finite_timed_certificate": true,
+      "round043_pure_certificate_bounds_preserved": true,
+      "round043_pure_horizon_always_absolute": false,
+      "timed_constraint_universe": "arbitrary finite nonempty universe"
+    },
+    "violation_count": 0
+  },
+  "round": 44,
+  "schema": "typeb.branch01.essential-edge-horizon.witness.v1",
+  "theorem": "文档/分支01/定理/计时超图的本质约束基与绝对最优截断.md"
+}

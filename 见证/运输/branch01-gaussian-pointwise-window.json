@@ -1,0 +1,791 @@
+{
+  "creation_rule": "build from arbitrary-parameter formulas; create the unique witness only after ordinary/optimized primary and independent audits agree",
+  "independent_verifier": "测试/只读分支01第030轮高斯逐点窗口验证.py",
+  "main_module": "src/typeb/transport/branch01_gaussian_pointwise_window.py",
+  "metadata": {
+    "cloud_operations": "none",
+    "git_history_modified": false,
+    "git_note": "Rounds 022-029 have no readable local commits; round 030 has no readable direct parent. No repository or HEAD will be fabricated.",
+    "old_witness_overwritten": false,
+    "root_readme_updated": false,
+    "third_party_full_text": "none"
+  },
+  "model_audit": {
+    "finite_family_empty_active_checks": 2,
+    "finite_family_fixed_type_checks": 109,
+    "finite_family_rank_checks": 54,
+    "finite_family_replays": [
+      {
+        "active_types": [
+          1
+        ],
+        "direct_rank": 1,
+        "fixed_type_ranks": {
+          "1": 1
+        },
+        "m": 1,
+        "model": "negative_critical",
+        "q": 2,
+        "variant": "old",
+        "window_rank": 1
+      },
+      {
+        "active_types": [
+          1
+        ],
+        "direct_rank": 6,
+        "fixed_type_ranks": {
+          "1": 6
+        },
+        "m": 4,
+        "model": "negative_critical",
+        "q": 2,
+        "variant": "old",
+        "window_rank": 6
+      },
+      {
+        "active_types": [
+          1
+        ],
+        "direct_rank": 14,
+        "fixed_type_ranks": {
+          "1": 14
+        },
+        "m": 8,
+        "model": "negative_critical",
+        "q": 2,
+        "variant": "old",
+        "window_rank": 14
+      },
+      {
+        "active_types": [],
+        "direct_rank": 1,
+        "fixed_type_ranks": {},
+        "m": 1,
+        "model": "zero_critical",
+        "q": 2,
+        "variant": "old",
+        "window_rank": 1
+      },
+      {
+        "active_types": [
+          2
+        ],
+        "direct_rank": 6,
+        "fixed_type_ranks": {
+          "2": 6
+        },
+        "m": 4,
+        "model": "zero_critical",
+        "q": 2,
+        "variant": "old",
+        "window_rank": 6
+      },
+      {
+        "active_types": [
+          2
+        ],
+        "direct_rank": 14,
+        "fixed_type_ranks": {
+          "2": 14
+        },
+        "m": 8,
+        "model": "zero_critical",
+        "q": 2,
+        "variant": "old",
+        "window_rank": 14
+      },
+      {
+        "active_types": [],
+        "direct_rank": 1,
+        "fixed_type_ranks": {},
+        "m": 1,
+        "model": "positive_critical",
+        "q": 2,
+        "variant": "old",
+        "window_rank": 1
+      },
+      {
+        "active_types": [
+          2
+        ],
+        "direct_rank": 8,
+        "fixed_type_ranks": {
+          "2": 8
+        },
+        "m": 4,
+        "model": "positive_critical",
+        "q": 2,
+        "variant": "old",
+        "window_rank": 8
+      },
+      {
+        "active_types": [
+          2
+        ],
+        "direct_rank": 16,
+        "fixed_type_ranks": {
+          "2": 16
+        },
+        "m": 8,
+        "model": "positive_critical",
+        "q": 2,
+        "variant": "old",
+        "window_rank": 16
+      },
+      {
+        "active_types": [
+          1
+        ],
+        "direct_rank": 1,
+        "fixed_type_ranks": {
+          "1": 1
+        },
+        "m": 1,
+        "model": "noncritical_finite",
+        "q": 3,
+        "variant": "old",
+        "window_rank": 1
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3
+        ],
+        "direct_rank": 7,
+        "fixed_type_ranks": {
+          "1": 7,
+          "2": 7,
+          "3": 6
+        },
+        "m": 4,
+        "model": "noncritical_finite",
+        "q": 3,
+        "variant": "old",
+        "window_rank": 7
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3
+        ],
+        "direct_rank": 15,
+        "fixed_type_ranks": {
+          "1": 15,
+          "2": 15,
+          "3": 14
+        },
+        "m": 8,
+        "model": "noncritical_finite",
+        "q": 3,
+        "variant": "old",
+        "window_rank": 15
+      },
+      {
+        "active_types": [
+          1
+        ],
+        "direct_rank": 1,
+        "fixed_type_ranks": {
+          "1": 1
+        },
+        "m": 1,
+        "model": "mixed_modification",
+        "q": 2,
+        "variant": "old",
+        "window_rank": 1
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "direct_rank": 8,
+        "fixed_type_ranks": {
+          "1": 6,
+          "2": 8,
+          "3": 6,
+          "4": 4
+        },
+        "m": 4,
+        "model": "mixed_modification",
+        "q": 2,
+        "variant": "old",
+        "window_rank": 8
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "direct_rank": 16,
+        "fixed_type_ranks": {
+          "1": 14,
+          "2": 16,
+          "3": 14,
+          "4": 12
+        },
+        "m": 8,
+        "model": "mixed_modification",
+        "q": 2,
+        "variant": "old",
+        "window_rank": 16
+      },
+      {
+        "active_types": [
+          1
+        ],
+        "direct_rank": 4,
+        "fixed_type_ranks": {
+          "1": 4
+        },
+        "m": 1,
+        "model": "mixed_modification",
+        "q": 2,
+        "variant": "new",
+        "window_rank": 4
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "direct_rank": 10,
+        "fixed_type_ranks": {
+          "1": 10,
+          "2": 6,
+          "3": 6,
+          "4": 4
+        },
+        "m": 4,
+        "model": "mixed_modification",
+        "q": 2,
+        "variant": "new",
+        "window_rank": 10
+      },
+      {
+        "active_types": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "direct_rank": 18,
+        "fixed_type_ranks": {
+          "1": 18,
+          "2": 14,
+          "3": 14,
+          "4": 12
+        },
+        "m": 8,
+        "model": "mixed_modification",
+        "q": 2,
+        "variant": "new",
+        "window_rank": 18
+      }
+    ],
+    "finite_modification_pointwise_pairs": 9,
+    "finite_modification_replays": [
+      {
+        "direct_difference": 3,
+        "m": 1,
+        "new_direct_rank": 4,
+        "old_direct_rank": 1,
+        "window_difference": 3
+      },
+      {
+        "direct_difference": 2,
+        "m": 2,
+        "new_direct_rank": 6,
+        "old_direct_rank": 4,
+        "window_difference": 2
+      },
+      {
+        "direct_difference": 2,
+        "m": 3,
+        "new_direct_rank": 8,
+        "old_direct_rank": 6,
+        "window_difference": 2
+      },
+      {
+        "direct_difference": 2,
+        "m": 4,
+        "new_direct_rank": 10,
+        "old_direct_rank": 8,
+        "window_difference": 2
+      },
+      {
+        "direct_difference": 2,
+        "m": 5,
+        "new_direct_rank": 12,
+        "old_direct_rank": 10,
+        "window_difference": 2
+      },
+      {
+        "direct_difference": 2,
+        "m": 6,
+        "new_direct_rank": 14,
+        "old_direct_rank": 12,
+        "window_difference": 2
+      },
+      {
+        "direct_difference": 2,
+        "m": 7,
+        "new_direct_rank": 16,
+        "old_direct_rank": 14,
+        "window_difference": 2
+      },
+      {
+        "direct_difference": 2,
+        "m": 8,
+        "new_direct_rank": 18,
+        "old_direct_rank": 16,
+        "window_difference": 2
+      },
+      {
+        "direct_difference": 2,
+        "m": 12,
+        "new_direct_rank": 26,
+        "old_direct_rank": 24,
+        "window_difference": 2
+      }
+    ],
+    "fixed_postonset_rank_checks": 30,
+    "fixed_preonset_exact_rank_checks": 9,
+    "fixed_preonset_one_sided_sign_checks": 7,
+    "fixed_replays": [
+      {
+        "coefficient": "3",
+        "d": 1,
+        "direct_rank": 2,
+        "exact_onset": 2,
+        "final_offset": 1,
+        "m": 1,
+        "model": "positive_transient",
+        "passing_offsets": [
+          0,
+          1
+        ],
+        "q": 2,
+        "window_rank": 2
+      },
+      {
+        "coefficient": "3",
+        "d": 1,
+        "direct_rank": 5,
+        "exact_onset": 2,
+        "final_offset": 1,
+        "m": 2,
+        "model": "positive_transient",
+        "passing_offsets": [
+          1
+        ],
+        "q": 2,
+        "window_rank": 5
+      },
+      {
+        "coefficient": "2",
+        "d": 1,
+        "direct_rank": 2,
+        "exact_onset": 1,
+        "final_offset": 0,
+        "m": 1,
+        "model": "positive_critical",
+        "passing_offsets": [
+          0
+        ],
+        "q": 2,
+        "window_rank": 2
+      },
+      {
+        "coefficient": "1",
+        "d": 1,
+        "direct_rank": 1,
+        "exact_onset": 1,
+        "final_offset": -1,
+        "m": 1,
+        "model": "zero_critical",
+        "passing_offsets": [
+          -1,
+          0
+        ],
+        "q": 2,
+        "window_rank": 1
+      },
+      {
+        "coefficient": "9/20",
+        "d": 1,
+        "direct_rank": 1,
+        "exact_onset": 4,
+        "final_offset": -2,
+        "m": 1,
+        "model": "negative_transient",
+        "passing_offsets": [
+          -1,
+          0
+        ],
+        "q": 2,
+        "window_rank": 1
+      },
+      {
+        "coefficient": "9/20",
+        "d": 1,
+        "direct_rank": 5,
+        "exact_onset": 4,
+        "final_offset": -2,
+        "m": 3,
+        "model": "negative_transient",
+        "passing_offsets": [
+          -1,
+          0
+        ],
+        "q": 2,
+        "window_rank": 5
+      },
+      {
+        "coefficient": "9/20",
+        "d": 1,
+        "direct_rank": 6,
+        "exact_onset": 4,
+        "final_offset": -2,
+        "m": 4,
+        "model": "negative_transient",
+        "passing_offsets": [
+          -2,
+          -1,
+          0
+        ],
+        "q": 2,
+        "window_rank": 6
+      },
+      {
+        "coefficient": "1/4",
+        "d": 1,
+        "direct_rank": 1,
+        "exact_onset": 2,
+        "final_offset": -2,
+        "m": 1,
+        "model": "negative_critical",
+        "passing_offsets": [
+          -1,
+          0
+        ],
+        "q": 2,
+        "window_rank": 1
+      },
+      {
+        "coefficient": "1/4",
+        "d": 1,
+        "direct_rank": 2,
+        "exact_onset": 2,
+        "final_offset": -2,
+        "m": 2,
+        "model": "negative_critical",
+        "passing_offsets": [
+          -2,
+          -1,
+          0
+        ],
+        "q": 2,
+        "window_rank": 2
+      },
+      {
+        "coefficient": "17",
+        "d": 2,
+        "direct_rank": 4,
+        "exact_onset": 6,
+        "final_offset": 1,
+        "m": 2,
+        "model": "higher_dimensional_transient",
+        "passing_offsets": [
+          0,
+          1
+        ],
+        "q": 2,
+        "window_rank": 4
+      },
+      {
+        "coefficient": "17",
+        "d": 2,
+        "direct_rank": 10,
+        "exact_onset": 6,
+        "final_offset": 1,
+        "m": 5,
+        "model": "higher_dimensional_transient",
+        "passing_offsets": [
+          0,
+          1
+        ],
+        "q": 2,
+        "window_rank": 10
+      },
+      {
+        "coefficient": "17",
+        "d": 2,
+        "direct_rank": 13,
+        "exact_onset": 6,
+        "final_offset": 1,
+        "m": 6,
+        "model": "higher_dimensional_transient",
+        "passing_offsets": [
+          1
+        ],
+        "q": 2,
+        "window_rank": 13
+      }
+    ],
+    "fixed_type_rank_checks": 39,
+    "fixed_window_certificates": {
+      "higher_dimensional_transient": {
+        "admissible_start": 2,
+        "coefficient": "17",
+        "d": 2,
+        "exact_onset": 6,
+        "final_height": 3,
+        "final_offset": 1,
+        "height_zero": 3,
+        "lower": -1,
+        "modes": [
+          {
+            "height": 1,
+            "limit": "4",
+            "mode": "never",
+            "offset": -1,
+            "start": 2,
+            "threshold": 1
+          },
+          {
+            "height": 2,
+            "limit": "16",
+            "mode": "initial",
+            "offset": 0,
+            "start": 2,
+            "threshold": 5
+          },
+          {
+            "height": 3,
+            "limit": "64",
+            "mode": "always",
+            "offset": 1,
+            "start": 2,
+            "threshold": 2
+          }
+        ],
+        "q": 2,
+        "upper": 1
+      },
+      "negative_critical": {
+        "admissible_start": 2,
+        "coefficient": "1/4",
+        "d": 1,
+        "exact_onset": 2,
+        "final_height": -1,
+        "final_offset": -2,
+        "height_zero": 1,
+        "lower": -2,
+        "modes": [
+          {
+            "height": -1,
+            "limit": "1/2",
+            "mode": "final",
+            "offset": -2,
+            "start": 2,
+            "threshold": 2
+          },
+          {
+            "height": 0,
+            "limit": "1",
+            "mode": "always",
+            "offset": -1,
+            "start": 1,
+            "threshold": 1
+          },
+          {
+            "height": 1,
+            "limit": "2",
+            "mode": "always",
+            "offset": 0,
+            "start": 1,
+            "threshold": 1
+          }
+        ],
+        "q": 2,
+        "upper": 0
+      },
+      "negative_transient": {
+        "admissible_start": 2,
+        "coefficient": "9/20",
+        "d": 1,
+        "exact_onset": 4,
+        "final_height": -1,
+        "final_offset": -2,
+        "height_zero": 1,
+        "lower": -2,
+        "modes": [
+          {
+            "height": -1,
+            "limit": "1/2",
+            "mode": "final",
+            "offset": -2,
+            "start": 2,
+            "threshold": 4
+          },
+          {
+            "height": 0,
+            "limit": "1",
+            "mode": "always",
+            "offset": -1,
+            "start": 1,
+            "threshold": 1
+          },
+          {
+            "height": 1,
+            "limit": "2",
+            "mode": "always",
+            "offset": 0,
+            "start": 1,
+            "threshold": 1
+          }
+        ],
+        "q": 2,
+        "upper": 0
+      },
+      "positive_critical": {
+        "admissible_start": 1,
+        "coefficient": "2",
+        "d": 1,
+        "exact_onset": 1,
+        "final_height": 1,
+        "final_offset": 0,
+        "height_zero": 1,
+        "lower": 0,
+        "modes": [
+          {
+            "height": 1,
+            "limit": "2",
+            "mode": "always",
+            "offset": 0,
+            "start": 1,
+            "threshold": 1
+          }
+        ],
+        "q": 2,
+        "upper": 0
+      },
+      "positive_transient": {
+        "admissible_start": 1,
+        "coefficient": "3",
+        "d": 1,
+        "exact_onset": 2,
+        "final_height": 2,
+        "final_offset": 1,
+        "height_zero": 2,
+        "lower": 0,
+        "modes": [
+          {
+            "height": 1,
+            "limit": "2",
+            "mode": "initial",
+            "offset": 0,
+            "start": 1,
+            "threshold": 1
+          },
+          {
+            "height": 2,
+            "limit": "4",
+            "mode": "always",
+            "offset": 1,
+            "start": 1,
+            "threshold": 1
+          }
+        ],
+        "q": 2,
+        "upper": 1
+      },
+      "zero_critical": {
+        "admissible_start": 1,
+        "coefficient": "1",
+        "d": 1,
+        "exact_onset": 1,
+        "final_height": 0,
+        "final_offset": -1,
+        "height_zero": 1,
+        "lower": -1,
+        "modes": [
+          {
+            "height": 0,
+            "limit": "1",
+            "mode": "always",
+            "offset": -1,
+            "start": 1,
+            "threshold": 1
+          },
+          {
+            "height": 1,
+            "limit": "2",
+            "mode": "always",
+            "offset": 0,
+            "start": 1,
+            "threshold": 1
+          }
+        ],
+        "q": 2,
+        "upper": 0
+      }
+    },
+    "fixed_window_mode_counts": {
+      "always": 9,
+      "final": 2,
+      "initial": 2,
+      "never": 1
+    },
+    "fixed_window_offset_count": 14,
+    "violations": 0,
+    "window_membership_checks": 96
+  },
+  "notes": [
+    "The window endpoints and passage modes are proved for arbitrary q>1, d and positive A; integer-q formalization is an exact computational instance.",
+    "The fixed finite window classifies all preonset ranks but is not advertised as one elementary closed form.",
+    "Every nonempty finite family has an all-m rank formula; this does not classify pointwise ranks or minimal onsets of infinite families.",
+    "No cloud operation, third-party full text, credential, root README edit, forced git operation or whole-repository test is part of this round."
+  ],
+  "project": "TypeB-independent-branch-01",
+  "round": 30,
+  "schema_version": 1,
+  "scope": {
+    "arbitrary_finite_family_modification_all_m": true,
+    "finite_family_all_m_exact_rank": true,
+    "fixed_type_all_m_exact_rank": true,
+    "infinite_family_pointwise_and_minimal_onset": false
+  },
+  "source_sha256": {
+    "branch01_gaussian_limit_offset": "6721de0ef63eaaee291e09a1cb47b4595c0a6d2309c0f2fafd27daa12df31da3",
+    "branch01_gaussian_offset_onset": "8373a06096bb364a3ebbffcf1fca2cac07b442bbd553b390c7163253b26106dc",
+    "branch01_gaussian_pointwise_window": "4b3ae0c02a9546f0c6d17a51a798d3bdff4b7d25b37299498a7cb227298262d0",
+    "branch01_gaussian_second_model": "301a320d044810c55c585d12164312241dc7dfdea0bf992323bbf4d54388f10b"
+  },
+  "target_audit_rule": "direct rank scans are finite target audits only and never generate constructive candidates",
+  "theorem_ids": [
+    "B01-T103",
+    "B01-T104"
+  ],
+  "theorem_status": {
+    "gaussian_arbitrary_infinite_coefficient_sequence_classified": false,
+    "gaussian_finite_family_pointwise_rank_classified": true,
+    "gaussian_fixed_type_pointwise_window_classified": true,
+    "gaussian_infinite_family_pointwise_first_rank_classified": false,
+    "gaussian_infinite_root_envelope_classified": false,
+    "gaussian_minimal_family_onset_classified": false,
+    "gaussian_preonset_pointwise_rank_classified": true,
+    "original_problem_solved": false,
+    "second_independent_model_pointwise_first_rank_classified": false
+  }
+}

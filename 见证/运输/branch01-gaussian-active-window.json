@@ -1,0 +1,1012 @@
+{
+  "branch": "01",
+  "date": "2026-12-13",
+  "model_audit": {
+    "active_family_replays": [
+      {
+        "active_coefficients": {
+          "1": "1"
+        },
+        "active_types": [
+          1
+        ],
+        "active_window_rank": 1,
+        "direct_rank": 1,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "1": -1
+        },
+        "fixed_type_ranks": {
+          "1": 1
+        },
+        "m": 1,
+        "maximum_attainers": [
+          1
+        ],
+        "model": "unit_infinite",
+        "q": 2,
+        "root_envelope": "finite",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {
+          "1": "1",
+          "2": "1",
+          "3": "1"
+        },
+        "active_types": [
+          1,
+          2,
+          3
+        ],
+        "active_window_rank": 5,
+        "direct_rank": 5,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "1": -1,
+          "2": -2,
+          "3": -3
+        },
+        "fixed_type_ranks": {
+          "1": 5,
+          "2": 4,
+          "3": 3
+        },
+        "m": 3,
+        "maximum_attainers": [
+          1
+        ],
+        "model": "unit_infinite",
+        "q": 2,
+        "root_envelope": "finite",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {
+          "1": "1",
+          "2": "1",
+          "3": "1",
+          "4": "1",
+          "5": "1"
+        },
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "active_window_rank": 9,
+        "direct_rank": 9,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "1": -1,
+          "2": -2,
+          "3": -3,
+          "4": -4,
+          "5": -5
+        },
+        "fixed_type_ranks": {
+          "1": 9,
+          "2": 8,
+          "3": 7,
+          "4": 6,
+          "5": 5
+        },
+        "m": 5,
+        "maximum_attainers": [
+          1
+        ],
+        "model": "unit_infinite",
+        "q": 2,
+        "root_envelope": "finite",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {
+          "1": "1/4"
+        },
+        "active_types": [
+          1
+        ],
+        "active_window_rank": 1,
+        "direct_rank": 1,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "1": -1
+        },
+        "fixed_type_ranks": {
+          "1": 1
+        },
+        "m": 1,
+        "maximum_attainers": [
+          1
+        ],
+        "model": "negative_critical_infinite",
+        "q": 2,
+        "root_envelope": "finite",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {
+          "1": "1/4",
+          "2": "1",
+          "3": "1"
+        },
+        "active_types": [
+          1,
+          2,
+          3
+        ],
+        "active_window_rank": 4,
+        "direct_rank": 4,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "1": -2,
+          "2": -2,
+          "3": -3
+        },
+        "fixed_type_ranks": {
+          "1": 4,
+          "2": 4,
+          "3": 3
+        },
+        "m": 3,
+        "maximum_attainers": [
+          1,
+          2
+        ],
+        "model": "negative_critical_infinite",
+        "q": 2,
+        "root_envelope": "finite",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {
+          "1": "1/4",
+          "2": "1",
+          "3": "1",
+          "4": "1",
+          "5": "1"
+        },
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "active_window_rank": 8,
+        "direct_rank": 8,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "1": -2,
+          "2": -2,
+          "3": -3,
+          "4": -4,
+          "5": -5
+        },
+        "fixed_type_ranks": {
+          "1": 8,
+          "2": 8,
+          "3": 7,
+          "4": 6,
+          "5": 5
+        },
+        "m": 5,
+        "maximum_attainers": [
+          1,
+          2
+        ],
+        "model": "negative_critical_infinite",
+        "q": 2,
+        "root_envelope": "finite",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {
+          "1": "3/2"
+        },
+        "active_types": [
+          1
+        ],
+        "active_window_rank": 2,
+        "direct_rank": 2,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "1": 0
+        },
+        "fixed_type_ranks": {
+          "1": 2
+        },
+        "m": 1,
+        "maximum_attainers": [
+          1
+        ],
+        "model": "noncritical_geometric",
+        "q": 3,
+        "root_envelope": "finite",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {
+          "1": "3/2",
+          "2": "9/4"
+        },
+        "active_types": [
+          1,
+          2
+        ],
+        "active_window_rank": 4,
+        "direct_rank": 4,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "1": 0,
+          "2": -1
+        },
+        "fixed_type_ranks": {
+          "1": 4,
+          "2": 3
+        },
+        "m": 2,
+        "maximum_attainers": [
+          1
+        ],
+        "model": "noncritical_geometric",
+        "q": 3,
+        "root_envelope": "finite",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {
+          "1": "3/2",
+          "2": "9/4",
+          "3": "27/8"
+        },
+        "active_types": [
+          1,
+          2,
+          3
+        ],
+        "active_window_rank": 6,
+        "direct_rank": 6,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "1": 0,
+          "2": -1,
+          "3": -2
+        },
+        "fixed_type_ranks": {
+          "1": 6,
+          "2": 5,
+          "3": 4
+        },
+        "m": 3,
+        "maximum_attainers": [
+          1
+        ],
+        "model": "noncritical_geometric",
+        "q": 3,
+        "root_envelope": "finite",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {
+          "1": "3/2",
+          "2": "9/4",
+          "3": "27/8",
+          "4": "81/16",
+          "5": "243/32"
+        },
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "active_window_rank": 10,
+        "direct_rank": 10,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "1": 0,
+          "2": -1,
+          "3": -2,
+          "4": -3,
+          "5": -4
+        },
+        "fixed_type_ranks": {
+          "1": 10,
+          "2": 9,
+          "3": 8,
+          "4": 7,
+          "5": 6
+        },
+        "m": 5,
+        "maximum_attainers": [
+          1
+        ],
+        "model": "noncritical_geometric",
+        "q": 3,
+        "root_envelope": "finite",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {
+          "1": "3/2",
+          "2": "9/4",
+          "3": "27/8",
+          "4": "81/16",
+          "5": "243/32",
+          "6": "729/64",
+          "7": "2187/128",
+          "8": "6561/256"
+        },
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "active_window_rank": 16,
+        "direct_rank": 16,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "1": 0,
+          "2": -1,
+          "3": -2,
+          "4": -3,
+          "5": -4,
+          "6": -5,
+          "7": -6,
+          "8": -7
+        },
+        "fixed_type_ranks": {
+          "1": 16,
+          "2": 15,
+          "3": 14,
+          "4": 13,
+          "5": 12,
+          "6": 11,
+          "7": 10,
+          "8": 9
+        },
+        "m": 8,
+        "maximum_attainers": [
+          1
+        ],
+        "model": "noncritical_geometric",
+        "q": 3,
+        "root_envelope": "finite",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {
+          "1": "16"
+        },
+        "active_types": [
+          1
+        ],
+        "active_window_rank": 5,
+        "direct_rank": 5,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "1": 3
+        },
+        "fixed_type_ranks": {
+          "1": 5
+        },
+        "m": 1,
+        "maximum_attainers": [
+          1
+        ],
+        "model": "root_change_infinite",
+        "q": 2,
+        "root_envelope": "finite",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {
+          "1": "16",
+          "2": "4/3",
+          "3": "2"
+        },
+        "active_types": [
+          1,
+          2,
+          3
+        ],
+        "active_window_rank": 9,
+        "direct_rank": 9,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "1": 3,
+          "2": -1,
+          "3": -2
+        },
+        "fixed_type_ranks": {
+          "1": 9,
+          "2": 5,
+          "3": 4
+        },
+        "m": 3,
+        "maximum_attainers": [
+          1
+        ],
+        "model": "root_change_infinite",
+        "q": 2,
+        "root_envelope": "finite",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {
+          "1": "16",
+          "2": "4/3",
+          "3": "2",
+          "4": "16/5",
+          "5": "16/3"
+        },
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "active_window_rank": 13,
+        "direct_rank": 13,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "1": 3,
+          "2": -1,
+          "3": -2,
+          "4": -3,
+          "5": -4
+        },
+        "fixed_type_ranks": {
+          "1": 13,
+          "2": 9,
+          "3": 8,
+          "4": 7,
+          "5": 6
+        },
+        "m": 5,
+        "maximum_attainers": [
+          1
+        ],
+        "model": "root_change_infinite",
+        "q": 2,
+        "root_envelope": "finite",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {
+          "1": "1/4"
+        },
+        "active_types": [
+          1
+        ],
+        "active_window_rank": 1,
+        "direct_rank": 1,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "1": -1
+        },
+        "fixed_type_ranks": {
+          "1": 1
+        },
+        "m": 1,
+        "maximum_attainers": [
+          1
+        ],
+        "model": "root_change_infinite",
+        "q": 2,
+        "root_envelope": "finite",
+        "variant": "new"
+      },
+      {
+        "active_coefficients": {
+          "1": "1/4",
+          "2": "8",
+          "3": "2"
+        },
+        "active_types": [
+          1,
+          2,
+          3
+        ],
+        "active_window_rank": 6,
+        "direct_rank": 6,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "1": -2,
+          "2": 0,
+          "3": -2
+        },
+        "fixed_type_ranks": {
+          "1": 4,
+          "2": 6,
+          "3": 4
+        },
+        "m": 3,
+        "maximum_attainers": [
+          2
+        ],
+        "model": "root_change_infinite",
+        "q": 2,
+        "root_envelope": "finite",
+        "variant": "new"
+      },
+      {
+        "active_coefficients": {
+          "1": "1/4",
+          "2": "8",
+          "3": "2",
+          "4": "1/5",
+          "5": "16/3"
+        },
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "active_window_rank": 10,
+        "direct_rank": 10,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "1": -2,
+          "2": 0,
+          "3": -2,
+          "4": -4,
+          "5": -4
+        },
+        "fixed_type_ranks": {
+          "1": 8,
+          "2": 10,
+          "3": 8,
+          "4": 6,
+          "5": 6
+        },
+        "m": 5,
+        "maximum_attainers": [
+          2
+        ],
+        "model": "root_change_infinite",
+        "q": 2,
+        "root_envelope": "finite",
+        "variant": "new"
+      },
+      {
+        "active_coefficients": {},
+        "active_types": [],
+        "active_window_rank": 1,
+        "direct_rank": 1,
+        "excluded_types": [
+          1,
+          2,
+          4
+        ],
+        "fixed_type_offsets": {},
+        "fixed_type_ranks": {},
+        "m": 1,
+        "maximum_attainers": [],
+        "model": "root_change_infinite",
+        "q": 2,
+        "root_envelope": "finite",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {
+          "3": "2"
+        },
+        "active_types": [
+          3
+        ],
+        "active_window_rank": 4,
+        "direct_rank": 4,
+        "excluded_types": [
+          1,
+          2,
+          4
+        ],
+        "fixed_type_offsets": {
+          "3": -2
+        },
+        "fixed_type_ranks": {
+          "3": 4
+        },
+        "m": 3,
+        "maximum_attainers": [
+          3
+        ],
+        "model": "root_change_infinite",
+        "q": 2,
+        "root_envelope": "finite",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {
+          "3": "2",
+          "5": "16/3"
+        },
+        "active_types": [
+          3,
+          5
+        ],
+        "active_window_rank": 8,
+        "direct_rank": 8,
+        "excluded_types": [
+          1,
+          2,
+          4
+        ],
+        "fixed_type_offsets": {
+          "3": -2,
+          "5": -4
+        },
+        "fixed_type_ranks": {
+          "3": 8,
+          "5": 6
+        },
+        "m": 5,
+        "maximum_attainers": [
+          3
+        ],
+        "model": "root_change_infinite",
+        "q": 2,
+        "root_envelope": "finite",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {
+          "1": "2"
+        },
+        "active_types": [
+          1
+        ],
+        "active_window_rank": 2,
+        "direct_rank": 2,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "1": 0
+        },
+        "fixed_type_ranks": {
+          "1": 2
+        },
+        "m": 1,
+        "maximum_attainers": [
+          1
+        ],
+        "model": "unbounded_root",
+        "q": 2,
+        "root_envelope": "unbounded",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {
+          "1": "2",
+          "2": "16",
+          "3": "512"
+        },
+        "active_types": [
+          1,
+          2,
+          3
+        ],
+        "active_window_rank": 6,
+        "direct_rank": 6,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "fixed_type_ranks": {
+          "1": 6,
+          "2": 6,
+          "3": 6
+        },
+        "m": 3,
+        "maximum_attainers": [
+          1,
+          2,
+          3
+        ],
+        "model": "unbounded_root",
+        "q": 2,
+        "root_envelope": "unbounded",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {
+          "1": "2",
+          "2": "16",
+          "3": "512",
+          "4": "65536",
+          "5": "33554432"
+        },
+        "active_types": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "active_window_rank": 10,
+        "direct_rank": 10,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "fixed_type_ranks": {
+          "1": 10,
+          "2": 10,
+          "3": 10,
+          "4": 10,
+          "5": 10
+        },
+        "m": 5,
+        "maximum_attainers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "model": "unbounded_root",
+        "q": 2,
+        "root_envelope": "unbounded",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {
+          "1": "2"
+        },
+        "active_types": [
+          1
+        ],
+        "active_window_rank": 2,
+        "direct_rank": 2,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "1": 0
+        },
+        "fixed_type_ranks": {
+          "1": 2
+        },
+        "m": 1,
+        "maximum_attainers": [
+          1
+        ],
+        "model": "odd_unbounded_root",
+        "q": 2,
+        "root_envelope": "unbounded",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {
+          "1": "2",
+          "3": "512"
+        },
+        "active_types": [
+          1,
+          3
+        ],
+        "active_window_rank": 6,
+        "direct_rank": 6,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "1": 0,
+          "3": 0
+        },
+        "fixed_type_ranks": {
+          "1": 6,
+          "3": 6
+        },
+        "m": 3,
+        "maximum_attainers": [
+          1,
+          3
+        ],
+        "model": "odd_unbounded_root",
+        "q": 2,
+        "root_envelope": "unbounded",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {
+          "1": "2",
+          "3": "512",
+          "5": "33554432"
+        },
+        "active_types": [
+          1,
+          3,
+          5
+        ],
+        "active_window_rank": 10,
+        "direct_rank": 10,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "1": 0,
+          "3": 0,
+          "5": 0
+        },
+        "fixed_type_ranks": {
+          "1": 10,
+          "3": 10,
+          "5": 10
+        },
+        "m": 5,
+        "maximum_attainers": [
+          1,
+          3,
+          5
+        ],
+        "model": "odd_unbounded_root",
+        "q": 2,
+        "root_envelope": "unbounded",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {},
+        "active_types": [],
+        "active_window_rank": 1,
+        "direct_rank": 1,
+        "excluded_types": [],
+        "fixed_type_offsets": {},
+        "fixed_type_ranks": {},
+        "m": 1,
+        "maximum_attainers": [],
+        "model": "high_type_unbounded_root",
+        "q": 2,
+        "root_envelope": "unbounded",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {},
+        "active_types": [],
+        "active_window_rank": 3,
+        "direct_rank": 3,
+        "excluded_types": [],
+        "fixed_type_offsets": {},
+        "fixed_type_ranks": {},
+        "m": 3,
+        "maximum_attainers": [],
+        "model": "high_type_unbounded_root",
+        "q": 2,
+        "root_envelope": "unbounded",
+        "variant": "old"
+      },
+      {
+        "active_coefficients": {
+          "5": "33554432"
+        },
+        "active_types": [
+          5
+        ],
+        "active_window_rank": 10,
+        "direct_rank": 10,
+        "excluded_types": [],
+        "fixed_type_offsets": {
+          "5": 0
+        },
+        "fixed_type_ranks": {
+          "5": 10
+        },
+        "m": 5,
+        "maximum_attainers": [
+          5
+        ],
+        "model": "high_type_unbounded_root",
+        "q": 2,
+        "root_envelope": "unbounded",
+        "variant": "old"
+      }
+    ],
+    "active_fixed_type_rank_checks": 193,
+    "arbitrary_family_rank_checks": 60,
+    "delayed_active_checks": 7,
+    "empty_active_checks": 6,
+    "finite_membership_queries": 237,
+    "infinite_coefficient_replacement_pairs": 6,
+    "infinite_coefficient_replacement_replays": [
+      {
+        "changed_coefficient_count": 1,
+        "m": 1,
+        "new_rank": 2,
+        "old_rank": 1,
+        "rank_difference": 1
+      },
+      {
+        "changed_coefficient_count": 2,
+        "m": 2,
+        "new_rank": 4,
+        "old_rank": 3,
+        "rank_difference": 1
+      },
+      {
+        "changed_coefficient_count": 3,
+        "m": 3,
+        "new_rank": 6,
+        "old_rank": 5,
+        "rank_difference": 1
+      },
+      {
+        "changed_coefficient_count": 4,
+        "m": 4,
+        "new_rank": 8,
+        "old_rank": 7,
+        "rank_difference": 1
+      },
+      {
+        "changed_coefficient_count": 5,
+        "m": 5,
+        "new_rank": 10,
+        "old_rank": 9,
+        "rank_difference": 1
+      },
+      {
+        "changed_coefficient_count": 6,
+        "m": 6,
+        "new_rank": 12,
+        "old_rank": 11,
+        "rank_difference": 1
+      }
+    ],
+    "infinite_root_rank_checks": 18,
+    "representation_status": {
+      "finite_root_envelope_required": false,
+      "growing_active_window_exact": true,
+      "minimal_family_onset_classified": false,
+      "uniform_finite_representation_classified": false
+    },
+    "violations": 0
+  },
+  "previous_round_commit": null,
+  "previous_round_witness_sha256": "494150db07d5c8765df448dfe9653fd3886fe772371968f3c25fc70dea6911c2",
+  "round": 31,
+  "scope": {
+    "all_positive_integer_m": true,
+    "arbitrary_nonempty_type_set": true,
+    "arbitrary_positive_coefficients": true,
+    "executable_q": "integer q >= 2 with rational coefficients",
+    "finite_audits_replace_general_proof": false,
+    "finite_root_envelope_required": false,
+    "mathematical_q": "real q > 1"
+  },
+  "source_sha256": {
+    "branch01_gaussian_active_window": "f475b9017b4f849082eca49b799a8d8fb56bd51f177103ebed7f9cda0cde98d8",
+    "branch01_gaussian_infinite_offset": "aca365d93a372547f7ce9218cfa91f54cd1f56e9eeaedf6151f945c681938b7f",
+    "branch01_gaussian_limit_offset": "6721de0ef63eaaee291e09a1cb47b4595c0a6d2309c0f2fafd27daa12df31da3",
+    "branch01_gaussian_offset_onset": "8373a06096bb364a3ebbffcf1fca2cac07b442bbd553b390c7163253b26106dc",
+    "branch01_gaussian_pointwise_window": "4b3ae0c02a9546f0c6d17a51a798d3bdff4b7d25b37299498a7cb227298262d0",
+    "branch01_gaussian_second_model": "301a320d044810c55c585d12164312241dc7dfdea0bf992323bbf4d54388f10b"
+  },
+  "theorem_ids": [
+    "B01-T105"
+  ],
+  "theorem_status": {
+    "gaussian_arbitrary_family_active_window_rank_classified": true,
+    "gaussian_arbitrary_family_uniform_finite_representation_classified": false,
+    "gaussian_arbitrary_infinite_coefficient_sequence_classified": false,
+    "gaussian_finite_family_pointwise_rank_classified": true,
+    "gaussian_fixed_type_pointwise_window_classified": true,
+    "gaussian_infinite_family_pointwise_first_rank_classified": true,
+    "gaussian_infinite_root_envelope_classified": false,
+    "gaussian_minimal_family_onset_classified": false,
+    "original_problem_solved": false,
+    "second_independent_model_pointwise_first_rank_classified": true
+  },
+  "violations": 0
+}

@@ -1,0 +1,762 @@
+{
+  "claim_ids": [
+    "B01-T137",
+    "B01-T138"
+  ],
+  "claims": [
+    "For every timed finite-edge hypergraph on an arbitrary nonempty ground set with arbitrary nonnegative real weights and finite global infimum, every positive-horizon early minimum is attained, the early values increase monotonically to the global optimum, and every cluster point of every selection of early minimizers is a global minimizer. The proof uses compactness, closed finite-edge constraints, and lower semicontinuity; subnets rather than subsequences are used without countability.",
+    "For arbitrary real 0<a<1, the infinite edges E_n={p} union {n,n+1,...}, with weights w(p)=1 and w(n)=a, have early optimum a at every positive horizon and exact early minimizers {n} for n>=T-1, while the unique global minimizer is {p} with value 1. Every early-minimizer selection converges to the empty set, so both value convergence and the cluster-point conclusion fail without finite edges. Geometric finite-pair certificates also confirm that convergence can be strict at every finite horizon."
+  ],
+  "construction_boundary": "Only exact geometric-tail and infinite-tail certificates are constructed. Finite hypergraph, timing, subset, and weight enumeration is separately named audit code. No saved target, solver, witness fitting, or coefficient search is used; compactness gives approximation and cluster points, not a uniform algorithm.",
+  "independent_verifier": "测试/只读分支01第048轮横超最优值收敛验证.py",
+  "main_module": "src/typeb/transport/branch01_transversal_value_convergence.py",
+  "no_git_metadata": "NO_GIT_METADATA: local commit not performed",
+  "previous_round_commit": null,
+  "previous_round_witness": "见证/运输/branch01-compact-optimal-transversal.json",
+  "previous_round_witness_sha256": "1d12b67f86ebc22f63e7bed58cfdfdb3c7bc88ddea57615aa9062792b93b89e2",
+  "result": {
+    "finite_convergence": {
+      "candidate_horizon_check_count": 153102,
+      "constant_tail_cluster_check_count": 3534,
+      "early_global_optimal_minimizer_count": 20571,
+      "early_minimizer_count": 31786,
+      "early_non_global_minimizer_count": 11215,
+      "early_transversal_count": 74130,
+      "final_minimizer_set_match_count": 7068,
+      "final_value_match_count": 7068,
+      "finite_enumeration_replaces_general_proof": false,
+      "global_optimal_early_feasible_check_count": 27152,
+      "horizon_check_count": 19275,
+      "hypergraph_count": 138,
+      "monotonicity_check_count": 19275,
+      "nontrivial_prefix_instance_count": 2790,
+      "positive_global_optimum_instance_count": 2790,
+      "prefix_value_gain_count": 4044,
+      "stable_horizon_count": 14415,
+      "strict_before_final_count": 4860,
+      "timing": "each static edge appears separately in canonical order; the full prefix is repeated once",
+      "universe_sizes": [
+        1,
+        2,
+        3
+      ],
+      "violation_count": 0,
+      "weight_alphabet": [
+        0,
+        1,
+        2
+      ],
+      "weighted_instance_count": 3534,
+      "zero_global_optimum_instance_count": 744
+    },
+    "finite_edge_compact_approximation": {
+      "all_actual_edges_nonempty_and_finite": true,
+      "arbitrary_layers": true,
+      "arbitrary_nonempty_ground_set": true,
+      "arbitrary_nonnegative_real_weights": true,
+      "convergent_subsequence_without_countability": false,
+      "early_minimizer_sets_nonempty_compact": true,
+      "early_minimum_attained_at_each_positive_horizon": true,
+      "early_values_monotone_and_converge_to_global_optimum": true,
+      "every_cluster_point_of_every_early_minimizer_selection_is_global_optimal": true,
+      "finite_global_infimum_assumed": true,
+      "uses_convergent_subnet_or_cluster_point": true
+    },
+    "infinite_tail_boundary": {
+      "all_early_minimizer_selections_cluster_only_at_empty_set": true,
+      "arbitrary_real_parameter": "0<a<1",
+      "early_value_limit": "a",
+      "finite_edge_hypothesis_removable": false,
+      "global_optimum": 1,
+      "unique_global_minimizer": "{p}"
+    },
+    "scope": {
+      "nonaffine_eventual_rank_classified": false,
+      "original_ballot_problem_solved": false,
+      "uniform_algorithm_for_arbitrary_infinite_inputs": false
+    },
+    "symbolic_boundaries": {
+      "geometric_certificates": [
+        {
+          "early_optimum": "1",
+          "edges_are_finite": true,
+          "finite_stabilization": false,
+          "global_optimum": "2",
+          "global_optimum_is_attained": true,
+          "horizon": 1,
+          "q": "2",
+          "tail": "1",
+          "tail_is_positive": true,
+          "tail_tends_to_zero": true
+        },
+        {
+          "early_optimum": "3/2",
+          "edges_are_finite": true,
+          "finite_stabilization": false,
+          "global_optimum": "2",
+          "global_optimum_is_attained": true,
+          "horizon": 2,
+          "q": "2",
+          "tail": "1/2",
+          "tail_is_positive": true,
+          "tail_tends_to_zero": true
+        },
+        {
+          "early_optimum": "7/4",
+          "edges_are_finite": true,
+          "finite_stabilization": false,
+          "global_optimum": "2",
+          "global_optimum_is_attained": true,
+          "horizon": 3,
+          "q": "2",
+          "tail": "1/4",
+          "tail_is_positive": true,
+          "tail_tends_to_zero": true
+        },
+        {
+          "early_optimum": "15/8",
+          "edges_are_finite": true,
+          "finite_stabilization": false,
+          "global_optimum": "2",
+          "global_optimum_is_attained": true,
+          "horizon": 4,
+          "q": "2",
+          "tail": "1/8",
+          "tail_is_positive": true,
+          "tail_tends_to_zero": true
+        },
+        {
+          "early_optimum": "31/16",
+          "edges_are_finite": true,
+          "finite_stabilization": false,
+          "global_optimum": "2",
+          "global_optimum_is_attained": true,
+          "horizon": 5,
+          "q": "2",
+          "tail": "1/16",
+          "tail_is_positive": true,
+          "tail_tends_to_zero": true
+        },
+        {
+          "early_optimum": "1",
+          "edges_are_finite": true,
+          "finite_stabilization": false,
+          "global_optimum": "3",
+          "global_optimum_is_attained": true,
+          "horizon": 1,
+          "q": "3/2",
+          "tail": "2",
+          "tail_is_positive": true,
+          "tail_tends_to_zero": true
+        },
+        {
+          "early_optimum": "5/3",
+          "edges_are_finite": true,
+          "finite_stabilization": false,
+          "global_optimum": "3",
+          "global_optimum_is_attained": true,
+          "horizon": 2,
+          "q": "3/2",
+          "tail": "4/3",
+          "tail_is_positive": true,
+          "tail_tends_to_zero": true
+        },
+        {
+          "early_optimum": "19/9",
+          "edges_are_finite": true,
+          "finite_stabilization": false,
+          "global_optimum": "3",
+          "global_optimum_is_attained": true,
+          "horizon": 3,
+          "q": "3/2",
+          "tail": "8/9",
+          "tail_is_positive": true,
+          "tail_tends_to_zero": true
+        },
+        {
+          "early_optimum": "65/27",
+          "edges_are_finite": true,
+          "finite_stabilization": false,
+          "global_optimum": "3",
+          "global_optimum_is_attained": true,
+          "horizon": 4,
+          "q": "3/2",
+          "tail": "16/27",
+          "tail_is_positive": true,
+          "tail_tends_to_zero": true
+        },
+        {
+          "early_optimum": "211/81",
+          "edges_are_finite": true,
+          "finite_stabilization": false,
+          "global_optimum": "3",
+          "global_optimum_is_attained": true,
+          "horizon": 5,
+          "q": "3/2",
+          "tail": "32/81",
+          "tail_is_positive": true,
+          "tail_tends_to_zero": true
+        },
+        {
+          "early_optimum": "1",
+          "edges_are_finite": true,
+          "finite_stabilization": false,
+          "global_optimum": "5/4",
+          "global_optimum_is_attained": true,
+          "horizon": 1,
+          "q": "5",
+          "tail": "1/4",
+          "tail_is_positive": true,
+          "tail_tends_to_zero": true
+        },
+        {
+          "early_optimum": "6/5",
+          "edges_are_finite": true,
+          "finite_stabilization": false,
+          "global_optimum": "5/4",
+          "global_optimum_is_attained": true,
+          "horizon": 2,
+          "q": "5",
+          "tail": "1/20",
+          "tail_is_positive": true,
+          "tail_tends_to_zero": true
+        },
+        {
+          "early_optimum": "31/25",
+          "edges_are_finite": true,
+          "finite_stabilization": false,
+          "global_optimum": "5/4",
+          "global_optimum_is_attained": true,
+          "horizon": 3,
+          "q": "5",
+          "tail": "1/100",
+          "tail_is_positive": true,
+          "tail_tends_to_zero": true
+        },
+        {
+          "early_optimum": "156/125",
+          "edges_are_finite": true,
+          "finite_stabilization": false,
+          "global_optimum": "5/4",
+          "global_optimum_is_attained": true,
+          "horizon": 4,
+          "q": "5",
+          "tail": "1/500",
+          "tail_is_positive": true,
+          "tail_tends_to_zero": true
+        },
+        {
+          "early_optimum": "781/625",
+          "edges_are_finite": true,
+          "finite_stabilization": false,
+          "global_optimum": "5/4",
+          "global_optimum_is_attained": true,
+          "horizon": 5,
+          "q": "5",
+          "tail": "1/2500",
+          "tail_is_positive": true,
+          "tail_tends_to_zero": true
+        }
+      ],
+      "geometric_convergence_check_count": 15,
+      "geometric_horizons": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "geometric_parameters": [
+        "2",
+        "3/2",
+        "5"
+      ],
+      "infinite_sets_enumerated": false,
+      "infinite_tail_certificates": [
+        {
+          "a": "1/4",
+          "early_minimizer_rule": "exactly the singletons {n} with n >= T-1",
+          "early_minimizer_samples": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "early_optimum": "1/4",
+          "edges_are_finite": false,
+          "every_early_minimizer_selection_converges_to_empty": true,
+          "first_future_edge": 1,
+          "global_optimum": "1",
+          "horizon": 1,
+          "limit_is_global_transversal": false,
+          "selected_early_minimizer": [
+            0
+          ],
+          "selected_sequence_limit": "empty set",
+          "unique_global_minimizer": [
+            "p"
+          ],
+          "value_gap": "3/4",
+          "value_limit_is_global_optimum": false
+        },
+        {
+          "a": "1/4",
+          "early_minimizer_rule": "exactly the singletons {n} with n >= T-1",
+          "early_minimizer_samples": [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "early_optimum": "1/4",
+          "edges_are_finite": false,
+          "every_early_minimizer_selection_converges_to_empty": true,
+          "first_future_edge": 2,
+          "global_optimum": "1",
+          "horizon": 2,
+          "limit_is_global_transversal": false,
+          "selected_early_minimizer": [
+            1
+          ],
+          "selected_sequence_limit": "empty set",
+          "unique_global_minimizer": [
+            "p"
+          ],
+          "value_gap": "3/4",
+          "value_limit_is_global_optimum": false
+        },
+        {
+          "a": "1/4",
+          "early_minimizer_rule": "exactly the singletons {n} with n >= T-1",
+          "early_minimizer_samples": [
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "early_optimum": "1/4",
+          "edges_are_finite": false,
+          "every_early_minimizer_selection_converges_to_empty": true,
+          "first_future_edge": 3,
+          "global_optimum": "1",
+          "horizon": 3,
+          "limit_is_global_transversal": false,
+          "selected_early_minimizer": [
+            2
+          ],
+          "selected_sequence_limit": "empty set",
+          "unique_global_minimizer": [
+            "p"
+          ],
+          "value_gap": "3/4",
+          "value_limit_is_global_optimum": false
+        },
+        {
+          "a": "1/4",
+          "early_minimizer_rule": "exactly the singletons {n} with n >= T-1",
+          "early_minimizer_samples": [
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ]
+          ],
+          "early_optimum": "1/4",
+          "edges_are_finite": false,
+          "every_early_minimizer_selection_converges_to_empty": true,
+          "first_future_edge": 4,
+          "global_optimum": "1",
+          "horizon": 4,
+          "limit_is_global_transversal": false,
+          "selected_early_minimizer": [
+            3
+          ],
+          "selected_sequence_limit": "empty set",
+          "unique_global_minimizer": [
+            "p"
+          ],
+          "value_gap": "3/4",
+          "value_limit_is_global_optimum": false
+        },
+        {
+          "a": "1/4",
+          "early_minimizer_rule": "exactly the singletons {n} with n >= T-1",
+          "early_minimizer_samples": [
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ]
+          ],
+          "early_optimum": "1/4",
+          "edges_are_finite": false,
+          "every_early_minimizer_selection_converges_to_empty": true,
+          "first_future_edge": 5,
+          "global_optimum": "1",
+          "horizon": 5,
+          "limit_is_global_transversal": false,
+          "selected_early_minimizer": [
+            4
+          ],
+          "selected_sequence_limit": "empty set",
+          "unique_global_minimizer": [
+            "p"
+          ],
+          "value_gap": "3/4",
+          "value_limit_is_global_optimum": false
+        },
+        {
+          "a": "1/2",
+          "early_minimizer_rule": "exactly the singletons {n} with n >= T-1",
+          "early_minimizer_samples": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "early_optimum": "1/2",
+          "edges_are_finite": false,
+          "every_early_minimizer_selection_converges_to_empty": true,
+          "first_future_edge": 1,
+          "global_optimum": "1",
+          "horizon": 1,
+          "limit_is_global_transversal": false,
+          "selected_early_minimizer": [
+            0
+          ],
+          "selected_sequence_limit": "empty set",
+          "unique_global_minimizer": [
+            "p"
+          ],
+          "value_gap": "1/2",
+          "value_limit_is_global_optimum": false
+        },
+        {
+          "a": "1/2",
+          "early_minimizer_rule": "exactly the singletons {n} with n >= T-1",
+          "early_minimizer_samples": [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "early_optimum": "1/2",
+          "edges_are_finite": false,
+          "every_early_minimizer_selection_converges_to_empty": true,
+          "first_future_edge": 2,
+          "global_optimum": "1",
+          "horizon": 2,
+          "limit_is_global_transversal": false,
+          "selected_early_minimizer": [
+            1
+          ],
+          "selected_sequence_limit": "empty set",
+          "unique_global_minimizer": [
+            "p"
+          ],
+          "value_gap": "1/2",
+          "value_limit_is_global_optimum": false
+        },
+        {
+          "a": "1/2",
+          "early_minimizer_rule": "exactly the singletons {n} with n >= T-1",
+          "early_minimizer_samples": [
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "early_optimum": "1/2",
+          "edges_are_finite": false,
+          "every_early_minimizer_selection_converges_to_empty": true,
+          "first_future_edge": 3,
+          "global_optimum": "1",
+          "horizon": 3,
+          "limit_is_global_transversal": false,
+          "selected_early_minimizer": [
+            2
+          ],
+          "selected_sequence_limit": "empty set",
+          "unique_global_minimizer": [
+            "p"
+          ],
+          "value_gap": "1/2",
+          "value_limit_is_global_optimum": false
+        },
+        {
+          "a": "1/2",
+          "early_minimizer_rule": "exactly the singletons {n} with n >= T-1",
+          "early_minimizer_samples": [
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ]
+          ],
+          "early_optimum": "1/2",
+          "edges_are_finite": false,
+          "every_early_minimizer_selection_converges_to_empty": true,
+          "first_future_edge": 4,
+          "global_optimum": "1",
+          "horizon": 4,
+          "limit_is_global_transversal": false,
+          "selected_early_minimizer": [
+            3
+          ],
+          "selected_sequence_limit": "empty set",
+          "unique_global_minimizer": [
+            "p"
+          ],
+          "value_gap": "1/2",
+          "value_limit_is_global_optimum": false
+        },
+        {
+          "a": "1/2",
+          "early_minimizer_rule": "exactly the singletons {n} with n >= T-1",
+          "early_minimizer_samples": [
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ]
+          ],
+          "early_optimum": "1/2",
+          "edges_are_finite": false,
+          "every_early_minimizer_selection_converges_to_empty": true,
+          "first_future_edge": 5,
+          "global_optimum": "1",
+          "horizon": 5,
+          "limit_is_global_transversal": false,
+          "selected_early_minimizer": [
+            4
+          ],
+          "selected_sequence_limit": "empty set",
+          "unique_global_minimizer": [
+            "p"
+          ],
+          "value_gap": "1/2",
+          "value_limit_is_global_optimum": false
+        },
+        {
+          "a": "5/6",
+          "early_minimizer_rule": "exactly the singletons {n} with n >= T-1",
+          "early_minimizer_samples": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "early_optimum": "5/6",
+          "edges_are_finite": false,
+          "every_early_minimizer_selection_converges_to_empty": true,
+          "first_future_edge": 1,
+          "global_optimum": "1",
+          "horizon": 1,
+          "limit_is_global_transversal": false,
+          "selected_early_minimizer": [
+            0
+          ],
+          "selected_sequence_limit": "empty set",
+          "unique_global_minimizer": [
+            "p"
+          ],
+          "value_gap": "1/6",
+          "value_limit_is_global_optimum": false
+        },
+        {
+          "a": "5/6",
+          "early_minimizer_rule": "exactly the singletons {n} with n >= T-1",
+          "early_minimizer_samples": [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "early_optimum": "5/6",
+          "edges_are_finite": false,
+          "every_early_minimizer_selection_converges_to_empty": true,
+          "first_future_edge": 2,
+          "global_optimum": "1",
+          "horizon": 2,
+          "limit_is_global_transversal": false,
+          "selected_early_minimizer": [
+            1
+          ],
+          "selected_sequence_limit": "empty set",
+          "unique_global_minimizer": [
+            "p"
+          ],
+          "value_gap": "1/6",
+          "value_limit_is_global_optimum": false
+        },
+        {
+          "a": "5/6",
+          "early_minimizer_rule": "exactly the singletons {n} with n >= T-1",
+          "early_minimizer_samples": [
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "early_optimum": "5/6",
+          "edges_are_finite": false,
+          "every_early_minimizer_selection_converges_to_empty": true,
+          "first_future_edge": 3,
+          "global_optimum": "1",
+          "horizon": 3,
+          "limit_is_global_transversal": false,
+          "selected_early_minimizer": [
+            2
+          ],
+          "selected_sequence_limit": "empty set",
+          "unique_global_minimizer": [
+            "p"
+          ],
+          "value_gap": "1/6",
+          "value_limit_is_global_optimum": false
+        },
+        {
+          "a": "5/6",
+          "early_minimizer_rule": "exactly the singletons {n} with n >= T-1",
+          "early_minimizer_samples": [
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ]
+          ],
+          "early_optimum": "5/6",
+          "edges_are_finite": false,
+          "every_early_minimizer_selection_converges_to_empty": true,
+          "first_future_edge": 4,
+          "global_optimum": "1",
+          "horizon": 4,
+          "limit_is_global_transversal": false,
+          "selected_early_minimizer": [
+            3
+          ],
+          "selected_sequence_limit": "empty set",
+          "unique_global_minimizer": [
+            "p"
+          ],
+          "value_gap": "1/6",
+          "value_limit_is_global_optimum": false
+        },
+        {
+          "a": "5/6",
+          "early_minimizer_rule": "exactly the singletons {n} with n >= T-1",
+          "early_minimizer_samples": [
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ]
+          ],
+          "early_optimum": "5/6",
+          "edges_are_finite": false,
+          "every_early_minimizer_selection_converges_to_empty": true,
+          "first_future_edge": 5,
+          "global_optimum": "1",
+          "horizon": 5,
+          "limit_is_global_transversal": false,
+          "selected_early_minimizer": [
+            4
+          ],
+          "selected_sequence_limit": "empty set",
+          "unique_global_minimizer": [
+            "p"
+          ],
+          "value_gap": "1/6",
+          "value_limit_is_global_optimum": false
+        }
+      ],
+      "infinite_tail_check_count": 15,
+      "infinite_tail_horizons": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "infinite_tail_parameters": [
+        "1/4",
+        "1/2",
+        "5/6"
+      ],
+      "violation_count": 0
+    },
+    "violation_count": 0
+  },
+  "round": 48,
+  "schema": "typeb.branch01.transversal-value-convergence.witness.v1",
+  "theorem": "文档/分支01/定理/有限边计时横超的最优值收敛与聚点.md"
+}

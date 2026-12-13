@@ -1,0 +1,1599 @@
+{
+  "claim_ids": [
+    "B01-T112",
+    "B01-T113"
+  ],
+  "claims": [
+    "For an activated max-rank system with baseline m, prefix B represents order m iff B is at least the earliest required attainer kappa(m); fixed finite-prefix existence is equivalent to sup kappa being finite, and its maximum is the exact minimal prefix cutoff. For Gaussian families, earliest maximal-offset attainment makes kappa eventually constant and reduces the cutoff to a certified finite early window.",
+    "A type belongs to every all-order representing subfamily iff deleting it strictly lowers the rank at some order. The minimal fixed prefix need not be a universal core: for arbitrary real q>1, D={1,2}, A_1=1, A_2=q^2 have minimal prefix {1}, representing singleton {2}, and no universally indispensable type."
+  ],
+  "construction_boundary": "Uses only the proved terminal start, terminal attainer, and certified early earliest-attainer window. Complete-family, deletion, attainer, and smaller-cutoff scans are finite audits only; no saved target or solver fitting.",
+  "independent_verifier": "测试/只读分支01第036轮高斯最早达到者验证.py",
+  "main_module": "src/typeb/transport/branch01_gaussian_earliest_attainer.py",
+  "no_git_metadata": "NO_GIT_METADATA: local commit not performed",
+  "previous_round_commit": null,
+  "previous_round_witness": "见证/运输/branch01-gaussian-activation-criterion.json",
+  "previous_round_witness_sha256": "56b518bfe533f13b756bbb45297f4e323310345fbbd679d178ec34542f85bdc5",
+  "result": {
+    "alternative_singleton_rank_checks": 24,
+    "alternative_singleton_replays": [
+      {
+        "checked_orders": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "minimal_prefix_is_not_a_universal_core": true,
+        "model": "delayed_attainer",
+        "q": 2,
+        "rank_checks": 8,
+        "representing_subset": [
+          2
+        ]
+      },
+      {
+        "checked_orders": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "minimal_prefix_is_not_a_universal_core": true,
+        "model": "tied_substitutes",
+        "q": 2,
+        "rank_checks": 8,
+        "representing_subset": [
+          2
+        ]
+      },
+      {
+        "checked_orders": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "minimal_prefix_is_not_a_universal_core": true,
+        "model": "tied_substitutes",
+        "q": 3,
+        "rank_checks": 8,
+        "representing_subset": [
+          2
+        ]
+      }
+    ],
+    "baseline_earliest_attainer_rows": 13,
+    "constructed_minimal_prefix_rank_checks": 72,
+    "direct_earliest_attainer_checks": 72,
+    "direct_full_rank_checks": 72,
+    "direct_minimal_prefix_rank_checks": 72,
+    "failing_cutoff_replays": [
+      {
+        "cutoff": 0,
+        "failure_orders": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "first_failure": 2,
+        "model": "positive",
+        "q": 2
+      },
+      {
+        "cutoff": 0,
+        "failure_orders": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "first_failure": 2,
+        "model": "negative_height",
+        "q": 2
+      },
+      {
+        "cutoff": 0,
+        "failure_orders": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "first_failure": 2,
+        "model": "delayed_attainer",
+        "q": 2
+      },
+      {
+        "cutoff": 1,
+        "failure_orders": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "first_failure": 4,
+        "model": "delayed_attainer",
+        "q": 2
+      },
+      {
+        "cutoff": 0,
+        "failure_orders": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "first_failure": 4,
+        "model": "single_negative",
+        "q": 2
+      },
+      {
+        "cutoff": 1,
+        "failure_orders": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "first_failure": 4,
+        "model": "single_negative",
+        "q": 2
+      },
+      {
+        "cutoff": 0,
+        "failure_orders": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "first_failure": 2,
+        "model": "tied_substitutes",
+        "q": 2
+      },
+      {
+        "cutoff": 0,
+        "failure_orders": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "first_failure": 2,
+        "model": "positive",
+        "q": 3
+      },
+      {
+        "cutoff": 0,
+        "failure_orders": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "first_failure": 2,
+        "model": "negative_height",
+        "q": 3
+      },
+      {
+        "cutoff": 0,
+        "failure_orders": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "first_failure": 4,
+        "model": "single_negative",
+        "q": 3
+      },
+      {
+        "cutoff": 1,
+        "failure_orders": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "first_failure": 4,
+        "model": "single_negative",
+        "q": 3
+      },
+      {
+        "cutoff": 0,
+        "failure_orders": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "first_failure": 2,
+        "model": "tied_substitutes",
+        "q": 3
+      }
+    ],
+    "failing_smaller_cutoffs": 12,
+    "larger_prefix_rank_checks": 72,
+    "model_certificates": [
+      {
+        "affine_onset": 1,
+        "earlier_exact_onsets": {},
+        "early_earliest_attainers": {
+          "1": 0
+        },
+        "minimal_cutoff": 1,
+        "minimal_fixed_prefix_claimed": true,
+        "minimal_prefix_types": [
+          1
+        ],
+        "model": "positive",
+        "offset": -1,
+        "q": 2,
+        "round035_sufficient_cutoff": 1,
+        "terminal_attainer": 1,
+        "terminal_attainer_exact_onset": 1,
+        "terminal_start": 2,
+        "universal_representing_core_claimed": false
+      },
+      {
+        "affine_onset": 1,
+        "earlier_exact_onsets": {},
+        "early_earliest_attainers": {
+          "1": 0
+        },
+        "minimal_cutoff": 1,
+        "minimal_fixed_prefix_claimed": true,
+        "minimal_prefix_types": [
+          1
+        ],
+        "model": "negative_height",
+        "offset": -1,
+        "q": 2,
+        "round035_sufficient_cutoff": 1,
+        "terminal_attainer": 1,
+        "terminal_attainer_exact_onset": 1,
+        "terminal_start": 2,
+        "universal_representing_core_claimed": false
+      },
+      {
+        "affine_onset": 4,
+        "earlier_exact_onsets": {
+          "1": 1
+        },
+        "early_earliest_attainers": {
+          "1": 0,
+          "2": 1,
+          "3": 1
+        },
+        "minimal_cutoff": 2,
+        "minimal_fixed_prefix_claimed": true,
+        "minimal_prefix_types": [
+          1,
+          2
+        ],
+        "model": "delayed_attainer",
+        "offset": 0,
+        "q": 2,
+        "round035_sufficient_cutoff": 4,
+        "terminal_attainer": 2,
+        "terminal_attainer_exact_onset": 4,
+        "terminal_start": 4,
+        "universal_representing_core_claimed": false
+      },
+      {
+        "affine_onset": 3,
+        "earlier_exact_onsets": {},
+        "early_earliest_attainers": {
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "minimal_cutoff": 2,
+        "minimal_fixed_prefix_claimed": true,
+        "minimal_prefix_types": [
+          2
+        ],
+        "model": "single_negative",
+        "offset": -3,
+        "q": 2,
+        "round035_sufficient_cutoff": 3,
+        "terminal_attainer": 2,
+        "terminal_attainer_exact_onset": 3,
+        "terminal_start": 4,
+        "universal_representing_core_claimed": false
+      },
+      {
+        "affine_onset": 1,
+        "earlier_exact_onsets": {},
+        "early_earliest_attainers": {
+          "1": 0
+        },
+        "minimal_cutoff": 1,
+        "minimal_fixed_prefix_claimed": true,
+        "minimal_prefix_types": [
+          1
+        ],
+        "model": "tied_substitutes",
+        "offset": -1,
+        "q": 2,
+        "round035_sufficient_cutoff": null,
+        "terminal_attainer": 1,
+        "terminal_attainer_exact_onset": 1,
+        "terminal_start": 2,
+        "universal_representing_core_claimed": false
+      },
+      {
+        "affine_onset": 1,
+        "earlier_exact_onsets": {},
+        "early_earliest_attainers": {
+          "1": 0
+        },
+        "minimal_cutoff": 1,
+        "minimal_fixed_prefix_claimed": true,
+        "minimal_prefix_types": [
+          1
+        ],
+        "model": "positive",
+        "offset": -1,
+        "q": 3,
+        "round035_sufficient_cutoff": 1,
+        "terminal_attainer": 1,
+        "terminal_attainer_exact_onset": 1,
+        "terminal_start": 2,
+        "universal_representing_core_claimed": false
+      },
+      {
+        "affine_onset": 1,
+        "earlier_exact_onsets": {},
+        "early_earliest_attainers": {
+          "1": 0
+        },
+        "minimal_cutoff": 1,
+        "minimal_fixed_prefix_claimed": true,
+        "minimal_prefix_types": [
+          1
+        ],
+        "model": "negative_height",
+        "offset": -1,
+        "q": 3,
+        "round035_sufficient_cutoff": 1,
+        "terminal_attainer": 1,
+        "terminal_attainer_exact_onset": 1,
+        "terminal_start": 2,
+        "universal_representing_core_claimed": false
+      },
+      {
+        "affine_onset": 3,
+        "earlier_exact_onsets": {},
+        "early_earliest_attainers": {
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "minimal_cutoff": 2,
+        "minimal_fixed_prefix_claimed": true,
+        "minimal_prefix_types": [
+          2
+        ],
+        "model": "single_negative",
+        "offset": -3,
+        "q": 3,
+        "round035_sufficient_cutoff": 3,
+        "terminal_attainer": 2,
+        "terminal_attainer_exact_onset": 3,
+        "terminal_start": 4,
+        "universal_representing_core_claimed": false
+      },
+      {
+        "affine_onset": 1,
+        "earlier_exact_onsets": {},
+        "early_earliest_attainers": {
+          "1": 0
+        },
+        "minimal_cutoff": 1,
+        "minimal_fixed_prefix_claimed": true,
+        "minimal_prefix_types": [
+          1
+        ],
+        "model": "tied_substitutes",
+        "offset": -1,
+        "q": 3,
+        "round035_sufficient_cutoff": null,
+        "terminal_attainer": 1,
+        "terminal_attainer_exact_onset": 1,
+        "terminal_start": 2,
+        "universal_representing_core_claimed": false
+      }
+    ],
+    "rank_replays": [
+      {
+        "certified_earliest_attainer": 0,
+        "certified_rank": 1,
+        "constructed_minimal_prefix_rank": 1,
+        "direct_earliest_attainer": 0,
+        "direct_full_rank": 1,
+        "direct_minimal_prefix_rank": 1,
+        "larger_prefix_rank": 1,
+        "m": 1,
+        "model": "positive",
+        "q": 2,
+        "terminal": false
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 3,
+        "constructed_minimal_prefix_rank": 3,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 3,
+        "direct_minimal_prefix_rank": 3,
+        "larger_prefix_rank": 3,
+        "m": 2,
+        "model": "positive",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 5,
+        "constructed_minimal_prefix_rank": 5,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 5,
+        "direct_minimal_prefix_rank": 5,
+        "larger_prefix_rank": 5,
+        "m": 3,
+        "model": "positive",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 7,
+        "constructed_minimal_prefix_rank": 7,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 7,
+        "direct_minimal_prefix_rank": 7,
+        "larger_prefix_rank": 7,
+        "m": 4,
+        "model": "positive",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 9,
+        "constructed_minimal_prefix_rank": 9,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 9,
+        "direct_minimal_prefix_rank": 9,
+        "larger_prefix_rank": 9,
+        "m": 5,
+        "model": "positive",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 11,
+        "constructed_minimal_prefix_rank": 11,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 11,
+        "direct_minimal_prefix_rank": 11,
+        "larger_prefix_rank": 11,
+        "m": 6,
+        "model": "positive",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 13,
+        "constructed_minimal_prefix_rank": 13,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 13,
+        "direct_minimal_prefix_rank": 13,
+        "larger_prefix_rank": 13,
+        "m": 7,
+        "model": "positive",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 15,
+        "constructed_minimal_prefix_rank": 15,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 15,
+        "direct_minimal_prefix_rank": 15,
+        "larger_prefix_rank": 15,
+        "m": 8,
+        "model": "positive",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 0,
+        "certified_rank": 1,
+        "constructed_minimal_prefix_rank": 1,
+        "direct_earliest_attainer": 0,
+        "direct_full_rank": 1,
+        "direct_minimal_prefix_rank": 1,
+        "larger_prefix_rank": 1,
+        "m": 1,
+        "model": "negative_height",
+        "q": 2,
+        "terminal": false
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 3,
+        "constructed_minimal_prefix_rank": 3,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 3,
+        "direct_minimal_prefix_rank": 3,
+        "larger_prefix_rank": 3,
+        "m": 2,
+        "model": "negative_height",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 5,
+        "constructed_minimal_prefix_rank": 5,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 5,
+        "direct_minimal_prefix_rank": 5,
+        "larger_prefix_rank": 5,
+        "m": 3,
+        "model": "negative_height",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 7,
+        "constructed_minimal_prefix_rank": 7,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 7,
+        "direct_minimal_prefix_rank": 7,
+        "larger_prefix_rank": 7,
+        "m": 4,
+        "model": "negative_height",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 9,
+        "constructed_minimal_prefix_rank": 9,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 9,
+        "direct_minimal_prefix_rank": 9,
+        "larger_prefix_rank": 9,
+        "m": 5,
+        "model": "negative_height",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 11,
+        "constructed_minimal_prefix_rank": 11,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 11,
+        "direct_minimal_prefix_rank": 11,
+        "larger_prefix_rank": 11,
+        "m": 6,
+        "model": "negative_height",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 13,
+        "constructed_minimal_prefix_rank": 13,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 13,
+        "direct_minimal_prefix_rank": 13,
+        "larger_prefix_rank": 13,
+        "m": 7,
+        "model": "negative_height",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 15,
+        "constructed_minimal_prefix_rank": 15,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 15,
+        "direct_minimal_prefix_rank": 15,
+        "larger_prefix_rank": 15,
+        "m": 8,
+        "model": "negative_height",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 0,
+        "certified_rank": 1,
+        "constructed_minimal_prefix_rank": 1,
+        "direct_earliest_attainer": 0,
+        "direct_full_rank": 1,
+        "direct_minimal_prefix_rank": 1,
+        "larger_prefix_rank": 1,
+        "m": 1,
+        "model": "delayed_attainer",
+        "q": 2,
+        "terminal": false
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 3,
+        "constructed_minimal_prefix_rank": 3,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 3,
+        "direct_minimal_prefix_rank": 3,
+        "larger_prefix_rank": 3,
+        "m": 2,
+        "model": "delayed_attainer",
+        "q": 2,
+        "terminal": false
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 5,
+        "constructed_minimal_prefix_rank": 5,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 5,
+        "direct_minimal_prefix_rank": 5,
+        "larger_prefix_rank": 5,
+        "m": 3,
+        "model": "delayed_attainer",
+        "q": 2,
+        "terminal": false
+      },
+      {
+        "certified_earliest_attainer": 2,
+        "certified_rank": 8,
+        "constructed_minimal_prefix_rank": 8,
+        "direct_earliest_attainer": 2,
+        "direct_full_rank": 8,
+        "direct_minimal_prefix_rank": 8,
+        "larger_prefix_rank": 8,
+        "m": 4,
+        "model": "delayed_attainer",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 2,
+        "certified_rank": 10,
+        "constructed_minimal_prefix_rank": 10,
+        "direct_earliest_attainer": 2,
+        "direct_full_rank": 10,
+        "direct_minimal_prefix_rank": 10,
+        "larger_prefix_rank": 10,
+        "m": 5,
+        "model": "delayed_attainer",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 2,
+        "certified_rank": 12,
+        "constructed_minimal_prefix_rank": 12,
+        "direct_earliest_attainer": 2,
+        "direct_full_rank": 12,
+        "direct_minimal_prefix_rank": 12,
+        "larger_prefix_rank": 12,
+        "m": 6,
+        "model": "delayed_attainer",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 2,
+        "certified_rank": 14,
+        "constructed_minimal_prefix_rank": 14,
+        "direct_earliest_attainer": 2,
+        "direct_full_rank": 14,
+        "direct_minimal_prefix_rank": 14,
+        "larger_prefix_rank": 14,
+        "m": 7,
+        "model": "delayed_attainer",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 2,
+        "certified_rank": 16,
+        "constructed_minimal_prefix_rank": 16,
+        "direct_earliest_attainer": 2,
+        "direct_full_rank": 16,
+        "direct_minimal_prefix_rank": 16,
+        "larger_prefix_rank": 16,
+        "m": 8,
+        "model": "delayed_attainer",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 0,
+        "certified_rank": 1,
+        "constructed_minimal_prefix_rank": 1,
+        "direct_earliest_attainer": 0,
+        "direct_full_rank": 1,
+        "direct_minimal_prefix_rank": 1,
+        "larger_prefix_rank": 1,
+        "m": 1,
+        "model": "single_negative",
+        "q": 2,
+        "terminal": false
+      },
+      {
+        "certified_earliest_attainer": 0,
+        "certified_rank": 2,
+        "constructed_minimal_prefix_rank": 2,
+        "direct_earliest_attainer": 0,
+        "direct_full_rank": 2,
+        "direct_minimal_prefix_rank": 2,
+        "larger_prefix_rank": 2,
+        "m": 2,
+        "model": "single_negative",
+        "q": 2,
+        "terminal": false
+      },
+      {
+        "certified_earliest_attainer": 0,
+        "certified_rank": 3,
+        "constructed_minimal_prefix_rank": 3,
+        "direct_earliest_attainer": 0,
+        "direct_full_rank": 3,
+        "direct_minimal_prefix_rank": 3,
+        "larger_prefix_rank": 3,
+        "m": 3,
+        "model": "single_negative",
+        "q": 2,
+        "terminal": false
+      },
+      {
+        "certified_earliest_attainer": 2,
+        "certified_rank": 5,
+        "constructed_minimal_prefix_rank": 5,
+        "direct_earliest_attainer": 2,
+        "direct_full_rank": 5,
+        "direct_minimal_prefix_rank": 5,
+        "larger_prefix_rank": 5,
+        "m": 4,
+        "model": "single_negative",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 2,
+        "certified_rank": 7,
+        "constructed_minimal_prefix_rank": 7,
+        "direct_earliest_attainer": 2,
+        "direct_full_rank": 7,
+        "direct_minimal_prefix_rank": 7,
+        "larger_prefix_rank": 7,
+        "m": 5,
+        "model": "single_negative",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 2,
+        "certified_rank": 9,
+        "constructed_minimal_prefix_rank": 9,
+        "direct_earliest_attainer": 2,
+        "direct_full_rank": 9,
+        "direct_minimal_prefix_rank": 9,
+        "larger_prefix_rank": 9,
+        "m": 6,
+        "model": "single_negative",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 2,
+        "certified_rank": 11,
+        "constructed_minimal_prefix_rank": 11,
+        "direct_earliest_attainer": 2,
+        "direct_full_rank": 11,
+        "direct_minimal_prefix_rank": 11,
+        "larger_prefix_rank": 11,
+        "m": 7,
+        "model": "single_negative",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 2,
+        "certified_rank": 13,
+        "constructed_minimal_prefix_rank": 13,
+        "direct_earliest_attainer": 2,
+        "direct_full_rank": 13,
+        "direct_minimal_prefix_rank": 13,
+        "larger_prefix_rank": 13,
+        "m": 8,
+        "model": "single_negative",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 0,
+        "certified_rank": 1,
+        "constructed_minimal_prefix_rank": 1,
+        "direct_earliest_attainer": 0,
+        "direct_full_rank": 1,
+        "direct_minimal_prefix_rank": 1,
+        "larger_prefix_rank": 1,
+        "m": 1,
+        "model": "tied_substitutes",
+        "q": 2,
+        "terminal": false
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 3,
+        "constructed_minimal_prefix_rank": 3,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 3,
+        "direct_minimal_prefix_rank": 3,
+        "larger_prefix_rank": 3,
+        "m": 2,
+        "model": "tied_substitutes",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 5,
+        "constructed_minimal_prefix_rank": 5,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 5,
+        "direct_minimal_prefix_rank": 5,
+        "larger_prefix_rank": 5,
+        "m": 3,
+        "model": "tied_substitutes",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 7,
+        "constructed_minimal_prefix_rank": 7,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 7,
+        "direct_minimal_prefix_rank": 7,
+        "larger_prefix_rank": 7,
+        "m": 4,
+        "model": "tied_substitutes",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 9,
+        "constructed_minimal_prefix_rank": 9,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 9,
+        "direct_minimal_prefix_rank": 9,
+        "larger_prefix_rank": 9,
+        "m": 5,
+        "model": "tied_substitutes",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 11,
+        "constructed_minimal_prefix_rank": 11,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 11,
+        "direct_minimal_prefix_rank": 11,
+        "larger_prefix_rank": 11,
+        "m": 6,
+        "model": "tied_substitutes",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 13,
+        "constructed_minimal_prefix_rank": 13,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 13,
+        "direct_minimal_prefix_rank": 13,
+        "larger_prefix_rank": 13,
+        "m": 7,
+        "model": "tied_substitutes",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 15,
+        "constructed_minimal_prefix_rank": 15,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 15,
+        "direct_minimal_prefix_rank": 15,
+        "larger_prefix_rank": 15,
+        "m": 8,
+        "model": "tied_substitutes",
+        "q": 2,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 0,
+        "certified_rank": 1,
+        "constructed_minimal_prefix_rank": 1,
+        "direct_earliest_attainer": 0,
+        "direct_full_rank": 1,
+        "direct_minimal_prefix_rank": 1,
+        "larger_prefix_rank": 1,
+        "m": 1,
+        "model": "positive",
+        "q": 3,
+        "terminal": false
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 3,
+        "constructed_minimal_prefix_rank": 3,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 3,
+        "direct_minimal_prefix_rank": 3,
+        "larger_prefix_rank": 3,
+        "m": 2,
+        "model": "positive",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 5,
+        "constructed_minimal_prefix_rank": 5,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 5,
+        "direct_minimal_prefix_rank": 5,
+        "larger_prefix_rank": 5,
+        "m": 3,
+        "model": "positive",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 7,
+        "constructed_minimal_prefix_rank": 7,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 7,
+        "direct_minimal_prefix_rank": 7,
+        "larger_prefix_rank": 7,
+        "m": 4,
+        "model": "positive",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 9,
+        "constructed_minimal_prefix_rank": 9,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 9,
+        "direct_minimal_prefix_rank": 9,
+        "larger_prefix_rank": 9,
+        "m": 5,
+        "model": "positive",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 11,
+        "constructed_minimal_prefix_rank": 11,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 11,
+        "direct_minimal_prefix_rank": 11,
+        "larger_prefix_rank": 11,
+        "m": 6,
+        "model": "positive",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 13,
+        "constructed_minimal_prefix_rank": 13,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 13,
+        "direct_minimal_prefix_rank": 13,
+        "larger_prefix_rank": 13,
+        "m": 7,
+        "model": "positive",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 15,
+        "constructed_minimal_prefix_rank": 15,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 15,
+        "direct_minimal_prefix_rank": 15,
+        "larger_prefix_rank": 15,
+        "m": 8,
+        "model": "positive",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 0,
+        "certified_rank": 1,
+        "constructed_minimal_prefix_rank": 1,
+        "direct_earliest_attainer": 0,
+        "direct_full_rank": 1,
+        "direct_minimal_prefix_rank": 1,
+        "larger_prefix_rank": 1,
+        "m": 1,
+        "model": "negative_height",
+        "q": 3,
+        "terminal": false
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 3,
+        "constructed_minimal_prefix_rank": 3,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 3,
+        "direct_minimal_prefix_rank": 3,
+        "larger_prefix_rank": 3,
+        "m": 2,
+        "model": "negative_height",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 5,
+        "constructed_minimal_prefix_rank": 5,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 5,
+        "direct_minimal_prefix_rank": 5,
+        "larger_prefix_rank": 5,
+        "m": 3,
+        "model": "negative_height",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 7,
+        "constructed_minimal_prefix_rank": 7,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 7,
+        "direct_minimal_prefix_rank": 7,
+        "larger_prefix_rank": 7,
+        "m": 4,
+        "model": "negative_height",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 9,
+        "constructed_minimal_prefix_rank": 9,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 9,
+        "direct_minimal_prefix_rank": 9,
+        "larger_prefix_rank": 9,
+        "m": 5,
+        "model": "negative_height",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 11,
+        "constructed_minimal_prefix_rank": 11,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 11,
+        "direct_minimal_prefix_rank": 11,
+        "larger_prefix_rank": 11,
+        "m": 6,
+        "model": "negative_height",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 13,
+        "constructed_minimal_prefix_rank": 13,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 13,
+        "direct_minimal_prefix_rank": 13,
+        "larger_prefix_rank": 13,
+        "m": 7,
+        "model": "negative_height",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 15,
+        "constructed_minimal_prefix_rank": 15,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 15,
+        "direct_minimal_prefix_rank": 15,
+        "larger_prefix_rank": 15,
+        "m": 8,
+        "model": "negative_height",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 0,
+        "certified_rank": 1,
+        "constructed_minimal_prefix_rank": 1,
+        "direct_earliest_attainer": 0,
+        "direct_full_rank": 1,
+        "direct_minimal_prefix_rank": 1,
+        "larger_prefix_rank": 1,
+        "m": 1,
+        "model": "single_negative",
+        "q": 3,
+        "terminal": false
+      },
+      {
+        "certified_earliest_attainer": 0,
+        "certified_rank": 2,
+        "constructed_minimal_prefix_rank": 2,
+        "direct_earliest_attainer": 0,
+        "direct_full_rank": 2,
+        "direct_minimal_prefix_rank": 2,
+        "larger_prefix_rank": 2,
+        "m": 2,
+        "model": "single_negative",
+        "q": 3,
+        "terminal": false
+      },
+      {
+        "certified_earliest_attainer": 0,
+        "certified_rank": 3,
+        "constructed_minimal_prefix_rank": 3,
+        "direct_earliest_attainer": 0,
+        "direct_full_rank": 3,
+        "direct_minimal_prefix_rank": 3,
+        "larger_prefix_rank": 3,
+        "m": 3,
+        "model": "single_negative",
+        "q": 3,
+        "terminal": false
+      },
+      {
+        "certified_earliest_attainer": 2,
+        "certified_rank": 5,
+        "constructed_minimal_prefix_rank": 5,
+        "direct_earliest_attainer": 2,
+        "direct_full_rank": 5,
+        "direct_minimal_prefix_rank": 5,
+        "larger_prefix_rank": 5,
+        "m": 4,
+        "model": "single_negative",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 2,
+        "certified_rank": 7,
+        "constructed_minimal_prefix_rank": 7,
+        "direct_earliest_attainer": 2,
+        "direct_full_rank": 7,
+        "direct_minimal_prefix_rank": 7,
+        "larger_prefix_rank": 7,
+        "m": 5,
+        "model": "single_negative",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 2,
+        "certified_rank": 9,
+        "constructed_minimal_prefix_rank": 9,
+        "direct_earliest_attainer": 2,
+        "direct_full_rank": 9,
+        "direct_minimal_prefix_rank": 9,
+        "larger_prefix_rank": 9,
+        "m": 6,
+        "model": "single_negative",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 2,
+        "certified_rank": 11,
+        "constructed_minimal_prefix_rank": 11,
+        "direct_earliest_attainer": 2,
+        "direct_full_rank": 11,
+        "direct_minimal_prefix_rank": 11,
+        "larger_prefix_rank": 11,
+        "m": 7,
+        "model": "single_negative",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 2,
+        "certified_rank": 13,
+        "constructed_minimal_prefix_rank": 13,
+        "direct_earliest_attainer": 2,
+        "direct_full_rank": 13,
+        "direct_minimal_prefix_rank": 13,
+        "larger_prefix_rank": 13,
+        "m": 8,
+        "model": "single_negative",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 0,
+        "certified_rank": 1,
+        "constructed_minimal_prefix_rank": 1,
+        "direct_earliest_attainer": 0,
+        "direct_full_rank": 1,
+        "direct_minimal_prefix_rank": 1,
+        "larger_prefix_rank": 1,
+        "m": 1,
+        "model": "tied_substitutes",
+        "q": 3,
+        "terminal": false
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 3,
+        "constructed_minimal_prefix_rank": 3,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 3,
+        "direct_minimal_prefix_rank": 3,
+        "larger_prefix_rank": 3,
+        "m": 2,
+        "model": "tied_substitutes",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 5,
+        "constructed_minimal_prefix_rank": 5,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 5,
+        "direct_minimal_prefix_rank": 5,
+        "larger_prefix_rank": 5,
+        "m": 3,
+        "model": "tied_substitutes",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 7,
+        "constructed_minimal_prefix_rank": 7,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 7,
+        "direct_minimal_prefix_rank": 7,
+        "larger_prefix_rank": 7,
+        "m": 4,
+        "model": "tied_substitutes",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 9,
+        "constructed_minimal_prefix_rank": 9,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 9,
+        "direct_minimal_prefix_rank": 9,
+        "larger_prefix_rank": 9,
+        "m": 5,
+        "model": "tied_substitutes",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 11,
+        "constructed_minimal_prefix_rank": 11,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 11,
+        "direct_minimal_prefix_rank": 11,
+        "larger_prefix_rank": 11,
+        "m": 6,
+        "model": "tied_substitutes",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 13,
+        "constructed_minimal_prefix_rank": 13,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 13,
+        "direct_minimal_prefix_rank": 13,
+        "larger_prefix_rank": 13,
+        "m": 7,
+        "model": "tied_substitutes",
+        "q": 3,
+        "terminal": true
+      },
+      {
+        "certified_earliest_attainer": 1,
+        "certified_rank": 15,
+        "constructed_minimal_prefix_rank": 15,
+        "direct_earliest_attainer": 1,
+        "direct_full_rank": 15,
+        "direct_minimal_prefix_rank": 15,
+        "larger_prefix_rank": 15,
+        "m": 8,
+        "model": "tied_substitutes",
+        "q": 3,
+        "terminal": true
+      }
+    ],
+    "scope": {
+      "all_inclusion_minimal_representing_subfamilies_classified": false,
+      "arbitrary_infinite_coefficient_sequence_classified": false,
+      "earliest_attainer_prefix_criterion": true,
+      "executable_q": "integer q >= 2 with exact rational arithmetic",
+      "finite_terminal_reduction_proved": true,
+      "mathematical_q": "real q > 1",
+      "minimal_fixed_prefix_cutoff_classified": true,
+      "minimal_prefix_is_universal_representing_core": false,
+      "non_affine_eventual_rank_classified": false,
+      "original_problem_solved": false,
+      "strict_sole_attainment_iff_universally_indispensable": true,
+      "uniform_decision_algorithm_for_arbitrary_coefficients": false
+    },
+    "strict_attainment_events": 30,
+    "strict_deletion_checks": 91,
+    "strict_indispensability_replays": [
+      {
+        "deleted_type": 1,
+        "finite_audit_only_not_a_nonexistence_proof": true,
+        "model": "positive",
+        "q": 2,
+        "strict_sole_attainment_orders_in_audit": [
+          2
+        ]
+      },
+      {
+        "deleted_type": 1,
+        "finite_audit_only_not_a_nonexistence_proof": true,
+        "model": "negative_height",
+        "q": 2,
+        "strict_sole_attainment_orders_in_audit": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "deleted_type": 1,
+        "finite_audit_only_not_a_nonexistence_proof": true,
+        "model": "delayed_attainer",
+        "q": 2,
+        "strict_sole_attainment_orders_in_audit": []
+      },
+      {
+        "deleted_type": 2,
+        "finite_audit_only_not_a_nonexistence_proof": true,
+        "model": "delayed_attainer",
+        "q": 2,
+        "strict_sole_attainment_orders_in_audit": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "deleted_type": 2,
+        "finite_audit_only_not_a_nonexistence_proof": true,
+        "model": "single_negative",
+        "q": 2,
+        "strict_sole_attainment_orders_in_audit": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "deleted_type": 1,
+        "finite_audit_only_not_a_nonexistence_proof": true,
+        "model": "tied_substitutes",
+        "q": 2,
+        "strict_sole_attainment_orders_in_audit": []
+      },
+      {
+        "deleted_type": 2,
+        "finite_audit_only_not_a_nonexistence_proof": true,
+        "model": "tied_substitutes",
+        "q": 2,
+        "strict_sole_attainment_orders_in_audit": []
+      },
+      {
+        "deleted_type": 1,
+        "finite_audit_only_not_a_nonexistence_proof": true,
+        "model": "positive",
+        "q": 3,
+        "strict_sole_attainment_orders_in_audit": []
+      },
+      {
+        "deleted_type": 1,
+        "finite_audit_only_not_a_nonexistence_proof": true,
+        "model": "negative_height",
+        "q": 3,
+        "strict_sole_attainment_orders_in_audit": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "deleted_type": 2,
+        "finite_audit_only_not_a_nonexistence_proof": true,
+        "model": "single_negative",
+        "q": 3,
+        "strict_sole_attainment_orders_in_audit": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "deleted_type": 1,
+        "finite_audit_only_not_a_nonexistence_proof": true,
+        "model": "tied_substitutes",
+        "q": 3,
+        "strict_sole_attainment_orders_in_audit": []
+      },
+      {
+        "deleted_type": 2,
+        "finite_audit_only_not_a_nonexistence_proof": true,
+        "model": "tied_substitutes",
+        "q": 3,
+        "strict_sole_attainment_orders_in_audit": []
+      }
+    ],
+    "terminal_earliest_attainer_checks": 57,
+    "tied_fixed_rank_checks": 30,
+    "tied_fixed_type_replays": [
+      {
+        "checked_orders": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "coefficient": "1",
+        "d": 1,
+        "exact_onset": 1,
+        "final_offset": -1,
+        "q": 2
+      },
+      {
+        "checked_orders": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "coefficient": "4",
+        "d": 2,
+        "exact_onset": 2,
+        "final_offset": -1,
+        "q": 2
+      },
+      {
+        "checked_orders": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "coefficient": "1",
+        "d": 1,
+        "exact_onset": 1,
+        "final_offset": -1,
+        "q": 3
+      },
+      {
+        "checked_orders": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "coefficient": "9",
+        "d": 2,
+        "exact_onset": 2,
+        "final_offset": -1,
+        "q": 3
+      }
+    ],
+    "violations": 0
+  },
+  "round": 36,
+  "schema": "typeb.branch01.gaussian.earliest-attainer.witness.v1",
+  "theorem": "文档/分支01/定理/高斯最早达到者与最小固定前缀.md"
+}
