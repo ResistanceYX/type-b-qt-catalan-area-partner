@@ -1,0 +1,308 @@
+#!/usr/bin/env python3
+from __future__ import annotations
+
+import ast
+import hashlib
+import json
+import math
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import unittest
+
+import yaml
+
+from typeb.transport import branch01_selection_transport_attainment as branch
+
+ROOT = Path(__file__).resolve().parents[1]
+WITNESS = ROOT / "见证" / "运输" / "branch01-selection-transport-attainment.json"
+INDEPENDENT = ROOT / "测试" / "只读分支01第012轮选择输运达到验证.py"
+MODULE = ROOT / "src" / "typeb" / "transport" / "branch01_selection_transport_attainment.py"
+REGISTRY = ROOT / "分支01" / "主张登记.yaml"
+ROUND21_WITNESS_SHA256 = "c7e6aca86b44430c1be2b50f92acb259d6fb0980f727360798973e4c99268eeb"
+ROUND22_WITNESS_SHA256 = "9caa281c0520055875fec1cb45aa0cee08a2dc0d61a6297d0db0504ef77f3c82"
+ROUND23_WITNESS_SHA256 = "a4c5e701a5623cac95da1b40ba38cd98c97aa91b1f37c2e8d93477a9d87c8ac0"
+ROUND24_WITNESS_SHA256 = "4f3701e3ab494e6fa1df60ab92d7d8856583527b56239345bcd1d9da87c28064"
+ROUND25_WITNESS_SHA256 = "dc68d498db20a62f1408e70042a21d7c3ab4727a739659de7b9ba8dbec25d334"
+EXPECTED_WITNESS_SHA256 = "5e5968b30953fe98f8412d4511d36896d2bb815e03c317a8a240978aebd470c8"
+EXPECTED_MODULE_SHA256 = "fff124998c5de2faad9dd295a9bbfaf351299c703617e132f410f79acdfb0424"
+EXPECTED_INDEPENDENT_SHA256 = "3e96642791f545a006592d9069c1c2f431197aecd9d2bbe4cd3bab52c26cd750"
+EXPECTED_ROOT_README_SHA256 = "d76be3c8d8ab5ff6331529b3b8325edec02be49ad568c1ace923d156459cb9e6"
+ROUND11_WITNESS_SHA256 = "f287e4568f9684bf08696dfaf2538d635ede3ed44f48d89565d6c04194b79790"
+ROUND11_MODULE_SHA256 = "7a54a0b26e405f2b40a4e661e816ca05d63ff36718f8075224c5af2a35d10305"
+ROUND11_INDEPENDENT_SHA256 = "bbd0f4f65e694a9f3bc3740b9c98c84da000a879ed2f9ac59706bf4feec860ff"
+ROUND10_WITNESS_SHA256 = "f741bdfb8df928773fbfb643da94634def39e61ce517816d9e09e3713b46c2a6"
+ROUND9_WITNESS_SHA256 = "0b37dea99688162f0f03f8748f49a3f29287e86b5719d41d20ab5c53610dd22c"
+ROUND8_WITNESS_SHA256 = "57547763c4e851ea9b16b2af4eaaa81a04d5df56c104374d6286bdf73b9e2592"
+ROUND7_WITNESS_SHA256 = "cc451b2615e98a94ece797ba909dba0731a860948b13e1789732145f672f3b74"
+ROUND6_WITNESS_SHA256 = "ce051c0b8fcd75c2a442dc9d7defb02c88dafd6c22704aad57492366ae9ecab1"
+ROUND5_WITNESS_SHA256 = "d8b893afcc4e3e278be5068ee9c337d10b47566368c84bd917211d120924420d"
+ROUND4_WITNESS_SHA256 = "25d60b402c7d50bb00c26f4dc9ec2f9f7daa1222623da96ed58f4ba0320b3ecd"
+ROUND3_WITNESS_SHA256 = "98a0b1df2b8a7e92c7ed312f9f08cc10dad52e6276262556b14555fa9aee9d27"
+ROUND2_WITNESS_SHA256 = "a738875733903e007e0d93621c54ef6ff32ecf04ab19dfdec77755baf2def3f1"
+ROUND1_WITNESS_SHA256 = "aa4808eaaa175f407c369c7266379400edf40b4f9447801c7049a29db1b499f4"
+
+
+def sha256(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def named_rows():
+    return {row["name"]: row
+            for row in branch.named_transport_examples()["transports"]}
+
+
+class Branch01Round012Test(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.raw = WITNESS.read_bytes()
+        cls.result = json.loads(cls.raw)
+
+    def test_01_unique_witness_metadata_scope_and_claims(self) -> None:
+        self.assertEqual(self.raw, branch.canonical_bytes(self.result))
+        self.assertEqual(len(self.raw), 53028)
+        self.assertEqual(sha256(WITNESS), EXPECTED_WITNESS_SHA256)
+        metadata = self.result["metadata"]
+        self.assertEqual((metadata["branch"], metadata["round"]), ("01", 12))
+        self.assertEqual(metadata["previous_round_commit"], branch.PREVIOUS_ROUND_COMMIT)
+        for key in ("target_file_read", "saved_target_compared", "solver_used",
+                    "old_formal_witnesses_modified", "root_readme_modified",
+                    "main_registry_modified", "full_repository_tests_run",
+                    "cloud_operations_performed", "next_round_started",
+                    "second_independent_model_classified",
+                    "new_polynomial_merging_theorem_claimed",
+                    "general_dominance_threshold_theorem_claimed",
+                    "pointwise_optimal_periodic_threshold_classified",
+                    "unrestricted_gap_three_m_classified_for_m_at_least_three",
+                    "arbitrary_gap_closed_form_multiplicities_classified",
+                    "natural_area_partner_constructed", "original_problem_solved"):
+            self.assertFalse(metadata[key])
+        for key in ("relaxed_selection_transport_proved", "actual_image_defect_law_proved",
+                    "fan_in_attainment_and_pascal_transport_proved",
+                    "two_sided_block_refinement_proved",
+                    "transport_failure_counterexamples_classified",
+                    "charge_slack_transport_boundary_classified"):
+            self.assertTrue(metadata[key])
+        self.assertEqual([row["id"] for row in self.result["arbitrary_order_theorems"]],
+                         [f"B01-T{index:03d}" for index in range(58, 62)])
+
+    def test_02_relaxed_bijection_and_surjective_defect(self) -> None:
+        rows = named_rows()
+        rename = rows["bijective_renaming"]
+        self.assertTrue(rename["relaxed_bijective"] and rename["actual_image_exact"])
+        self.assertEqual(rename["relaxed_collapse_defect"], 0)
+        self.assertEqual(rename["source_actual_size"], rename["target_actual_size"])
+        quotient = rows["surjective_quotient_defect"]
+        self.assertTrue(quotient["relaxed_surjective"])
+        self.assertFalse(quotient["relaxed_injective"])
+        self.assertEqual((quotient["source_actual_size"], quotient["target_actual_size"]), (2, 1))
+        self.assertEqual(quotient["relaxed_collapse_defect"], 1)
+        self.assertEqual(quotient["transported_actual_defect"], 1)
+        self.assertTrue(quotient["saturation_transported"])
+
+    def test_03_actual_upper_lower_and_injection_does_not_attain(self) -> None:
+        rows = named_rows()
+        proper = rows["injective_proper_actual_image"]
+        self.assertTrue(proper["actual_image_contained"] and proper["injective_on_actual"])
+        self.assertFalse(proper["actual_image_covers"])
+        self.assertEqual((proper["source_actual_size"], proper["target_actual_size"]), (1, 2))
+        padding = rows["injective_padding_not_saturation"]
+        self.assertTrue(padding["relaxed_injective"] and padding["actual_image_exact"])
+        self.assertFalse(padding["relaxed_surjective"])
+        self.assertTrue(padding["source_saturated"])
+        self.assertFalse(padding["target_saturated"])
+        self.assertEqual(padding["target_relaxed_remainder"], 1)
+        self.assertFalse(padding["saturation_transported"])
+
+    def test_04_source_saturation_cannot_be_omitted(self) -> None:
+        row = named_rows()["surjection_without_source_saturation"]
+        self.assertTrue(row["relaxed_surjective"] and row["actual_image_exact"])
+        self.assertFalse(row["source_saturated"] or row["target_saturated"])
+        self.assertFalse(row["saturation_transported"])
+        self.assertEqual(row["actual_collapse_defect"], 1)
+        self.assertEqual(row["transported_actual_defect"], 1)
+
+    def test_05_relaxed_bijection_does_not_transport_slack_rank_envelope(self) -> None:
+        row = named_rows()["relaxed_bijection_does_not_remove_charge_slack"]
+        self.assertTrue(row["relaxed_bijective"] and row["actual_image_exact"])
+        self.assertTrue(row["source_saturated"] and row["target_saturated"])
+        self.assertEqual(row["source_actual_size"], row["target_actual_size"])
+        self.assertEqual(row["source_saturated_rank_coefficient"], 1)
+        self.assertIsNone(row["target_saturated_rank_coefficient"])
+        self.assertEqual(row["source_displayed_rank_coefficient"], 1)
+        self.assertEqual(row["target_displayed_rank_coefficient"], 2)
+
+    def test_06_candidate_collapse_is_rejected_as_a_selection_map(self) -> None:
+        row = named_rows()["candidate_collapse_is_not_a_selection_map"]
+        self.assertTrue(row["domain_valid"])
+        self.assertFalse(row["codomain_valid"] or row["map_valid"])
+        self.assertEqual(row["target_relaxed_size"], 0)
+        self.assertTrue(row["invalid_maps_do_not_transport_a_conclusion"])
+        source = branch.internal_system("bad_length_source", 1, ("s0",))
+        target = branch.internal_system("bad_length_target", 1, ("t0",))
+        with self.assertRaises(branch.VerificationError):
+            branch.transport_from_images("bad_length", source, target, ())
+
+    def test_07_systematic_total_map_audit(self) -> None:
+        audit = branch.systematic_transport_audit()
+        self.assertEqual(audit, self.result["finite_transport_audit"])
+        self.assertEqual(audit["system_pairs_considered"], 1296)
+        self.assertEqual(audit["total_selection_maps_checked"], 2556)
+        self.assertEqual(audit["relaxed_injective_maps"], 1422)
+        self.assertEqual(audit["relaxed_surjective_maps"], 909)
+        self.assertEqual(audit["relaxed_bijective_maps"], 639)
+        self.assertEqual(audit["actual_upper_transport_checks"], 995)
+        self.assertEqual(audit["actual_lower_transport_checks"], 1442)
+        self.assertEqual(audit["saturation_transport_checks"], 299)
+        self.assertEqual(audit["bijection_saturation_equivalence_checks"], 307)
+        self.assertEqual(audit["charge_saturated_coefficient_comparisons"], 1692)
+        self.assertEqual(audit["violations"], 0)
+
+    def test_08_fan_in_sum_and_overlap_counterexample(self) -> None:
+        rows = branch.named_fan_in_examples()
+        self.assertEqual(rows, self.result["named_fan_in_examples"])
+        pascal, overlap = rows
+        self.assertEqual(pascal["source_relaxed_sizes"], [3, 3])
+        self.assertEqual(pascal["target_relaxed_size"], 6)
+        self.assertTrue(pascal["sum_law_certified"] and pascal["saturation_transported"])
+        self.assertFalse(overlap["relaxed_images_disjoint"])
+        self.assertTrue(overlap["relaxed_images_cover"] and overlap["actual_images_cover"])
+        self.assertFalse(overlap["sum_law_certified"])
+        self.assertEqual(overlap["target_actual_size"], 1)
+        self.assertEqual(sum(overlap["source_actual_sizes"]), 2)
+
+    def test_09_arbitrary_pascal_split_and_finite_replays(self) -> None:
+        boundary = branch.pascal_certificate(0, 1)
+        self.assertEqual((boundary["without_new_coefficient"],
+                          boundary["with_new_coefficient"],
+                          boundary["target_coefficient"]), (0, 1, 1))
+        row = branch.pascal_certificate(12, 6)
+        self.assertEqual(row["target_coefficient"], math.comb(13, 6))
+        self.assertTrue(row["target_saturated_by_fan_in"])
+        certificates, audit = branch.pascal_audit()
+        self.assertEqual(certificates, self.result["pascal_transport_certificates"])
+        self.assertEqual(audit, self.result["pascal_transport_audit"])
+        self.assertEqual(len(certificates), 91)
+        self.assertEqual(audit["target_relaxed_selection_total"], 16369)
+        self.assertEqual(audit["fan_in_saturation_transport_checks"], 91)
+
+    def test_10_named_two_sided_refinement_examples(self) -> None:
+        rows = branch.named_refinement_examples()
+        self.assertEqual(rows, self.result["named_refinement_examples"])
+        exact, projection, combination, nonsaturated = rows
+        self.assertTrue(exact["exact_bijection"])
+        self.assertEqual(exact["merged_block_polynomial"], [1, 2, 1])
+        self.assertTrue(projection["projection_valid"] and not projection["combination_valid"])
+        self.assertEqual((projection["merged_relaxed_size"], projection["refined_relaxed_size"]), (0, 1))
+        self.assertTrue(combination["combination_valid"] and not combination["projection_valid"])
+        self.assertEqual((combination["merged_relaxed_size"], combination["refined_relaxed_size"]), (1, 0))
+        self.assertTrue(nonsaturated["exact_bijection"])
+        self.assertFalse(nonsaturated["merged_saturated"] or nonsaturated["refined_saturated"])
+
+    def test_11_systematic_refinement_and_scope_summary(self) -> None:
+        audit = branch.systematic_refinement_audit()
+        self.assertEqual(audit, self.result["finite_refinement_audit"])
+        self.assertEqual(audit["paired_refinements_checked"], 2304)
+        self.assertEqual(audit["projection_valid_certificates"], 423)
+        self.assertEqual(audit["combination_valid_certificates"], 1449)
+        self.assertEqual(audit["exact_bijection_certificates"], 144)
+        self.assertEqual(audit["strict_projection_only_certificates"], 144)
+        self.assertEqual(audit["strict_combination_only_certificates"], 768)
+        summary = self.result["evidence_summary"]
+        self.assertEqual(summary["named_single_transports"], 7)
+        self.assertEqual(summary["invalid_named_transports"], 1)
+        self.assertTrue(summary["finite_audits_are_not_the_arbitrary_system_or_r_m_proof"])
+        self.assertTrue(summary["second_independent_model_not_claimed"])
+        self.assertIn("not the planned second independent model", self.result["scope_boundary"])
+        self.assertIn("No new general polynomial merging or dominance threshold", self.result["scope_boundary"])
+
+    def test_12_four_end_byte_identity(self) -> None:
+        environment = dict(os.environ, PYTHONDONTWRITEBYTECODE="1", PYTHONPATH="src")
+        commands = [
+            [sys.executable, "-m", "typeb.transport.branch01_selection_transport_attainment"],
+            [sys.executable, "-O", "-m", "typeb.transport.branch01_selection_transport_attainment"],
+            [sys.executable, str(INDEPENDENT)],
+            [sys.executable, "-O", str(INDEPENDENT)],
+        ]
+        for command in commands:
+            with self.subTest(command=command):
+                completed = subprocess.run(command, cwd=ROOT, env=environment,
+                                           check=True, capture_output=True)
+                self.assertEqual(completed.stderr, b"")
+                self.assertEqual(completed.stdout, self.raw)
+
+    def test_13_no_overwrite_tamper_rejection_and_registry(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "witness.json"
+            branch.write_new(self.result, path)
+            with self.assertRaises(branch.VerificationError):
+                branch.write_new(self.result, path)
+            path.write_bytes(path.read_bytes() + b" ")
+            with self.assertRaises(branch.VerificationError):
+                branch.verify_witness(path)
+        registry = yaml.safe_load(REGISTRY.read_text(encoding="utf-8"))
+        self.assertEqual(registry["snapshot"]["through_round"], 50)
+        self.assertEqual(registry["snapshot"]["claim_count"], 142)
+        self.assertEqual(len(registry["claims"]), 142)
+        self.assertTrue(registry["snapshot"]["second_independent_model_classified"])
+        self.assertTrue(registry["snapshot"]["second_independent_model_migration_completed"])
+        self.assertTrue(registry["snapshot"]["selection_transport_stratified"])
+        self.assertTrue(registry["snapshot"]["fan_in_attainment_and_pascal_transport_proved"])
+        for index, claim in enumerate(registry["claims"], 1):
+            self.assertEqual(claim["id"], f"B01-T{index:03d}")
+            self.assertFalse(claim["reads_target_coefficients"])
+            self.assertFalse(claim["solver_used"])
+            expected = (ROUND1_WITNESS_SHA256 if index <= 8 else
+                        ROUND2_WITNESS_SHA256 if index <= 15 else
+                        ROUND3_WITNESS_SHA256 if index <= 21 else
+                        ROUND4_WITNESS_SHA256 if index <= 27 else
+                        ROUND5_WITNESS_SHA256 if index <= 33 else
+                        ROUND6_WITNESS_SHA256 if index <= 37 else
+                        ROUND7_WITNESS_SHA256 if index <= 41 else
+                        ROUND8_WITNESS_SHA256 if index <= 45 else
+                        ROUND9_WITNESS_SHA256 if index <= 49 else
+                        ROUND10_WITNESS_SHA256 if index <= 53 else
+                        ROUND11_WITNESS_SHA256 if index <= 57 else
+                        EXPECTED_WITNESS_SHA256 if index <= 61 else "4976be493093b89479ce7ccd6018662507d894a0adb213557176a703bd941458" if index <= 64 else
+                        "30a17984cfedceb04e2579583d8ffeca30fe1f132291f4ff119a1fad5ef15c88" if index <= 67 else
+                        "0b22d1b48c05e79da0383c3d524606c119dc5ef5f61070a85445a1dbd2f1aba0" if index <= 70 else
+                        "6a69553a3cd22b9a5b20968a0280dfa9a7fada91344bc41dd27d6e504d6dcfcd" if index <= 73 else
+                            "b228c75b94b85f232dc69f6300728ebc3bab6dfd7459c7586f0ac6563e3d808d" if index <= 76 else
+                                "bb9622a02a8140be4e085a055d8d3b44ea75c5c0e2e3aadcc81d5b929eece7d7" if index <= 79 else
+                                    "10b6b2d5dbcc43f3b2cf60420e4f45e0f70bdb26e701c9217e88234e2f1c5fc7" if index <= 82 else "cb1dbf6823ff85b2278799f41d4ad751599dd40805eb6e46497f93af3e77dd08" if index <= 85 else ROUND21_WITNESS_SHA256 if index <= 88 else ROUND22_WITNESS_SHA256 if index <= 89 else ROUND23_WITNESS_SHA256 if index <= 90 else ROUND24_WITNESS_SHA256 if index <= 92 else ROUND25_WITNESS_SHA256 if index <= 94 else "5a3bf35726e0c7147cc86e54b774adda34d35f8ca19a8e08a043323f62127568" if index <= 96 else "fd573aaba131adaaf208fe43300c4763c18b169f961fed8ee9e8f7e042a8bdb4" if index <= 98 else "2028c03605edf1e32eaf6991d73598ebe69424725c6c68af0afdb9f0a4236c67" if index <= 100 else "87c4c0bd489919bd267dbbee3f5a3db3f523f45ae3c8fb63e70ed985be895f04" if index <= 102 else "494150db07d5c8765df448dfe9653fd3886fe772371968f3c25fc70dea6911c2" if index <= 104 else "fb18b21d502bf4957ad88d25aba07ae015970962e3a79aca39d33a4d05dfa093" if index <= 105 else "48e2a295d569a21a4521f0c97a7027af47fa4b2270b129fdd23c44eb33e59ca5" if index <= 106 else "85c8d7a88c4fc57284024abe7a6c1679c795bd640598f2b3d5d0796f7f1846cc" if index <= 107 else "1d70021351e90d610481bc1b3b9c80971ae9c8aba63a0904abfdf1af482504b9" if index <= 109 else "56b518bfe533f13b756bbb45297f4e323310345fbbd679d178ec34542f85bdc5" if index <= 111 else "afb3c38a3ca36fb61b843b5ba696c6ff2e1ae72c2cad0619b82be833828cd00d" if index <= 113 else "ea88e3084f6f1b0801f7f171e4c4cb563ccf1bcd730c4d5670e6a6b5f1178933" if index <= 116 else "a451cc94e6ce50023faa5b147b2082513ef18ce1735a76ab2cb337321f86fd08" if index <= 118 else "2e7fe22f68f66502a3c8962bad2300110c8d8925e9f13528ad27b78dd3cd1e22" if index <= 120 else "1671a4aff8cac135034019f8c4c9f8904cb04b0d4ab4644aaf940bc0e4db3346" if index <= 122 else "132ce2cf3d3a0a3e6e8cda82131df7e22dcfbaa51495ac3bed83ef385e7f55b9" if index <= 124 else "80d5ae5bd3843eed3432ad0ab25f7d21cef34f7d49666338ef3673e5247370a3" if index <= 126 else "4206efe30163c298934b46bb1a25bb9c75ffc299f90ee0baefc7584a6d55dd59" if index <= 128 else "f7143b04623cc3ced66c8e56b142566354c94050b3c41f4678810b84b8e0a3af" if index <= 130 else "9c07be33ee04abd58185ce7435e07d0551bca34e983d29299e5c110f0c75807c" if index <= 132 else "3ab9aed05ab11116dd177453b25555a72ce14300b85c797ef9c70a3d2f6172c8" if index <= 134 else "1d12b67f86ebc22f63e7bed58cfdfdb3c7bc88ddea57615aa9062792b93b89e2" if index <= 136 else "4ad4917d654254053a4f73e58a301ad39afede1f77b0ee4f16659659e0af8479" if index <= 138 else "2eac1683f53d63d7b16b944364d6d7f5e14d02bc204338f647d6c1dc7d507f53" if index <= 140 else "485ae972b0d9172b3b8f5c186761da4176fd73ffa90923802fbdd67cd277d153")
+            self.assertEqual(claim["witnesses"][0]["sha256"], expected)
+
+    def test_14_frozen_identities_documents_ast_and_no_target_solver(self) -> None:
+        self.assertEqual(sha256(MODULE), EXPECTED_MODULE_SHA256)
+        self.assertEqual(sha256(INDEPENDENT), EXPECTED_INDEPENDENT_SHA256)
+        matches = list((ROOT / "见证" / "运输").glob("*selection-transport-attainment*.json"))
+        self.assertEqual(matches, [WITNESS])
+        for path, expected in [
+            (ROOT / "src" / "typeb" / "transport" / "branch01_cover_charge_axioms.py", ROUND11_MODULE_SHA256),
+            (ROOT / "测试" / "只读分支01第011轮覆盖收费公理验证.py", ROUND11_INDEPENDENT_SHA256),
+            (ROOT / "见证" / "运输" / "branch01-cover-charge-axioms.json", ROUND11_WITNESS_SHA256),
+            (ROOT / "见证" / "运输" / "branch01-contact-path-periodic-threshold.json", ROUND10_WITNESS_SHA256),
+            (ROOT / "README.md", EXPECTED_ROOT_README_SHA256),
+        ]:
+            self.assertEqual(sha256(path), expected, str(path))
+        theorem = ROOT / "文档" / "分支01" / "定理" / "选择输运缺陷账本与达到性.md"
+        thought = ROOT / "思维过程" / "分支01" / "第012轮-2026-12-11.md"
+        self.assertTrue(theorem.is_file())
+        self.assertTrue(thought.is_file())
+        ast.parse(MODULE.read_text(encoding="utf-8"))
+        ast.parse(INDEPENDENT.read_text(encoding="utf-8"))
+        combined = MODULE.read_text(encoding="utf-8") + INDEPENDENT.read_text(encoding="utf-8")
+        self.assertNotIn("ortools", combined)
+        self.assertNotIn("data/polynomials", combined)
+        self.assertNotIn("saved_target_compared\": True", combined)
+        self.assertNotIn("if False", combined)
+        independent = INDEPENDENT.read_text(encoding="utf-8")
+        self.assertNotIn("from typeb", independent)
+        self.assertNotIn("import typeb", independent)
+        self.assertNotIn("open(", independent)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

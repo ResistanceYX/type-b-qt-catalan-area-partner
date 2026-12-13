@@ -22,6 +22,11 @@ WITNESS = ROOT / "见证" / "运输" / "branch01-contact-path-periodic-threshold
 INDEPENDENT = ROOT / "测试" / "只读分支01第010轮接触路径周期阈值验证.py"
 MODULE = ROOT / "src" / "typeb" / "transport" / "branch01_contact_path_periodic_threshold.py"
 REGISTRY = ROOT / "分支01" / "主张登记.yaml"
+ROUND21_WITNESS_SHA256 = "c7e6aca86b44430c1be2b50f92acb259d6fb0980f727360798973e4c99268eeb"
+ROUND22_WITNESS_SHA256 = "9caa281c0520055875fec1cb45aa0cee08a2dc0d61a6297d0db0504ef77f3c82"
+ROUND23_WITNESS_SHA256 = "a4c5e701a5623cac95da1b40ba38cd98c97aa91b1f37c2e8d93477a9d87c8ac0"
+ROUND24_WITNESS_SHA256 = "4f3701e3ab494e6fa1df60ab92d7d8856583527b56239345bcd1d9da87c28064"
+ROUND25_WITNESS_SHA256 = "dc68d498db20a62f1408e70042a21d7c3ab4727a739659de7b9ba8dbec25d334"
 EXPECTED_WITNESS_SHA256 = "f741bdfb8df928773fbfb643da94634def39e61ce517816d9e09e3713b46c2a6"
 EXPECTED_MODULE_SHA256 = "b34c5c6106919d531fdabe5c5a4c7df12994143ebc7e0dbd67dec2f3cc96a23f"
 EXPECTED_INDEPENDENT_SHA256 = "4564dca3370d59f4edcba6333f20bd26b6016f129d4198350f9c26370f2deb73"
@@ -213,9 +218,11 @@ class Branch01Round010Test(unittest.TestCase):
             with self.assertRaises(branch.VerificationError):
                 branch.verify_witness(path)
         registry = yaml.safe_load(REGISTRY.read_text(encoding="utf-8"))
-        self.assertEqual(registry["snapshot"]["through_round"], 10)
-        self.assertEqual(registry["snapshot"]["claim_count"], 53)
-        self.assertEqual(len(registry["claims"]), 53)
+        self.assertEqual(registry["snapshot"]["through_round"], 50)
+        self.assertEqual(registry["snapshot"]["claim_count"], 142)
+        self.assertEqual(len(registry["claims"]), 142)
+        self.assertTrue(registry["snapshot"]["second_independent_model_classified"])
+        self.assertTrue(registry["snapshot"]["second_independent_model_migration_completed"])
         self.assertTrue(registry["snapshot"]["uniform_three_m_minus_one_threshold_asserted"])
         self.assertTrue(registry["snapshot"]["uniform_three_m_minus_one_threshold_proved"])
         self.assertFalse(registry["snapshot"]["pointwise_optimal_periodic_threshold_classified"])
@@ -231,7 +238,16 @@ class Branch01Round010Test(unittest.TestCase):
                         ROUND6_WITNESS_SHA256 if index <= 37 else
                         ROUND7_WITNESS_SHA256 if index <= 41 else
                         ROUND8_WITNESS_SHA256 if index <= 45 else
-                        ROUND9_WITNESS_SHA256 if index <= 49 else EXPECTED_WITNESS_SHA256)
+                        ROUND9_WITNESS_SHA256 if index <= 49 else
+                        EXPECTED_WITNESS_SHA256 if index <= 53 else
+                        "f287e4568f9684bf08696dfaf2538d635ede3ed44f48d89565d6c04194b79790" if index <= 57 else "5e5968b30953fe98f8412d4511d36896d2bb815e03c317a8a240978aebd470c8" if index <= 61 else
+                        "4976be493093b89479ce7ccd6018662507d894a0adb213557176a703bd941458" if index <= 64 else
+                        "30a17984cfedceb04e2579583d8ffeca30fe1f132291f4ff119a1fad5ef15c88" if index <= 67 else
+                        "0b22d1b48c05e79da0383c3d524606c119dc5ef5f61070a85445a1dbd2f1aba0" if index <= 70 else
+                        "6a69553a3cd22b9a5b20968a0280dfa9a7fada91344bc41dd27d6e504d6dcfcd" if index <= 73 else
+                            "b228c75b94b85f232dc69f6300728ebc3bab6dfd7459c7586f0ac6563e3d808d" if index <= 76 else
+                                "bb9622a02a8140be4e085a055d8d3b44ea75c5c0e2e3aadcc81d5b929eece7d7" if index <= 79 else
+                                    "10b6b2d5dbcc43f3b2cf60420e4f45e0f70bdb26e701c9217e88234e2f1c5fc7" if index <= 82 else "cb1dbf6823ff85b2278799f41d4ad751599dd40805eb6e46497f93af3e77dd08" if index <= 85 else ROUND21_WITNESS_SHA256 if index <= 88 else ROUND22_WITNESS_SHA256 if index <= 89 else ROUND23_WITNESS_SHA256 if index <= 90 else ROUND24_WITNESS_SHA256 if index <= 92 else ROUND25_WITNESS_SHA256 if index <= 94 else "5a3bf35726e0c7147cc86e54b774adda34d35f8ca19a8e08a043323f62127568" if index <= 96 else "fd573aaba131adaaf208fe43300c4763c18b169f961fed8ee9e8f7e042a8bdb4" if index <= 98 else "2028c03605edf1e32eaf6991d73598ebe69424725c6c68af0afdb9f0a4236c67" if index <= 100 else "87c4c0bd489919bd267dbbee3f5a3db3f523f45ae3c8fb63e70ed985be895f04" if index <= 102 else "494150db07d5c8765df448dfe9653fd3886fe772371968f3c25fc70dea6911c2" if index <= 104 else "fb18b21d502bf4957ad88d25aba07ae015970962e3a79aca39d33a4d05dfa093" if index <= 105 else "48e2a295d569a21a4521f0c97a7027af47fa4b2270b129fdd23c44eb33e59ca5" if index <= 106 else "85c8d7a88c4fc57284024abe7a6c1679c795bd640598f2b3d5d0796f7f1846cc" if index <= 107 else "1d70021351e90d610481bc1b3b9c80971ae9c8aba63a0904abfdf1af482504b9" if index <= 109 else "56b518bfe533f13b756bbb45297f4e323310345fbbd679d178ec34542f85bdc5" if index <= 111 else "afb3c38a3ca36fb61b843b5ba696c6ff2e1ae72c2cad0619b82be833828cd00d" if index <= 113 else "ea88e3084f6f1b0801f7f171e4c4cb563ccf1bcd730c4d5670e6a6b5f1178933" if index <= 116 else "a451cc94e6ce50023faa5b147b2082513ef18ce1735a76ab2cb337321f86fd08" if index <= 118 else "2e7fe22f68f66502a3c8962bad2300110c8d8925e9f13528ad27b78dd3cd1e22" if index <= 120 else "1671a4aff8cac135034019f8c4c9f8904cb04b0d4ab4644aaf940bc0e4db3346" if index <= 122 else "132ce2cf3d3a0a3e6e8cda82131df7e22dcfbaa51495ac3bed83ef385e7f55b9" if index <= 124 else "80d5ae5bd3843eed3432ad0ab25f7d21cef34f7d49666338ef3673e5247370a3" if index <= 126 else "4206efe30163c298934b46bb1a25bb9c75ffc299f90ee0baefc7584a6d55dd59" if index <= 128 else "f7143b04623cc3ced66c8e56b142566354c94050b3c41f4678810b84b8e0a3af" if index <= 130 else "9c07be33ee04abd58185ce7435e07d0551bca34e983d29299e5c110f0c75807c" if index <= 132 else "3ab9aed05ab11116dd177453b25555a72ce14300b85c797ef9c70a3d2f6172c8" if index <= 134 else "1d12b67f86ebc22f63e7bed58cfdfdb3c7bc88ddea57615aa9062792b93b89e2" if index <= 136 else "4ad4917d654254053a4f73e58a301ad39afede1f77b0ee4f16659659e0af8479" if index <= 138 else "2eac1683f53d63d7b16b944364d6d7f5e14d02bc204338f647d6c1dc7d507f53" if index <= 140 else "485ae972b0d9172b3b8f5c186761da4176fd73ffa90923802fbdd67cd277d153")
             self.assertEqual(claim["witnesses"][0]["sha256"], expected)
 
     def test_13_old_frozen_identities_and_unique_witness(self) -> None:

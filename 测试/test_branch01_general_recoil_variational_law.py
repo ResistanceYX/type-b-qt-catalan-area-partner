@@ -1,0 +1,279 @@
+#!/usr/bin/env python3
+from __future__ import annotations
+
+import ast
+import hashlib
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import unittest
+
+import yaml
+
+from typeb.transport import branch01_general_recoil_variational_law as branch
+
+ROOT = Path(__file__).resolve().parents[1]
+WITNESS = ROOT / "见证" / "运输" / "branch01-general-recoil-variational-law.json"
+INDEPENDENT = ROOT / "测试" / "只读分支01第023轮一般变分回移律验证.py"
+MODULE = ROOT / "src" / "typeb" / "transport" / "branch01_general_recoil_variational_law.py"
+REGISTRY = ROOT / "分支01" / "主张登记.yaml"
+THEOREM = ROOT / "文档" / "分支01" / "定理" / "任意未达到尾部的一般变分回移律.md"
+EXPECTED_WITNESS_SHA256 = "a4c5e701a5623cac95da1b40ba38cd98c97aa91b1f37c2e8d93477a9d87c8ac0"
+EXPECTED_MODULE_SHA256 = "0c0abff14ce67a9d0a88e4e34e35262c4fccb96e3b4e0094b797a9f00652e39b"
+EXPECTED_INDEPENDENT_SHA256 = "8828d5b13c136e199b5229862ed6f674df38fa88638d4dd52b9849ddac1ce000"
+EXPECTED_ROOT_README_SHA256 = "d76be3c8d8ab5ff6331529b3b8325edec02be49ad568c1ace923d156459cb9e6"
+ROUND24_WITNESS_SHA256 = "4f3701e3ab494e6fa1df60ab92d7d8856583527b56239345bcd1d9da87c28064"
+ROUND25_WITNESS_SHA256 = "dc68d498db20a62f1408e70042a21d7c3ab4727a739659de7b9ba8dbec25d334"
+ROUND22_WITNESS_SHA256 = "9caa281c0520055875fec1cb45aa0cee08a2dc0d61a6297d0db0504ef77f3c82"
+ROUND22_MODULE_SHA256 = "5925e254c1fef76ab0201a2993d8e239ec6c540aa887258741f7571fff75d42a"
+ROUND22_INDEPENDENT_SHA256 = "a9eb0a03154c9275e774444d262fa9471a7734122b24df5fa41bd012b5b11349"
+ROUND21_WITNESS_SHA256 = "c7e6aca86b44430c1be2b50f92acb259d6fb0980f727360798973e4c99268eeb"
+
+
+def sha256(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+class Branch01Round023Test(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.raw = WITNESS.read_bytes()
+        cls.result = json.loads(cls.raw)
+
+    def test_01_metadata_canonical_witness_and_theorem_id(self) -> None:
+        self.assertEqual(self.raw, branch.canonical_bytes(self.result))
+        self.assertEqual(self.raw, branch.canonical_bytes(branch.build_analysis()))
+        metadata = self.result["metadata"]
+        self.assertEqual((metadata["branch"], metadata["round"]), ("01", 23))
+        self.assertIsNone(metadata["previous_round_commit"])
+        self.assertFalse(metadata["previous_round_commit_available"])
+        self.assertEqual(metadata["previous_round_witness_sha256"], ROUND22_WITNESS_SHA256)
+        self.assertTrue(metadata["round_022_uncommitted_due_to_missing_git_metadata"])
+        for key in ("target_file_read", "saved_target_compared", "solver_used",
+                    "old_formal_witnesses_modified", "root_readme_modified",
+                    "main_registry_modified", "full_repository_tests_run",
+                    "cloud_operations_performed", "next_round_started"):
+            self.assertFalse(metadata[key])
+        for key in ("general_tail_loss_variational_law_proved",
+                    "unattained_uniform_recoil_rate_classified",
+                    "general_first_rank_obstruction_variational_reduction_proved",
+                    "critical_unattained_recoil_rate_classified",
+                    "critical_unattained_obstruction_type_classified",
+                    "critical_variational_threshold_proved"):
+            self.assertTrue(metadata[key])
+        for key in ("single_universal_unattained_recoil_scale_exists",
+                    "critical_unattained_pointwise_first_rank_classified",
+                    "general_finite_prefix_correction_classified",
+                    "second_independent_model_classified", "original_problem_solved"):
+            self.assertFalse(metadata[key])
+        self.assertEqual([row["id"] for row in self.result["arbitrary_order_theorems"]],
+                         ["B01-T090"])
+        self.assertEqual(sha256(WITNESS), EXPECTED_WITNESS_SHA256)
+        self.assertEqual(len(self.raw), 11489)
+
+    def test_02_automatic_scales_and_threshold_form_expansion(self) -> None:
+        statement = self.result["arbitrary_order_theorems"][0]["statement"]
+        for phrase in ("For arbitrary A_d>0", "normalization alone gives V_m->infinity and V_m=o(m)",
+                       "No extra tail regularity is imposed", "sup_d Q_d^(1/d)=1",
+                       "O(1+d^2/m+s^2/m)", "Phi_m(d)>=kappa*d"):
+            self.assertIn(phrase, statement)
+        text = THEOREM.read_text(encoding="utf-8")
+        for phrase in ("定理 B01-T090", "\\sup_{d\\ge1}e^{-\\ell_d/d}",
+                       "这不是对尾部形状的额外假设", "s-\\Phi_m(d)+O",
+                       "\\Phi_m(d)\\ge\\kappa d"):
+            self.assertIn(phrase, text)
+        self.assertEqual(self.result["definitions"]["automatic_unattained_regime"],
+                         "no attainer implies V_m->infinity and V_m=o(m), without extra regularity")
+
+    def test_03_two_sided_proof_and_every_obstruction_reduction(self) -> None:
+        statement = self.result["arbitrary_order_theorems"][0]["statement"]
+        for phrase in ("choose delta small", "global tail", "any exact minimizer d_m",
+                       "epsilon*V_m+o(V_m)>0", "Integer rounding contributes O(1)",
+                       "every type d* failing at R*(m)-1", "Phi_m(d*)=V_m+o(V_m)",
+                       "or a converse asserting"):
+            self.assertIn(phrase, statement)
+        text = THEOREM.read_text(encoding="utf-8")
+        for phrase in ("先取 \\(\\delta", "大移位部分不需要展开", "任一精确最小化点",
+                       "先用式(10)", "把这个结论代回式(13)", "逆命题不声称成立"):
+            self.assertIn(phrase, text)
+
+    def test_04_exact_three_model_audits_and_all_obstruction_rows(self) -> None:
+        replay = self.result["general_recoil_variational_audit"]
+        self.assertEqual(replay["exact_rank_checks"], 105)
+        self.assertEqual(replay["per_model_exact_rank_checks"],
+                         {"critical": 35, "constant": 35, "algebraic": 35})
+        self.assertEqual(len(replay["rank_replays"]), 24)
+        self.assertEqual(len(replay["algebraic_leading_square_identities"]), 12)
+        expected = {
+            ("critical", 16): (28, "4", "1", [2, 3, 4]),
+            ("critical", 256): (501, "11", "121/256", [7, 8, 9]),
+            ("constant", 16): (35, "13", "169/16", [5]),
+            ("constant", 256): (706, "62", "961/64", [19, 20, 21, 22, 23]),
+            ("algebraic", 16): (33, "15", "225/16", [2, 3, 4, 5]),
+            ("algebraic", 256): (672, "96", "36", [24, 25, 26, 27, 28, 29, 30]),
+        }
+        seen = set()
+        for row in replay["rank_replays"]:
+            key = (row["model"], row["core_count"])
+            if key in expected:
+                seen.add(key)
+                rank, recoil, square, obstructions = expected[key]
+                self.assertEqual((row["first_uniform_rank"], row["real_recoil"],
+                                  row["recoil_square_over_m"], row["obstruction_types"]),
+                                 (rank, recoil, square, obstructions))
+            m = row["core_count"]
+            if row["first_uniform_rank"] == m:
+                self.assertEqual(row["obstruction_types"], [])
+            else:
+                self.assertTrue(row["obstruction_types"])
+                self.assertTrue(all(not branch.coefficient_dominates(row["model"], m, d,
+                                                                     row["first_uniform_rank"] - 1)
+                                    for d in row["obstruction_types"]))
+        self.assertEqual(seen, set(expected))
+        self.assertTrue(replay["finite_audits_are_not_the_general_proof"])
+        self.assertTrue(replay["finite_ratios_are_not_used_to_fit_constants"])
+        self.assertTrue(replay["all_first_rank_obstructions_retained"])
+        self.assertEqual(replay["violations"], 0)
+
+    def test_05_three_scale_recovery_and_scope_boundary(self) -> None:
+        definitions = self.result["definitions"]
+        for key in ("constant_loss_law", "logarithmic_loss_law", "critical_recovery"):
+            self.assertIn(key, definitions)
+        text = THEOREM.read_text(encoding="utf-8")
+        for phrase in ("常数损失：恢复平方根律", "对数损失：恢复对数增强平方根律",
+                       "调和损失：完整恢复第022轮", "仍无达到者",
+                       "不把第019轮已经得到的更细对数对数修正", "不自动开始第024轮"):
+            self.assertIn(phrase, text)
+        for phrase in ("not one common scale", "all-m integer rank formula",
+                       "general finite-prefix correction", "second independent model",
+                       "Round 022 and Round 023 local commits remain unavailable"):
+            self.assertIn(phrase, self.result["scope_boundary"])
+
+    def test_06_main_byte_identity_and_independent_semantic_replay(self) -> None:
+        environment = dict(os.environ, PYTHONDONTWRITEBYTECODE="1", PYTHONPATH="src")
+        module_name = "typeb.transport.branch01_general_recoil_variational_law"
+        for command in ([sys.executable, "-m", module_name],
+                        [sys.executable, "-O", "-m", module_name]):
+            completed = subprocess.run(command, cwd=ROOT, env=environment,
+                                       check=True, capture_output=True)
+            self.assertEqual(completed.stdout, self.raw)
+            self.assertEqual(completed.stderr, b"")
+        expected = (b"independent audit passed: 105 exact ranks, 24 replay rows, "
+                    b"12 algebraic identities, 0 violations\n")
+        for command in ([sys.executable, str(INDEPENDENT)],
+                        [sys.executable, "-O", str(INDEPENDENT)]):
+            completed = subprocess.run(command, cwd=ROOT, env=environment,
+                                       check=True, capture_output=True)
+            self.assertEqual(completed.stdout, expected)
+            self.assertEqual(completed.stderr, b"")
+        for command in ([sys.executable, "-m", module_name, "--verify"],
+                        [sys.executable, str(INDEPENDENT), "--verify"]):
+            completed = subprocess.run(command, cwd=ROOT, env=environment,
+                                       check=True, capture_output=True)
+            self.assertEqual(completed.stdout, b"")
+            self.assertEqual(completed.stderr, f"verified {WITNESS}\n".encode())
+
+    def test_07_no_overwrite_registry_and_frozen_identities(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "witness.json"
+            branch.write_new(self.result, path)
+            with self.assertRaises(branch.VerificationError):
+                branch.write_new(self.result, path)
+            path.write_bytes(path.read_bytes() + b" ")
+            with self.assertRaises(branch.VerificationError):
+                branch.verify_witness(path)
+        registry = yaml.safe_load(REGISTRY.read_text(encoding="utf-8"))
+        self.assertEqual(registry["snapshot"]["through_round"], 50)
+        self.assertEqual(registry["snapshot"]["claim_count"], 142)
+        self.assertEqual(len(registry["claims"]), 142)
+        self.assertTrue(registry["snapshot"]["second_independent_model_classified"])
+        self.assertTrue(registry["snapshot"]["second_independent_model_migration_completed"])
+        for key in ("general_tail_loss_variational_law_proved",
+                    "unattained_uniform_recoil_rate_classified",
+                    "general_first_rank_obstruction_variational_reduction_proved",
+                    "general_finite_prefix_correction_classified"):
+            self.assertTrue(registry["snapshot"][key])
+        for key in ("single_universal_unattained_recoil_scale_exists",
+                    "critical_unattained_pointwise_first_rank_classified",
+                    "original_problem_solved"):
+            self.assertFalse(registry["snapshot"][key])
+        boundaries = (
+            (8, "aa4808eaaa175f407c369c7266379400edf40b4f9447801c7049a29db1b499f4"),
+            (15, "a738875733903e007e0d93621c54ef6ff32ecf04ab19dfdec77755baf2def3f1"),
+            (21, "98a0b1df2b8a7e92c7ed312f9f08cc10dad52e6276262556b14555fa9aee9d27"),
+            (27, "25d60b402c7d50bb00c26f4dc9ec2f9f7daa1222623da96ed58f4ba0320b3ecd"),
+            (33, "d8b893afcc4e3e278be5068ee9c337d10b47566368c84bd917211d120924420d"),
+            (37, "ce051c0b8fcd75c2a442dc9d7defb02c88dafd6c22704aad57492366ae9ecab1"),
+            (41, "cc451b2615e98a94ece797ba909dba0731a860948b13e1789732145f672f3b74"),
+            (45, "57547763c4e851ea9b16b2af4eaaa81a04d5df56c104374d6286bdf73b9e2592"),
+            (49, "0b37dea99688162f0f03f8748f49a3f29287e86b5719d41d20ab5c53610dd22c"),
+            (53, "f741bdfb8df928773fbfb643da94634def39e61ce517816d9e09e3713b46c2a6"),
+            (57, "f287e4568f9684bf08696dfaf2538d635ede3ed44f48d89565d6c04194b79790"),
+            (61, "5e5968b30953fe98f8412d4511d36896d2bb815e03c317a8a240978aebd470c8"),
+            (64, "4976be493093b89479ce7ccd6018662507d894a0adb213557176a703bd941458"),
+            (67, "30a17984cfedceb04e2579583d8ffeca30fe1f132291f4ff119a1fad5ef15c88"),
+            (70, "0b22d1b48c05e79da0383c3d524606c119dc5ef5f61070a85445a1dbd2f1aba0"),
+            (73, "6a69553a3cd22b9a5b20968a0280dfa9a7fada91344bc41dd27d6e504d6dcfcd"),
+            (76, "b228c75b94b85f232dc69f6300728ebc3bab6dfd7459c7586f0ac6563e3d808d"),
+            (79, "bb9622a02a8140be4e085a055d8d3b44ea75c5c0e2e3aadcc81d5b929eece7d7"),
+            (82, "10b6b2d5dbcc43f3b2cf60420e4f45e0f70bdb26e701c9217e88234e2f1c5fc7"),
+            (85, "cb1dbf6823ff85b2278799f41d4ad751599dd40805eb6e46497f93af3e77dd08"),
+            (88, ROUND21_WITNESS_SHA256), (89, ROUND22_WITNESS_SHA256),
+            (90, EXPECTED_WITNESS_SHA256), (92, ROUND24_WITNESS_SHA256), (94, ROUND25_WITNESS_SHA256), (96, "5a3bf35726e0c7147cc86e54b774adda34d35f8ca19a8e08a043323f62127568"), (98, "fd573aaba131adaaf208fe43300c4763c18b169f961fed8ee9e8f7e042a8bdb4"), (100, "2028c03605edf1e32eaf6991d73598ebe69424725c6c68af0afdb9f0a4236c67"), (102, "87c4c0bd489919bd267dbbee3f5a3db3f523f45ae3c8fb63e70ed985be895f04"), (104, "494150db07d5c8765df448dfe9653fd3886fe772371968f3c25fc70dea6911c2"), (105, "fb18b21d502bf4957ad88d25aba07ae015970962e3a79aca39d33a4d05dfa093"), (106, "48e2a295d569a21a4521f0c97a7027af47fa4b2270b129fdd23c44eb33e59ca5"), (107, "85c8d7a88c4fc57284024abe7a6c1679c795bd640598f2b3d5d0796f7f1846cc"), (109, "1d70021351e90d610481bc1b3b9c80971ae9c8aba63a0904abfdf1af482504b9"), (111, "56b518bfe533f13b756bbb45297f4e323310345fbbd679d178ec34542f85bdc5"), (113, "afb3c38a3ca36fb61b843b5ba696c6ff2e1ae72c2cad0619b82be833828cd00d"), (116, "ea88e3084f6f1b0801f7f171e4c4cb563ccf1bcd730c4d5670e6a6b5f1178933"), (118, "a451cc94e6ce50023faa5b147b2082513ef18ce1735a76ab2cb337321f86fd08"), (120, "2e7fe22f68f66502a3c8962bad2300110c8d8925e9f13528ad27b78dd3cd1e22"), (122, "1671a4aff8cac135034019f8c4c9f8904cb04b0d4ab4644aaf940bc0e4db3346"), (124, "132ce2cf3d3a0a3e6e8cda82131df7e22dcfbaa51495ac3bed83ef385e7f55b9"), (126, "80d5ae5bd3843eed3432ad0ab25f7d21cef34f7d49666338ef3673e5247370a3"), (128, "4206efe30163c298934b46bb1a25bb9c75ffc299f90ee0baefc7584a6d55dd59"), (130, "f7143b04623cc3ced66c8e56b142566354c94050b3c41f4678810b84b8e0a3af"), (132, "9c07be33ee04abd58185ce7435e07d0551bca34e983d29299e5c110f0c75807c"), (134, "3ab9aed05ab11116dd177453b25555a72ce14300b85c797ef9c70a3d2f6172c8"), (136, "1d12b67f86ebc22f63e7bed58cfdfdb3c7bc88ddea57615aa9062792b93b89e2"), (138, "4ad4917d654254053a4f73e58a301ad39afede1f77b0ee4f16659659e0af8479"),
+            (140, "2eac1683f53d63d7b16b944364d6d7f5e14d02bc204338f647d6c1dc7d507f53"),
+            (142, "485ae972b0d9172b3b8f5c186761da4176fd73ffa90923802fbdd67cd277d153"),
+        )
+        for index, claim in enumerate(registry["claims"], 1):
+            self.assertEqual(claim["id"], f"B01-T{index:03d}")
+            self.assertFalse(claim["reads_target_coefficients"])
+            self.assertFalse(claim["solver_used"])
+            expected_hash = next(value for upper, value in boundaries if index <= upper)
+            self.assertEqual(claim["witnesses"][0]["sha256"], expected_hash)
+            if index == 90:
+                self.assertEqual(claim["witnesses"][0]["path"],
+                                 "见证/运输/branch01-general-recoil-variational-law.json")
+        self.assertEqual(sha256(MODULE), EXPECTED_MODULE_SHA256)
+        self.assertEqual(sha256(INDEPENDENT), EXPECTED_INDEPENDENT_SHA256)
+        matches = list((ROOT / "见证" / "运输").glob("*general-recoil-variational-law*.json"))
+        self.assertEqual(matches, [WITNESS])
+
+    def test_08_documents_old_freezes_ast_and_safety_boundaries(self) -> None:
+        thought = ROOT / "思维过程" / "分支01" / "第023轮-2026-12-12.md"
+        for path in (THEOREM, thought, ROOT / "分支01" / "README.md",
+                     ROOT / "分支01" / "成果.md", ROOT / "分支01" / "复现.md"):
+            self.assertTrue(path.is_file())
+        thought_text = thought.read_text(encoding="utf-8")
+        for phrase in ("不需要", "先粗后细", "没有用于拟合", "不自动开始第024轮"):
+            self.assertIn(phrase, thought_text)
+        reproduction = (ROOT / "分支01" / "复现.md").read_text(encoding="utf-8")
+        for phrase in ("Q_d=A_d/\\beta^d", "\\Phi_m(d)=\\frac{\\beta m\\ell_d}{d}",
+                       "(1+\\beta)m-R^*(m)\\sim V_m", "previous_round_commit"):
+            self.assertIn(phrase, reproduction)
+        self.assertFalse([b for b in reproduction.encode() if b < 32 and b not in (9, 10, 13)])
+        for path, expected in [
+            (ROOT / "src" / "typeb" / "transport" / "branch01_critical_cubic_recoil.py", ROUND22_MODULE_SHA256),
+            (ROOT / "测试" / "只读分支01第022轮临界立方根回移验证.py", ROUND22_INDEPENDENT_SHA256),
+            (ROOT / "见证" / "运输" / "branch01-critical-cubic-recoil.json", ROUND22_WITNESS_SHA256),
+            (ROOT / "README.md", EXPECTED_ROOT_README_SHA256),
+        ]:
+            self.assertEqual(sha256(path), expected, str(path))
+        main_text = MODULE.read_text(encoding="utf-8")
+        independent = INDEPENDENT.read_text(encoding="utf-8")
+        for path in (MODULE, INDEPENDENT, Path(__file__)):
+            ast.parse(path.read_text(encoding="utf-8"))
+        combined = main_text + independent
+        for forbidden in ("ortools", "data/polynomials", "saved_target_compared\": True",
+                          "if False", "DEFAULT_WITNESS.read_bytes"):
+            self.assertNotIn(forbidden, combined)
+        self.assertNotIn("from typeb", independent)
+        self.assertNotIn("import typeb", independent)
+        self.assertNotIn("open(", independent)
+        self.assertEqual(independent.count("read_bytes("), 1)
+        self.assertIn("if args.verify:", independent)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
