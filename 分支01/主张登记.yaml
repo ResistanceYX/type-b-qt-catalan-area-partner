@@ -1,9 +1,9 @@
 snapshot:
   branch: "01"
-  through_round: 10
-  date: "2026-12-11"
+  through_round: 50
+  date: "2026-12-13"
   public_base_commit: "eee958eed7ef3f7eaac50a209b41e2283861bed5"
-  claim_count: 53
+  claim_count: 142
   original_problem_solved: false
   natural_area_partner_constructed: false
   arbitrary_gap_classified: false
@@ -49,6 +49,223 @@ snapshot:
   uniform_three_m_minus_three_threshold_for_m_at_least_eleven_proved: true
   first_three_uniform_offset_starts_optimal: true
   pointwise_optimal_periodic_threshold_classified: false
+  cover_charge_axioms_stratified: true
+  injective_block_cover_bound_proved: true
+  rank_charge_envelope_proved: true
+  rank_zero_forced_external_form_proved: true
+  saturation_and_termwise_attainment_criterion_proved: true
+  contact_path_axiomatic_instance_proved: true
+  selection_transport_stratified: true
+  relaxed_selection_transport_proved: true
+  actual_image_defect_law_proved: true
+  fan_in_attainment_and_pascal_transport_proved: true
+  two_sided_block_refinement_proved: true
+  charge_slack_transport_boundary_classified: true
+  shifted_binomial_dominance_stratified: true
+  shifted_binomial_ratio_proved: true
+  dominance_upward_closure_proved: true
+  half_mass_uniform_threshold_proved: true
+  contact_path_analytic_thresholds_recovered: true
+  truncated_contact_certificate_law_proved: true
+  mixed_shifted_binomial_certificate_proved: true
+  cut_monotonicity_proved: true
+  contact_large_exact_bases_eliminated: true
+  contact_threshold_strictness_classified: true
+  fixed_profile_limit_proved: true
+  contact_generating_phase_transition_proved: true
+  fixed_type_asymptotic_rank_law_proved: true
+  contact_uniform_asymptotic_threshold_sharp: true
+  fixed_d2_uniform_threshold_conjecture_disproved: true
+  upshifted_geometric_envelope_criterion_proved: true
+  upshifted_fixed_type_rank_law_proved: true
+  fibonacci_uniform_asymptotic_threshold_sharp: true
+  fibonacci_explicit_integer_threshold_proved: true
+  fibonacci_threshold_not_pointwise_optimal: true
+  fibonacci_upshifted_dominance_model_classified: true
+  fixed_type_second_order_expansion_proved: true
+  constant_prefactor_sqrt_recoil_law_proved: true
+  fibonacci_second_order_uniform_threshold_sharp: true
+  fibonacci_sqrt_scale_obstruction_proved: true
+  fibonacci_pointwise_optimal_first_rank_classified: false
+  log_power_prefactor_recoil_law_proved: true
+  log_power_critical_type_drift_proved: true
+  rational_algebraic_model_second_order_threshold_sharp: true
+  rational_algebraic_pointwise_first_rank_classified: false
+  strict_log_power_refined_recoil_law_proved: true
+  strict_log_power_refined_saddle_obstruction_proved: true
+  shifted_square_model_loglog_correction_sharp: true
+  strict_geometric_initial_margin_is_necessary: true
+  geometric_root_variational_law_proved: true
+  envelope_attainment_phase_transition_proved: true
+  three_square_tail_models_classified: true
+  earliest_attainer_constant_principle_proved: true
+  tail_free_attainment_phase_transition_proved: true
+  limsup_one_attainment_phase_classified: true
+  infinite_attainment_set_classified: true
+  earliest_attainer_exact_reduction_proved: true
+  real_threshold_integer_rounding_correction_proved: true
+  literal_integer_offset_o1_for_every_beta: false
+  first_type_saturation_exact_rank_classified: true
+  pure_geometric_exact_rank_classified: true
+  critical_unattained_model_classified: true
+  delayed_attainment_exact_rank_classified: true
+  general_earliest_attainer_all_m_reduction: false
+  unattained_uniform_recoil_rate_classified: true
+  critical_unattained_recoil_rate_classified: true
+  critical_unattained_obstruction_type_classified: true
+  critical_variational_threshold_proved: true
+  general_tail_loss_variational_law_proved: true
+  general_first_rank_obstruction_variational_reduction_proved: true
+  single_universal_unattained_recoil_scale_exists: false
+  critical_unattained_pointwise_first_rank_classified: false
+  general_finite_prefix_correction_classified: true
+  finite_nonattained_prefix_exact_correction_proved: true
+  finite_excitation_exact_correction_proved: true
+  abstract_upward_closed_core_defect_decomposition_proved: true
+  arbitrary_finite_modification_core_reduction_proved: true
+  finite_deletion_core_root_law_proved: true
+  migration_minimal_interface_classified: true
+  gaussian_q_binomial_second_model_proved: true
+  gaussian_two_sided_product_envelope_proved: true
+  gaussian_root_independent_bounded_shift_proved: true
+  gaussian_finite_modification_migration_proved: true
+  arbitrary_finite_coefficient_decrease_classified: false
+  shifted_square_pointwise_first_rank_classified: false
+  second_independent_model_classified: true
+  second_independent_model_migration_completed: true
+  gaussian_fixed_type_limit_offset_classified: true
+  gaussian_critical_limit_sign_classified: true
+  gaussian_finite_family_limit_offset_classified: true
+  gaussian_finite_family_modification_offset_variation_proved: true
+  gaussian_infinite_family_limit_offset_classified: true
+  gaussian_infinite_family_finite_modification_offset_variation_proved: true
+  gaussian_fixed_type_eventual_formula_exact_onset_classified: true
+  gaussian_infinite_family_finite_onset_certificate_proved: true
+  gaussian_finite_modification_uniform_onset_certificate_proved: true
+  gaussian_preonset_pointwise_rank_classified: true
+  gaussian_fixed_type_pointwise_window_classified: true
+  gaussian_finite_family_pointwise_rank_classified: true
+  gaussian_infinite_family_pointwise_first_rank_classified: true
+  gaussian_arbitrary_family_active_window_rank_classified: true
+  gaussian_finite_root_family_uniform_finite_prefix_classified: true
+  gaussian_arbitrary_family_uniform_finite_representation_classified: false
+  gaussian_infinite_root_envelope_classified: false
+  gaussian_arbitrary_infinite_coefficient_sequence_classified: false
+  gaussian_minimal_family_onset_classified: true
+  gaussian_infinite_root_fixed_prefix_positive_model_proved: true
+  gaussian_infinite_root_no_fixed_prefix_quadratic_model_proved: true
+  gaussian_fixed_prefix_activation_criterion_classified: true
+  gaussian_eventual_affine_rank_iff_fixed_prefix_proved: true
+  gaussian_eventual_prefix_all_order_strengthening_proved: true
+  gaussian_negative_height_finiteness_sufficient: true
+  gaussian_negative_height_finiteness_necessary: false
+  gaussian_earliest_attainer_prefix_envelope_classified: true
+  gaussian_minimal_fixed_prefix_cutoff_classified: true
+  gaussian_minimal_prefix_finite_terminal_reduction_proved: true
+  gaussian_strictly_indispensable_type_criterion_proved: true
+  gaussian_minimal_prefix_is_universal_representing_core: false
+  gaussian_attainer_transversal_characterization_proved: true
+  abstract_fixed_prefix_implies_finite_minimal_transversals: false
+  gaussian_terminal_attainer_purification_proved: true
+  gaussian_fixed_prefix_every_minimal_representing_subfamily_finite: true
+  gaussian_fixed_prefix_minimal_representing_subfamilies_finite_layer_classified: true
+  gaussian_fixed_prefix_terminal_anchor_unified_finite_universe_proved: true
+  gaussian_fixed_prefix_minimal_representing_subfamilies_finite_antichain_classified: true
+  gaussian_fixed_prefix_all_inclusion_minimal_representing_subfamilies_classified: true
+  gaussian_fixed_prefix_single_finite_hypergraph_classification_proved: true
+  infinite_terminal_types_imply_infinitely_many_minimal_families: false
+  round037_fixed_layer_seed_table_complete_for_all_audit_models: false
+  finite_edge_transversal_contains_inclusion_minimal_transversal: true
+  infinite_edge_transversal_always_contains_inclusion_minimal_transversal: false
+  finite_edge_hypergraph_all_minimal_transversals_finite: false
+  gaussian_fixed_prefix_every_representing_subfamily_contains_finite_representing_subfamily: true
+  gaussian_fixed_prefix_all_representing_subfamilies_finite_upward_generated: true
+  gaussian_fixed_prefix_minimal_antichain_unique_minimal_upset_generator: true
+  gaussian_fixed_prefix_minimum_cardinality_representing_subfamilies_classified: true
+  gaussian_all_representing_subfamilies_inside_unified_finite_universe: false
+  gaussian_unrestricted_all_representing_subfamilies_finite_upward_generated: false
+  gaussian_all_inclusion_minimal_representing_subfamilies_classified: false
+  finite_finite_edge_upset_nonrepresenting_downward_generated: true
+  maximal_nonrepresenting_complement_minimal_blocker_bijection_proved: true
+  finite_ground_set_maximum_nonrepresenting_cardinality_classified: true
+  finite_edge_family_all_transversals_finite_in_number_on_infinite_domain: false
+  gaussian_fixed_prefix_two_sided_finite_certificates_proved: true
+  gaussian_fixed_prefix_all_nonrepresenting_subfamilies_finite_downward_generated: true
+  gaussian_fixed_prefix_infinite_domain_maximal_nonrepresenting_cofinite: true
+  gaussian_unrestricted_all_nonrepresenting_subfamilies_finite_downward_generated: false
+  arbitrary_upset_finite_two_sided_certificate_criterion_proved: true
+  canonical_upward_and_downward_generators_unique: true
+  canonical_dual_bases_transversal_involution_proved: true
+  canonical_dual_bases_common_support_proved: true
+  finite_edges_alone_imply_finite_minimal_basis: false
+  finite_edge_count_alone_implies_finite_dual_basis: false
+  canonical_support_proves_round038_numeric_cutoff_optimal: false
+  finite_upset_trace_canonical_basis_classified: true
+  finite_upset_trace_blocker_selection_proved: true
+  arbitrary_level_bottleneck_min_max_proved: true
+  gaussian_fixed_prefix_optimal_representing_prefix_classified: true
+  gaussian_fixed_prefix_optimal_complete_basis_universe_classified: true
+  round038_unified_universe_cutoff_numerically_optimal: false
+  optimal_representing_prefix_equals_optimal_complete_basis_prefix: false
+  round038_unified_tail_start_numerical_optimality_classified: true
+  terminal_pure_anchor_optimal_horizon_classified: true
+  terminal_pure_anchor_b_plus_one_sufficient: true
+  early_generator_anchor_forcing_criterion_proved: true
+  round038_unified_tail_start_numerically_optimal: false
+  round038_pre_purity_tail_horizon_classified: true
+  round038_pre_purity_tail_horizon_classified_under_finite_timed_certificate: true
+  finite_timed_certificate_all_positive_cutoffs_classified: true
+  essential_edge_first_occurrence_formula_proved: true
+  premature_cutoff_maximal_failure_certificate_proved: true
+  round043_pure_certificate_bounds_preserved: true
+  pure_certificate_horizon_always_absolute: false
+  arbitrary_ground_set_layered_finite_edge_horizon_classified: true
+  layered_finite_edge_complete_essentialization_condition_proved: true
+  layered_finite_edge_empty_global_family_handled: true
+  layered_finite_edge_infinite_optimal_horizon_classified: true
+  finite_layers_finite_horizon_basis_kernel_equivalence_proved: true
+  arbitrary_gaussian_positive_family_attainer_trace_scope_classified: true
+  arbitrary_infinite_coefficient_sequence_decidable_algorithm_claimed: false
+  weighted_timed_transversal_first_blocking_time_proved: true
+  weighted_optimal_value_all_horizons_classified: true
+  weighted_optimal_level_and_minimizer_sets_all_horizons_classified: true
+  value_optimal_level_full_horizon_chain_proved: true
+  finite_essential_basis_implies_global_optimum_attainment: true
+  weighted_horizons_require_finite_layers: false
+  weighted_three_horizon_strict_separation_arbitrary_parameters_proved: true
+  optimal_value_stabilization_implies_optimal_level_stabilization: false
+  optimal_level_stabilization_implies_full_stabilization: false
+  finite_edge_weighted_transversal_compact_attainment_proved: true
+  finite_edge_attainment_requires_finite_essential_basis: false
+  optimal_transversals_zero_weight_expansion_classified: true
+  round046_attainment_hypothesis_redundant_for_finite_edges: true
+  compact_attainment_constructive_algorithm: false
+  geometric_attainment_with_infinite_horizons_proved: true
+  infinite_edge_nonattainment_counterexample_proved: true
+  attainment_implies_finite_horizon: false
+  finite_edge_early_optimum_attained_each_horizon: true
+  finite_edge_optimal_values_monotonically_converge: true
+  early_minimizer_cluster_points_global_optimal: true
+  uncountable_ground_set_convergent_subsequence_claimed: false
+  infinite_tail_value_convergence_counterexample_proved: true
+  attainment_alone_implies_truncation_value_convergence: false
+  compact_value_approximation_constructive_algorithm: false
+  optimal_value_weight_monotonicity_and_concavity_proved: true
+  ell_one_optimal_value_global_one_lipschitz_proved: true
+  ell_one_weight_convergence_minimizer_cluster_optimality_proved: true
+  uniform_weight_convergence_implies_optimal_value_convergence: false
+  infinite_support_uniform_perturbation_counterexample_proved: true
+  weight_stability_constructive_algorithm: false
+  optimal_value_right_directional_derivative_classified: true
+  two_sided_directional_derivative_criterion_proved: true
+  directional_derivative_gap_max_min_formula_proved: true
+  concavity_implies_directional_differentiability: false
+  sup_norm_bounded_direction_finite_derivative_guaranteed: false
+  directional_derivative_constructive_algorithm: false
+  gaussian_old_tail_start_excess_unbounded: true
+  second_independent_model_pointwise_first_rank_classified: true
+  second_independent_model_variational_recoil_law_classified: true
+  binomial_root_slope_formula_transferred_verbatim: false
   unrestricted_gap_three_m_classified_for_m_at_least_three: false
   root_readme_modified: false
   main_registry_modified: false
@@ -637,5 +854,1020 @@ claims:
     witnesses:
       - path: 见证/运输/branch01-contact-path-periodic-threshold.json
         sha256: f741bdfb8df928773fbfb643da94634def39e61ce517816d9e09e3713b46c2a6
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T054
+    title: 单射选择编码与逐块覆盖包络
+    status: proved_arbitrary_order
+    statement: 有限纤维成员由候选m元子集单射编码，且每个成员在外部块i的投影属于大小生成多项式P_i所计数的允许覆盖族时，纤维大小至多[x^m](1+x)^c乘所有P_i；外部覆盖卷积与内部二项式补足共同计数，单射防止成员坍缩。
+    document: 文档/分支01/定理/路径覆盖收费系统的公理分层.md#3-单射编码与逐块覆盖上界
+    witnesses:
+      - path: 见证/运输/branch01-cover-charge-axioms.json
+        sha256: f287e4568f9684bf08696dfaf2538d635ede3ed44f48d89565d6c04194b79790
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T055
+    title: 收费秩包络、秩0强制外部形式及缺条件反例
+    status: proved_arbitrary_order_with_finite_counterexamples
+    statement: 若c+q至多r，则未收费包络逐系数加强为[x^m](1+x)^(r-q)乘所有P_i；r=0强制c=q=0。删去单射、覆盖完整性或收费容量分别由最小有限标签系统否定相应蕴含，未收费上界成立并不允许无偿替换为秩包络。
+    document: 文档/分支01/定理/路径覆盖收费系统的公理分层.md#4-收费容量与秩0的强制形式
+    witnesses:
+      - path: 见证/运输/branch01-cover-charge-axioms.json
+        sha256: f287e4568f9684bf08696dfaf2538d635ede3ed44f48d89565d6c04194b79790
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T056
+    title: 饱和双射与逐项达到的跨阶精确律
+    status: proved_arbitrary_order_with_finite_counterexamples
+    statement: 实际编码像恰为全部松弛重量m选择时饱和，给出未收费等式，c+q=r时给收费包络等式；若每个实际纤维受有限类型之一控制且每个正系数类型均饱和达到，则跨阶最大值恰为各类型第m系数最大值，零类型免构造。非饱和和虚类型反例划清等号边界。
+    document: 文档/分支01/定理/路径覆盖收费系统的公理分层.md#5-饱和逐项达到与精确最大值
+    witnesses:
+      - path: 见证/运输/branch01-cover-charge-axioms.json
+        sha256: f287e4568f9684bf08696dfaf2538d635ede3ed44f48d89565d6c04194b79790
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T057
+    title: 接触路径全秩定律的任意参数公理实例
+    status: proved_arbitrary_order
+    statement: 第009轮归并后，正秩d至少1类型为c=r-1、q=1和单G_d块，d=0为c=r、q=0及无外部块，秩0为c=q=0和单H_d块；路径、周期三链与终端构造使全部正系数类型饱和达到，故公理精确律恢复任意m、r的M_m^CH公式。此回接不算第二独立模型。
+    document: 文档/分支01/定理/路径覆盖收费系统的公理分层.md#7-第009轮接触族的任意-mr-实例
+    witnesses:
+      - path: 见证/运输/branch01-cover-charge-axioms.json
+        sha256: f287e4568f9684bf08696dfaf2538d635ede3ed44f48d89565d6c04194b79790
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T058
+    title: 松弛选择输运、目标余项与精确坍缩缺陷
+    status: proved_arbitrary_order_with_finite_counterexamples
+    statement: 总映射tau从R到R'时，单射给出|R|至多|R'|及目标余项，满射给出反向不等式，双射给出系数相等；任意S的|S|-|tau(S)|均等于各非空像纤维大小减1之和。未收费系数直接输运，收费秩系数仅在相应两侧c+q=r时同样输运；松弛双射而一侧收费松弛时权1秩系数可为1与2。
+    document: 文档/分支01/定理/选择输运缺陷账本与达到性.md#3-定理b01121松弛输运与缺陷账本
+    witnesses:
+      - path: 见证/运输/branch01-selection-transport-attainment.json
+        sha256: 5e5968b30953fe98f8412d4511d36896d2bb815e03c317a8a240978aebd470c8
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T059
+    title: 实际编码像的双向上界、下界与缺陷等式
+    status: proved_arbitrary_order_with_finite_counterexamples
+    statement: A'含于tau(A)给目标实际大小不超过源，tau(A)含于A'且tau在A上单射给源不超过目标；tau(A)=A'时目标大小恰为|tau(A)|，源减目标等于实际坍缩缺陷，数值相等当且仅当tau在A上单射。源饱和且tau满射、实际像精确才输运饱和；单射、真实际像或候选坍缩均不能替代这些条件。
+    document: 文档/分支01/定理/选择输运缺陷账本与达到性.md#4-定理b01122实际像的上界下界与精确输运
+    witnesses:
+      - path: 见证/运输/branch01-selection-transport-attainment.json
+        sha256: 5e5968b30953fe98f8412d4511d36896d2bb815e03c317a8a240978aebd470c8
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T060
+    title: 无交汇入求和、达到性拼接与任意参数帕斯卡输运
+    status: proved_arbitrary_order_with_finite_counterexamples
+    statement: 多源映射的松弛像两两不交并覆盖R'时，|R'|等于各像大小之和，也等于各源大小减各自缺陷之和；全单射时恰为源系数和。实际像无交并给实际求和，源全饱和且像覆盖给目标饱和。按新候选隶属关系把[r+1]的m子集由[r]的m与m-1子集汇入，任意r、m恢复帕斯卡恒等式并输运达到；像重叠可使源大小和2而目标仅1。
+    document: 文档/分支01/定理/选择输运缺陷账本与达到性.md#5-定理b01123无交汇入达到性与帕斯卡分裂
+    witnesses:
+      - path: 见证/运输/branch01-selection-transport-attainment.json
+        sha256: 5e5968b30953fe98f8412d4511d36896d2bb815e03c317a8a240978aebd470c8
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T061
+    title: 外部块细化的双向系数输运与饱和等价
+    status: proved_arbitrary_order_with_finite_counterexamples
+    statement: 旧覆盖逐子块投影均合法时，旧松弛进入细化松弛且旧块多项式逐系数不超过子块乘积；任意子覆盖组合均为旧覆盖时方向反转。两条件同时成立给选择双射、系数恒等、收费数据不变和相同实际成员的饱和等价。单方向可分别出现重量2的0到1及重量1的1到0，精确细化本身也不制造饱和。
+    document: 文档/分支01/定理/选择输运缺陷账本与达到性.md#6-定理b01124块细化的双向输运
+    witnesses:
+      - path: 见证/运输/branch01-selection-transport-attainment.json
+        sha256: 5e5968b30953fe98f8412d4511d36896d2bb815e03c317a8a240978aebd470c8
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T062
+    title: 移位二项式精确比值与非负支配的严格向上封闭
+    status: proved_arbitrary_order
+    statement: 对任意m至少1、0至多s小于m及秩r至少m，二项式(r-1,s)除以二项式(r,m)等于m/r乘j从s+1到m-1的j/(r-j)乘积。每个因子严格下降，故任意非负有限移位二项式分子一旦在r0被二项式(r0,m)支配，则在所有更大秩被严格支配，零分子亦然；不额外要求r0至少2m-2。
+    document: 文档/分支01/定理/移位二项式半质量支配与统一阈值.md#2-定理b01131精确比值与向上封闭
+    witnesses:
+      - path: 见证/运输/branch01-shifted-binomial-dominance.json
+        sha256: 4976be493093b89479ce7ccd6018662507d894a0adb213557176a703bd941458
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T063
+    title: 半质量泛函、统一充分阈值与非最优边界
+    status: proved_arbitrary_order_with_finite_counterexamples
+    statement: 非负移位分子F的半质量H为各a_s乘2^(s-m+1)之和；r至少m且至少3m-3时F/二项式(r,m)至多mH/r，所以r至少max(m,3m-3,ceil(mH))给支配并在之后严格。最高移位项在m=3首次支配秩3而证书秩6，m=2、F=2在秩2失败秩3成功，故该证书不是逐点最优且半因子边界不能无条件删去。
+    document: 文档/分支01/定理/移位二项式半质量支配与统一阈值.md#3-定理b01132半质量统一阈值
+    witnesses:
+      - path: 见证/运输/branch01-shifted-binomial-dominance.json
+        sha256: 4976be493093b89479ce7ccd6018662507d894a0adb213557176a703bd941458
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T064
+    title: 接触路径截断半质量、精确最大证书与旧阈值恢复
+    status: proved_arbitrary_order_with_finite_counterexamples
+    statement: 接触类型真实半质量为t至多m的N_d,t乘2^(1-t)之和，至多2G_d(1/2)且至多11/4；m=d=1时2不等于5/2。全部类型的最大截断证书在m=1、2分别为2、5，m至少3为max(3m-3,ceil(11m/4))，因d=2在任意m至少3保留三项并饱和11/4。由此恢复旧三个任意m解析起点11、22、33及旧阈值解析部分；m=11秩30仍由54627300大于54367170的精确基例给出，不声称首次周期秩分类。
+    document: 文档/分支01/定理/移位二项式半质量支配与统一阈值.md#4-定理b01133接触路径的截断半质量证书
+    witnesses:
+      - path: 见证/运输/branch01-shifted-binomial-dominance.json
+        sha256: 4976be493093b89479ce7ccd6018662507d894a0adb213557176a703bd941458
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T065
+    title: 移位二项式精确头部—半质量尾部混合证书与截顶单调性
+    status: proved_arbitrary_order
+    statement: 对任意非负移位系数和0至多k小于m，保留最高k个degree的精确比值，仅对低尾部用半因子界；r至少max(m,3(m-k-1))时归一化值不超过B_k等于精确头部加m/r乘P_k乘T_k。k=0恢复半质量界，k=m-1完全精确；相邻截顶缺陷为m/r乘P_k乘(1/2-q)乘T_(k+1)，q至多1/2时不减，q小于1/2且尾部非零时严格下降。m=3系数(5,0,1)在秩6由B0=B1=9/8加强到B2=3/4并证明实际首次支配。
+    document: 文档/分支01/定理/移位二项式混合比值证书与接触阈值去基例化.md#2-定理b01141精确头部半质量尾部混合证书
+    witnesses:
+      - path: 见证/运输/branch01-shifted-binomial-mixed-certificate.json
+        sha256: 30a17984cfedceb04e2579583d8ffeca30fe1f132291f4ff119a1fad5ef15c88
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T066
+    title: 接触旧阈值的二阶证书及非初值精确基例消去
+    status: proved_arbitrary_order
+    statement: 任意m至少3时，接触二阶证书把d=1、2分别化为m/r(2+q1)与m/r(1+3q1+q1q2)，全部d至少3不超过m/r乘q1(3+5q2)并不超过d=2。旧三个偏移分段的两组通分分子分别为m(m-1)与m(m^2+6m-1)、m^2-4m+2与m(m-2)(m-1)、(m-6)(m-1)与(m-1)(m^2-11m+6)，均在相应范围为正；结合m=1、2两个小初值，旧T(m)全部由统一代数证明得到，不再依赖旧m=3、4至7、11等特设精确算术基例。
+    document: 文档/分支01/定理/移位二项式混合比值证书与接触阈值去基例化.md#3-定理b01142接触旧阈值的二阶证书
+    witnesses:
+      - path: 见证/运输/branch01-shifted-binomial-mixed-certificate.json
+        sha256: 30a17984cfedceb04e2579583d8ffeca30fe1f132291f4ff119a1fad5ef15c88
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T067
+    title: 旧阈值处的严格支配与唯一初值平局
+    status: proved_arbitrary_order_with_finite_counterexamples
+    statement: 在旧阈值r=T(m)处，任意m至少2的所有非周期接触类型均已严格小于周期类型；m=1、r=2时只有d=1以数值2与周期项并列，之后严格。该结论由二阶证书严格小于1及两个小初值直接计算给出，适用于旧充分阈值及其后秩，不分类实际首次支配秩。m=11秩30的半质量界121/120经第二刀减去11/840后为209/210，旧大数比较仅作独立复核。
+    document: 文档/分支01/定理/移位二项式混合比值证书与接触阈值去基例化.md#33-小初值与大参数基例的消去
+    witnesses:
+      - path: 见证/运输/branch01-shifted-binomial-mixed-certificate.json
+        sha256: 30a17984cfedceb04e2579583d8ffeca30fe1f132291f4ff119a1fad5ef15c88
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T068
+    title: 固定实多项式的二项式卷积极限与生成值增长障碍
+    status: proved_arbitrary_order
+    statement: 对任意固定实多项式G及F_{m,G}(r)=[z^m](1+z)^(r-1)G(z)，若r_m/m趋于1+1/x且x大于0，则F_{m,G}(r_m)/二项式(r_m,m)趋于G(x)/(1+x)。t=0的精确比值为(r-m)/r，t至少1时为m/r乘下降因子乘积。非负族中任一固定G_d(x)大于1+x即沿该秩列最终产生周期支配失败。
+    document: 文档/分支01/定理/二项式卷积极限与接触统一渐近阈值.md#2-定理b01151固定多项式的二项式卷积极限
+    witnesses:
+      - path: 见证/运输/branch01-binomial-convolution-asymptotic.json
+        sha256: 0b22d1b48c05e79da0383c3d524606c119dc5ef5f61070a85445a1dbd2f1aba0
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T069
+    title: 接触递推相变、固定类型临界根与逐类型渐近首次秩
+    status: proved_arbitrary_order
+    statement: 接触递推在0<x至多1/2时全部满足G_d(x)至多1+x且d至少1严格；x大于1/2时取lambda=x+1/2和正常数c可得G_d(x)至少c lambda^d。故每个固定d至少1有唯一x_d大于1/2满足G_d(x_d)=1+x_d，x_d趋于1/2，alpha_d=1+1/x_d趋于3，且逐类型首次秩R_d(m)满足R_d(m)/m趋于alpha_d。alpha_1=(3+sqrt5)/2，alpha_2=1+2cos(pi/9)仅属固定d=2。
+    document: 文档/分支01/定理/二项式卷积极限与接触统一渐近阈值.md#3-定理b01152接触递推的半赋值相变
+    witnesses:
+      - path: 见证/运输/branch01-binomial-convolution-asymptotic.json
+        sha256: 0b22d1b48c05e79da0383c3d524606c119dc5ef5f61070a85445a1dbd2f1aba0
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T070
+    title: 实际统一首次支配秩的三倍渐近尖锐性与漂移类型反例
+    status: proved_arbitrary_order_with_finite_counterexamples
+    statement: 实际统一首次秩R*(m)满足R*(m)/m趋于3。上对m至少11使用旧R*(m)至多3m-3；下对任意1<alpha<3固定一个使G_d(x)大于1+x的d，再令m增大，得R*(m)最终大于floor(alpha m)。m=52、r=148时d=2为175825/175861小于1而d=4为5837494/5803413大于1；m=3、r=7、d=1是原d=2控制猜想定义域内最小反例。逐m精确首次秩仍未分类。
+    document: 文档/分支01/定理/二项式卷积极限与接触统一渐近阈值.md#5-定理b01153实际统一首次秩的尖锐渐近
+    witnesses:
+      - path: 见证/运输/branch01-binomial-convolution-asymptotic.json
+        sha256: 0b22d1b48c05e79da0383c3d524606c119dc5ef5f61070a85445a1dbd2f1aba0
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T071
+    title: 上移位二项式的几何包络—增长双向判据
+    status: proved_arbitrary_order
+    statement: 任意m至少1、1至多d至多m及r至少m时，二项式(r,m-d)除以二项式(r,m)等于ell从0到d-1的(m-ell)/(r-m+d-ell)乘积，故支配向上封闭。若A_d非负且至多lambda^d，则整数r至少(1+lambda)m时各因子小于1/lambda，全族严格支配且统一首次秩至多ceil((1+lambda)m)。若每个x大于1/lambda均有固定d使A_d*x^d大于1，则固定类型极限A_d*x^d给出所有alpha小于1+lambda的反向障碍，统一首次秩除以m趋于1+lambda。
+    document: 文档/分支01/定理/上移位二项式几何包络与Fibonacci黄金渐近.md#2-定理-b01-t071几何包络增长双向判据
+    witnesses:
+      - path: 见证/运输/branch01-upshifted-geometric-envelope.json
+        sha256: 6a69553a3cd22b9a5b20968a0280dfa9a7fada91344bc41dd27d6e504d6dcfcd
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T072
+    title: 固定正类型的临界常数与渐近首次秩
+    status: proved_arbitrary_order
+    statement: 固定d至少1且A_d为正时，只支配该类型的首次秩R_d(m)满足R_d(m)/m趋于alpha_d=1+A_d^(1/d)。证明由r/m趋于alpha时归一化值趋于A_d/(alpha-1)^d，在临界常数两侧分别取floor和ceil线性秩列夹逼得到；不要求不同类型首次控制者单调，也不把固定类型常数误作全族逐点阈值。
+    document: 文档/分支01/定理/上移位二项式几何包络与Fibonacci黄金渐近.md#3-定理-b01-t072固定正类型的临界常数
+    witnesses:
+      - path: 见证/运输/branch01-upshifted-geometric-envelope.json
+        sha256: 6a69553a3cd22b9a5b20968a0280dfa9a7fada91344bc41dd27d6e504d6dcfcd
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T073
+    title: Fibonacci上移位模型的黄金比统一渐近与整数阈值
+    status: proved_arbitrary_order_with_finite_counterexamples
+    statement: 取F_0=F_1=1及Fibonacci递推，A_d=F_d，则F_d至多phi^d且d至少1严格；正确Binet公式使用phi与psi的d+1次幂，给F_d^(1/d)趋于phi及x大于1/phi时F_d*x^d无界。故固定类型alpha_d=1+F_d^(1/d)趋于1+phi，实际统一首次秩除以m趋于1+phi=phi^2。U_F(m)=ceil(phi^2*m)给严格统一证书，可由k=isqrt(5m^2)+1和(3m+k+1)//2纯整数计算。m=1、2、3的首次秩为1、3、5而充分阈值为3、6、8，故不逐点最优。该实例不改变旧覆盖—收费第二实例的false状态。
+    document: 文档/分支01/定理/上移位二项式几何包络与Fibonacci黄金渐近.md#4-定理-b01-t073fibonacci-实例的黄金比统一渐近
+    witnesses:
+      - path: 见证/运输/branch01-upshifted-geometric-envelope.json
+        sha256: 6a69553a3cd22b9a5b20968a0280dfa9a7fada91344bc41dd27d6e504d6dcfcd
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T074
+    title: 固定正上移位类型的二阶首次秩展开
+    status: proved_arbitrary_order
+    statement: 固定d至少1、A_d为正，令beta=A_d^(1/d)、c_d=-((d+1)+(d-1)beta)/2。若r=(1+beta)m+c+o(1)，则归一化对数为-d(c-c_d)/(beta*m)+o(1/m)，故R_d(m)=(1+beta)m+c_d+o(1)。Fibonacci的d=1精确为2m-1；d=2由(s+2)(s+1)至少2m(m-1)决定，并恢复c_2=-(3+sqrt(2))/2。
+    document: 文档/分支01/定理/上移位二项式二阶展开与常数前因子漂移律.md#2-定理-b01-t074固定正类型的二阶展开
+    witnesses:
+      - path: 见证/运输/branch01-upshifted-second-order-drift.json
+        sha256: b228c75b94b85f232dc69f6300728ebc3bab6dfd7459c7586f0ac6563e3d808d
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T075
+    title: 常数前因子几何系数列的一般平方根回移律
+    status: proved_arbitrary_order
+    statement: 若0小于A_d至多b^d、每个固定d严格小于b^d且A_d/b^d趋于0小于h小于1，则eta=log(1/h)为正，实际统一首次秩R*(m)=(1+b)m-sqrt(2b(b+1)eta)sqrt(m)+o(sqrt(m))。中间d的一致对数展开为log(A_d/b^d)-(b+1)d^2/(2bm)+ds/(bm)+O(d/m+d^3/m^2)，二次最大值为K^2/(2b(b+1))；固定d、D至delta*m和更大d分别由根差、展开及全局尾界覆盖，反向取d/sqrt(m)趋于K/(b+1)。
+    document: 文档/分支01/定理/上移位二项式二阶展开与常数前因子漂移律.md#3-定理-b01-t075常数前因子导致的一般平方根回移律
+    witnesses:
+      - path: 见证/运输/branch01-upshifted-second-order-drift.json
+        sha256: b228c75b94b85f232dc69f6300728ebc3bab6dfd7459c7586f0ac6563e3d808d
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T076
+    title: Fibonacci黄金阈值的二阶常数与平方根漂移障碍
+    status: proved_arbitrary_order
+    statement: 正确Binet公式给F_d/phi^d=(phi/sqrt(5))(1-(-phi^-2)^(d+1))趋于h=phi/sqrt(5)，故R_F*(m)=phi^2*m-sqrt(2phi^3*log(sqrt(5)/phi))sqrt(m)+o(sqrt(m))。回移常数为1.655535078933...，临界反向障碍可取d/sqrt(m)趋于sqrt(2log(sqrt(5)/phi)/phi)=0.632358130584...。m=25、100、225的精确首次秩为59、246、565，定向审计不代替一般证明；不声称逐m闭式或全部最大类型分类。
+    document: 文档/分支01/定理/上移位二项式二阶展开与常数前因子漂移律.md#4-定理-b01-t076fibonacci-黄金阈值后的精确平方根常数
+    witnesses:
+      - path: 见证/运输/branch01-upshifted-second-order-drift.json
+        sha256: b228c75b94b85f232dc69f6300728ebc3bab6dfd7459c7586f0ac6563e3d808d
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T077
+    title: 幂律对数前因子的一般对数增强平方根回移律
+    status: proved_arbitrary_order
+    statement: 设b大于0、p大于0，所有d满足0小于A_d小于b^d，并且log(A_d/b^d)/log(d)趋于-p。令S_m=sqrt(m log m)，则实际统一首次秩R*(m)=(1+b)m-sqrt(p b(b+1))S_m+o(S_m)。上界分别覆盖固定d、D小于d至多m^(1/2-gamma)、m^(1/2-gamma)小于d至多delta*m及d大于delta*m；第三段用(p-epsilon)(1/2-gamma)与K^2/(4b^2C_delta)的严格比较，大尾有负Omega(m)。反向取d/S_m趋于K/(b+1)，由-p/2+K^2/(2b(b+1))为正得到实际失败。
+    document: 文档/分支01/定理/代数前因子与对数增强平方根回移律.md#2-定理-b01-t077幂律前因子的一般对数增强回移律
+    witnesses:
+      - path: 见证/运输/branch01-algebraic-prefactor-log-drift.json
+        sha256: bb9622a02a8140be4e085a055d8d3b44ea75c5c0e2e3aadcc81d5b929eece7d7
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T078
+    title: 幂律前因子的归一化二次极限与临界类型漂移尺度
+    status: proved_arbitrary_order
+    statement: 在B01-T077假设下，若d/S_m趋于t大于0且s/S_m趋于K，则归一化对数L_{m,d}/log(m)趋于-p/2-(b+1)t^2/(2b)+Kt/b；配方最大值为-p/2+K^2/(2b(b+1))，在t=K/(b+1)达到。K等于sqrt(p b(b+1))时反向障碍可取d/S_m趋于sqrt(p b/(b+1))。t=0不能仅凭d/S_m趋于0非法延拓，有限最大类型也不声称唯一或逐点取整。
+    document: 文档/分支01/定理/代数前因子与对数增强平方根回移律.md#3-定理-b01-t078归一化二次式与临界类型漂移
+    witnesses:
+      - path: 见证/运输/branch01-algebraic-prefactor-log-drift.json
+        sha256: bb9622a02a8140be4e085a055d8d3b44ea75c5c0e2e3aadcc81d5b929eece7d7
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T079
+    title: 有理代数前因子模型的显式根号六回移常数
+    status: proved_arbitrary_order
+    statement: 取A_d=2^d/(d+1)，则0小于A_d小于2^d且log(A_d/2^d)=-log(d+1)，故b=2、p=1，R_A*(m)=3m-sqrt(6)sqrt(m log m)+o(sqrt(m log m))，临界障碍尺度为d/S_m趋于sqrt(2/3)。r至少3m仍是统一充分阈值。m=16、64、256精确首次秩为33、153、672；K=2与K=3的定向秩由log2有理atanh余项夹逼和整数平方比较锁定，有限审计不代替一般证明，也不给逐m精确闭式。
+    document: 文档/分支01/定理/代数前因子与对数增强平方根回移律.md#4-定理-b01-t079有理精确模型
+    witnesses:
+      - path: 见证/运输/branch01-algebraic-prefactor-log-drift.json
+        sha256: bb9622a02a8140be4e085a055d8d3b44ea75c5c0e2e3aadcc81d5b929eece7d7
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T080
+    title: 严格对数幂前因子的对数对数细化回移律
+    status: proved_arbitrary_order
+    statement: 设b>0、p>0、h>0、q为实数，所有d满足0<Q_d=A_d/b^d<1，且Q_d~h*d^(-p)*(log d)^q。令L=log(m)、S=sqrt(mL)、U=sqrt(m/L)、k=sqrt(p*b*(b+1))、t=k/(b+1)、B=p/2-q、H=p*log(t)+q*log(2)-log(h)，则R*(m)=(1+b)m-kS-(k/p)*(B*log(L)+H)U+o(U)。在s=s*+rho*U处鞍点残差趋于p*rho/k；固定类型、缓增类型、鞍点带、近侧带外、远小侧、远大侧和d>delta*m七段上界，与rho>0时的构造反向障碍共同完成任意参数证明。
+    document: 文档/分支01/定理/对数幂前因子与对数对数细化回移律.md#2-定理-b01-t080对数幂前因子的细化回移律
+    witnesses:
+      - path: 见证/运输/branch01-log-power-refined-recoil.json
+        sha256: 10b6b2d5dbcc43f3b2cf60420e4f45e0f70bdb26e701c9217e88234e2f1c5fc7
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T081
+    title: 构造鞍点类型的对数对数修正与平坦性边界
+    status: proved_arbitrary_order
+    statement: 在B01-T080假设下，d_m*=floor(s*/(b+1))满足d_m*=tS+(t/p)*(B*log(L)+H)U+o(U)。更一般地，在s=s*+rho*U下取d_m=floor(s/(b+1))，含O(d*s^2/m^2)误差的一致展开给L_{m,d_m}趋于p*rho/k。该族足以完成两侧尖锐夹逼，但U尺度扰动只产生O(1/L)的平方损失和前因子对数变化，故不分类所有有限最大类型，也不声称唯一性或逐点取整公式。
+    document: 文档/分支01/定理/对数幂前因子与对数对数细化回移律.md#3-定理-b01-t081构造鞍点类型的同阶细化
+    witnesses:
+      - path: 见证/运输/branch01-log-power-refined-recoil.json
+        sha256: 10b6b2d5dbcc43f3b2cf60420e4f45e0f70bdb26e701c9217e88234e2f1c5fc7
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T082
+    title: 平移平方严格模型的显式细化公式与初值必要性反例
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 取A_d=1/(d+1)^2、b=1，则p=2、h=1、q=0、k=2、t=1、B=1、H=0，故R_B*(m)=2m-2sqrt(m log m)-sqrt(m/log m)*log(log m)+o(sqrt(m/log m))，构造临界类型为sqrt(m log m)+(1/2)sqrt(m/log m)*log(log m)+o(sqrt(m/log m))。精确首次秩重放为21、96、433，定向秩由有理对数夹逼和整数比较锁定。若改为A_d=d^(-2)，则Q_1=1且R*(m)=2m-1对任意m精确成立，证明严格固定类型裕量不可删除；仍不声称严格模型的逐m首次秩分类。
+    document: 文档/分支01/定理/对数幂前因子与对数对数细化回移律.md#4-定理-b01-t082平移平方模型与显式细化公式
+    witnesses:
+      - path: 见证/运输/branch01-log-power-refined-recoil.json
+        sha256: 10b6b2d5dbcc43f3b2cf60420e4f45e0f70bdb26e701c9217e88234e2f1c5fc7
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T083
+    title: 任意正系数列的几何根包络变分律
+    status: proved_arbitrary_order
+    statement: 对任意正系数列A_d，若beta=sup_d A_d^(1/d)有限，则实际全族首次秩满足R*(m)/m趋于1+beta。上界由A_d至多beta^d的几何证书给出；下界先对每个固定d使用R_d(m)/m趋于1+A_d^(1/d)及R_d(m)至多R*(m)，再对d取上确界。无需前因子渐近或归一化尾部裕量。若A_d等于beta^d，还有R*(m)至少为(1+beta)m+c_d(beta)+o(1)，其中c_d(beta)=-((d+1)+(d-1)beta)/2。
+    document: 文档/分支01/定理/几何根包络变分律与包络达到性相变.md#2-定理-b01-t083任意正系数列的几何根变分律
+    witnesses:
+      - path: 见证/运输/branch01-envelope-attainment-phase.json
+        sha256: cb1dbf6823ff85b2278799f41d4ad751599dd40805eb6e46497f93af3e77dd08
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T084
+    title: 归一化尾部裕量下的包络达到性二相律
+    status: proved_arbitrary_order
+    statement: 令Q_d=A_d/beta^d至多1并假设limsup_{d趋于无穷}Q_d严格小于1。对任意固定实s和r=(1+beta)m-s+o(1)，所有非达到类型最终一致严格支配：固定类型有负裕量；D小于d至多delta*m时先以负二次项吸收三次误差再缩小delta；d大于delta*m时全局尾界为负Omega(m)+O(1)。若达到集E非空，则E有限且R*(m)=(1+beta)m+C_beta+o(1)，C_beta=max_{d属于E}c_d(beta)=c_{min E}(beta)；若E为空，则(1+beta)m-R*(m)趋于正无穷且该回移为o(m)。不声称limsup等于1、无限达到集或未达到相统一速率的分类。
+    precision_erratum: 整数秩的常数o(1)等式对一般实beta按字面不成立；第021轮以实阈值rho_e=(1+beta)m-s_e+o(1)及R_e=max{m,ceil(rho_e)}修正。达到与未达到分类、最早者常数和旧见证内容不变。
+    corrected_by: B01-T086
+    document: 文档/分支01/定理/几何根包络变分律与包络达到性相变.md#4-定理-b01-t084包络达到性的常数偏移无界回移二相律
+    witnesses:
+      - path: 见证/运输/branch01-envelope-attainment-phase.json
+        sha256: cb1dbf6823ff85b2278799f41d4ad751599dd40805eb6e46497f93af3e77dd08
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T085
+    title: 三个平方尾部模型的相图与两个任意m精确秩
+    status: proved_arbitrary_order_with_finite_examples
+    statement: A_d=(d+1)^(-2)时beta=1且达到集为空，故2m-R*(m)趋于正无穷，第019轮另给显式速率；A_d=d^(-2)时达到集为{1}、c_1(1)=-1且R*(m)=2m-1对任意m精确成立；A_1=4而d至少2时A_d=(d+1)^(-2)的单点激发模型有beta=4、达到集{1}、c_1(4)=-1，并由d=1交叉相乘和其余类型的几何证书得到R*(m)=5m-1对任意m精确成立。纯几何列A_d=gamma^d说明必须先取最优beta：任意b大于gamma虽使A_d/b^d趋于0，归一化到gamma后所有Q_d却都等于1。
+    document: 文档/分支01/定理/几何根包络变分律与包络达到性相变.md#5-定理-b01-t085三个平方尾部模型的相图与精确秩
+    witnesses:
+      - path: 见证/运输/branch01-envelope-attainment-phase.json
+        sha256: cb1dbf6823ff85b2278799f41d4ad751599dd40805eb6e46497f93af3e77dd08
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T086
+    title: 最早达到者的逐m精确归约、实阈值常数与取整修正
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 对任意正系数列，令beta=sup_d A_d^(1/d)有限、Q_d=A_d/beta^d至多1。若达到集E非空且e=min E，则所有充分大的m满足R*(m)=R_e(m)，不要求E有限或尾部裕量。证明在r=R_e(m)处以Q_d<1处理有限前缀，以纯几何递归G_{d+1}/G_d=beta(m-d)/(r-m+d+1)的递减性、G_e至多1及Q_d至多1处理全部后缀。实阈值rho_e=(1+beta)m-s_e+o(1)，s_e=((e+1)+(e-1)beta)/2，整数秩R_e=max{m,ceil(rho_e)}；向上取整误差非负且未取整递归间隙严格大于1。beta=1时R*(m)=2m-e最终精确成立；e=1时R*(m)=max{m,ceil((1+beta)m-1)}对任意m精确成立。一般实beta的o(1)属于实阈值而非整数秩本身；beta=1/2、Q_1=1、Q_d=(d+1)^(-2)的严格尾部模型给出差值0与1/2交替的反例，修正B01-T084的字面整数偏移表述。
+    document: 文档/分支01/定理/无尾条件包络相变与最早达到者精确归约.md#3-定理-b01-t086最早达到者的逐-m-精确归约与取整修正
+    witnesses:
+      - path: 见证/运输/branch01-tail-free-attainment-exact.json
+        sha256: c7e6aca86b44430c1be2b50f92acb259d6fb0980f727360798973e4c99268eeb
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T087
+    title: 无尾条件高类型消去与完整达到性判据
+    status: proved_arbitrary_order
+    statement: 固定任意实s，取整数r=ceil((1+beta)m-s)或具有固定有界误差的同阶秩。令ell_d=-log Q_d，在d至多delta*m上先以负二次项吸收三次误差，再给L_{m,d}至多-ell_d-Cd^2/(2m)+K(d+1)/m；选D_0使Cd^2/2大于K(d+1)，所有d至少D_0最终支配，无限达到类型也不例外；d大于delta*m时全局尾界为负Omega(m)+O(1)。固定非达到者另有极限-ell_d<0。若E为空，所有固定偏移最终全族支配，取s=T+1得(1+beta)m-R*(m)趋于正无穷，B01-T083再给o(m)。与B01-T086合并，不假设limsup Q_d<1即得回移有界当且仅当E非空；不声称一般整数偏移收敛或未达到相统一速率。
+    document: 文档/分支01/定理/无尾条件包络相变与最早达到者精确归约.md#4-定理-b01-t087无尾条件的高类型消去与完整达到性判据
+    witnesses:
+      - path: 见证/运输/branch01-tail-free-attainment-exact.json
+        sha256: c7e6aca86b44430c1be2b50f92acb259d6fb0980f727360798973e4c99268eeb
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T088
+    title: 纯几何无限达到、临界未达到与延迟达到边界模型
+    status: proved_arbitrary_order_with_finite_examples
+    statement: A_d=gamma^d时beta=gamma、达到集为全部正整数且R*(m)=max{m,ceil((1+gamma)m-1)}对任意m精确成立，故无限达到本身不产生慢回移。beta=1、A_d=d/(d+1)时达到集为空而limsup Q_d=1，故2m-R*(m)无界且为o(m)，不声称具体速率。A_1=1/2、A_2=1、d至少3时A_d=d/(d+1)的延迟模型有beta=1、达到集{2}且limsup Q_d=1，但R*(m)=2m-2对所有m至少2精确成立：类型2在前一秩失败，在2m-2处类型1由m/[2(m-1)]至多1通过，d至少2由纯几何逐因子证书通过。有限审计保留临界模型s=20的小m失败及一般前缀R_e不等于R*的例子，不冒充任意参数证明。
+    document: 文档/分支01/定理/无尾条件包络相变与最早达到者精确归约.md#5-定理-b01-t088纯几何临界未达到与延迟达到边界模型
+    rate_note: 临界模型在第021轮只登记无界且o(m)的回移；第022轮B01-T089进一步证明2m-R*(m)~(3/2)*(2m)^(1/3)，并分类所有首秩障碍类型尺度。旧陈述与旧见证保留。
+    rate_resolved_by: B01-T089
+    witnesses:
+      - path: 见证/运输/branch01-tail-free-attainment-exact.json
+        sha256: c7e6aca86b44430c1be2b50f92acb259d6fb0980f727360798973e4c99268eeb
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T089
+    title: 临界未达到模型的立方根回移、变分阈值与全部首秩障碍
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 取A_d=d/(d+1)，则beta=1且达到集为空。令h=m^(1/3)、a=2^(1/3)、c=3a/2，则整数回移T_m=2m-R*(m)满足T_m~ch；并且首秩前一秩的任意失败类型d*都满足d*/h趋于a，不只是存在一个障碍。精确比值给一致展开L=-ell_d+d(s-d)/m+O(d(d+s)^2/m^2)，ell_d=log(1+1/d)；在d,s=O(h)且d趋于无穷时，dL=-p_sigma(x)+o(1)，其中x=d/h、sigma=s/h、p_sigma(x)=1+x^3-sigma*x^2。严格凸函数f(x)=x+x^(-2)在a处取得最小值c，且p_c(x)=(x-a)^2(x+a/2)。上界依次覆盖固定前缀、d至多kappa*h、kappa*h至delta*m及大移位精确递归后缀；反向取d=floor(ah)给dL趋于epsilon*a^2>0。由此T_m~min_{d>=1}[d+m*log(1+1/d)/d]~(3/2)*(2m)^(1/3)，任何o(h)近变分最小化类型也有d/h趋于a。整数取整只影响epsilon包夹中的O(1)；不声称逐m精确闭式、未达到相统一速率或一般尾部损失变分律。
+    document: 文档/分支01/定理/临界未达到模型的立方根回移与障碍类型.md#1-定理-b01-t089临界立方根回移变分汇合与障碍类型
+    witnesses:
+      - path: 见证/运输/branch01-critical-cubic-recoil.json
+        sha256: 9caa281c0520055875fec1cb45aa0cee08a2dc0d61a6297d0db0504ef77f3c82
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T090
+    title: 任意未达到尾部的一般变分回移律与全部首秩障碍归约
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 对任意A_d>0且beta=sup_d A_d^(1/d)有限，令Q_d=A_d/beta^d、ell_d=-log Q_d、kappa=(beta+1)/2、Phi_m(d)=beta*m*ell_d/d+kappa*d、V_m=min_{d>=1}Phi_m(d)。若所有Q_d均小于1，则归一化本身给出V_m趋于无穷且V_m=o(m)，不需额外尾部正则条件，并有(1+beta)m-R*(m)~V_m。证明把一致展开写成L=(d/(beta*m))*[s-Phi_m(d)+O(1+d^2/m+s^2/m)]，在略低于V_m时用Phi_m(d)至少V_m及Phi_m(d)至少kappa*d吸收误差，大移位由全局尾界封口；在略高于V_m时任一精确最小化点给反向障碍。首秩前一秩的任意失败类型d*还满足Phi_m(d*)=V_m+o(V_m)，但不声称逆命题。常数损失恢复sqrt(2*beta*(beta+1)*ell*m)，对数损失ell_d/log(d)趋于p恢复sqrt(p*beta*(beta+1)*m*log(m))，临界模型恢复第022轮立方根回移和全部障碍尺度。统一指同一变分公式而非单一尺度；不声称逐m精确整数闭式、一般有限前缀修正、第二独立模型或原问题解决。
+    document: 文档/分支01/定理/任意未达到尾部的一般变分回移律.md#1-定理-b01-t090未达到相的完整变分速率与首秩障碍归约
+    witnesses:
+      - path: 见证/运输/branch01-general-recoil-variational-law.json
+        sha256: a4c5e701a5623cac95da1b40ba38cd98c97aa91b1f37c2e8d93477a9d87c8ac0
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T091
+    title: 最早达到者后的全后缀封口与有限非达到前缀逐m精确修正
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 对任意正系数列及有限最优根beta，令Q_d=A_d/beta^d至多1、e=min{d:Q_d=1}。定义B_e(m)=max{m,ceil((1+beta)m-(beta+1)e-1)}，则任意m至少e都有R_e(m)至少B_e(m)。在r=R_e(m)处，纯几何递归比beta(m-d)/(r-m+d+1)在d=e已至多1且随d不增，故所有d至少e均由Q_dG_{m,d}至多G_{m,e}至多1支配，不需大m或尾部裕量。由此R*(m)=max{R_e(m),max_{1<=d<e}R_d(m)}对所有m至少e精确成立，e=1时空前缀省略；有可用达到者时也可逐m取e_m。固定前缀Q_d小于1使旧最终归约立即恢复，但任意初值上的有限延迟被保留。旧反例beta=1、Q_1=Q_2=1/2、Q_3=1、m=3精确给出R*(3)=max{3,4,4}=4，故所有m上R*=R_e仍不成立。
+    document: 文档/分支01/定理/有限非达到前缀与有限激发的精确修正.md#2-定理-b01-t091最早达到者之后的逐点封口与有限前缀精确修正
+    witnesses:
+      - path: 见证/运输/branch01-finite-prefix-excitation.json
+        sha256: 4f3701e3ab494e6fa1df60ab92d7d8856583527b56239345bcd1d9da87c28064
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T092
+    title: 有限激发的精确最大值修正与最优根相变
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 若有限集合F上Atilde_d至少A_d而其余系数不变，则任意m至少max F都有R_Atilde*(m)=max{R_A*(m),max_{d in F}Rtilde_d(m)}；更小m以F交[1,m]代替F。旧首秩前一秩的障碍因系数只增而持续，给出下界；在旧首秩及以上所有未激发类型支配，再由有限固定类型向上封闭给出精确等号。令b_d=Atilde_d^(1/d)、b_max=max_F b_d：b_max小于beta时新旧全族首秩最终逐点相同；b_max大于beta时新最优根为b_max并由最早的新最大根类型控制；b_max等于beta时达到集扩大，可把无界慢回移变为有界回移。旧族A_d=(d+1)^(-2)只激发Atilde_1=4时，由R_A*(m)至多2m及4m至多r-m+1精确恢复R_Atilde*(m)=5m-1对所有m成立。任意有限系数降低不在本定理覆盖内。
+    document: 文档/分支01/定理/有限非达到前缀与有限激发的精确修正.md#3-定理-b01-t092有限激发的精确最大值修正与根相变
+    witnesses:
+      - path: 见证/运输/branch01-finite-prefix-excitation.json
+        sha256: 4f3701e3ab494e6fa1df60ab92d7d8856583527b56239345bcd1d9da87c28064
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T093
+    title: 抽象向上封闭秩系统的核—偏差分解与有限修改判据
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 两个系统具有相同任意可用类型集和带最小元的整数秩域，每个类型向上封闭，且只在有限集合F上不同。令K_F(m)为未修改核心首次秩、F_m为可用修改类型，则R_B(m)=max{K_F(m),max_{d in F_m}R^B_d(m)}精确成立，空最大值取最小秩；旧系统也有同式。证明只用有限最大值处的同时通过与公共通过秩的必要性，不需系数、二项式、线性尺度或修改方向。新系统更难通过时R_B至少R_A且等于max{R_A,新固定秩最大值}，恢复有限激发；更易通过时R_B至多R_A并归约为核心与新固定秩。旧修改集冗余时任何降低保持首秩，关键时纯降低保持旧秩当且仅当新固定秩最大值等于旧值，否则严格下降。秩域0,1,2上核心在1,2通过而修改类型在0,2通过但1失败的反例证明向上封闭不可删除。
+    document: 文档/分支01/定理/任意有限修改的核偏差分解与迁移接口.md#2-定理-b01-t093抽象核偏差分解与有限修改判据
+    witnesses:
+      - path: 见证/运输/branch01-finite-modification-core.json
+        sha256: dc68d498db20a62f1408e70042a21d7c3ab4727a739659de7b9ba8dbec25d334
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T094
+    title: 任意有限系数修改的精确核公式、核心根律与迁移边界
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 对任意正系数上移位二项式族和非空有限F，在F上任意替换为正系数而其余不变，令C_F(m)为删去F后的旧核心首秩，空核心取m。所有m至少1上，旧全族和新全族分别精确等于C_F(m)与各自F交[1,m]上固定类型秩最大值之最大值，覆盖升高、降低和混合修改。若beta_-F为核外类型根的上确界且有限，则A_d至多beta_-F^d给核心几何上界，核内逼近上确界的固定类型给下界，故C_F(m)/m趋于1+beta_-F，不需重编号或额外尾部条件。有限固定类型斜率再给出新全族R_Atilde*(m)/m趋于1+max{beta_-F,max_F Atilde_d^(1/d)}。旧族A_1=4、其余(d+1)^(-2)在仅降低A_1为1/4后，根由4降为1、全族斜率由5降为2，新类型1秩为ceil((5m-4)/4)，新全族最终等于核心。该定理是相对于核心秩的精确归约，不是所有有限降低的绝对逐m闭式；精确分解迁移只需向上封闭，根速率另需固定类型斜率和几何包络，变分回移律与递归封尾不自动迁移。
+    document: 文档/分支01/定理/任意有限修改的核偏差分解与迁移接口.md#3-定理-b01-t094上移位二项式族的任意有限修改与核心根律
+    witnesses:
+      - path: 见证/运输/branch01-finite-modification-core.json
+        sha256: dc68d498db20a62f1408e70042a21d7c3ab4727a739659de7b9ba8dbec25d334
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T095
+    title: 高斯q二项式第二模型、双侧乘积包络与根无关有界偏移
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 对任意实q>1和正系数A_d，第二模型为A_d*[r choose m-d]_q至多[r choose m]_q。精确比值H等于t=1至d的(q^(r-m+t)-1)/(q^(m-d+t)-1)乘积，严格随r增加。令c_q为所有(1-q^(-j))的无限乘积、E=d(r-2m)+d^2，则所有允许m,d,r上c_q*q^E至多H且H至多c_q^(-1)*q^E。由此固定类型秩被2m加减只依赖q,d,A_d的常数夹住。若beta=sup A_d^(1/d)有限，取最小非负整数u使beta至多c_q*q^(u+1)，则所有m上R_q*(m)至多2m+u，类型1给一致下界，故R_q*(m)=2m+O(1)、斜率恒为2且不依赖beta。精确恒等式H(2m-d)=1还给出：所有A_d至多1且A_1=1时R_q*(m)=2m-1对每个m成立。该第二模型的机制与原二项式斜率1+beta不同。
+    document: 文档/分支01/定理/高斯二项式第二模型与有界偏移迁移.md#2-定理-b01-t095双侧乘积包络固定类型界与根无关有界偏移
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-second-model.json
+        sha256: 5a3bf35726e0c7147cc86e54b774adda34d35f8ca19a8e08a043323f62127568
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T096
+    title: 高斯第二模型的任意有限修改精确迁移与有界改变
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 在有限beta的高斯族中，对任意有限F任意替换为正系数而保持共同核心，旧、新全族对每个m都精确等于共同核心秩与F交[1,m]上各自固定类型秩最大值之最大值，空核心秩为m。核心和有限修改类型均为2m+O(1)，故新旧全族及其差值都相对2m一致有界，两个线性斜率始终为2，与最优根是否改变无关。有界不等于最终无关：任意q>1时仅把全1族的A_1升为q使首秩由2m-1变为2m；q=2时仅降为1/4使m至少2的首秩变为2m-2。混合模型A_1=16、其余2^d/(d+1)，把(A_1,A_2,A_4)改为(1/4,8,1/5)使beta由16变为2sqrt2，而q=2高斯斜率仍为2。完成精确分解和一阶秩理论的最小跨模型迁移，不声称任意高斯系数逐点秩、偏移变分律或原二项式专有定律的逐字迁移。
+    document: 文档/分支01/定理/高斯二项式第二模型与有界偏移迁移.md#3-定理-b01-t096任意有限修改的精确迁移与有界改变
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-second-model.json
+        sha256: 5a3bf35726e0c7147cc86e54b774adda34d35f8ca19a8e08a043323f62127568
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T097
+    title: 高斯固定类型极限偏移与临界符号三分律
+    status: proved_arbitrary_order_with_finite_counterexamples
+    statement: 对任意实q>1、固定d至少1和正数A，H_{m,d,q}(2m+s)随m趋于q^(d(s+d))。令theta=log_q(A)/d-d、u=ceil(theta)。非临界时最终偏移为u；theta为整数u时，H(2m+u)/A等于t=1至d的(q^(m-d+t)-q^(-h))/(q^(m-d+t)-1)乘积，h=u+d，故h正、零、负分别严格大于、等于、小于1。由此R_{q,d}(m;A)=2m+s_{q,d}(A)对所有充分大m成立，其中s=u加上“theta为整数且u+d小于0”的指示。朴素上取整在负临界为假：q=2、d=1、A=1/4时预测偏移-3而实际为-2，m=3可允许预测秩3失败且实际秩为4。该结论是最终公式，不声称任意小m逐点分类。
+    document: 文档/分支01/定理/高斯有限族极限偏移与临界符号.md#2-定理-b01-t097固定类型极限偏移与临界符号三分律
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-limit-offset.json
+        sha256: fd573aaba131adaaf208fe43300c4763c18b169f961fed8ee9e8f7e042a8bdb4
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T098
+    title: 高斯任意有限族极限偏移与有限修改精确变分式
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 对任意固定非空有限类型集D及任意正系数A_d，令S_q(D,A)为各s_{q,d}(A_d)的最大值，则所有充分大m上有限族首秩精确等于2m+S_q(D,A)，达到最大值的类型在前一偏移最终失败。等价地，S是使每个d满足A_d小于q^(d(s+d))，或满足等号且s+d至少0的最小整数s。同一有限D上的任意正系数替换使新旧首秩差最终严格等于S_q(D,new_A)-S_q(D,A)。q=2、D={1,2,3,4}、旧系数(1/4,16,3,1)，仅把前两项混合改为(8,1)时，旧偏移0、新偏移2、最终秩差精确为2。本定理不封住无限类型尾部，也不给任意高斯族逐m点秩。
+    document: 文档/分支01/定理/高斯有限族极限偏移与临界符号.md#3-定理-b01-t098任意有限族的极限偏移及有限修改变分式
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-limit-offset.json
+        sha256: fd573aaba131adaaf208fe43300c4763c18b169f961fed8ee9e8f7e042a8bdb4
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T099
+    title: 高斯任意有限根子族的有限前缀达到与无限尾部一致封尾
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 对任意实q大于1、任意非空类型集合D及有限根包络beta=sup_{d in D}A_d^(1/d)，固定类型偏移s_{q,d}(A_d)随d趋于负无穷，故全局上确界S_q(D,A)是某个有限前缀上的有限最大整数且至少由一个类型达到。取D0使B_d=c_q*q^(d(S+d))/beta^d在d=D0至少1且相邻比q^(S+2d+1)/beta在d=D0至少1，则所有d至少D0满足A_d至多c_q*q^(d(S+d))，在r=2m+S上由第026轮包络一致支配；有限前缀由第027轮公式处理，达到者在前一秩最终失败。因此R_{q,D,A}(m)=2m+S_q(D,A)对所有充分大m精确成立，有限D退化为第027轮定理。该定理是最终公式，不声称所有小m的统一起始阈值。
+    document: 文档/分支01/定理/高斯无限族极限偏移封尾与修改变分.md#2-定理-b01-t099任意有限根子族的最终精确偏移
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-infinite-offset.json
+        sha256: 2028c03605edf1e32eaf6991d73598ebe69424725c6c68af0afdb9f0a4236c67
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T100
+    title: 高斯无限全族任意有限修改的精确偏移变分律
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 设完整类型集N上的正系数列具有有限根包络，在任意非空有限F上任意替换正系数而其余不变。令共同核心C_F=N\F，S_-F为其由B01-T099给出的最终偏移，S_F(A)与S_F(Atilde)分别为旧、新有限修改类型的最大偏移。则所有充分大m上，旧首秩为2m+max{S_-F,S_F(A)}，新首秩为2m+max{S_-F,S_F(Atilde)}，二者差严格等于这两个不依赖m的整数之差。代表模型A_1=16、其余A_d=2^d/(d+1)，仅把(A_1,A_2,A_4)改为(1/4,8,1/5)，有S_F(A)=3、S_F(Atilde)=0、S_-F=-2，故旧首秩2m+3、新首秩2m、精确秩差-3。该式覆盖有限升高、降低和混合修改，但不分类任意小m逐点秩或无限根包络情形。
+    document: 文档/分支01/定理/高斯无限族极限偏移封尾与修改变分.md#3-定理-b01-t100无限全族任意有限修改的精确偏移变分律
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-infinite-offset.json
+        sha256: 2028c03605edf1e32eaf6991d73598ebe69424725c6c68af0afdb9f0a4236c67
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T101
+    title: 高斯固定类型最终偏移公式的精确起点与单侧暂态
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 对任意实q大于1、固定d和正A，在可允许区域m至少d且m+u至少0上，令h=u+d、K=q^h，则H_{m,d,q}(2m+u)等于t=1至d的(K+(K-1)/(q^(m-d+t)-1))乘积。故h正、零、负分别使比值严格下降、恒等于1、严格上升，并分别位于极限上侧、等号、下侧。令s=s_{q,d}(A)、M0=max{d,-s}。h大于0时，只需有限集合U_+={u<s:u+d>0}，取所有其比值首次共同小于A的最小起点；h等于0时起点为M0；h小于0时取最终偏移比值首次至少A的最小起点。该M_sharp是R_{q,d}(m;A)=2m+s在m至少M0中的最小起点。在此之前，h正时首秩严格小于最终直线，h负时严格大于最终直线；h零无暂态。代表(q,d,A)=(2,1,3)、(2,1,9/20)、(2,2,17)分别给出起点2、4、6及正侧下偏、负侧上偏和多个低偏移暂态。
+    document: 文档/分支01/定理/高斯偏移起点与单侧暂态.md#2-定理-b01-t101固定类型的精确公式起点与单侧暂态
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-offset-onset.json
+        sha256: 87c4c0bd489919bd267dbbee3f5a3db3f523f45ae3c8fb63e70ed985be895f04
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T102
+    title: 高斯任意有限根子族的有限统一充分起点
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 对任意非空有限根类型集D，取B01-T099证书的非空有限前缀P、尾部起点T和全局偏移S，定义M_star=max{1,-S,max_{d in P}M_sharp_{q,d}(A_d)}。对所有m至少M_star，前缀各固定类型秩精确为2m+s_d，整个尾部由同一乘积不等式在2m+S通过，达到S的前缀类型给出反向下界，故R_{q,D,A}(m)=2m+S精确成立。该有限起点由有限类型证书与无限尾部证书拼接，不需无限多个起点的上确界。它是充分起点而非一般最小全族起点。任意有限修改在旧、新证书起点的最大值之后满足精确偏移差。代表旧／新根改变模型的起点为1／2，从m=2起秩差恒为-3，共同核心起点为6。起点前具体首秩、最小全族起点一般公式、无限根情形和原问题仍未分类。
+    document: 文档/分支01/定理/高斯偏移起点与单侧暂态.md#3-定理-b01-t102任意有限根子族的有限统一充分起点
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-offset-onset.json
+        sha256: 87c4c0bd489919bd267dbbee3f5a3db3f523f45ae3c8fb63e70ed985be895f04
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T103
+    title: 高斯固定类型全参数有限偏移窗口与四种通过形态
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 对任意实q大于1、固定d至少1和正A，令s为B01-T097最终偏移，h0是最小正整数h使q^(dh)至少A，U=h0-d、L=min{s,1-d}、m_u=max{d,-u}。对每个m至少d，固定类型首秩精确等于2m加上窗口[L,U]内满足m至少m_u且H_{m,d,q}(2m+u)至少A的最小整数u。窗口不依赖m且总非空，因为U在所有m至少d上通过；更低窗口外偏移全部失败。窗口内每个偏移的通过集合只有始终、永不、有限初段或无限末段四种形态，由h=u+d及Q=q^(dh)的符号和Q与A的关系精确判定；正侧Q小于A的初段可为空，负侧Q大于A必有首次通过点。由此第029轮起点之前的具体首秩也在有限精确表示意义下分类，但不冒充单一初等闭式。
+    document: 文档/分支01/定理/高斯逐点偏移窗口与有限族全参数秩.md#1-定理-b01-t103固定类型的有限偏移窗口与通过形态分类
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-pointwise-window.json
+        sha256: 494150db07d5c8765df448dfe9653fd3886fe772371968f3c25fc70dea6911c2
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T104
+    title: 高斯任意有限族全参数逐点秩与任意有限修改
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 对任意非空有限类型集D和任意正系数A_d，令D_m为D中至多m的活跃类型。若D_m为空则全族首秩按约定为m；否则对每个m至少1，首秩精确等于D_m上各固定类型窗口秩的最大值，而每个固定类型秩由B01-T103的固定有限窗口给出。该公式保留全部小初值且不随m扩大搜索范围。同一有限D上的任意正系数替换使新旧逐点秩差精确等于两个活跃固定类型窗口秩最大值之差，覆盖升高、降低和混合修改，并在充分大m退化为B01-T098偏移差。本定理不分类任意有限根无限族的全参数逐点首秩或一般全族最小起点，无限根情形和原问题仍未解决。
+    document: 文档/分支01/定理/高斯逐点偏移窗口与有限族全参数秩.md#2-定理-b01-t104任意有限族的全参数逐点秩与有限修改
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-pointwise-window.json
+        sha256: 494150db07d5c8765df448dfe9653fd3886fe772371968f3c25fc70dea6911c2
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T105
+    title: 高斯任意类型集的活跃有限窗口表示与逐点语义分层
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 对任意实q大于1、任意非空类型集D和任意正系数族A_d，不要求D有限或sup_d A_d^(1/d)有限。固定m后D_m=D交[1,m]必有限；空活跃族首秩为m，非空时全族首秩精确等于D_m上固定类型首秩的最大值，并可把每项替换为B01-T103的固定有限窗口公式。证明只用公共通过秩必须通过每个活跃类型，以及有限个向上封闭通过集合在固定类型首秩最大值处同时通过。同一任意D上的任意正系数替换，包括无限多个系数同时改变，其逐点秩差等于两个活跃窗口最大值之差，空活跃族差为0，但不要求差有界或最终恒定。本轮纠正第030轮过宽的未分类措辞：增长型活跃有限精确表示已经成立；不随m扩大的统一有限表示、一般最小全族起点、无限根增长尺度和原问题仍未解决，旧见证不倒写。
+    document: 文档/分支01/定理/高斯任意族活跃有限窗口表示.md#2-定理-b01-t105任意类型集的活跃有限窗口表示
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-active-window.json
+        sha256: fb18b21d502bf4957ad88d25aba07ae015970962e3a79aca39d33a4d05dfa093
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T106
+    title: 高斯有限根任意族的统一有限前缀与全初值逐点秩
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 对任意实q大于1、任意非空类型集D和正系数族，若存在有限正beta使A_d至多beta^d对所有d成立，令e=minD、C=max{1,ceil(log_q beta)}，L_e为B01-T103最早类型窗口下界，K=C-L_e，P=D交[1,K]。则e至多K且P非空；对所有m至少1，P_m=P交[1,m]为空时全族首秩为m，非空时首秩精确等于P_m上固定类型窗口秩的最大值。证明由A_d至多q^(Cd)给U_d至多C-d，从而每个d大于K的活跃类型满足R_d(m)至多2m+C-d小于2m+L_e再至多R_e(m)，故均被最早类型在当前m严格支配。该固定前缀覆盖所有小初值，不需最终直线项或充分大m，beta不必最优。第030轮反例取beta=3、C=2、K=2、P={1,2}，m=1给出2而非旧候选3。不声称前缀最小、一般最小全族起点、无几何包络族的统一有限表示、无限根增长尺度或原问题解决。
+    document: 文档/分支01/定理/高斯有限根族统一有限前缀.md#2-定理-b01-t106有限根族的固定有限前缀归约
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-uniform-prefix.json
+        sha256: 48e2a295d569a21a4521f0c97a7027af47fa4b2270b129fdd23c44eb33e59ca5
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T107
+    title: 高斯有限根任意族的最小永久起点与最后缺陷公式
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 对任意实q大于1、任意非空类型集D和正系数族，若存在有限正beta使A_d至多beta^d，取B01-T106的非空固定有限前缀P，令s_d与M_sharp_d分别为各前缀类型的最终偏移和固定类型最小精确起点，S为s_d的最大值，M0=max{1,-S}，B=max{M0,max_{d in P}M_sharp_d}。则m至少B时全族首秩精确为2m+S，故所有可允许缺陷均在有限区间[M0,B)中。令E为该区间中R(m)不等于2m+S的整数点集，则最小可允许永久起点M_natural精确等于max({M0}并{m+1:m属于E})。若其大于M0，则前一位置属于E而锁定最小性；若等于M0，则更早位置不在可允许区域。该公式允许正、负和零缺陷交错，不假设起点前逐点失败，也不把被遮蔽暂态计入起点。不同非最优包络可改变P和B，但不改变原族内在的最小起点。代表模型A_1=9/20、其余类型不存在时有M0=2、B=4、E={2,3}、M_natural=4；第030轮早期反例和根改变新族均在m=1有负缺陷而最小起点为2。不声称P最小，不分类无有限几何包络族的最小起点、无限根增长尺度或原问题。
+    document: 文档/分支01/定理/高斯有限根族最小起点与最后缺陷.md#2-定理-b01-t107一般最小全族起点的有限最后缺陷公式
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-minimal-onset.json
+        sha256: 85c8d7a88c4fc57284024abe7a6c1679c795bd640598f2b3d5d0796f7f1846cc
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T108
+    title: 高斯无限根族的单类型固定前缀正模型
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 对任意实q大于1，令c_q为无穷乘积prod_{j至少1}(1-q^(-j))，N_q为最小非负整数n使c_q*q^n至少1。定义完整无限族A_1=1、A_d=q^(d(d-1)-N_q)（d至少2）。则对所有m至少1，全族首秩精确为2m-1，固定前缀{1}已表示整个无限族。证明由类型1给出下界，并由双侧乘积界在r=2m-1给出每个d至少2的活跃类型通过；同时A_d^(1/d)=q^(d-1-N_q/d)趋于无穷，故该族具有无限根。更一般地，A_1=1且A_d至多c_q*q^(d(d-1))已足够。该定理只否定有限几何包络对固定前缀存在的必要性，不分类一般无限根族。
+    document: 文档/分支01/定理/高斯无限根固定前缀的正反边界.md#2-定理-b01-t108无限根族仍可由单一饱和类型表示
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-infinite-root-boundary.json
+        sha256: 1d70021351e90d610481bc1b3b9c80971ae9c8aba63a0904abfdf1af482504b9
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T109
+    title: 高斯无固定前缀无限根族的精确二次秩
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 对任意实q大于1，定义完整无限族A_d=q^(d^3)，并令T_q为最小正整数n使c_q*q^n严格大于1。则对所有m至少T_q，全族首秩精确为m^2+m。在r=m^2+m上，最新类型由正高度严格临界关系通过；非最新类型的指数余量E_m(d)=d(m^2-m)+d^2-d^3严格凹，且两端值均至少m，故由乘积下界和严格裕量通过。在r-1上，最新类型由乘积上界严格失败，结合单调性锁定精确秩。任何固定非空有限前缀的最终秩只能是斜率2的直线，空前缀也不能表示该非空族，所以该模型不存在任何最终精确的固定有限前缀。T_q是认证起点而非已证明最小起点；认证前逐点秩、其他无限根增长尺度、一般激活判据和原问题仍未分类。
+    document: 文档/分支01/定理/高斯无限根固定前缀的正反边界.md#3-定理-b01-t109无固定前缀的无限根族及其精确二次秩
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-infinite-root-boundary.json
+        sha256: 1d70021351e90d610481bc1b3b9c80971ae9c8aba63a0904abfdf1af482504b9
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T110
+    title: 高斯任意族固定前缀的最终仿射与有限超额激活判据
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 对任意实q大于1、任意非空类型集D和任意正系数族，令s_d与M_sharp_d为固定类型最终偏移和最小精确起点，A_d(S)={m至少d:R_d(m)>2m+S}，X_S为A_d(S)非空的类型集。则以下等价：存在对所有m表示全族的固定有限前缀；存在最终表示全族的固定有限前缀；全族秩最终等于2m+S；最终偏移有最大值S且X_S有限。取s_a=S的达到者a，若X_S有限，令lambda_d=max A_d(S)，B=max({1,-S,M_sharp_a}并{lambda_d+1:d属于X_S})，则P=D交[1,B]在全部m表示全族。若已知全族仿射起点B0，也可取B=max{B0,1,-S,M_sharp_a}。证明中m小于B时所有活跃类型已包含于P，m至少B时达到者精确给出最终直线且没有超额事件。该结论不要求有限根包络，并适用于满足活跃有限、秩最大值和固定类型最终仿射接口的抽象秩系统；不声称B或P最小，不给出任意系数列的统一可判定算法，也不分类非仿射最终秩或原问题。
+    document: 文档/分支01/定理/高斯固定前缀的激活时刻判据.md#2-定理-b01-t110最终仿射秩固定前缀与有限超额激活等价
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-activation-criterion.json
+        sha256: 56b518bfe533f13b756bbb45297f4e323310345fbbd679d178ec34542f85bdc5
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T111
+    title: 高斯固定前缀的有限负高度充分条件及其非必要性
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 对任意实q大于1和任意高斯正系数族，若最终偏移有上界且负最终高度集合H_minus={d:s_d+d<0}有限，则其最大最终偏移S存在，非负高度类型由B01-T101始终不超过各自最终直线，故X_S包含于H_minus并由B01-T110得到固定有限前缀。该条件不是必要的：取D=N、A_1=1、A_d=q^(-d^2)（d至少2），则所有d至少2都有s_d=1-2d和s_d+d=1-d<0，H_minus无限；但所有系数至多1，在r=2m-1上类型1等号通过而每个活跃d至少2由正高度严格关系通过，因此全族秩对所有m精确为2m-1且单类型前缀{1}已足够，X_{-1}为空。真正需要有限的是超过全局最终直线的超额激活，而不是负高度本身；最小前缀、非仿射秩分类和原问题仍未解决。
+    document: 文档/分支01/定理/高斯固定前缀的激活时刻判据.md#3-定理-b01-t111有限负高度充分但不必要
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-activation-criterion.json
+        sha256: 56b518bfe533f13b756bbb45297f4e323310345fbbd679d178ec34542f85bdc5
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T112
+    title: 抽象激活系统的最早达到者包络与高斯最小固定前缀
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 对任意带基线m、类型d仅在m至少d时活跃、固定阶活跃集有限且子族秩为基线与活跃类型秩最大值的抽象系统，定义kappa_D(m)在基线已足够时为0，否则为达到全族秩的最小活跃类型编号。对任意整数B至少0和P_B=D交[1,B]，逐阶精确有R_{P_B}(m)=R_D(m)当且仅当B至少kappa_D(m)。故固定有限前缀存在当且仅当B*_D=sup_m kappa_D(m)有限；有限时该上确界就是最大值，B*_D为最小数值截断，P*_D=D交[1,B*_D]为唯一inclusion最小固定前缀。对任意实q大于1的高斯正系数族，若固定前缀存在，令a为最早的最大最终偏移类型，C=max({B0,M_sharp_a,1-S}并{M_sharp_d:d属于D且d小于a})，则所有m至少C均有kappa_D(m)=a，且B*_D=max({a}并{kappa_D(m):1小于等于m小于C})，把无限尾部严格归约为完整有限早期窗口。该定理不要求固定类型最终仿射用于抽象逐阶判据，也不把第035轮充分截断冒充最小；所有inclusion最小代表子族、任意系数统一可判定算法、非仿射最终秩和原问题仍未分类。
+    document: 文档/分支01/定理/高斯最早达到者与最小固定前缀.md#2-定理-b01-t112最早达到者包络与精确最小前缀
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-earliest-attainer.json
+        sha256: afb3c38a3ca36fb61b843b5ba696c6ff2e1ae72c2cad0619b82be833828cd00d
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T113
+    title: 全阶代表子族公共必需类型的严格删除判据与可替代反例
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 在同一抽象激活最大值系统中，对a属于D，a属于每一个全阶代表子族当且仅当存在m至少a使R_a(m)严格大于R_{D删除a}(m)，即a在某一阶严格高于基线和所有其他活跃类型。若这种阶不存在，删除a后的整个子族本身已在所有阶表示全族。该公共必需判据不等于最小固定前缀中的每个类型都公共必需：对任意实q大于1，取D={1,2}、A_1=1、A_2=q^2，则R_D(1)=1且m至少2时R_D(m)=2m-1，最小固定前缀为{1}，但{2}也表示全族，两个类型均无严格唯一达到事件，公共必需类型集为空。因此最小固定前缀不必是任意代表子族的公共核心，本质是前缀嵌套约束与任意子族选择不同；不声称所有inclusion最小代表子族已经分类。
+    document: 文档/分支01/定理/高斯最早达到者与最小固定前缀.md#3-定理-b01-t113公共必需类型与最小前缀的区别
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-earliest-attainer.json
+        sha256: afb3c38a3ca36fb61b843b5ba696c6ff2e1ae72c2cad0619b82be833828cd00d
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T114
+    title: 达到者超图的横超刻画、私有达到阶与无限抽象边界
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 在带基线的抽象激活最大值系统中，E表示全族当且仅当E与每个非基线阶的达到者集合相交；inclusion-极小代表子族恰为极小横超，其每个元素都有私有达到阶，公共必需类型恰对应单点达到约束。固定有限前缀存在并不推出所有极小横超有限：抽象模型D=N、R_1(m)=2m（m至少2）、R_d(d)=2d且R_d(m)=m（m>d）有固定代表前缀{1}，同时N删去1是无限极小代表子族，删除任意d都在第d阶失败。该边界模型不依赖高斯公式。
+    document: 文档/分支01/定理/高斯达到者横超与有限极小代表族.md#2-b01-t114达到者超图极小横超与私有达到阶
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-minimal-transversal.json
+        sha256: ea88e3084f6f1b0801f7f171e4c4cb563ccf1bcd730c4d5670e6a6b5f1178933
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T115
+    title: 高斯终端达到者纯化与每个极小代表子族的有限性
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 对任意实q大于1的高斯正系数族，若固定有限前缀存在且全族秩在m至少B_0时为2m+S，令c_q为一致乘积下包络常数，N_q满足d至少N_q时c_q*q^d大于1，则最终直线阶段的非最大偏移达到者编号必小于L=max(N_q,1-S)。以这些有限低偏移类型的最小精确起点定义B_1=max{B_0,1-S,相应M_d^sharp}，则m至少B_1时达到集恰为已激活且已到精确起点的最大偏移类型。每个代表子族必含最大偏移类型；若E极小且其最早最大偏移类型为b，则E包含于D交[1,max(B_1,M_b^sharp)]，故E有限。q=2、A_1=1/5、A_2=1时类型1在最终直线阶段第3阶仍并列达到、第4阶退出，证明B_1不能简单降为B_0。
+    document: 文档/分支01/定理/高斯达到者横超与有限极小代表族.md#4-b01-t115终端纯化与极小代表子族有限性
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-minimal-transversal.json
+        sha256: ea88e3084f6f1b0801f7f171e4c4cb563ccf1bcd730c4d5670e6a6b5f1178933
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T116
+    title: 高斯全部极小代表子族按最早终端类型的有限横超归约
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 沿用B01-T115，对每个最大最终偏移类型b，令K_b=max(B_1,M_b^sharp)、U_b=D交[1,K_b]，T_b为B_1及U_b内全部最大偏移类型精确起点的最大值。构造T_b之前的有限达到者超图，先在U_b的含终端类型子族中取所有inclusion-极小横超，再筛选最早终端类型为b者。所有这些层组成全部全局极小代表子族的无交并；任一含终端类型的有限子族由T_b统一表示尾部。顺序不可交换，固定b类内单独取极小会漏掉由更晚终端类型替代b的全局真子族。该结论分类固定仿射前缀情形，不给任意无限系数列统一可判定算法。
+    document: 文档/分支01/定理/高斯达到者横超与有限极小代表族.md#5-b01-t116按最早终端类型的有限横超归约
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-minimal-transversal.json
+        sha256: ea88e3084f6f1b0801f7f171e4c4cb563ccf1bcd730c4d5670e6a6b5f1178933
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T117
+    title: 高斯终端锚定、统一有限宇宙与极小代表族有限反链
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 沿用B01-T115的固定仿射前缀证书，令A=S交[1,B_1]。每个全阶代表子族都命中A，因为B_1本身是非基线阶且其全部达到者都属于A。定义K_*为max_{a属于A}max(B_1,M_a^sharp)、U_*=D交[1,K_*]，则每个inclusion-极小代表子族都包含于U_*。故全部极小代表子族总数有限，构成U_*上的Sperner反链；若n=|U_*|，总数至多binom(n,floor(n/2))且每个族大小至多n。任意实q大于1的模型A_1=1、A_2=q^2、A_d=q^(d(d-1)-1)（d至少3）有无限终端类型集N，但全部极小族只有{1}和{2}，证明无限终端类型不推出无限多个极小族。
+    document: 文档/分支01/定理/高斯终端锚定与统一有限横超核.md#2-b01-t117终端锚定统一有限宇宙与有限反链
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-terminal-anchor.json
+        sha256: a451cc94e6ce50023faa5b147b2082513ef18ce1735a76ab2cb337321f86fd08
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T118
+    title: 单一有限达到者超图完整分类全部极小代表族及旧模型证书勘误
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 令T_*=max({B_1}并{M_c^sharp:c属于S交U_*})，H_*由1小于等于m小于T_*的所有非基线达到者边与U_*的交组成。则全部全局inclusion-极小代表子族恰为U_*上含至少一个终端类型并命中H_*的极小子族；任一终端元素封住T_*之后的全部阶，按最早终端类型分组即恢复一般有限分层。双端有限对照还保留并纠正第037轮一个模型特定遗漏：q=3的positive模型有A_1=1、A_2=3、两个终端类型和{1},{2}两个极小族，旧固定种子表漏掉b=2且误写类型1公共必需；B01-T114至T116的一般定理不受影响，旧文件与旧见证不覆盖。本结论仍只覆盖固定仿射前缀情形，不给出任意无限系数列统一可判定算法。
+    document: 文档/分支01/定理/高斯终端锚定与统一有限横超核.md#3-b01-t118单一有限超图完整分类全部极小代表族
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-terminal-anchor.json
+        sha256: a451cc94e6ce50023faa5b147b2082513ef18ce1735a76ab2cb337321f86fd08
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T119
+    title: 有限边超图横超的极小化定理与无限边尾部反例
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 对任意超图，若每条边均有限，则任意横超E都包含一个inclusion-极小横超。证明把E内横超按反包含排序；任意非空链的交集对每条有限边仍命中，因为各交组成非空有限集的包含链并有最小元，故由Zorn引理得到极小元。该结论适用于抽象激活最大值系统的达到者超图，但不要求极小横超本身有限或总数有限，第037轮无限极小横超模型继续有效。删除有限边假设则失败：自然数尾部超图T_n={n,n+1,...}的横超恰为无限子集，任意无限子集删除一个元素后仍为横超，因此不存在inclusion-极小横超。
+    document: 文档/分支01/定理/高斯代表子族上升闭包与有限生成基.md#2-b01-t119有限边横超的极小化与无限边反例
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-representing-upset.json
+        sha256: 2e7fe22f68f66502a3c8962bad2300110c8d8925e9f13528ad27b78dd3cd1e22
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T120
+    title: 高斯固定前缀全部代表子族的有限上升生成与规范反链表征
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 沿用B01-T115至T118的任意实q大于1固定仿射前缀、终端纯化和统一有限核假设，令R(D)为全部全阶代表子族、M(D)为全部inclusion-极小代表子族。则R(D)=up_D M(D)：任意代表子族E，即使无限，都包含某个有限极小代表子族；反向由逐项秩单调性成立。M(D)是R(D)唯一的inclusion-最小上升生成集，因为任何生成集必须包含每个极小代表族，而任何额外非极小生成元都可删除。最小代表基数rho(D)=min_{F属于M(D)}|F|，全部最小基数代表族恰为M(D)中达到该最小值者。式中E不要求包含于统一有限宇宙U_*，任意外部类型和无限扩张均被覆盖；本定理仍不给出任意无限系数列的统一可判定算法，也不扩张到无固定仿射前缀情形。
+    document: 文档/分支01/定理/高斯代表子族上升闭包与有限生成基.md#3-b01-t120高斯固定前缀下全部代表子族的有限上升生成
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-representing-upset.json
+        sha256: 2e7fe22f68f66502a3c8962bad2300110c8d8925e9f13528ad27b78dd3cd1e22
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T121
+    title: 有限生成上升集的非代表子族对偶下降闭包与最大失败族
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 设D为任意基集，M由有限多个D的有限子集组成，R=up_D M，N=2^D\R，B为命中M每条边的inclusion-极小阻挡集全体。则E属于N当且仅当D\E阻挡M；N等于所有主理想2^(D\C)（C属于B）的并，每个非代表子族都含于某个inclusion-最大非代表子族，且最大非代表子族与极小阻挡集由E映射到D\E一一对应。B是有限反链并全部含于有限顶点并集；这里只断言极小阻挡集有限多个，不断言无限D上的全部横超有限多个。若D有限且N非空，则最大非代表基数为|D|-tau(M)，其中tau(M)=min_{C属于B}|C|，全部最大基数达到者由最小基数极小阻挡集完整分类。空边族以空集为唯一极小阻挡集；若空集属于M，则N与B均为空。
+    document: 文档/分支01/定理/高斯代表子族对偶下降闭包与最大非代表族.md#2-b01-t121非代表子族的对偶下降生成
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-nonrepresenting-downset.json
+        sha256: 1671a4aff8cac135034019f8c4c9f8904cb04b0d4ab4644aaf940bc0e4db3346
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T122
+    title: 高斯固定前缀代表理论的双侧有限证书与最大非代表族
+    status: proved_arbitrary_order_with_finite_examples
+    statement: 沿用B01-T115至T120的任意实q大于1固定仿射前缀、终端纯化与统一有限核假设，令M(D)为全部极小代表子族、B(D)为以M(D)为边集的极小阻挡集。任意E恰满足两个互斥条件之一：存在F属于M(D)使F包含于E，或存在C属于B(D)使C包含于D\E，等价于C与E不交。全部非代表子族由有限个D\C的全部子集生成，每个非代表子族均含于其中一个最大非代表子族。所有C有限且含于统一有限宇宙U_*，其总数满足n=|U_*|上的Sperner界；D无限时每个最大非代表子族余有限，D有限且存在非代表子族时最大失败基数为|D|-min_{C属于B(D)}|C|。该有限双侧判据以既有证明证书为输入，不给出任意无限系数列的统一可判定算法，不扩张到无固定前缀或非仿射最终秩情形，也不解决原ballot字问题。
+    document: 文档/分支01/定理/高斯代表子族对偶下降闭包与最大非代表族.md#3-b01-t122高斯代表理论的双侧有限证书
+    witnesses:
+      - path: 见证/运输/branch01-gaussian-nonrepresenting-downset.json
+        sha256: 1671a4aff8cac135034019f8c4c9f8904cb04b0d4ab4644aaf940bc0e4db3346
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T123
+    title: 任意基集上升集具有有限双侧证书的精确判据与规范生成基
+    status: proved_arbitrary_ground_set_with_finite_examples
+    statement: 设U为任意基集D的幂集中的任意上升集，V为其补集。以下等价：U可由有限多个有限子集上升生成；Min U有限、均为有限集且U等于其上升闭包；Max V有限、均为余有限集且V等于其下降闭包；U具有由两个有限的有限子集族组成的有限双侧证书。规范代表基A0=Min U与规范阻挡基B0={D\M:M属于Max V}给出该证书，V等于各P(D\C)的并。A0是唯一inclusion-最小上升生成集，Max V是唯一inclusion-最小下降生成集；任何生成集都必须包含相应规范生成集。空上升集和全幂集退化端点分别为(A0,B0)=(空,{空})与({空},空)。该定理不依赖ballot字、高斯公式或秩接口，不扩张为任意上升集均有有限证书。
+    document: 文档/分支01/定理/有限上升集的规范对偶基与双侧证书判据.md#2-b01-t123有限双侧证书的精确刻画与规范性
+    witnesses:
+      - path: 见证/运输/branch01-finite-dual-certificate.json
+        sha256: 132ce2cf3d3a0a3e6e8cda82131df7e22dcfbaa51495ac3bed83ef385e7f55b9
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T124
+    title: 规范代表基与阻挡基的对合、公共支撑、私有边判据及假设锐度
+    status: proved_arbitrary_ground_set_with_counterexamples
+    statement: 在B01-T123等价条件下，规范基A0与B0满足Tr_min(A0)=B0且Tr_min(B0)=A0，并有公共支撑supp(A0)=supp(B0)=V_*。每个上升生成表示的顶点并集都必须包含V_*，支撑外元素的添加或删除不改变成员资格。任意阻挡集C极小，当且仅当每个x属于C都有某条F属于A0使C交F恰为{x}；对偶私有边判据同样成立。自然数单点边族说明每条边有限且逐对象极小化成立仍可有无限极小基；单条无限边N说明极大失败覆盖和余有限性可同时成立而极大失败数无限；尾部超图说明两侧逐对象覆盖均可失败。原始表示无限并不排除有限规范化。V_*不自动证明第038轮数值截断K_*最优，不给出任意无限系数列统一算法，也不解决原问题。
+    document: 文档/分支01/定理/有限上升集的规范对偶基与双侧证书判据.md#3-b01-t124对合公共支撑与私有边判据
+    witnesses:
+      - path: 见证/运输/branch01-finite-dual-certificate.json
+        sha256: 132ce2cf3d3a0a3e6e8cda82131df7e22dcfbaa51495ac3bed83ef385e7f55b9
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T125
+    title: 有限生成上升集在任意子集上的迹对偶与规范基选择
+    status: proved_arbitrary_ground_set_and_subset_with_counterexamples
+    statement: 设D为任意基集，U满足B01-T123的有限双侧证书条件，A0=Min U且B0=Tr_min(A0)。对任意X包含于D，tr_X U={E交X:E属于U}的规范代表基为A_X=Min{F交X:F属于A0}，规范阻挡基恰为{C属于B0:C包含于X}；迹的极大非成员为X\C，其中C取上述阻挡基，且A_X与该阻挡基有公共支撑。证明允许E无限，只从E中选取一条有限规范代表边；阻挡基正向由私有边判据保持极小性，反向由无空迹边、原族阻挡性和极小性完成。若某条代表边与X不交，迹含空边并等于P(X)，阻挡基为空，退化公式一致。迹支撑一般不等于原支撑与X的简单交：A0={{1,2},{2,3}}、X={1,2}时迹基为{{2}}，迹公共支撑为{2}而简单交为{1,2}。该定理不依赖ballot字、高斯公式或秩，有限小宇宙审计不替代任意基集与任意子集证明。
+    document: 文档/分支01/定理/有限生成上升集的迹对偶与瓶颈最优初始段.md#2-b01-t125任意迹的规范基与阻挡基选择
+    witnesses:
+      - path: 见证/运输/branch01-trace-bottleneck.json
+        sha256: 80d5ae5bd3843eed3432ad0ab25f7d21cef34f7d49666338ef3673e5247370a3
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T126
+    title: 任意层级函数下的瓶颈min–max与两类最优初始段
+    status: proved_arbitrary_ground_set_and_level_function_with_counterexamples
+    statement: 在B01-T123的有限双侧证书条件下，对任意基集D和任意lambda:D到非负整数，令I_k={x:lambda(x)不超过k}。采用空端约定后，I_k属于U当且仅当k至少为kappa_rep=min_{F属于A0}max_{x属于F}lambda(x)，也当且仅当k至少为kappa_dual=max_{C属于B0}min_{x属于C}lambda(x)，故kappa_rep=kappa_dual；空上升集对应无穷，全幂集对应0。该阈值对冗余原始表示不变。容纳全部规范代表边的最小初始段另为kappa_all=max_{F属于A0}max_{x属于F}lambda(x)=max_{x属于V_*}lambda(x)，一般严格大于kappa_rep。高斯固定仿射前缀中取lambda(d)=d，K_rep=min_{F属于M(D)}max F=max_{C属于B(D)}min C分类全部代表前缀，K_all=max_{F属于M(D)}max F=max V_*分类完整极小基宇宙。q=2 positive模型有K_rep=K_all=1小于旧K_*=2，否定旧显式统一宇宙界的一般数值最优性而保留其充分性；任意q大于1的infinite-tied模型有K_rep=1、K_all=K_*=2，分离两种目标但不作为旧K_*在统一宇宙目标下的反例。第038轮T_*数值最优性、任意无限系数列统一算法、非仿射最终秩和原问题仍未解决。
+    document: 文档/分支01/定理/有限生成上升集的迹对偶与瓶颈最优初始段.md#3-b01-t126瓶颈-minmax-与两种最优初始段
+    witnesses:
+      - path: 见证/运输/branch01-trace-bottleneck.json
+        sha256: 80d5ae5bd3843eed3432ad0ab25f7d21cef34f7d49666338ef3673e5247370a3
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T127
+    title: 终端纯化超图的锚点边冗余判据与二值最优封尾截断
+    status: proved_arbitrary_finite_certified_universe_with_finite_audits
+    statement: 设U为任意有限非空证书宇宙，包含全部全局极小代表族，终端类型集为S，固定纯化阶b为非基线阶；对m至少b，达到者迹精确为A_m={c属于S:L_c不超过m}，其中有效起点L_c同时包含激活与永久达到条件，且A_b非空。对整数T至少b，令C(T)为含终端类型并命中m小于T全部非基线早期边的极小可容许族，M为全局极小代表族。则C(T)=M对所有T至少b+1成立；C(b)=M当且仅当每个早期可容许族都命中A_b。若G是早期可容许上升集的任意生成集，该条件等价于每条G边都命中A_b，因此最小纯化证书截断T_sharp=b或b+1，由生成边是否全部命中锚点精确决定。旧全部终端有效起点最大值T_U仍充分：T_U=b时必为最优，T_U大于b+1时必非最优，T_U=b+1时由同一判据决定。该结果不分类一般T小于b的模型相关压缩，不给出任意无限系数列统一算法。
+    document: 文档/分支01/定理/终端纯化超图的最优封尾截断与旧界反例.md#2-b01-t127锚点边给出的二值精确截断
+    witnesses:
+      - path: 见证/运输/branch01-anchor-tail-cutoff.json
+        sha256: 4206efe30163c298934b46bb1a25bb9c75ffc299f90ee0baefc7584a6d55dd59
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T128
+    title: 任意实q的高斯双类型族否定旧T星数值最优性且差距无界
+    status: proved_arbitrary_real_q_with_exact_counterexamples
+    statement: 对任意实q大于1，取D={1,2}、A_2=q^6，令b=M_2^sharp至少2；取A_1=q+epsilon，其中0小于epsilon小于min(1/(q+1),q^2-q)，并使epsilon足够小令M_1^sharp大于b，例如另加epsilon不超过(q-1)/(q^b-1)。两类最终偏移均为1，且R_D(1)=2、R_D(m)=2m（2不超过m小于b）、R_D(m)=2m+1（m至少b）。{1}在第b阶失败，{2}在第1阶失败，{1,2}全阶代表，故唯一全局极小代表族为{1,2}。早期可容许上升集由{1}生成，而A_b={2}，所以最优截断精确为b+1；这也是该模型所有正整数截断中的绝对最优值。旧K_*与T_*均等于M_1^sharp，故T_*-T_sharp=M_1^sharp-b-1；当M_1^sharp大于b+1时严格过界，且固定q后随epsilon趋于0差距无界。固定q=2时b=2、最优截断为3，A_1=17/8给旧T_*=4，A_1=129/64给旧T_*=7。旧分类定理充分性保留；本结论不扩张到任意无限系数列、非仿射最终秩或原ballot问题。
+    document: 文档/分支01/定理/终端纯化超图的最优封尾截断与旧界反例.md#3-b01-t128任意实-q1-的高斯双类型反例族
+    witnesses:
+      - path: 见证/运输/branch01-anchor-tail-cutoff.json
+        sha256: 4206efe30163c298934b46bb1a25bb9c75ffc299f90ee0baefc7584a6d55dd59
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T129
+    title: 计时超图本质约束基首次出现时点与绝对最优截断
+    status: proved_arbitrary_finite_universe_and_positive_horizon_with_finite_audits
+    statement: 设U为任意有限非空宇宙，第0阶有非空终端约束边，其余非基线阶给出任意非空计时约束边。令E为全部全局约束边的inclusion-极小基，t_C为C属于E的首次出现时点；对正整数T，R_T命中所有时点小于T的边，R命中全部全局边。则R_T=R当且仅当其inclusion-极小横超相同，也当且仅当每条C都有t_C小于T；绝对最优截断T_ess=1+max_{C属于E}t_C，所有更大T精确而所有更小正整数T失败。若C在T前未出现，则N_C=U删去C早期可容许但全局失败，其内任一极小早期可容许子族都是过早极小横超；N_C命中C的每条真超边，所以更早真超边不能替代C。该结论不依赖ballot字、高斯公式或纯化假设，但不给任意无限系数列统一算法。
+    document: 文档/分支01/定理/计时超图的本质约束基与绝对最优截断.md#2-b01-t129首次出现时点给出精确必要充分条件
+    witnesses:
+      - path: 见证/运输/branch01-essential-edge-horizon.json
+        sha256: f7143b04623cc3ced66c8e56b142566354c94050b3c41f4678810b84b8e0a3af
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T130
+    title: 高斯本质边截断的提前压缩与双类型锐利上界恢复
+    status: proved_arbitrary_real_q_with_finite_integer_audits
+    statement: 对任意实q大于1，infinite-tied terminal模型A_1=1、A_2=q^2、A_d=q^{d(d-1)-1}（d至少3）具有统一宇宙{1,2}和全局极小代表族{1}、{2}。两个单点族均全阶代表，每条非基线达到者迹都同时含1和2，故唯一本质约束是第0阶终端边{1,2}，绝对最优截断为1，严格小于第043轮纯化证书最优值2。第043轮双类型族的本质边{1}、{2}首次时点分别为1和b=M_2^sharp，同一公式恢复绝对最优截断b+1，保留旧纯化上界的锐利性但否定其恒为绝对最优。整数q的8模型有限秩扫描只审计符号证明，不替代任意实q结论，也不扩张到任意无限系数列或原ballot问题。
+    document: 文档/分支01/定理/计时超图的本质约束基与绝对最优截断.md#4-b01-t130高斯回接与纯化前的提前压缩
+    witnesses:
+      - path: 见证/运输/branch01-essential-edge-horizon.json
+        sha256: f7143b04623cc3ced66c8e56b142566354c94050b3c41f4678810b84b8e0a3af
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T131
+    title: 任意基集有限边分层计时超图的首次时点与全部截断分类
+    status: proved_arbitrary_ground_set_and_timed_layers_with_infinite_counterexamples
+    statement: 设U为任意非空基集，每个非负整数时点m给出任意层族H_m；层可为空、有限或无限，允许重复边和空全局族，每条实际边非空且有限。令E为全部不同全局边的inclusion-极小基，t_C为C属于E的首次出现时点，R_T与R分别为早期和全局横超全集。完整本质化条件（W），即每条全局边都包含一条本质边，单独保证R_T=R当且仅当每条C都有t_C小于T；必要性由N_C=U删去C给出，不需要U或N_C有限。有限边条件自动保证（W），并结合B01-T119的Zorn极小化定理进一步得到R_T=R、Min R_T=Min R和全部本质边已出现三者等价。令tau为t_C的上确界；tau有限时T_ess=1+tau且精确分类全部正整数截断，tau无限时不存在有限精确截断。空全局族单独约定tau=0、T_ess=1，唯一极小横超为空集。单点有限层、无限初始层和无限尾边三个例子分别划清无限本质基、有限层前提与完整本质化条件边界。任意实q大于1的任意高斯正系数族可在显式达到者迹层面应用该公式，无需固定有限前缀、终端纯化或有限根包络；但这不是任意无限系数列的统一输入编码或可判定算法，也不解决非仿射最终秩、其他无限根尺度或原ballot问题。
+    document: 文档/分支01/定理/任意基集有限边分层计时超图的截断与有限核.md#2-b01-t131任意基集上的首次时点公式
+    witnesses:
+      - path: 见证/运输/branch01-layered-finite-edge-horizon.json
+        sha256: 9c07be33ee04abd58185ce7435e07d0551bca34e983d29299e5c110f0c75807c
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T132
+    title: 有限层下精确截断、有限本质基与有限核的五项等价
+    status: proved_arbitrary_ground_set_with_finite_edges_and_finite_layers
+    statement: 在B01-T131的全部边有限之外，再假设每层有限，令V_ess为全部本质边的并。则存在某个正整数精确截断、tau有限、本质基E有限、V_ess有限、全局横超问题可由有限核上的有限边超图完整表示五项等价。证明使用有限精确截断与tau有限的等价、有限多个有限层只含有限条不同边、有限条有限边的并有限、有限核只有有限多个不同子集，以及有限本质基具有有限最大首次时点。核限制公式为S属于R当且仅当S交V_ess属于核上的横超族，核外元素不影响全局成员资格，所有inclusion-极小全局横超都包含于该核。无限初始层{{n}:n属于自然数}说明删除有限层前提后，最优截断1不能推出有限本质基或有限核；该反例不否定有限层下的等价。结论只处理显式有限边分层计时超图，不提供任意无限系数列统一算法，也不解决原ballot问题。
+    document: 文档/分支01/定理/任意基集有限边分层计时超图的截断与有限核.md#3-b01-t132有限层有限本质基与有限核
+    witnesses:
+      - path: 见证/运输/branch01-layered-finite-edge-horizon.json
+        sha256: 9c07be33ee04abd58185ce7435e07d0551bca34e983d29299e5c110f0c75807c
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T133
+    title: 任意非负权重下最优值与最优解集的首次阻断截断
+    status: proved_arbitrary_ground_set_layers_and_nonnegative_weights_with_infinite_cases
+    statement: 设有限边分层计时超图位于任意非空基集U，每层任意，每个顶点具有任意非负实权重，子族成本为加法权重，并假设有限全局最优值mu已达到。对每个非全局S，令b_S为所有被S漏掉的全局边之首次出现时点的最小值，则S在正整数截断T早期可容许当且仅当b_S至少T。令beta为全部w(S)小于mu的b_S上确界，gamma为全部非全局且w(S)不超过mu的b_S上确界，空族均取0；早期最优值用下确界定义。则mu_T=mu当且仅当T大于beta，早期最优级可行集等于全局最优解集、以及早期实际最优解集等于全局最优解集，均当且仅当T大于gamma。因此有限时T_val=1+beta、T_opt=1+gamma，无限时相应有限截断不存在。有限边给出beta不超过gamma不超过tau，故T_val不超过T_opt不超过完整截断1+tau。若本质基有限，则全局最优值可在有限核中自动达到，三种截断均有限，且不要求每层有限或最优解集有限。该结论不依赖ballot字或高斯公式，但不提供任意无限系数列统一算法。
+    document: 文档/分支01/定理/有限边分层计时超图的最优值与最优解截断.md#2-b01-t133首次阻断时点分类最优值与最优解集
+    witnesses:
+      - path: 见证/运输/branch01-weighted-optimum-horizon.json
+        sha256: 3ab9aed05ab11116dd177453b25555a72ce14300b85c797ef9c70a3d2f6172c8
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T134
+    title: 最优值、最优解集与完整横超截断的任意双参数严格分离
+    status: proved_arbitrary_integer_parameters_with_infinite_boundary
+    statement: 对任意整数0小于a小于r，在五顶点单位权重模型中取第0层边{1,2}、{3,4}、{3,5}，第a层边{1}，第r层边{3}，其余层为空。全局唯一最小横超为{1,3}，最优值为2；所有更小成本子族均在第0阶被阻断，故T_val=1。{2,3}的首次阻断时点为a，而任何成本至多2的非全局子族若在a后仍早期可容许就必须同时含1、4、5，矛盾，故T_opt=a+1。本质边{3}在r首次出现，故T_full=r+1，且{1,4,5}在r前仍是较大的早期非全局横超。于是1=T_val小于a+1=T_opt小于r+1=T_full。另取自然数单点分层、w(0)=1而其余权重0，则全局最优值1已达到且每个有限截断的最优值均为1，但初始段I_T是成本1的非全局早期横超且b为T，所以T_opt与T_full均无限。有限审计不替代任意a,r证明或无限符号证明，也不扩张到任意无限系数列、非仿射最终秩或原ballot问题。
+    document: 文档/分支01/定理/有限边分层计时超图的最优值与最优解截断.md#3-b01-t134三种截断的任意双参数严格分离
+    witnesses:
+      - path: 见证/运输/branch01-weighted-optimum-horizon.json
+        sha256: 3ab9aed05ab11116dd177453b25555a72ce14300b85c797ef9c70a3d2f6172c8
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T135
+    title: 任意有限边加权横超的紧致达到性与零权扩张分解
+    status: proved_arbitrary_ground_set_finite_edges_and_nonnegative_weights
+    statement: 设U为任意非空基集，H为任意非空有限边超图，允许空全局族和无限边族，每个顶点具有任意非负实权重，并假设全局横超成本下确界mu有限。把子集等同于{0,1}^U中的点；该乘积空间紧致，每条有限边的命中约束为clopen，全部横超构成非空紧集。非负加权和是有限坐标部分和的上确界，因而下半连续，所以mu必被某个全局横超达到，不需要有限本质基。结合B01-T119，每个最优横超S都包含inclusion-极小最优横超M，且S删去M的每个元素均为零权；反之，极小最优横超添加任意零权顶点子集仍为最优。因此全部最优解恰为M_min中成员的零权扩张，空超图与全正权重端点也一致。第046轮B01-T133的单独达到性假设对有限边因此是冗余的，只需有限下确界即可应用其首次阻断公式。本结论是紧致性存在证明，不提供任意无限输入的统一构造算法。
+    document: 文档/分支01/定理/有限边横超的紧致达到性与零权扩张.md#2-b01-t135紧致达到性与全部最优解的零权扩张
+    witnesses:
+      - path: 见证/运输/branch01-compact-optimal-transversal.json
+        sha256: 1d12b67f86ebc22f63e7bed58cfdfdb3c7bc88ddea57615aa9062792b93b89e2
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T136
+    title: 任意几何参数下达到性与无限截断及无限边未达到边界
+    status: proved_arbitrary_real_q_with_exact_symbolic_boundaries
+    statement: 对任意实q大于1，取两两不交边E_n={a_n,b_n}在第n层首次出现，w(a_n)=q^(-n)、w(b_n)=2q^(-n)。全部左侧选择A达到唯一全局最优值q/(q-1)，但本质基无限且tau无限。早期截断T的最优值为sum_{n=0}^{T-1}q^(-n)=mu-q^(1-T)/(q-1)，初始左段S_T成本小于mu、非全局且首次阻断时点为T，故beta、gamma、tau均无限，三种截断均无有限稳定时点。这证明达到性不推出有限稳定。另取唯一无限边N_0及w(n)=q^(-(n+1))，全部非空子集都是横超且成本严格为正，单点成本趋于0，所以有限下确界0不能达到；有限边前提不可删除。有限有理q审计只复核符号证明，不替代任意实q结论，也不扩张到任意无限系数列、非仿射最终秩或原ballot问题。
+    document: 文档/分支01/定理/有限边横超的紧致达到性与零权扩张.md#3-b01-t136任意几何参数下的两条精确边界
+    witnesses:
+      - path: 见证/运输/branch01-compact-optimal-transversal.json
+        sha256: 1d12b67f86ebc22f63e7bed58cfdfdb3c7bc88ddea57615aa9062792b93b89e2
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T137
+    title: 有限边计时横超的最优值单调收敛与早期最优解聚点
+    status: proved_arbitrary_ground_set_layers_and_nonnegative_weights
+    statement: 设U为任意非空基集，每层任意但每条实际边非空有限，顶点具有任意非负实权重，并只假设全局最优下确界mu有限。由第047轮达到性、有限边命中约束闭性、乘积空间紧性和成本下半连续性，每个正整数截断的早期最优值均达到且早期最优解集非空紧致。早期值单调不减并以全局最优值mu为极限。任取各截断早期最优解组成序列，其每个聚点都是全局最优解；等价地，每个收敛子网的极限全局最优。没有可数性时不声称收敛子列。该结论允许每个有限截断都严格小于mu，不要求有限本质基或有限稳定截断，也不提供统一收敛速度或任意无限输入算法。
+    document: 文档/分支01/定理/有限边计时横超的最优值收敛与聚点.md#2-b01-t137紧致逼近与聚点最优性
+    witnesses:
+      - path: 见证/运输/branch01-transversal-value-convergence.json
+        sha256: 4ad4917d654254053a4f73e58a301ad39afede1f77b0ee4f16659659e0af8479
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T138
+    title: 任意参数的无限尾边最优值间隙与非全局聚点
+    status: proved_arbitrary_real_a_between_zero_and_one_with_symbolic_audits
+    statement: 对任意实0<a<1，令U含特殊点p及自然数坐标，第n层只出现无限边E_n={p}并上尾集{n,n+1,...}，w(p)=1且每个自然数坐标权重为a。每个正整数截断T的早期最优值恒为a，早期最优解恰为所有单点{n}且n至少T-1。全局横超若不含p就必须是自然数坐标的无界集合，成本无限；含p时唯一全局最优解为{p}，故mu=1。于是早期值极限a严格小于1，且每个早期最优解选择都在乘积拓扑中收敛到空集，不是全局横超。该例已达到唯一全局最优值，却仍同时破坏截断值收敛和聚点最优性，说明第047轮的达到性与第048轮的逼近结论不能删除有限边条件。有限有理参数只审计符号证明，不替代任意实a结论。
+    document: 文档/分支01/定理/有限边计时横超的最优值收敛与聚点.md#3-b01-t138无限尾边同时破坏值收敛与聚点最优性
+    witnesses:
+      - path: 见证/运输/branch01-transversal-value-convergence.json
+        sha256: 4ad4917d654254053a4f73e58a301ad39afede1f77b0ee4f16659659e0af8479
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T139
+    title: 有限边横超最优值的权重单调凹性、全局Lipschitz界与聚点稳定性
+    status: proved_arbitrary_ground_set_finite_edges_and_nonnegative_weights
+    statement: 固定任意非空基集U上的任意非空有限边超图，横超族不随权重改变，顶点权重为任意非负实数，成本按非负项求和。最优值函数在权重锥上单调且凹；单调性和凹性本身不需要有限边。若基准最优下确界有限且两个权重之差的ell-one范数d有限，则由B01-T135取基准最优横超，得到扰动最优值至多增加d；交换权重后得到全局1-Lipschitz不等式，扰动有限值也自动达到。若非负权重列在ell-one中收敛到基准权重，则最优值收敛；任取扰动最优横超，固定紧横超族给出聚点，成本比较与下半连续性迫使每个聚点都是基准全局最优解。不声称最优解选择本身收敛、基准最优解唯一或存在收敛子列，也不提供任意无限输入的构造算法。
+    document: 文档/分支01/定理/有限边横超最优值的权重扰动稳定性.md#2-b01-t139单调凹性全局lipschitz界与聚点稳定性
+    witnesses:
+      - path: 见证/运输/branch01-weight-perturbation-stability.json
+        sha256: 2eac1683f53d63d7b16b944364d6d7f5e14d02bc204338f647d6c1dc7d507f53
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T140
+    title: 无限支撑公共点边族中一致权重扰动的最优值跳变
+    status: proved_arbitrary_real_epsilon_between_zero_and_one_with_exact_finite_approximants
+    statement: 对任意实0<epsilon<1，取无限多个二元边E_n={p,a_n}，基准权重w^0(p)=1、w^0(a_n)=0，扰动权重w^epsilon(p)=1、w^epsilon(a_n)=epsilon。有限N对边时，基准唯一最优解为全左集，扰动最优值精确为min{1,N epsilon}，ell-one差为N epsilon、sup范数差为epsilon；N epsilon小于、等于或大于1分别对应全左集唯一、两类解并列或{p}唯一。无限对边时，横超必须含p或全部左端点；基准唯一最优解为无限全左集A且值0，任意正epsilon下A成本无限，唯一最优解变为{p}且值1。因此sup范数差epsilon趋于0时最优值不收敛，扰动最优解的极限也不是基准最优解，而ell-one差恒为无限。全部边均有限，反例机制是无限支撑上的成本不一致收敛，而非无限边约束不闭；有限审计不替代任意实epsilon证明。
+    document: 文档/分支01/定理/有限边横超最优值的权重扰动稳定性.md#3-b01-t140一致权重收敛不能替代-ell1-收敛
+    witnesses:
+      - path: 见证/运输/branch01-weight-perturbation-stability.json
+        sha256: 2eac1683f53d63d7b16b944364d6d7f5e14d02bc204338f647d6c1dc7d507f53
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T141
+    title: 有限边横超最优值的左右方向导数与双侧可微判据
+    status: proved_arbitrary_ground_set_finite_edges_and_nonnegative_ell_one_directions
+    statement: 固定任意非空基集U和每条实际边非空有限的任意超图，基准非负实权重w具有有限最优值，横超族不随扰动改变。对任意非负v属于ell-one(U)，方向成本v(S)是有限坐标部分和的一致极限，因而在乘积空间{0,1}^U上连续；基准最优解集非空紧致，v在其上达到最小值m_v和最大值M_v。由基准最优解给出右割线上界，再对任意扰动最优解选择使用第049轮聚点最优性和方向成本连续性，得到右导数D_+mu(w;v)=min_{M属于基准最优解集}v(M)=m_v。若另存在eta>0使w+tv对所有|t|不超过eta保持逐坐标非负，则同一论证给出左导数D_-mu(w;v)=max_{M属于基准最优解集}v(M)=M_v。因此普通双侧方向导数存在当且仅当D_-=D_+，当且仅当v在基准最优解集上为常数；方向导数间隙为M_v-m_v，基准最优解唯一时双侧导数必存在。不可数基集只使用聚点和子网，不冒充子列；本结论不推出扰动最优解选择本身收敛，不给出任意梯度表示或无限输入构造算法。
+    document: 文档/分支01/定理/有限边横超最优值的方向导数.md#2-b01-t141右导数左导数与可微判据
+    witnesses:
+      - path: 见证/运输/branch01-transversal-directional-derivative.json
+        sha256: 485ae972b0d9172b3b8f5c186761da4176fd73ffa90923802fbdd67cd277d153
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T142
+    title: 任意参数单边折点与非ell1方向的无限右导数边界
+    status: proved_arbitrary_real_parameters_with_exact_finite_and_infinite_formulas
+    statement: 对任意实c>0和0<r<R，唯一二元边{a,b}、基准权重均为c、方向权重分别为r和R的模型满足mu(w+tv)=c+tR（-c/R<=t<=0）且mu(w+tv)=c+tr（t>=0），故D_+=r、D_-=R、间隙R-r>0；正时间唯一最优解为{a}，负时间为{b}，证明凹性不自动推出方向可微。另对任意实c,d>0，取无限二元边E_n={p,a_n}，基准权重w^0(p)=c、其余为0，方向v(p)=0、v(a_n)=d。有限N对边时mu_N(t)=min{c,Ndt}且D_+mu_N(0)=Nd；无限对边时mu_infinity(0)=0而每个t>0均有mu_infinity(t)=c，所以右割线商为c/t并趋于正无穷。该方向的sup范数为d而ell-one范数无限，全部边仍为二元边，机制是无限支撑成本累积而非无限边约束不闭。这说明一般定理的ell-one条件不能整体替换为一致有界性，但不声称每个具体实例都必须满足ell-one；有限审计不替代任意实参数证明。
+    document: 文档/分支01/定理/有限边横超最优值的方向导数.md#3-b01-t142任意参数的折点与无限导数边界
+    witnesses:
+      - path: 见证/运输/branch01-transversal-directional-derivative.json
+        sha256: 485ae972b0d9172b3b8f5c186761da4176fd73ffa90923802fbdd67cd277d153
     reads_target_coefficients: false
     solver_used: false
