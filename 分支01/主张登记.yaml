@@ -1,9 +1,9 @@
 snapshot:
   branch: "01"
-  through_round: 50
-  date: "2026-12-13"
+  through_round: 80
+  date: "2026-12-14"
   public_base_commit: "eee958eed7ef3f7eaac50a209b41e2283861bed5"
-  claim_count: 142
+  claim_count: 201
   original_problem_solved: false
   natural_area_partner_constructed: false
   arbitrary_gap_classified: false
@@ -262,6 +262,14 @@ snapshot:
   concavity_implies_directional_differentiability: false
   sup_norm_bounded_direction_finite_derivative_guaranteed: false
   directional_derivative_constructive_algorithm: false
+  value_horizon_ell_one_lower_semicontinuity_proved: true
+  infinite_value_horizon_cannot_finitize_under_small_ell_one_perturbation: true
+  positive_late_cost_gap_local_constancy_sufficient: true
+  positive_late_cost_gap_condition_necessary: false
+  value_horizon_ell_one_upper_semicontinuity: false
+  arbitrary_finite_and_infinite_value_horizon_jumps_proved: true
+  optimal_set_horizon_perturbation_classified: false
+  value_horizon_stability_constructive_algorithm: false
   gaussian_old_tail_start_excess_unbounded: true
   second_independent_model_pointwise_first_rank_classified: true
   second_independent_model_variational_recoil_law_classified: true
@@ -269,6 +277,95 @@ snapshot:
   unrestricted_gap_three_m_classified_for_m_at_least_three: false
   root_readme_modified: false
   main_registry_modified: false
+  round066_formal_objects_created: false
+  round067_direct_predecessor_round: 65
+  infinite_intercept_absolute_error_hierarchy_classified: true
+  infinite_intercept_absolute_error_strict_jump_arbitrary_threshold_proved: true
+  round068_direct_predecessor_round: 67
+  absolute_error_pointwise_threshold_classified: true
+  absolute_error_level_right_continuity_proved: true
+  absolute_error_level_left_continuity_general: false
+  absolute_error_additive_jump_spectrum_classified: true
+  round069_direct_predecessor_round: 68
+  summable_positive_marker_threshold_product_classified: true
+  summable_threshold_restriction_uniformly_continuous: true
+  summable_threshold_left_germ_support_classified: true
+  finite_support_attainment_strict_left_jump_iff_proved: true
+  top_strict_lower_levels_dense_proper_left_continuous: true
+  round070_direct_predecessor_round: 69
+  arbitrary_positive_marker_extended_threshold_classified: true
+  arbitrary_positive_marker_finite_level_left_germ_classified: true
+  non_summable_threshold_continuity_and_baire_category_classified: true
+  adaptive_accelerated_relative_visibility_all_product_states_proved: true
+  non_summable_global_threshold_continuity: false
+  round071_direct_predecessor_round: 70
+  finite_ground_set_exact_affine_envelope_classified: true
+  finite_ground_set_all_visibility_modes_classified: true
+  finite_rational_visibility_unified_exact_algorithm: true
+  finite_ground_set_value_relative_zero_denominator_defined: false
+  finite_exact_analyzer_arbitrary_infinite_input_algorithm: false
+  round072_direct_predecessor_round: 71
+  finite_labeled_affine_cost_multiset_strong_inverse_realization: true
+  finite_affine_envelope_unique_essential_pair_normal_form: true
+  finite_affine_envelope_original_model_identifiable: false
+  finite_inverse_analyzer_arbitrary_infinite_input_algorithm: false
+  round073_direct_predecessor_round: 72
+  compact_zero_dimensional_clopen_additive_threshold_inverse_realization: true
+  compact_metrizable_zero_dimensional_nonnegative_extended_lsc_characterized: true
+  compact_zero_dimensional_embedding_closed_homeomorphism_onto_image: true
+  whole_ambient_zero_direction_space_homeomorphic_to_target: false
+  nonmetrizable_arbitrary_lsc_representation_claimed: false
+  clopen_threshold_analyzer_arbitrary_infinite_input_algorithm: false
+  round074_direct_predecessor_round: 73
+  full_level_family_closed_increasing_right_continuous_characterized: true
+  left_germ_family_closed_increasing_left_closure_characterized: true
+  hierarchy_germ_joint_compatibility_characterized: true
+  hierarchy_and_left_germ_reconstruct_same_threshold: true
+  strict_left_jump_spectrum_compact_metrizable_zero_dimensional_classified: true
+  nonempty_strict_left_jump_spectrum_has_global_minimum: true
+  hierarchy_germ_original_model_identifiable: false
+  ambient_left_germ_intersection_transport_claimed: false
+  nonsecondcountable_strict_left_jump_spectrum_classification_claimed: false
+  hierarchy_germ_analyzer_arbitrary_infinite_input_algorithm: false
+  round075_direct_predecessor_round: 74
+  finite_coordinate_generated_sequence_visibility_classified: true
+  finite_coordinate_exact_visible_locus_zero_threshold: true
+  finite_coordinate_relative_visibility_all_target: true
+  finite_coordinate_exact_visible_loci_exactly_clopen: true
+  finite_coordinate_generator_implies_finite_state_space: false
+  finite_coordinate_sequence_analyzer_arbitrary_infinite_input_algorithm: false
+  round076_direct_predecessor_round: 75
+  summable_tail_modulus_decoupled_sequence_certificate_proved: true
+  summable_tail_modulus_absolute_and_relative_error_bounds_proved: true
+  finite_tail_view_level_three_way_decision_proved: true
+  finite_tail_view_off_boundary_eventual_decision_proved: true
+  finite_tail_view_zero_and_boundary_eventual_decision_promised: false
+  finite_prefix_validates_infinite_tail_certificate: false
+  summable_tail_modulus_analyzer_nonsummable_input_algorithm: false
+  round077_direct_predecessor_round: 76
+  nonsummable_prefix_only_validity_and_sharpness_classified: true
+  nonsummable_single_view_finite_or_infinite_threshold_certified: false
+  nonsummable_prefix_only_member_or_zero_decision_promised: false
+  nonsummable_adaptive_relative_sequence_certificate_proved: true
+  nonsummable_input_independent_fixed_schedule_universally_consistent: false
+  nonsummable_uniform_absolute_error_bound_claimed: false
+  round078_direct_predecessor_round: 77
+  round079_direct_predecessor_round: 78
+  round080_direct_predecessor_round: 79
+  unified_observation_three_valued_refinement_proved: true
+  unified_native_schema_gateway_count: 9
+  unified_gateway_preserves_native_results: true
+  unified_gateway_float_and_duplicate_keys_rejected: true
+  unified_gateway_arbitrary_model_classification_claimed: false
+  round071_through079_total_acceptance_recomputed: true
+  finite_model_composition_additivity_proved: true
+  common_time_visibility_transport_proved: true
+  fixed_time_optimal_product_implies_unconditional_visibility_product: false
+  independent_visibility_times_automatically_synchronized: false
+  synchronized_composition_adaptive_relative_certificate_proved: true
+  independent_cutoffs_preserve_both_relative_consistencies: false
+  synchronized_relative_bounds_imply_uniform_absolute_error_bounds: false
+  composition_finite_prefix_certifies_true_threshold: false
 
 claims:
   - id: B01-T001
@@ -1869,5 +1966,675 @@ claims:
     witnesses:
       - path: 见证/运输/branch01-transversal-directional-derivative.json
         sha256: 485ae972b0d9172b3b8f5c186761da4176fd73ffa90923802fbdd67cd277d153
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T143
+    title: 计时横超最优值截断在ell1扰动下的下半连续性与正间隙局部不变
+    status: proved_arbitrary_ground_set_finite_edges_timed_layers_and_nonnegative_real_weights
+    statement: 固定任意非空基集U上的任意计时超图，每条实际边非空有限，基准非负实权重w具有有限最优值，候选首次阻断时点b_S和beta(w)沿用第046轮。若基准候选S严格低成本、间隙delta=mu(w)-w(S)>0且b_S至少T，则任意ell-one距离d<delta/2的非负扰动都使mu(w')-w'(S)至少delta-2d>0，故beta(w')至少T。对ell-one收敛权重列因此有liminf beta(w^k)>=beta(w)，最优值截断T_val=1+beta同样下半连续；有限基准beta=B时最终扰动beta至少B，基准beta无限时扰动beta必发散到无限而不能突然有限化。若B有限，令Delta为首个稳定前缀T0=B+1上所有非全局候选的最低成本间隙；Delta>0时，取b_S0=B的严格低成本见证之间隙delta0（B=0时记为无限），d<min(Delta,delta0)/2同时给出beta(w')>=B和beta(w')<=B，故截断精确不变。正间隙只是充分条件，不声称必要；结论不分类最优解集截断，不推出上半连续或构造算法。
+    document: 文档/分支01/定理/计时横超最优值截断的权重扰动.md#2-b01-t143下半连续性无限端连续性与正间隙局部不变
+    witnesses:
+      - path: 见证/运输/branch01-value-horizon-perturbation.json
+        sha256: d0523268adbafd6a95f1f8bddec604da670b94f35d3fe2708bcd9959161f5389
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T144
+    title: 单点边计时链中最优值截断的任意有限跳跃与有限变无限
+    status: proved_arbitrary_nonnegative_integer_base_horizon_larger_target_and_positive_real_parameters
+    statement: 取U为非负整数，第m层只含单点边{m}，全局唯一横超为U。任取整数B>=0、R>B和实数a,epsilon>0，基准只在坐标B赋权a，则mu=a、beta=B且T_val=B+1。只在坐标R增加epsilon时，ell-one距离为epsilon、全局值为a+epsilon；T<=R的初始段都严格低成本，而任何阻断时点至少R+1的候选必须同时包含B和R，故beta精确变为R、T_val变为R+1，跳跃幅度与扰动大小可独立任意选择。若改为每个j>=1在坐标B+j增加epsilon/2^j，则ell-one距离仍为epsilon，全局值为a+epsilon，而任意T>B的初始段成本为a+epsilon(1-2^{-(T-B-1)})并始终严格偏低，T<=B时成本为0；因此beta和T_val均为无限。任意小ell-one扰动可使有限截断任意推迟或直接消失，否定上半连续性，但最优值仍满足Lipschitz连续；全部边均为单点边，机制是严格正尾而非无限边或最优值不连续。有限审计不替代任意参数证明。
+    document: 文档/分支01/定理/计时横超最优值截断的权重扰动.md#3-b01-t144任意有限跳跃与有限变无限的统一单点边构造
+    witnesses:
+      - path: 见证/运输/branch01-value-horizon-perturbation.json
+        sha256: d0523268adbafd6a95f1f8bddec604da670b94f35d3fe2708bcd9959161f5389
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T145
+    title: 计时横超最优解截断的水平成本间隙上界与严格见证联合局部不变
+    status: proved_arbitrary_ground_set_finite_edges_timed_layers_finite_gamma_and_positive_gap
+    statement: 固定任意非空基集U和每条实际边非空有限的任意计时超图，基准非负实权重具有有限最优值。设B=gamma(w)有限，T0=B+1，Delta为所有b_S至少T0的非全局候选之w(S)-mu(w)的下确界，空族记为无限。由T0大于gamma可知每项严格为正，但无限族下确界可为0。若Delta>0且ell-one距离d<Delta/2，则扰动后所有上述候选仍严格昂贵，故gamma(w')不超过B；B=0时直接得到beta和gamma均局部恒为0。若B>0且另有b_S0至少B、严格间隙delta0=mu(w)-w(S0)>0的见证，则d<min(Delta,delta0)/2同时给出beta(w')=gamma(w')=B，两个最早截断均局部不变。没有严格最晚见证时只保留上界，不赋予等成本见证正半径；正间隙为充分条件而不声称必要。基准beta无限时，ell-one收敛下gamma也随beta发散，但不推广到仅由等成本见证产生的无限gamma。
+    document: 文档/分支01/定理/最优解截断的权重扰动与等成本见证.md#2-b01-t145水平成本间隙上界与严格见证联合局部不变
+    witnesses:
+      - path: 见证/运输/branch01-optimal-set-horizon-perturbation.json
+        sha256: d88e5c460a1f0fd4317e9d7d67e96f55e205f0d34472ba9f7caba2fd11a0d22f
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T146
+    title: 等成本见证驱动最优解截断的任意有限跳跃、无限化与无限塌陷
+    status: proved_arbitrary_positive_summable_sequences_target_and_real_parameters
+    statement: 对任意正项可和列alpha_n,delta_n，取二元边{a_n,b_n}在第0层、单点边{a_n}在第n层，令A=sum alpha_n、E=sum delta_n。正超额权重w_delta在a_n取alpha_n、在b_n取alpha_n+delta_n，则全局唯一最优解为M={a_n}，mu=A、beta=gamma=0而完整截断无限，首个稳定前缀后的正超额下确界为0。任意R>=1只取消delta_R时，ell-one距离为delta_R，漏边指标集分类证明唯一等成本晚见证S_R=(M去掉a_R)并上b_R，故gamma精确变为R而beta仍为0。取消全部超额时距离为E，每个S_n均为成本A、阻断时点n的等成本非全局候选，故gamma无限；反向增加全部超额则使gamma由无限塌陷为0。三种权重下mu=A、beta=0、完整截断无限均不变，因此任意小扰动可否定gamma和最优解截断的上半连续性与下半连续性，且无限gamma可完全由等成本见证驱动。所有实际边均为二元或单点有限边，第0层允许无限；有限审计不替代任意参数证明。
+    document: 文档/分支01/定理/最优解截断的权重扰动与等成本见证.md#3-b01-t146二元单点有限边链中的双向跳跃与精确分离
+    witnesses:
+      - path: 见证/运输/branch01-optimal-set-horizon-perturbation.json
+        sha256: d88e5c460a1f0fd4317e9d7d67e96f55e205f0d34472ba9f7caba2fd11a0d22f
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T147
+    title: 有限本质基自动给出正水平成本间隙与最优解截断上半连续性
+    status: proved_arbitrary_ground_set_finite_edges_finite_essential_basis_and_nonnegative_real_weights
+    statement: 固定任意非空基集U和每条实际边非空有限的任意计时超图，设全局本质基E=Min H为有限族。全局横超族等于命中全部本质边的子集族，因每条本质边有限且本质基有限而在乘积空间X={0,1}^U中既闭又开；空本质基对应空全局边族，沿用tau=0和全局族为X的约定。对任意非负实权重w且最优值mu有限，B=gamma(w)有限，首个稳定前缀T0=B+1上的晚候选族L=R_{T0}去掉全局横超族为紧集。非负成本为有限坐标连续部分和的上确界，在L上达到下确界；空族时间隙Delta记为无限，非空时Delta等于最小成本减mu且严格大于0，允许最小成本及间隙为无限。由B01-T145，ell-one距离d<Delta/2的非负扰动满足gamma(w')不超过B且最优解截断不超过B+1，因此两者在ell-one收敛下均上半连续。B=0时局部恒为0；B>0且存在严格最晚见证时另可联合给出局部不变。不声称下半连续、正间隙必要性或任意无限输入统一构造算法。
+    document: 文档/分支01/定理/有限本质基的最优解截断半连续性.md#2-b01-t147有限本质基自动给出正水平间隙与上半连续性
+    witnesses:
+      - path: 见证/运输/branch01-essential-gap-semicontinuity.json
+        sha256: 8445a5c189685232ea760682aeda36d281f7ba09e3a1743a483dfe1cc13b9c4a
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T148
+    title: 两点有限本质基模型中最优解截断的任意有限向下跳跃
+    status: proved_arbitrary_positive_integer_drop_and_positive_real_perturbation
+    statement: 对任意整数R>=1和实数epsilon>0，取U={x,y}，第0层只有二元边{x,y}，第R层只有单点边{x}。全局本质基只有{x}，tau=R、完整截断为R+1。基准权重全零，扰动只令y的权重为epsilon，ell-one距离为epsilon，两种权重的最优值均为0。基准下空族与{y}都是成本0的最优级非全局候选，阻断时点分别为0和R，故gamma=R；扰动后{y}成本为epsilon而退出最优级，只剩阻断时点0的空族，故gamma=0。于是gamma由R降为0、最优解截断由R+1降为1，而mu=0、beta=0、最优值截断1及完整截断R+1均不变。基准首个稳定前缀后的晚候选族为空、间隙为无限，仍发生向下跳跃，故有限本质基和无限间隙均不能推出下半连续。R与epsilon独立任意，所有集合、层和边均有限；有限审计不替代任意参数证明。
+    document: 文档/分支01/定理/有限本质基的最优解截断半连续性.md#3-b01-t148任意有限向下跳跃与无限间隙的精确边界
+    witnesses:
+      - path: 见证/运输/branch01-essential-gap-semicontinuity.json
+        sha256: 8445a5c189685232ea760682aeda36d281f7ba09e3a1743a483dfe1cc13b9c4a
+    reads_target_coefficients: false
+    solver_used: false
+
+
+
+  - id: B01-T149
+    title: 有限本质基的有限核心表示、分段线性最优值与核心可微判据
+    status: proved_arbitrary_ground_set_finite_edges_finite_essential_basis_and_ell_one_directions
+    statement: 设U为任意非空基集，每条实际边非空有限，且全局本质基E=Min H为有限族。公共支撑K为E中所有边的并，是有限的；全部inclusion-极小横超均含于K，任意横超都包含其中一个核心，故核心基N为有限Sperner反链并满足中央二项式数量界，空本质基对应唯一空核心。对任意非负实权重w，最优值精确等于min_{N属于N}w(N)，因而是有限分段线性凹函数并自动达到。令N(w)为有限最优核心族、Z(w)为零权坐标，则全部最优解恰为N并A，其中N属于N(w)、A是Z(w)的任意子集。对任意非负ell-one方向v，右导数等于N(w)上v(N)的最小值；双侧admissible时左导数等于最大值，普通双侧可微当且仅当v在N(w)上为常数，也当且仅当v在整个最优解集上为常数。另有不需双侧条件的最大方向成本公式max_N v(N并Z(w))。最优解集仍可无限，不声称任意无限输入统一算法或有限本质基对单个模型的必要性。
+    document: 文档/分支01/定理/有限本质基的有限核心与最优值分段线性.md#2-b01-t149有限核心零权闭包与有限核心可微判据
+    witnesses:
+      - path: 见证/运输/branch01-finite-core-piecewise-value.json
+        sha256: 75da8a36262f7545ece625ffd2025759859c787cc74724827a8805fe0e67603f
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T150
+    title: 可和二元边模型中最优值的无限累计折点与有限右导数
+    status: proved_arbitrary_real_q_larger_than_one_with_exact_phase_formulas
+    statement: 对任意实q>1，取两两不交二元边E_n={a_n,b_n}，n>=0，基准权重w(a_n)=q^(-n)、w(b_n)=q^(-n)+q^(-2n)，非负方向v(a_n)=q^(-n)、v(b_n)=0。记A=q/(q-1)、B=q^2/(q^2-1)，则w与v均属ell-one，基准唯一最优解为全左集且值A，本质基无限。沿射线的值为A加sum_n min(tq^(-n),q^(-2n))；第n边在t_n=q^(-n)切换。对任意N>=1，在q^(-N)<=t<=q^(1-N)上，值精确等于A+Bq^(-2N)+s_Nt，其中s_N=sum_{0<=n<N}q^(-n)。相邻相位在端点连续而斜率差s_{N+1}-s_N=q^(-N)>0，所以无限多个真实折点累计于零。基准割线为s_N+Bq^(-2N)/t并趋于A，故右导数仍为有限值A。有限边、可和权重和方向及有限导数因而不能在无有限本质基时保证有限分段仿射表示；不声称无限本质基对每个模型都造成该现象。有限有理参数审计不替代任意实q证明。
+    document: 文档/分支01/定理/有限本质基的有限核心与最优值分段线性.md#3-b01-t150可和二元边模型中无限折点累计于零
+    witnesses:
+      - path: 见证/运输/branch01-finite-core-piecewise-value.json
+        sha256: 75da8a36262f7545ece625ffd2025759859c787cc74724827a8805fe0e67603f
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T151
+    title: 有限凹函数的至多可数折点集与有限核心包络数量界
+    status: proved_arbitrary_finite_concave_functions_and_finite_essential_bases
+    statement: 对任意在正实内部有限的实值凹函数F，真实折点定义为左右导数严格不同的内点。若x小于y，凹性给出D_+F(x)>=D_-F(y)；在每个折点的开区间(D_+F(t),D_-F(t))中选有理数，所选有理数随折点严格递减，故折点集到有理数集存在单射，至多可数，不可数折点集不可能出现。该结论不需要横超结构、有限边、有限本质基或可和权重，并自然适用于基准权重和非负方向均属ell-one的横超射线值。若有限本质基产生m个极小横超核心，则射线值是m条仿射线的下包络；每条线的活动集为闭凸集，不能在分离的非点线段中重新出现，故真实折点至多m-1个。该界不声称对每个核心族达到，有限枚举不替代一般证明。
+    document: 文档/分支01/定理/横超射线值的可数折点谱与任意实现.md#2-b01-t151折点至多可数有限核心包络至多-m-1-个真实折点
+    witnesses:
+      - path: 见证/运输/branch01-countable-kink-realization.json
+        sha256: d6949e4cbfef8ac7189a5319a053303460e54b7dbbdab97bc2c504fdce4d3758
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T152
+    title: 任意可数正实折点集的可和二元边精确实现
+    status: proved_arbitrary_countable_positive_real_sets_with_summable_data
+    statement: 任给至多可数S含于正实数，取允许重复的枚举r_n且值域恰为S，令c_n=2^(-n)/(1+r_n)。在两两不交二元边{a_n,b_n}上令基准权重为c_n与(1+r_n)c_n、方向为c_n与0，则sum c_n<=2、sum r_nc_n<=2、基准权重范数至多6且方向范数至多2。非空S时基准唯一最优解为全左集，射线值F(t)=A+sum_n c_n min(t,r_n)。逐项差商由可和的c_n支配，有限截取与尾部估计严格给出D_+F(t)=sum_{r_n>t}c_n和D_-F(t)=sum_{r_n>=t}c_n，故折点间隙为sum_{r_n=t}c_n，真实折点集精确等于S，重复阈值必须累计全部质量。集合外累计点仍可微，无界阈值和正数累计也均被覆盖。取S为全部正有理数时折点在每个非空开区间出现而每个正无理点可微。不声称任意凹函数的横超表示、无限本质基的必要性或任意无限输入统一算法。
+    document: 文档/分支01/定理/横超射线值的可数折点谱与任意实现.md#3-b01-t152任意可数正实数集合的可和二元边实现
+    witnesses:
+      - path: 见证/运输/branch01-countable-kink-realization.json
+        sha256: d6949e4cbfef8ac7189a5319a053303460e54b7dbbdab97bc2c504fdce4d3758
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T153
+    title: 有限边横超射线值的扩展实值精确渐近缺陷与仿射渐近线
+    status: proved_arbitrary_ground_set_finite_edges_extended_weights_and_infinite_intercept
+    statement: 设U为任意非空基集，每条实际边非空有限，w,v为允许扩展实值子集和的非负权重，并存在一条横超同时具有有限w与有限v成本。则每个有限时刻最优值和全局方向最优值lambda=mu(v)均达到。令beta为全部方向最优横超上w成本的下确界，允许beta为无限，G(t)=mu(w+tv)-lambda*t。取时刻t最优横超代入更早时刻可证G非负非减；若其极限B有限，紧致子网与w,v下半连续性给出一条方向最优且w不超过B的横超，故beta<=B。beta有限时，方向最优且w=beta的横超另给出G<=beta；beta无限时有限B不可能。因此G(t)严格按扩展实值意义上升趋于beta。beta有限时0<=G<=beta且lambda*t+beta为精确渐近仿射线，左右导数均趋于lambda；一般有实际斜率L=lim F(t)/t>=lambda且D_+F(t),D_-F(t)均趋于L。w,v均属ell-one时beta自动有限，不需有限本质基，也不声称渐近线必须在某个有限时刻激活。
+    document: 文档/分支01/定理/横超射线值的精确渐近线与无限截距边界.md#2-b01-t153扩展实值精确渐近缺陷公式
+    witnesses:
+      - path: 见证/运输/branch01-asymptotic-transversal-line.json
+        sha256: 520fb83f09c585c082a926b112bddad389fa0f7ad751997ea689b15f6db0de3b
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T154
+    title: 零渐近斜率与无限渐近截距并存的二元边精确边界
+    status: proved_explicit_finite_edge_model_with_zero_slope_and_divergent_defect
+    statement: 在两两不交二元边{a_n,b_n}上令w(a_n)=v(a_n)=2^(-n-1)、w(b_n)=1、v(b_n)=0。全左横超的两个成本均为1，故每个有限时刻值有限并达到，v可和而w不可和，且F(t)=sum_n min((1+t)2^(-n-1),1)。唯一方向最优横超为全右集，所以lambda=0而其w成本为无限，beta为无限。对任意N>=1，t>=2^N-1时前N项均饱和，故F(t)>=N并发散；同时F(t)<=N+(1+t)2^(-N)给出F(t)/t趋于0，左右导数也趋于0。因此实际斜率与全局方向最优斜率同为0仍不推出有限截距。前K边选右、其余选左的横超具有有限w=K+2^(-K)和v=2^(-K)，说明有限w横超可逼近但不能达到方向最优值0。有限前缀审计不替代任意时刻与任意N,K的一般证明。
+    document: 文档/分支01/定理/横超射线值的精确渐近线与无限截距边界.md#3-b01-t154零斜率与无限截距可以同时发生
+    witnesses:
+      - path: 见证/运输/branch01-asymptotic-transversal-line.json
+        sha256: 520fb83f09c585c082a926b112bddad389fa0f7ad751997ea689b15f6db0de3b
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T155
+    title: 有限边横超射线值的实际斜率与二级截距精确变分公式
+    status: proved_arbitrary_ground_set_finite_edges_extended_weights_and_strict_slope_gap
+    statement: 设U为任意非空基集，每条实际边非空有限，w,v为允许扩展实值子集和的非负权重，并存在一条横超同时具有有限w与有限v成本。令eta为全部有限w成本横超上的v成本下确界，gamma为其中方向成本恰为eta者的w成本下确界，允许gamma为无限。则实际斜率L=lim F(t)/t精确等于eta，左右导数均趋于eta；H(t)=F(t)-eta*t非负非减。有限gamma时，有界极小化序列的紧致聚点使gamma达到并给出H<=gamma；若H极限C有限，最优横超的紧致子网满足w<=C与v-eta<=C/t，聚点的有限w又反向给出v>=eta，故gamma<=C。因此H(t)严格按扩展实值意义上升趋于gamma。有限gamma给出精确渐近仿射线eta*t+gamma，无限gamma时仍有H/t趋于0。eta=lambda时gamma恰等于第056轮beta；eta>lambda时beta必为无限。有限枚举不替代一般证明。
+    document: 文档/分支01/定理/横超射线值的实际斜率与二级截距公式.md#2-b01-t155实际斜率与二级截距的精确变分公式
+    witnesses:
+      - path: 见证/运输/branch01-actual-slope-intercept.json
+        sha256: 5d857da37928b40166f26a3d53fed0da2316a0e5277ef1de2e0f0304920b3508
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T156
+    title: 严格斜率间隙与有限或无限二级截距的二元边实现
+    status: proved_arbitrary_positive_gap_and_arbitrary_finite_or_infinite_secondary_intercept
+    statement: 对任意实a>=0和c>0，在共享中心二元边{x,b_n}上令w(x)=a、v(x)=c、w(b_n)=1、v(b_n)=0。不含x的横超必须选全部叶点，故lambda=0、beta无限；有限w横超必须含x且由中心单点达到两个下界，故eta=c、gamma=a、F(t)=a+c*t。再添加两两不交的二元边{p_n,q_n}，令w(p_n)=v(p_n)=2^(-n-1)、w(q_n)=1、v(q_n)=0，则F(t)=a+c*t+D(t)，其中D为第056轮发散缺陷模型，仍有lambda=0、beta无限和eta=c，但有限w且方向恰为c的横超不存在，故gamma无限。截断横超满足w=a+K+2^(-K)、v=c+2^(-K)，证明有限w方向值可逼近但不能达到eta。严格斜率间隙因而与任意有限或无限二级截距均可并存，有限前缀审计不替代一般证明。
+    document: 文档/分支01/定理/横超射线值的实际斜率与二级截距公式.md#3-b01-t156严格斜率间隙与两种二级截距边界
+    witnesses:
+      - path: 见证/运输/branch01-actual-slope-intercept.json
+        sha256: 5d857da37928b40166f26a3d53fed0da2316a0e5277ef1de2e0f0304920b3508
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T157
+    title: 有限二级截距下late最优横超的成本收敛与二级最优聚点定律
+    status: proved_arbitrary_ground_set_finite_edges_extended_weights_and_finite_secondary_intercept
+    statement: 沿用第057轮的任意非空基集、每条实际边非空有限、扩展实值非负权重及有限可达假设，并设二级截距gamma有限。令M_*为w=gamma且v=eta的二级最优横超集，它由第057轮紧致达到性保证非空。对任意正时刻网t_alpha趋于无限及任意最优横超S_alpha，H=w(S_alpha)+t_alpha(v(S_alpha)-eta)给出0<=w<=H<=gamma和0<=v-eta<=H/t<=gamma/t。故方向成本趋于eta。紧致子网的每个聚点S*满足w(S*)<=gamma、v(S*)<=eta；有限w反向给出v(S*)>=eta，故S*属于M_*。再利用任意子网的进一步收敛子子网可得w(S_alpha)趋于gamma，并由缺陷分解得到t_alpha(v(S_alpha)-eta)趋于0。结论使用子网，不声称每个二级最优横超都是聚点，也不声称渐近线在有限时刻激活。
+    document: 文档/分支01/定理/横超射线值的二级最优解聚点与永不激活边界.md#2-b01-t157late-最优横超的成本收敛与聚点定律
+    witnesses:
+      - path: 见证/运输/branch01-secondary-optimal-convergence.json
+        sha256: af0ac8586e757bf327e0da7cd41c317de8f4cda8e624bf5cfcb2e27980173701
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T158
+    title: 唯一二级最优横超收敛但渐近线永不激活的二元边精确模型
+    status: proved_arbitrary_parameters_with_exact_dyadic_phase_formula_and_nonactivation
+    statement: 对任意实a>=0、c>0，在第057轮共享中心星外加入两两不交二元边{p_n,q_n}，令w(q_n)=2^(-n-1)、w(p_n)=2^(-n-2)、v(p_n)=4^(-n-1)、v(q_n)=0。则lambda=0、beta无限、eta=c，唯一二级最优横超为中心加全部q_n，gamma=a+1。值F(t)=a+c*t+E(t)，其中E为逐边min之和，第n边交叉时刻为2^n。令N=0对应0<=t<1，其余相位2^(N-1)<=t<2^N，则几何和精确给出E(t)=1-2^(-N-1)+t*4^(-N)/3。所有有限t均E(t)<1而E趋于1，故唯一二级最优横超和渐近线永不激活；固定n后t>2^n强制选q_n，所以任意late最优选择均收敛到该唯一二级最优横超。方向可和、基准不可和，所有边为二元边；有限前缀审计不替代一般证明。
+    document: 文档/分支01/定理/横超射线值的二级最优解聚点与永不激活边界.md#3-b01-t158唯一二级最优解收敛但渐近线永不激活
+    witnesses:
+      - path: 见证/运输/branch01-secondary-optimal-convergence.json
+        sha256: af0ac8586e757bf327e0da7cd41c317de8f4cda8e624bf5cfcb2e27980173701
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T159
+    title: 非空紧致late聚点集与单点二级最优集的全网收敛
+    status: proved_arbitrary_ground_set_finite_edges_extended_weights_and_finite_secondary_intercept
+    statement: 沿用第058轮一般假设并设二级截距gamma有限。任意late最优横超选择网的聚点集等于所有闭尾部的交；有向性给出有限交性质，故它是二级最优集M_*的非空紧致子集。若M_*只含R_*，则任何不收敛假设都会在某个邻域外的紧致闭集中产生另一个聚点，因此所有最优选择网均在乘积拓扑中收敛到R_*。证明使用网和子网，不要求可度量化，也不要求有限时刻激活渐近线。
+    document: 文档/分支01/定理/横超射线值的二级聚点逆命题边界.md#2-b01-t159非空紧致聚点集与单点收敛
+    witnesses:
+      - path: 见证/运输/branch01-secondary-cluster-sharpness.json
+        sha256: 2517501bee2fc73eceed25c01655925f4fac443aff5c9f211778857ecfb3535e
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T160
+    title: 两点二级最优集对单点late聚点集的四元边反例
+    status: proved_arbitrary_parameters_with_exact_two_arm_dominance_and_two_minimizers
+    statement: 对任意实a>=0、c>0，构造两个不交共享中心臂A、B。两臂右点基准权重均为2^(-n-1)；A臂左点取基准2^(-n-2)、方向4^(-n-1)，B臂把左点两个权重都减半，故交叉时刻分别为2^n和3*2^n。逐对加入A边与B边的并，得到四元边超图，其横超族为两臂提升横超族的并。B臂逐段值E_B=1-3*2^(-N-2)+t*4^(-N)/6，且取n=N_B(t)给出一个严格正坐标差，其余坐标差非负，故E_B<E_A在所有有限时刻成立。全局eta=c、gamma=a+1，二级最优集恰为{R_A,R_B}；所有late最优选择只能位于B支并收敛到R_B，而R_A在任何有限时刻均非全局最优且不是聚点。因此有限二级最优集也不保证聚点包含的逆命题；方向可和、基准不可和，有限前缀审计不替代一般证明。
+    document: 文档/分支01/定理/横超射线值的二级聚点逆命题边界.md#3-b01-t160两点二级最优集与单点聚点集
+    witnesses:
+      - path: 见证/运输/branch01-secondary-cluster-sharpness.json
+        sha256: 2517501bee2fc73eceed25c01655925f4fac443aff5c9f211778857ecfb3535e
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T161
+    title: 可见聚点集的精确刻画与所有late最优选择网的公共极限判据
+    status: proved_arbitrary_ground_set_finite_edges_extended_weights_and_finite_secondary_intercept
+    statement: 沿用第059轮一般假设并设二级截距gamma有限。令M(t)为有限时刻t的非空紧致全局最优横超集，V为所有闭尾部cl(union_{t>=T}M(t))关于T>0的交。则V非空紧致且含于二级最优集M_*；V精确等于所有late最优选择网的聚点集之并，也等于能由时刻趋于无穷的最优横超收敛网实现的点集。反向包含用时刻下界与邻域组成的有向对构造，不要求可度量化。单个最优选择网收敛当且仅当其聚点集为单点；所有最优选择网具有同一个公共极限R_*当且仅当V={R_*}。各自收敛但极限不同不推出V为单点，有限时刻激活渐近线也不是必要条件。
+    document: 文档/分支01/定理/横超射线值的可见聚点集与有限实现.md#2-b01-t161可见集的精确刻画与公共极限判据
+    witnesses:
+      - path: 见证/运输/branch01-secondary-visible-cluster.json
+        sha256: 36c56fa3f48b66a0253fafab9f79cb2549b474e90a3032802758022d910b45ec
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T162
+    title: 任意有限二级最优集与任意非空可见子集的统一多臂实现
+    status: proved_arbitrary_finite_secondary_set_and_nonempty_visible_subset_with_one_cyclic_sequence
+    statement: 对任意整数m>=1、任意非空J含于{1,...,m}及任意实a>=0、c>0，取m个两两不交的共享中心臂，J中臂采用第059轮B型左点，其余采用A型左点；对每一组各臂边E_i加入一条并边E_1并...并E_m，得到所有实际边均恰含2m个顶点的超图。全局横超当且仅当至少一个臂限制为横超，故F(t)=min_iF_i(t)。所有有限时刻E_B<E_A，而两臂缺陷均趋于1，故lambda=0、beta无限、eta=c、gamma=a+1，二级最优集恰为m个R_i={x_i}并{q_{i,n}:n>=0}，可见聚点集恰为{R_j:j属于J}。在正整数时刻q按固定顺序循环选择J中臂的规范最优横超，一条普通最优选择序列的聚点集即精确等于整个可见集。方向权重可和、基准权重不可和，严格斜率间隙和有限二级截距保留；该结论是有限模型统一实现，不是任意已有模型的完整逆刻画，有限枚举不替代一般证明。
+    document: 文档/分支01/定理/横超射线值的可见聚点集与有限实现.md#3-b01-t162任意有限二级最优集和任意非空可见子集
+    witnesses:
+      - path: 见证/运输/branch01-secondary-visible-cluster.json
+        sha256: 36c56fa3f48b66a0253fafab9f79cb2549b474e90a3032802758022d910b45ec
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T163
+    title: 任意非负误差上极限的late近似最优可见层级与公共极限判据
+    status: proved_arbitrary_ground_set_finite_edges_extended_weights_finite_secondary_intercept_and_nonnegative_level
+    statement: 沿用第060轮一般假设并设二级截距gamma有限。对任意实L>=0，考虑实际gap d_alpha不超过epsilon_alpha且limsup epsilon_alpha不超过L的late近似最优横超选择网，不要求epsilon_alpha收敛。其全部聚点之并V_L精确等于M_*(L)={R:v(R)=eta,w(R)<=gamma+L}；核心恒等式为w(S_alpha)+t_alpha(v(S_alpha)-eta)=H(t_alpha)+d_alpha，正向给出有限成本、方向收敛和成本上极限，反向对任意目标点取普通常值序列，其实际gap趋于w(R)-gamma<=L。M_*(L)是两个闭成本子水平集与横超族的交，包含M_*，故非空紧致。L=0时V_0=M_*(0)=M_*，并有w(S_alpha)->gamma、v(S_alpha)->eta和t_alpha(v(S_alpha)-eta)->0；其中基准成本收敛由紧致子网排除持续低于gamma的共尾部分。所有L级近似网具有公共极限当且仅当M_*(L)为单点，该判据不同于精确最优网所用的精确可见集单点判据。有限目标审计不替代任意基集、扩展实值权重和任意L的一般证明。
+    document: 文档/分支01/定理/横超射线值的近似最优可见层级.md#2-b01-t163近似可见层级的精确刻画
+    witnesses:
+      - path: 见证/运输/branch01-approximate-visible-hierarchy.json
+        sha256: 50a3751fcf488e892cea2ced043f20c6fa35fe7b90318539dca9bd90b1ead8fb
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T164
+    title: 精确可见集、零级与一级近似可见集的严格链及相对gap反例
+    status: proved_round060_two_arm_model_with_exact_phase_bands_and_arbitrary_parameters
+    statement: 对第060轮m=2、J={B}的两臂模型及任意a>=0、c>0，F(t)=a+ct+E_B(t)、eta=c、gamma=a+1，精确可见集V={R_B}而二级最优集M_*={R_A,R_B}。隐藏点R_A的常值序列具有实际gap 1-E_B(q)>0且趋于0，故V_0=M_*严格大于V。再给R_B添加B臂中心星中成本为(1,0)的叶点b_{B,0}，得到R_B^+，其成本为w=gamma+1、v=eta，常值序列实际gap为2-E_B(q)->1而相对gap除以q趋于0，故R_B^+属于V_1但不属于V_0或M_*，从而V严格含于V_0、V_0严格含于V_1。B型残差在初相满足1-E_B(t)=3/4-t/6，在非初相N>=1满足2^{-(N+2)}<1-E_B(t)<=2^{-(N+1)}，给出任意时刻和任意精度证明。相对gap趋于零不能保证聚点属于二级最优集，本质是除以t抹去有界但非零的基准成本超额；不声称相对误差情形的完整聚点分类。
+    document: 文档/分支01/定理/横超射线值的近似最优可见层级.md#3-b01-t164严格层级与相对误差边界
+    witnesses:
+      - path: 见证/运输/branch01-approximate-visible-hierarchy.json
+        sha256: 50a3751fcf488e892cea2ced043f20c6fa35fe7b90318539dca9bd90b1ead8fb
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T165
+    title: 相对gap可见聚点集的有限成本方向闭包刻画与公共极限判据
+    status: proved_arbitrary_ground_set_finite_edges_extended_weights_finite_secondary_intercept_and_relative_time_gap
+    statement: 沿用第061轮一般假设并设二级截距gamma有限。对t_alpha趋于无穷且实际gap满足d_alpha/t_alpha趋于0的横超网，核心恒等式除以t_alpha给出最终有限基准成本、v(S_alpha)趋于eta及w(S_alpha)/t_alpha趋于0。全部聚点之并精确等于V_rel=intersection_{epsilon>0}closure({R:w(R)<infinity,v(R)<=eta+epsilon})，该集非空紧致并含于{v<=eta}。反向实现先以正整数精度和目标邻域选取有限成本方向近似网，再与正整数时间指标作乘积网并取t=k(1+w)，故一般结论使用网而非声称普通序列。有限成本部分恰为{w<infinity,v=eta}，也等于所有有限绝对误差层级的并；其闭包总含于V_rel。每个相对可见点均可由收敛相对近似网实现，所有相对近似网具有公共极限当且仅当V_rel为单点。有限目标完全枚举不替代任意基集和扩展实值权重的一般证明。
+    document: 文档/分支01/定理/横超射线值的相对误差可见闭包.md#3-b01-t165相对误差的精确可见闭包
+    witnesses:
+      - path: 见证/运输/branch01-relative-visible-closure.json
+        sha256: 83d06cb7dcb5428dd55fb8411684229c41540198b02633e6f9a76d5ed134a018
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T166
+    title: 无限成本相对可见点、严格绝对层级闭包缺口与方向条件反例
+    status: proved_two_explicit_countable_finite_edge_models_with_exact_geometric_and_integer_weights
+    statement: 三元边模型取E_n={b,a_n,c_n}，权重分别为(b:(0,0))、(a_n:(1,0))和(c_n:(2^(-n-1),2^(-n-1)))，故F=0、eta=gamma=0。S_K={a_n:n<K}并{c_n:n>=K}满足w=K+2^(-K)、v=2^(-K)，在t_K=2^K时相对gap为(K+2^(-K)+1)/2^K并趋于0，且S_K收敛到无限基准成本点R_A={a_n:n>=0}。但所有有限绝对误差层级的并的闭包只含选b而无c的横超，故严格漏掉R_A；相对可见集精确为该闭包再并{R_A}。另一星形隔离模型以单元边{a_0}和二元边{a_n,b}迫使不选b时唯一横超为R_0={a_n:n>=0}；取w(b)=0、v(b)=1及正指标a_n成本(1,0)，得到eta=1、gamma=0、F(t)=t，而w(R_0)=infinity、v(R_0)=0<eta。R_0隔离且不在相对可见集中，因此v<=eta不是充分条件。两模型均不把有限前缀审计冒充无限搜索。
+    document: 文档/分支01/定理/横超射线值的相对误差可见闭包.md#4-b01-t166i绝对误差层级闭包可以严格偏小
+    witnesses:
+      - path: 见证/运输/branch01-relative-visible-closure.json
+        sha256: 83d06cb7dcb5428dd55fb8411684229c41540198b02633e6f9a76d5ed134a018
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T167
+    title: 值相对gap的两相可见集、成本收敛与公共极限判据
+    status: proved_arbitrary_ground_set_finite_edges_extended_weights_finite_secondary_intercept_and_value_relative_gap
+    statement: 沿用第062轮一般假设并设二级截距gamma有限。对t_alpha趋于无穷且实际gap满足d_alpha/F(t_alpha)趋于0的横超网，若eta>0，则F(t)/t趋于eta，值相对条件与时间相对条件d_alpha/t_alpha趋于0等价，可见集精确等于第062轮V_rel；若eta=0<gamma，则F(t)=H(t)趋于gamma，值相对条件先给出d_alpha趋于0，核心恒等式化为w(S_alpha)+t_alpha*v(S_alpha)=H(t_alpha)+d_alpha，所有聚点都属于M_*={R:v(R)=0,w(R)=gamma}，并且任意M_*点的普通常值序列均实现该条件，故可见集精确等于M_*。后一相还满足w(S_alpha)趋于gamma、v(S_alpha)趋于0和t_alpha*v(S_alpha)趋于0。所有值相对近似网具有公共极限当且仅当相应相的可见集为单点。eta=gamma=0时F恒为0，比例无定义；不分类gamma无限，也不声称正斜率一般闭包点的普通序列实现。
+    document: 文档/分支01/定理/横超射线值的值相对误差相变.md#3-b01-t167值相对误差的两相分类
+    witnesses:
+      - path: 见证/运输/branch01-value-relative-phase.json
+        sha256: ab96dde2f54840ff107319e192f8a9760e077090a258a0073acca60a3ef893e9
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T168
+    title: 任意正截距cutoff模型中时间相对与值相对可见集的严格分离
+    status: proved_explicit_countable_three_element_edge_model_for_every_positive_real_intercept
+    statement: 对任意实A>0，三元边模型E_n={b,a_n,c_n}取b成本(A,0)、a_n成本(1,0)、c_n成本(2^(-n-1),2^(-n-1))。逐边优化给出G(t)=sum_{n>=0}min(1,(1+t)2^(-n-1))和F(t)=min(A,G(t))；在t=2^K时G=K+1+2^(-K)，故F(t)=A最终成立，eta=0、gamma=A且M_*={{b}}。cutoff序列S_K={a_n:n<K}并{c_n:n>=K}在t_K=2^K时具有w=K+2^(-K)、v=2^(-K)，late实际gap为K+1+2^(-K)-A，所以d_K/2^K趋于0而d_K/F(2^K)=d_K/A趋于无限。S_K收敛到无限基准成本点R_infinity={a_n:n>=0}，该点属于时间相对可见集但不属于值相对可见集；后者由B01-T167精确为{{b}}。因此同一序列严格分离两种归一化，有限参数证书不替代任意A的一般证明。
+    document: 文档/分支01/定理/横超射线值的值相对误差相变.md#4-b01-t168任意正截距cutoff模型与严格分离
+    witnesses:
+      - path: 见证/运输/branch01-value-relative-phase.json
+        sha256: ab96dde2f54840ff107319e192f8a9760e077090a258a0073acca60a3ef893e9
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T169
+    title: 任意二级截距下的时间相对可见闭包与正斜率值相对分类
+    status: proved_arbitrary_ground_set_finite_edges_extended_weights_and_arbitrary_secondary_intercept
+    statement: 沿用第063轮一般假设但允许gamma为[0,infinity]中任意值。对d_alpha/t_alpha趋于0的横超网，全部聚点之并精确等于V_rel=intersection_{epsilon>0}closure({R:w(R)<infinity,v(R)<=eta+epsilon})；该集非空紧致并含于{v<=eta}，其有限基准成本部分恰为{w<infinity,v=eta}且允许为空。必要性只需H/t趋于0，反向以精度、邻域和时间指标构造乘积网，故每个可见点均有收敛网实现，所有相对近似网具有公共极限当且仅当V_rel为单点。eta>0时F/t趋于eta，故d/F趋于0与d/t趋于0等价且值相对可见集同为V_rel，即使gamma无限也成立。不把第061轮有限绝对误差层级并的公式扩展到无限截距，也不声称一般普通序列实现。
+    document: 文档/分支01/定理/横超射线值的无限截距可见性.md#3-b01-t169删除有限截距假设的时间相对闭包与正斜率相
+    witnesses:
+      - path: 见证/运输/branch01-unbounded-intercept-visibility.json
+        sha256: 843e159a5ab563456a3047766bfb47cdf6d1bf996b3a45e4a951e9b56aa8bdaf
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T170
+    title: 零斜率无限截距相的值相对动态闭包、成本定律与公共极限判据
+    status: proved_arbitrary_ground_set_finite_edges_extended_weights_zero_slope_and_infinite_secondary_intercept
+    statement: 设eta=0且gamma无限，令B_{n,m}由存在一个时刻t>=m使H(t)>0且d_t(R)/H(t)<=1/n的有限基准成本横超组成。值相对近似网的全部聚点之并精确等于V_infinity=intersection_{n,m>=1}closure(B_{n,m})；这里每个近似集只使用一个横超和一个见证时刻。每个有限时刻的最优横超给出零gap元素，故该嵌套交非空紧致；反向以精度、邻域和时间下界构造收敛网，公共极限存在当且仅当V_infinity为单点。每个值相对网满足w趋于无限、v趋于0、w/t趋于0以及w/H+t*v/H趋于1；可见集含于时间相对可见集和{w=无限,v=0}。eta=gamma=0仍为零分母边界，有限正截距相保持第063轮结论。
+    document: 文档/分支01/定理/横超射线值的无限截距可见性.md#4-b01-t170零斜率无限截距相的动态闭包
+    witnesses:
+      - path: 见证/运输/branch01-unbounded-intercept-visibility.json
+        sha256: 843e159a5ab563456a3047766bfb47cdf6d1bf996b3a45e4a951e9b56aa8bdaf
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T171
+    title: 慢增长好分支并零值坏分支对两种无限截距可见性的严格分离
+    status: proved_explicit_countable_finite_edge_disjoint_union_with_super_geometric_inverse_obstruction
+    statement: 构造两个互不相交的可数分支。好分支二元边{x_n,y_n}的成本为(1,0)和(r_n,r_n)，r_n=2^(-2^n)；坏分支三元边{b,a_n,c_n}的成本为(0,0)、(1,0)和(q_n,q_n)，q_n=2^(-n-1)。全局F=G(t)=sum_n min(1,(1+t)r_n)，eta=0且gamma无限。好分支在2^K的精确最优解与坏分支cutoff S_K组成普通序列，gap为K+1+2^(-K)，故d_K/2^K趋于0并收敛到w无限、v=0的R_*。但任何收敛到R_*的值相对候选网在坏分支的单位顶点数p趋于无限，v_b>=2^(-p-1)、w_b=p+v_b；好分支逆函数T满足T(p)>2^(2^(p-3))-1，联合单调性迫使t*v_b/G>=T(p)/(p*2^(p+1))趋于无限，矛盾。因此R_*时间相对可见而不值相对可见，V_infinity严格小于V_rel，且w无限、v=0不充分；不声称已计算该模型的完整精确值相对可见集。
+    document: 文档/分支01/定理/横超射线值的无限截距可见性.md#5-b01-t171慢增长并零值坏分支的严格分离
+    witnesses:
+      - path: 见证/运输/branch01-unbounded-intercept-visibility.json
+        sha256: 843e159a5ab563456a3047766bfb47cdf6d1bf996b3a45e4a951e9b56aa8bdaf
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T172
+    title: 逐点可数邻域基下闭包型可见点的统一普通序列化
+    status: proved_pointwise_countable_local_base_with_metrizable_and_countable_ground_set_corollaries
+    statement: 若目标横超R在横超空间中有可数邻域基，则抽象对角引理把第060、062、064轮的闭包型网实现统一升级为普通序列：精确最优相从最优集尾部逐层选点；任意二级截距的时间相对相在A_{1/n}中选R_n并取t_n=n(1+w(R_n))，得到0<=d_n/t_n<=2/n；正斜率值相对相沿用同一序列；零斜率无限截距相在B_{n,n}中选点并使用至少为n的见证时刻，得到d_n/H(t_n)<=1/n。整个横超空间可度量化时条件自动成立，特别覆盖可数基集；零斜率有限正截距相仍由不依赖拓扑条件的常值序列实现。该条件是逐点充分条件而非必要条件，零值分母仍排除。
+    document: 文档/分支01/定理/横超射线值的序列可见性.md#3-b01-t172逐点可数邻域基下的统一序列化
+    witnesses:
+      - path: 见证/运输/branch01-sequential-visibility.json
+        sha256: 64fa1083daba3fff1113795ba5a71221c56d1ad41fab6dd9bb593c43c2e516ef
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T173
+    title: 不可数二元边模型中网可见与序列可见的精确分离
+    status: proved_arbitrary_uncountable_cardinal_with_exact_countable_support_sequence_boundary
+    statement: 对任意不可数基数kappa，取独立二元边{p_alpha,q_alpha}及单点边{z}，权重分别为(1,0)、(0,0)、(0,1)，则F(t)=t、eta=1、gamma=0。有限支撑网在任意有限坐标集上与目标一致，并以t_{F,k}=k(1+|P交F|)实现所有横超的时间相对和值相对网可见性。普通相对序列恰好实现p-支撑P可数的横超：可数P由有限递增前缀穷尽；不可数P时，相对条件迫使充分晚的项只有有限支撑，而收敛会把P包含在这可数个有限集的可数并中，矛盾。因此网可见而序列不可见的点真实存在，序列可见子集稠密、真且非闭；可数无限P还证明无限基准成本本身不是序列障碍。不可数证书是显式坐标公式与基数算术，不是不可数空间枚举。
+    document: 文档/分支01/定理/横超射线值的序列可见性.md#4-b01-t173不可数二元边模型中的精确序列边界
+    witnesses:
+      - path: 见证/运输/branch01-sequential-visibility.json
+        sha256: 64fa1083daba3fff1113795ba5a71221c56d1ad41fab6dd9bb593c43c2e516ef
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T174
+    title: 无限二级截距下任意有限绝对误差层级的动态闭包与序列化
+    status: proved_arbitrary_ground_set_finite_edges_extended_weights_infinite_intercept_and_every_finite_absolute_level
+    statement: 设gamma无限并固定有限L至少0，令C^L_{epsilon,T}由存在t至少T使实际绝对差至多L+epsilon的有限基准成本横超组成。limsup绝对差至多L的晚时刻横超网之全部聚点精确等于这些集合闭包对全部正epsilon和有限T的嵌套交；可见集非空紧致并随L单调不减。任意这种近似网满足w/t趋于0、v趋于eta、w趋于无限及w/H+t(v-eta)/H趋于1；聚点均有w无限和v至多eta，并属于相应非零分母值相对可见集。目标点有可数邻域基时可选普通序列使t_n至少n且d_n至多L+1/n，整个空间可度量化时逐点成立。不把有限截距成本公式扩展到无限截距，零值分母仍排除。
+    document: 文档/分支01/定理/横超射线值的无限截距绝对误差层级.md
+    witnesses:
+      - path: 见证/运输/branch01-absolute-infinite-intercept.json
+        sha256: 21bbb8f18d6e1c05b70e315db642306d73a5daf2c24fa2b612193817cce0dd7d
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T175
+    title: 标记边—几何尾模型中任意指定阈值的绝对误差严格跳变
+    status: proved_explicit_countable_finite_edge_model_for_every_positive_real_marker_threshold
+    statement: 对任意实A>0，在二元几何尾x_n:(1,0)、y_n:(2^(-n-1),2^(-n-1))外添加零方向标记边{a,b}，其基准成本分别为A和0。则F=G、eta=0、gamma无限，G(2^K)=K+1+2^(-K)，唯一精确最优截止解只选b。精确最优可见集仅{R_b}，时间相对与值相对可见集均为{R_b,R_a,R_ab}；绝对误差层级却在0至多L<A时只有R_b，在L至少A时恰含三点。三个截止普通序列的gap恒为0,A,A，而含a极限的任何聚点实现都有共尾gap至少A，其余点由w无限、v=0边界排除。因此有限截距公式不能形式代入无限截距，且每个正实A都可实现从一点到三点的严格层级跳变。有限前缀枚举和有理参数证书不替代任意A的一般证明。
+    document: 文档/分支01/定理/横超射线值的无限截距绝对误差层级.md
+    witnesses:
+      - path: 见证/运输/branch01-absolute-infinite-intercept.json
+        sha256: 21bbb8f18d6e1c05b70e315db642306d73a5daf2c24fa2b612193817cce0dd7d
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T176
+    title: 任意二级截距下绝对误差层级的逐点阈值、下半连续性与右连续性
+    status: proved_arbitrary_ground_set_finite_edges_extended_weights_arbitrary_intercept_and_every_finite_level
+    statement: 沿用一般横超假设并允许gamma属于[0,infinity]，绝对误差动态闭包及非空紧致单调层级继续成立。定义tau(R)为使R属于A_L的有限L至少0之下确界，空集取无穷，则A_L恰为闭次水平集{tau至多L}，tau下半连续，且A_L等于所有M>L层级的交。紧集值映射因此在Vietoris拓扑下右连续，横超空间可度量化时也在Hausdorff距离下右连续。左胚为所有严格较低层级并的闭包，只保证含于A_L且可严格偏小；有限gamma时恢复tau=w-gamma（v=eta）及此外无穷。精确最优可见集含于零级，逐点可数邻域基保留普通序列实现；不声称一般最终一致误差界或左连续性。
+    document: 文档/分支01/定理/横超射线值的绝对误差阈值与跳变谱.md
+    witnesses:
+      - path: 见证/运输/branch01-absolute-threshold-spectrum.json
+        sha256: 53c3dda3f22ac8b29f5161470deae8f92b45cc4dbd64fc12b0adcb9512dda8bb
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T177
+    title: 任意有限维独立标记边模型的加性绝对误差阈值谱与全部跳变
+    status: proved_every_finite_dimension_and_arbitrary_positive_real_marker_vector_with_dyadic_complete_integer_spectrum
+    statement: 对任意有限m和任意正实向量A_1,...,A_m，将m个独立零方向标记边{a_i,b_i}与共同几何尾并置。零方向极限点恰有3^m个，由每边b、a、ab三状态标记；状态s的绝对误差阈值精确为所有含a_i标记的A_i之和，A_L恰含阈值至多L的点，点数为所有子集和至多L的S上2^|S|之和。精确最优可见集只有全b基准点，两种相对可见集均为全部3^m点，每个实际阈值都有严格左胚跳变。取A_i=2^(i-1)时，不同阈值无重复遍历0,...,2^m-1，N(K)为j=0到K的2^popcount(j)之和，正整数K处点数跳变为2^popcount(K)，端点为1和3^m。有限枚举不替代任意正实向量的解析证明，也不声称任意紧集值族均可实现。
+    document: 文档/分支01/定理/横超射线值的绝对误差阈值与跳变谱.md
+    witnesses:
+      - path: 见证/运输/branch01-absolute-threshold-spectrum.json
+        sha256: 53c3dda3f22ac8b29f5161470deae8f92b45cc4dbd64fc12b0adcb9512dda8bb
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T178
+    title: 可数可和独立标记模型中紧积空间上的连续绝对误差阈值
+    status: proved_every_countably_infinite_positive_summable_real_weight_vector_with_finite_cost_sequence_realization
+    statement: 对任意可数无限正实权重向量A_i且总和S有限，将独立零方向标记边{a_i,b_i}与共同几何尾并置。零方向极限点精确组成紧可度量化积空间{B,A,AB}^N并具有连续统基数。状态s的阈值tau(R_s)等于所有含a_i标记的A_i之和；任意有限标记柱给出下界，有限支撑标记截断与二幂尾部截止共同给出有限成本普通序列，其gap上升趋于该权重和，证明上界。无限支撑固定标记横超本身不冒充有限成本近似项。阈值在积空间上的限制连续，并对标准积度量一致连续，坐标前n项一致时阈值差至多为其后权重和。绝对误差层级恰为闭次水平集；精确最优可见集只有全B基准点，两种相对可见集均为整个积空间。有限几何样本不替代任意可和实向量的解析证明。
+    document: 文档/分支01/定理/横超射线值的可和阈值与左胚跳变.md
+    witnesses:
+      - path: 见证/运输/branch01-summable-threshold-germ.json
+        sha256: 09e34ae69dfe4e7caebd91b11a55c3f6bd05dd041238e65798efb3b027d3f7d2
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T179
+    title: 可和标记模型左胚的支撑分类、严格跳变判据与顶层稠密真子集
+    status: proved_every_finite_level_and_arbitrary_positive_summable_weights_with_exact_left_jump_boundary
+    statement: 在可数可和标记模型中，对任意有限L至少0，左胚A_{L-}恰为阈值严格小于L的点与阈值等于L且支撑无限的点之并；A_L减去左胚恰由阈值等于L且支撑有限的点组成。因此严格左胚跳变发生，当且仅当存在有限支撑状态在L达到阈值，这也覆盖L=0的全B基准点。无限支撑达到者由删去远处正权重的截断状态从严格较低层级逼近。顶层S处不存在有限支撑达到者，达到S等价于全无限支撑，故A_{S-}=A_S；同时所有严格较低层级之并为顶层的稠密真子集。故首次出现新点不必造成Vietoris或Hausdorff左跳变，不能把点集出现与拓扑不连续混同。
+    document: 文档/分支01/定理/横超射线值的可和阈值与左胚跳变.md
+    witnesses:
+      - path: 见证/运输/branch01-summable-threshold-germ.json
+        sha256: 09e34ae69dfe4e7caebd91b11a55c3f6bd05dd041238e65798efb3b027d3f7d2
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T180
+    title: 任意正权重独立标记模型的扩展阈值、有限层级与左胚分类
+    status: proved_every_countably_infinite_positive_real_weight_vector_allowing_non_summability
+    statement: 对任意可数无限正实权重向量A_i，不再要求权重和有限，独立标记边—共同几何尾模型的零方向积状态中，tau(R_s)等于含a_i标记的权重和c(s)，其值属于[0,infinity]。每个有限L至少0的绝对误差层级恰为c(s)至多L，无限阈值状态不属于任何有限层级。有限前缀成本连续并上升逼近c，故c扩展下半连续、有限次水平集紧闭且有限阈值点集D为稠密F_sigma。每个有限层级的左胚仍为c严格小于L的点与c等于L且支撑无限的点之并；严格左胚跳变当且仅当存在有限支撑状态在L达到阈值。有限支撑截断和尾部截止提供有限成本普通序列，有限样本不替代任意实权重解析证明。
+    document: 文档/分支01/定理/横超射线值的非可和阈值与范畴相变.md
+    witnesses:
+      - path: 见证/运输/branch01-nonsummable-threshold-category.json
+        sha256: 02e275e1c4e66fa2c93faa2a24b90928f53d23bda16c5f5b6c755d8051272135
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T181
+    title: 可和／非可和相的连续性与Baire范畴分类及自适应加速相对可见性
+    status: proved_extended_continuity_dichotomy_dense_meager_f_sigma_comeager_g_delta_and_ordinary_sequences
+    statement: 若总权重S有限，c在整个紧积空间连续并对标准积度量一致连续，D等于全空间。若S无限，D为稠密、真、贫乏的F_sigma集，无限阈值点集I为稠密、comeager的G_delta集，c的扩展连续性点集恰为I，有限阈值点均非上半连续点；所有有限层级之并为D且其闭包为全空间，但不把D称为有限顶层。令c_K为前K个坐标的有限前缀成本，取J(K)=K+ceiling(K*c_K)、t_K=2^J(K)，配合标记前缀截断和尾部精确截止，实际gap为c_K且c_K/t_K与c_K/G(t_K)均至多1/K。因此全部积状态均由普通序列实现时间相对和值相对可见性，精确最优可见集仍只有全B基准点。这是经典存在性证明，不声称任意不可计算实输入的统一算法。
+    document: 文档/分支01/定理/横超射线值的非可和阈值与范畴相变.md
+    witnesses:
+      - path: 见证/运输/branch01-nonsummable-threshold-category.json
+        sha256: 02e275e1c4e66fa2c93faa2a24b90928f53d23bda16c5f5b6c755d8051272135
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T182
+    title: 有限基集横超模型的精确仿射包络与晚期相位
+    status: proved_every_finite_ground_set_nonempty_finite_edge_hypergraph_and_finite_nonnegative_real_weights
+    statement: 有限基集上的横超族有限非空，最优值F(t)是有限条仿射线w(R)+t*v(R)的下包络。令eta为最小方向成本，gamma为最小方向横超上的最小基准成本；相对晚期线gamma+eta*t的差为(w-gamma)+(v-eta)t。取0及所有v>eta、w<gamma横超所给交点(gamma-w)/(v-eta)的最大值T_0，则所有实t>T_0上F(t)=gamma+eta*t且精确最优集恒为M_*。全部正两两交点与0组成规范精确分割，开区间中仿射线及达到者不变，knot上直接列出全部达到者；有理输入时这些量和整数晚期起点均可有限精确计算。规范分割允许保留非包络交点，不声称最短折点表示。
+    document: 文档/分支01/定理/横超射线值的有限精确可见性.md#2-b01-t182有限仿射线下包络与晚期阈值
+    witnesses:
+      - path: 见证/运输/branch01-finite-exact-visibility.json
+        sha256: a0253e777b6975c16263e6b3e19bfa4816035a40f73d489934da5c31ac10cb62
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T183
+    title: 有限有理模型的三类可见性、阈值谱与统一可判定性
+    status: proved_all_finite_models_with_exact_rational_decidability_and_eventually_constant_sequences
+    statement: 在有限基集模型中，精确可见集与零级绝对可见集均为M_*；每个有限L的绝对层级为{v=eta,w<=gamma+L}，逐点阈值在v=eta时为w-gamma、否则为无穷。有限离散性给出A_{L-}={tau<L}，严格左跳变当且仅当存在阈值恰为L的横超。时间相对可见集恰为{v=eta}；值相对可见集在eta>0时与其相同，在eta=0<gamma时为M_*，eta=gamma=0时因F恒为0而无定义。每个列出的可见点由最终常值普通序列实现。对非负有理顶点和非空有限边输入，统一分析器精确输出全部横超、极小横超、完整交点分割、晚期阈值、三类可见性、逐点阈值及全部实际跳变；算法含指数级子集枚举，不声称任意无限输入算法。
+    document: 文档/分支01/定理/横超射线值的有限精确可见性.md#3-b01-t183全部可见性与阈值公式
+    witnesses:
+      - path: 见证/运输/branch01-finite-exact-visibility.json
+        sha256: a0253e777b6975c16263e6b3e19bfa4816035a40f73d489934da5c31ac10cb62
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T184
+    title: 任意有限带标记非负仿射成本多重集的单边横超强逆实现
+    status: proved_every_finite_nonempty_labeled_multiset_with_exact_labeled_cost_preservation
+    statement: 给定任意有限非空带标记多重集Lambda={(x_i,w_i,v_i)}且w_i,v_i非负，取基集X={x_1,...,x_m}、唯一超边X并把(w_i,v_i)赋给x_i。因唯一边为全集，全部横超恰为X的非空子集，极小横超恰为m个单顶点集，其带标记成本多重集与目标完全一致，重复成本对的重数保留。任意非空横超R含某x_i，非负性给出w(R)+t*v(R)至少w_i+t*v_i，而单顶点{x_i}达到反向不等式，故所有非负实t上F(t)等于min_i(w_i+t*v_i)。构造不读取保存目标、不调用求解器；完整横超表有2^m-1行，指数输出规模明确保留。
+    document: 文档/分支01/定理/横超射线值的有限逆实现.md#2-b01-t184单边横超模型的强逆实现
+    witnesses:
+      - path: 见证/运输/branch01-finite-inverse-realization.json
+        sha256: 6560d02e3adde5ff48d618a3b130d07477aef02664b06bdc095fca21bb23f254
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T185
+    title: 有限仿射包络的Essential线对唯一正规形与三类线完整分类
+    status: proved_unique_inclusion_minimal_distinct_pair_representation_with_exact_open_interval_and_knot_classification
+    statement: 对有限非负仿射线族，把相同(w,v)的不同标记合并为区分线对。称p为Essential，当且仅当它在某个非空开区间上独占达到下包络。全部Essential线对构成F的唯一按包含极小区分线对表示：开区间样本给出充分性；若任一正确表示漏掉p，则该样本处其余线对均有严格正余量，删除整个p会严格提高包络。单区分线对删除后为空族，严格余量字段为空。非Essential线对按是否在knot达到分为knot_only与strictly_hidden，删除二者不改变包络；重复Essential标记、隐藏线和knot-only线均可在强逆实现中保留而在弱包络识别中不可恢复。因此唯一性只属于Essential区分线对集合，不属于原模型或目标多重集，包络等价纤维无界；有限目标枚举不替代一般证明，也不提供任意无限线族统一逆算法。
+    document: 文档/分支01/定理/横超射线值的有限逆实现.md#3-b01-t185essential线对与唯一包络正规形
+    witnesses:
+      - path: 见证/运输/branch01-finite-inverse-realization.json
+        sha256: 6560d02e3adde5ff48d618a3b130d07477aef02664b06bdc095fca21bb23f254
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T186
+    title: 任意紧零维Hausdorff空间上clopen可加阈值的标记尾模型逆实现
+    status: proved_every_nonempty_compact_zero_dimensional_hausdorff_space_and_arbitrary_cardinality_clopen_series
+    statement: 对任意非空紧零维Hausdorff空间K及任意非负clopen指示函数级数tau，按证书构造独立标记边与共同几何尾，必要时加入零权重clopen分离坐标。固定标记状态的环境扩展阈值恰为所有A或AB坐标对应权重之和；有限支撑截断与尾部二幂截止给出上界，任意有限激活坐标子集给出下界，无限阈值状态不属于任何有限绝对误差层级。目标空间连续闭嵌入环境积空间，并在嵌入像上精确满足tau_M(iota(x))=tau(x)及iota(K)交A_L等于tau至多L的像。结论不把整个环境零方向空间误称为与K同胚，有限审计不替代任意基数的一般证明。
+    document: 文档/分支01/定理/横超射线值的紧零维阈值逆实现.md#2-b01-t186任意基数下的逆实现
+    witnesses:
+      - path: 见证/运输/branch01-clopen-threshold-inverse.json
+        sha256: 074b302792ff70c02329d3ecbdc1d89979ade58f3c17c23ebb7503eeb5da3c73
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T187
+    title: 紧可度量化零维空间上全部非负扩展下半连续阈值的可数逆实现
+    status: proved_exact_characterization_by_nonnegative_extended_lower_semicontinuity_with_countable_coordinates
+    statement: 非空紧可度量化零维空间K上可由闭嵌入像实现的阈值恰为全部非负扩展下半连续函数tau:K到[0,infinity]。必要性来自一般横超阈值；充分性令g_n(x)=inf_y(min(tau(y),n)+n*d(x,y))，得到递增有界n-Lipschitz且逐点趋于tau的连续逼近，再用有限clopen分割构造局部常值h_n，使0至多h_n至多g_n且g_n-h_n小于2^-n，并令f_n=max(h_1,...,h_n)。分解非负增量f_n-f_(n-1)为有限clopen指示函数，合并可数多个增量即逐点表示tau，包括无限阈值。由此B01-T186给出可数坐标模型；不声称非可度量化空间上任意下半连续函数也有同一表示，也不提供任意无限模型通用可计算输入算法。
+    document: 文档/分支01/定理/横超射线值的紧零维阈值逆实现.md#3-b01-t187紧可度量化零维空间的精确刻画
+    witnesses:
+      - path: 见证/运输/branch01-clopen-threshold-inverse.json
+        sha256: 074b302792ff70c02329d3ecbdc1d89979ade58f3c17c23ebb7503eeb5da3c73
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T188
+    title: 完整层级族、左胚族及联合数据的精确逆刻画
+    status: proved_closed_increasing_right_continuous_levels_and_left_closed_germs_with_exact_reconstruction
+    statement: 在非空紧可度量化零维空间K上，完整层级族A_L可实现为某非负扩展下半连续阈值的次水平集，当且仅当各项闭、随L递增且A_L等于所有M大于L的A_M之交；左胚族B_L可单独实现为严格较低层级并的闭包，当且仅当各项闭、递增且B_L等于所有M小于L的B_M之并的闭包。分别定义tau_A与tau_B为点进入相应族的层级下确界，空集下确界取无限，均可恢复原阈值；严格跳变点的开射线(v,infinity)仍有下确界v。联合数据可实现当且仅当A满足完整层级条件且B_L等于所有M小于L的A_M之并的闭包，并有A_L等于所有M大于L的B_M之交。结论不唯一恢复原始模型，不把像内部左胚未经证明等同于环境总左胚与像的交，也不外推到非可度量化目标。
+    document: 文档/分支01/定理/横超射线值的层级族与左胚逆实现.md#2-b01-t188完整层级左胚及联合数据的精确逆刻画
+    witnesses:
+      - path: 见证/运输/branch01-hierarchy-germ-inverse.json
+        sha256: 42ea0c37092a2e63210c42961db0e74b171883eb2d155a3f9e874ce228c5a5ea
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T189
+    title: 严格左跳变谱的可数性、最小值必要条件与尖锐分类
+    status: proved_exactly_empty_or_countable_nonnegative_spectrum_with_least_element
+    statement: 对第二可数目标上的完整层级A_L与左胚B_L，严格左跳变谱J={L:A_L不同于B_L}至多可数；证明为每个跳变层选取A_L减B_L中的点及与闭左胚不交的可数基邻域，不同层不能共用基元。在紧可度量化零维目标上，非空J必有最小元素且等于全局最小阈值。反之，空谱由单点空间上的恒无限阈值实现；任意具有最小值m的可数非空非负实数集S由收敛序列实现，极限点值为m，孤立点枚举S减去m。故可能谱恰为空集或具有最小元素的任意可数子集，稠密与无界谱均允许；若A_0非空，则恰为含0的可数子集。不声称非第二可数空间的分类。
+    document: 文档/分支01/定理/横超射线值的层级族与左胚逆实现.md#3-b01-t189严格左跳变谱的可数性与尖锐分类
+    witnesses:
+      - path: 见证/运输/branch01-hierarchy-germ-inverse.json
+        sha256: 42ea0c37092a2e63210c42961db0e74b171883eb2d155a3f9e874ce228c5a5ea
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T190
+    title: 有限坐标生成模型中普通序列可见性的完整分类
+    status: proved_every_finite_weighted_clopen_coordinate_family_on_compact_metrizable_zero_dimensional_targets
+    statement: 对非空紧可度量化零维空间K上的有限非负clopen坐标族，标记边—零权分离坐标—共同几何尾模型在嵌入像上的扩展阈值恰为tau(x)=sum_j a_j 1_{C_j}(x)，有限绝对误差层级为tau至多L。固定全部有限标记、截断零权分离坐标并在t=2^k采用尾部精确截止，得到普通序列S_k，其gap恒为tau(x)，故精确序列可见点恰为零阈值点，时间与值相对序列可见点均为全K；时间相对和值相对误差分别不超过S/2^k与S/(k+1+2^(-k))。下界由共尾子网进入有限激活坐标柱取得，不使用无限成本近似项。有限生成元不意味着有限状态空间，结论只针对嵌入像而非整个环境空间与K同胚。
+    document: 文档/分支01/定理/横超射线值的有限坐标序列可见性.md#2-b01-t190有限坐标模型中普通序列可见性的完整公式
+    witnesses:
+      - path: 见证/运输/branch01-finite-coordinate-sequence.json
+        sha256: 07fe3c69a49e999652281d4546a7a31eba29f8666b3c17c754b20c29dc6d9285
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T191
+    title: 有限坐标模型精确可见轨迹的clopen尖锐分类
+    status: proved_exactly_all_clopen_subsets_including_empty_whole_and_infinite_loci
+    statement: 在B01-T190模型中，目标上的精确普通序列可见轨迹等于K减去所有正权clopen坐标的有限并，因而必为clopen。反之，任意clopen子集Z的补集仍clopen，给补集配置正权即精确实现Z；在无限二叉积空间只允许基本柱时，由补集的紧性和开柱覆盖抽有限子覆盖。故可实现轨迹恰为全部clopen子集，空集、全空间和连续统基数轨迹均可出现。零权生成元可细分成员关系原子但不改变成本或可见轨迹，构造不唯一；不向非clopen目标、任意无限生成元或非可和输入外推。
+    document: 文档/分支01/定理/横超射线值的有限坐标序列可见性.md#3-b01-t191精确可见轨迹的-clopen-尖锐分类
+    witnesses:
+      - path: 见证/运输/branch01-finite-coordinate-sequence.json
+        sha256: 07fe3c69a49e999652281d4546a7a31eba29f8666b3c17c754b20c29dc6d9285
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T192
+    title: 已知尾界模下可和输入的解耦序列与可认证误差
+    status: proved_all_nonnegative_summable_inputs_with_certified_vanishing_tail_modulus
+    statement: 对非负可和权重及激活状态，令c_n为前n个激活权重和、P_n为前缀总权重，外部证书保证真实尾和至多R_n。构造S_{n,k}匹配前n个标记并在几何尾第k项截止，则w=c_n+k+2^(-k)、v=2^(-k)、G(2^k)=k+1+2^(-k)且d_{2^k}(S_{n,k})=c_n。真实阈值c满足c_n至多c至多c_n+R_n，故0至多c-d_{2^k}至多R_n；当n,k均趋于无穷且R_n趋于0时序列逐坐标收敛且绝对误差界趋于0。时间相对与值相对比值分别为c_n/2^k和c_n/(k+1+2^(-k))，并有前缀P_n界；对角n=k且已知总权重上界B时分别不超过B/2^k和B/(k+1+2^(-k))。全部状态具有时间与值相对普通序列可见性，零阈值状态由同一序列逐步精确实现；有限视图不被声称能自行验证无限尾界证书。
+    document: 文档/分支01/定理/横超射线值的可和尾界模.md#2-b01-t192解耦序列的精确恒等式与可认证误差
+    witnesses:
+      - path: 见证/运输/branch01-summable-tail-modulus.json
+        sha256: cab62258c6e6cc2cf4b492ab8355a2847c836c889f22c326ca6a7922920340f5
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T193
+    title: 带尾界有限视图的尖锐三分决策与边界不可判定性
+    status: proved_safe_three_way_decisions_with_eventual_off_boundary_stability_and_sharp_counterexamples
+    statement: 在B01-T192有限视图中，c_n+R_n至多L保证层级成员，c_n大于L保证非成员，c_n至多L小于c_n+R_n时当前视图必须保留undetermined。若R_n下降趋于0，则c小于L时最终稳定为member，c大于L时最终稳定为nonmember，边界c等于L不承诺最终决定。精确可见性规则为c_n大于0回答no，c_n等于R_n等于0回答yes，c_n等于0小于R_n回答undetermined。二进制几何正尾中，全零前缀可同时兼容零阈值与正阈值，首位激活且L等于1的前缀可同时兼容边界成员和严格越界状态，故未定是有限信息的尖锐限制而非实现懒惰。只知道可和性而无尾界时，任意固定前缀后可接任意大总质量可和尾，不存在统一有限视图误差界；不扩张到非可和输入或任意精确问题可判定。
+    document: 文档/分支01/定理/横超射线值的可和尾界模.md#3-b01-t193有限视图的尖锐三分决策
+    witnesses:
+      - path: 见证/运输/branch01-summable-tail-modulus.json
+        sha256: cab62258c6e6cc2cf4b492ab8355a2847c836c889f22c326ca6a7922920340f5
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T194
+    title: 非可和输入前缀-only决策的有效性与尖锐边界
+    status: proved_safe_prefix_decisions_eventual_negative_detection_and_no_single_view_finitude_or_infinity_certificate
+    statement: 对严格正权重且总权重发散的外部承诺模型，有限前缀只给激活成本下界c_n。c_n大于L可靠推出nonmember，c_n至多L只能保留undetermined；c_n大于0可靠推出精确可见no，c_n等于0只能保留undetermined。尾部全不激活与全激活分别给出有限阈值c_n和无限阈值兼容扩展，故单一有限视图既不能认证有限或无限真实阈值，也不能安全输出成员或精确可见yes。沿加密视图，严格越界与正阈值最终稳定可检测；c(s)无限当且仅当c_n(s)趋于无限，但这是整段流的下限无界刻画，不是有限时刻的无限证书。总权重发散不意味着每个状态阈值无限。
+    document: 文档/分支01/定理/横超射线值的非可和有效边界.md#2-b01-t194前缀-only决策的有效性与尖锐边界
+    witnesses:
+      - path: 见证/运输/branch01-nonsummable-validity.json
+        sha256: 46ae9068cabd8e5aa55f331ead374f21d27a001cff8f75125c9987c5f8d931a3
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T195
+    title: 非可和输入自适应相对可见性与固定截止表非一致性
+    status: proved_prefix_computable_one_over_n_relative_bounds_and_no_universal_input_independent_cutoff_schedule
+    statement: 令k_n=n+ceiling(n*c_n)，前缀截断—几何尾普通序列精确满足w=c_n+k_n+2^(-k_n)、v=2^(-k_n)及d_(2^k_n)=c_n，并逐坐标收敛到目标；时间与值相对比值均至多1/n。该界只涉及输入依赖时刻上的相对gap，不是c(s)-c_n的有限绝对误差界。固定对角k_n=n对单位权重全激活状态的值相对比值趋于1，对A_i=4^i全激活状态的时间相对比值趋于无限。更一般地，任意输入无关固定截止表若趋于无限，可取H_j=j(2^(k_nj)+k_nj+2)，令A_nj=H_j、其余权重为1并只激活特殊坐标，使两种比值在n_j处均至少j；若不趋于无限，单位权重有界子序列已否定一致性。因此自适应读取当前前缀成本不可由通用固定表替代。
+    document: 文档/分支01/定理/横超射线值的非可和有效边界.md#3-b01-t195自适应有限视图序列与固定表非一致性
+    witnesses:
+      - path: 见证/运输/branch01-nonsummable-validity.json
+        sha256: 46ae9068cabd8e5aa55f331ead374f21d27a001cff8f75125c9987c5f8d931a3
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T196
+    title: 有限模型复合的加法律与共同时间可见性输运
+    status: proved_finite_disjoint_union_composition_and_common_time_certificates
+    statement: 对边集两两不交的有限带权横超模型，其不交并复合的横超为各组件横超的笛卡尔积，成本逐项相加；固定同一时刻时，最优射线值与任意复合候选的gap均逐项相加，最优值有限时精确最优解按组件积分解，复合gap为零当且仅当每个组件gap为零。若各组件沿共同时间序列具有收敛到目标的候选，则复合候选收敛到积目标，精确最优性、有限绝对误差上极限、时间相对误差和值相对误差分别按和式、上极限不等式、和式及最优值加权和输运；有限组件时各组件值相对比值趋于零即推出复合比值趋于零。固定时刻最优解积公式不等于可见集的无条件积公式，任意独立可见时间序列不被声称能自动同步。
+    document: 文档/分支01/定理/横超射线值的模型复合与可见性输运.md#2-b01-t196共同时间上的可见性输运律
+    witnesses:
+      - path: 见证/运输/branch01-composition-visibility.json
+        sha256: 65387189390cd08e6346a4fd262a593f8dd9bd58920eb18e5febf6d83cc98aae
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T197
+    title: 标记边—几何尾模型的同步复合、可见轨迹与失步边界
+    status: proved_all_finite_compositions_with_nonnegative_real_marked_weights_and_common_prefix_cost_cutoff
+    statement: 对有限个各自带非负实标记权重和几何尾的组件，令共同前缀总成本为c_n，组件数为p，取k_n=n+ceiling(n*c_n)、t_n=2^(k_n)，则复合构造精确满足w=c_n+p(k_n+2^(-k_n))、v=p2^(-k_n)、F(t_n)=p(k_n+1+2^(-k_n))及d_(t_n)=c_n；构造在积拓扑中收敛，两种相对误差分别至多1/n与1/(pn)。目标积状态的扩展阈值等于各组件激活成本之和，有限绝对误差层级与精确可见轨迹分别由总成本至多L和等于零精确给出，全部目标积状态具有时间相对和值相对普通序列可见性。允许零权标记时，左胚判据只数正权激活支撑，无限零权激活不提供正成本余量。保留独立截止再改用最晚共同时间，可在时间相对误差仍趋于零时使值相对误差趋于无限；共同读取总前缀成本并采用共同截止可精确修复。该相对证书不是普遍绝对误差界，有限前缀不能认证完整真实阈值。
+    document: 文档/分支01/定理/横超射线值的模型复合与可见性输运.md#3-b01-t197标记边几何尾模型的同步复合
+    witnesses:
+      - path: 见证/运输/branch01-composition-visibility.json
+        sha256: 65387189390cd08e6346a4fd262a593f8dd9bd58920eb18e5febf6d83cc98aae
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T198
+    title: 共享节点无限路径覆盖的局部gap、扩展阈值、可见性与左胚
+    status: proved_connected_non_marker_path_cover_model_with_summable_shared_weights_and_arbitrary_nonnegative_increments
+    statement: 对由e_i={a_i,b_i}与f_i={b_i,a_(i+1)}构成的共享节点无限路径，节点成本分别为(C_i,0)与(C_i+D_i,0)，其中C_i非负可和、D_i任意非负，并接共同几何尾。零方向覆盖的逐块局部gap在y_i=0时为0，在x_i=y_i=1时为C_i+D_i，在x_i=0,y_i=1时为D_i；路径成本相对全a基准C恰为c(R)=sum_i h_i，最优射线值为C+G(t)。取前n块匹配目标、后缀回到基准及k_n=n+ceiling(n*c_n)的共同截止，精确有d_(2^k_n)=c_n，扩展阈值为c(R)，有限绝对误差层级为c(R)至多L，精确普通序列可见轨迹为c(R)=0，时间与值相对普通序列可见轨迹均为全部零方向路径覆盖且两种相对误差至多1/n。下界由固定有限路径前缀柱与局部gap非负性取得，不使用独立标记支撑。左胚由c小于L或c等于L且正局部gap块无限精确给出；有限正局部gap支撑达到者被固定有限块邻域隔离。
+    document: 文档/分支01/定理/横超射线值的非标记路径覆盖与混合复合.md#2-b01-t198阈值可见性和左胚
+    witnesses:
+      - path: 见证/运输/branch01-path-cover-visibility.json
+        sha256: 008144ee736242d7e686c310ee43707715651324f8891cb76cf0e54676d8b61a
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T199
+    title: 耦合二进制分支、标记／非标记混合复合与前缀-only尖锐边界
+    status: proved_continuous_injective_coupled_branch_and_finite_mixed_composition_with_sharp_prefix_limits
+    statement: 令s_0=0、y_i=s_i且x_i=0当且仅当s_(i-1)=s_i=1，则s到路径覆盖R_s的映射连续单射，且c(R_s)=sum_i s_i(D_i+(1-s_(i-1))C_i)，每个0到1连续段起点另支付C_i。C_i=2^(-i)、D_i=0时，0101与0011均含两个1但阈值分别为5/16与1/8，证明顺序和相邻关系进入真实成本。有限个旧标记组件与新路径组件混合复合时，读取总前缀成本并使用共同截止，精确有w(S_n)-sumC_alpha=c_n+p(k_n+2^(-k_n))、v(S_n)=p2^(-k_n)、F(t_n)-sumC_alpha=p(k_n+1+2^(-k_n))及d_(t_n)=c_n，两种相对界分别至多1/n与1/(pn)。路径前缀-only入口在c_n大于L时可靠输出nonmember、在c_n大于0时可靠输出精确可见no，其余保留undetermined；基准后缀和任意大或发散的未来局部gap给出兼容扩展，故单一有限视图不能认证成员、精确可见yes或真实阈值有限／无限。完整共享总权重的可和性是外部承诺，接口只输出相对基准的精确偏移、精确时间相对比值与利用C非负得到的值相对上界，不扩张到任意连通超图或任意非标记模型。
+    document: 文档/分支01/定理/横超射线值的非标记路径覆盖与混合复合.md#3-b01-t199耦合二进制分支与混合复合
+    witnesses:
+      - path: 见证/运输/branch01-path-cover-visibility.json
+        sha256: 008144ee736242d7e686c310ee43707715651324f8891cb76cf0e54676d8b61a
+    reads_target_coefficients: false
+    solver_used: false
+
+
+  - id: B01-T200
+    title: 兼容扩展观测的最强三值回答、细化保持与阈值区间判据
+    status: proved_strongest_sound_three_valued_semantics_with_refinement_preservation_and_sharp_interval_rules
+    statement: 设观测o的非空兼容目标集为E(o)，细化为兼容集包含。对任意性质P，所有兼容扩展满足P时回答yes、均不满足时回答no、其余回答undetermined，构成最强可靠三值回答；观测细化不会使已有yes或no反转。对扩展阈值tau，可靠下界ell与上界u给出ell大于L时nonmember、u至多L时member、ell大于0时精确可见no、u等于0时精确可见yes；若ell与u是全部兼容阈值的最小值和最大值，则这些区间规则与最强三值语义一致。仅外部假定的尾界只保证可靠性而不自动保证完备性，下界-only前缀仍不得认证成员或精确可见yes，有限构造的零gap不等于真实零阈值证书。
+    document: 文档/分支01/定理/横超射线值的统一观测理论与总验收.md#2-b01-t200最强可靠三值回答与细化保持
+    witnesses:
+      - path: 见证/运输/branch01-unified-observation-gateway.json
+        sha256: 4cab8bb23410e6fbd5446eeb0f6b2ab472a2d85e186bc325ad42343e407ca113
+    reads_target_coefficients: false
+    solver_used: false
+
+  - id: B01-T201
+    title: 九类原生入口的严格统一分派与第071—079轮只读总验收
+    status: proved_strict_schema_preserving_gateway_with_dual_endpoint_routes_and_nine_fresh_previous_witness_recomputations
+    statement: 统一请求schema严格包含schema、target_schema、payload，target_schema必须属于第071—079轮九种原生输入schema并等于载荷schema；任意深度重复JSON键、浮点和非有限常量均拒绝。统一结果保留完整原生结果、原生输出schema、规范散列、来源轮次、主张归属、信息类别和可适用时的层级／精确可见三值回答，非层级查询明确为not_applicable。主端与独立端分别通过九套冻结主算法和独立算法复算，九种路由与8类非法输入结果一致；总验收核对九份封版摘要、18份原生主／独立模块，并逐字节新鲜重建九份唯一见证，覆盖B01-T182至B01-T199。第071、072轮使用既有witness_payload外层，第073—079轮直接比较完整审计对象；统一入口不声称任意模型分类，不把有限前缀提升为无限证书。
+    document: 文档/分支01/定理/横超射线值的统一观测理论与总验收.md#3-b01-t201严格统一分派与原生结果保留
+    witnesses:
+      - path: 见证/运输/branch01-unified-observation-gateway.json
+        sha256: 4cab8bb23410e6fbd5446eeb0f6b2ab472a2d85e186bc325ad42343e407ca113
     reads_target_coefficients: false
     solver_used: false
