@@ -168,9 +168,9 @@ class Branch01Round032Test(unittest.TestCase):
                 branch.make_witness(path)
             self.assertEqual(path.read_bytes(), first)
         registry = yaml.safe_load(REGISTRY.read_text(encoding="utf-8"))
-        self.assertEqual(registry["snapshot"]["through_round"], 50)
-        self.assertEqual(registry["snapshot"]["claim_count"], 142)
-        self.assertEqual(len(registry["claims"]), 142)
+        self.assertEqual(registry["snapshot"]["through_round"], 80)
+        self.assertEqual(registry["snapshot"]["claim_count"], 201)
+        self.assertEqual(len(registry["claims"]), 201)
         self.assertTrue(registry["snapshot"][
             "gaussian_finite_root_family_uniform_finite_prefix_classified"])
         self.assertTrue(registry["snapshot"]["gaussian_minimal_family_onset_classified"])

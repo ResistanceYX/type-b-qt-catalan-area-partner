@@ -215,9 +215,9 @@ class Branch01Round020Test(unittest.TestCase):
             with self.assertRaises(branch.VerificationError):
                 branch.verify_witness(path)
         registry = yaml.safe_load(REGISTRY.read_text(encoding="utf-8"))
-        self.assertEqual(registry["snapshot"]["through_round"], 50)
-        self.assertEqual(registry["snapshot"]["claim_count"], 142)
-        self.assertEqual(len(registry["claims"]), 142)
+        self.assertEqual(registry["snapshot"]["through_round"], 80)
+        self.assertEqual(registry["snapshot"]["claim_count"], 201)
+        self.assertEqual(len(registry["claims"]), 201)
         self.assertTrue(registry["snapshot"]["second_independent_model_classified"])
         self.assertTrue(registry["snapshot"]["second_independent_model_migration_completed"])
         for key in ("geometric_root_variational_law_proved",
@@ -253,6 +253,13 @@ class Branch01Round020Test(unittest.TestCase):
             (89, ROUND22_WITNESS_SHA256), (90, ROUND23_WITNESS_SHA256), (92, ROUND24_WITNESS_SHA256), (94, ROUND25_WITNESS_SHA256), (96, "5a3bf35726e0c7147cc86e54b774adda34d35f8ca19a8e08a043323f62127568"), (98, "fd573aaba131adaaf208fe43300c4763c18b169f961fed8ee9e8f7e042a8bdb4"), (100, "2028c03605edf1e32eaf6991d73598ebe69424725c6c68af0afdb9f0a4236c67"), (102, "87c4c0bd489919bd267dbbee3f5a3db3f523f45ae3c8fb63e70ed985be895f04"), (104, "494150db07d5c8765df448dfe9653fd3886fe772371968f3c25fc70dea6911c2"), (105, "fb18b21d502bf4957ad88d25aba07ae015970962e3a79aca39d33a4d05dfa093"), (106, "48e2a295d569a21a4521f0c97a7027af47fa4b2270b129fdd23c44eb33e59ca5"), (107, "85c8d7a88c4fc57284024abe7a6c1679c795bd640598f2b3d5d0796f7f1846cc"), (109, "1d70021351e90d610481bc1b3b9c80971ae9c8aba63a0904abfdf1af482504b9"), (111, "56b518bfe533f13b756bbb45297f4e323310345fbbd679d178ec34542f85bdc5"), (113, "afb3c38a3ca36fb61b843b5ba696c6ff2e1ae72c2cad0619b82be833828cd00d"), (116, "ea88e3084f6f1b0801f7f171e4c4cb563ccf1bcd730c4d5670e6a6b5f1178933"), (118, "a451cc94e6ce50023faa5b147b2082513ef18ce1735a76ab2cb337321f86fd08"), (120, "2e7fe22f68f66502a3c8962bad2300110c8d8925e9f13528ad27b78dd3cd1e22"), (122, "1671a4aff8cac135034019f8c4c9f8904cb04b0d4ab4644aaf940bc0e4db3346"), (124, "132ce2cf3d3a0a3e6e8cda82131df7e22dcfbaa51495ac3bed83ef385e7f55b9"), (126, "80d5ae5bd3843eed3432ad0ab25f7d21cef34f7d49666338ef3673e5247370a3"), (128, "4206efe30163c298934b46bb1a25bb9c75ffc299f90ee0baefc7584a6d55dd59"), (130, "f7143b04623cc3ced66c8e56b142566354c94050b3c41f4678810b84b8e0a3af"), (132, "9c07be33ee04abd58185ce7435e07d0551bca34e983d29299e5c110f0c75807c"), (134, "3ab9aed05ab11116dd177453b25555a72ce14300b85c797ef9c70a3d2f6172c8"), (136, "1d12b67f86ebc22f63e7bed58cfdfdb3c7bc88ddea57615aa9062792b93b89e2"), (138, "4ad4917d654254053a4f73e58a301ad39afede1f77b0ee4f16659659e0af8479"),
             (140, "2eac1683f53d63d7b16b944364d6d7f5e14d02bc204338f647d6c1dc7d507f53"),
             (142, "485ae972b0d9172b3b8f5c186761da4176fd73ffa90923802fbdd67cd277d153"),
+            (144, "d0523268adbafd6a95f1f8bddec604da670b94f35d3fe2708bcd9959161f5389"),
+            (146, "d88e5c460a1f0fd4317e9d7d67e96f55e205f0d34472ba9f7caba2fd11a0d22f"),
+            (148, "8445a5c189685232ea760682aeda36d281f7ba09e3a1743a483dfe1cc13b9c4a"),
+            (150, "75da8a36262f7545ece625ffd2025759859c787cc74724827a8805fe0e67603f"),
+            (152, "d6949e4cbfef8ac7189a5319a053303460e54b7dbbdab97bc2c504fdce4d3758"),
+            (154, "520fb83f09c585c082a926b112bddad389fa0f7ad751997ea689b15f6db0de3b"),
+            (156, "5d857da37928b40166f26a3d53fed0da2316a0e5277ef1de2e0f0304920b3508"), (158, "af0ac8586e757bf327e0da7cd41c317de8f4cda8e624bf5cfcb2e27980173701"), (160, "2517501bee2fc73eceed25c01655925f4fac443aff5c9f211778857ecfb3535e"), (162, "36c56fa3f48b66a0253fafab9f79cb2549b474e90a3032802758022d910b45ec"), (164, "50a3751fcf488e892cea2ced043f20c6fa35fe7b90318539dca9bd90b1ead8fb"), (166, "83d06cb7dcb5428dd55fb8411684229c41540198b02633e6f9a76d5ed134a018"), (168, "ab96dde2f54840ff107319e192f8a9760e077090a258a0073acca60a3ef893e9"), (171, "843e159a5ab563456a3047766bfb47cdf6d1bf996b3a45e4a951e9b56aa8bdaf"), (173, "64fa1083daba3fff1113795ba5a71221c56d1ad41fab6dd9bb593c43c2e516ef"), (175, "21bbb8f18d6e1c05b70e315db642306d73a5daf2c24fa2b612193817cce0dd7d"), (177, "53c3dda3f22ac8b29f5161470deae8f92b45cc4dbd64fc12b0adcb9512dda8bb"), (179, "09e34ae69dfe4e7caebd91b11a55c3f6bd05dd041238e65798efb3b027d3f7d2"), (181, "02e275e1c4e66fa2c93faa2a24b90928f53d23bda16c5f5b6c755d8051272135"), (183, "a0253e777b6975c16263e6b3e19bfa4816035a40f73d489934da5c31ac10cb62"), (185, "6560d02e3adde5ff48d618a3b130d07477aef02664b06bdc095fca21bb23f254"), (187, "074b302792ff70c02329d3ecbdc1d89979ade58f3c17c23ebb7503eeb5da3c73"), (189, "42ea0c37092a2e63210c42961db0e74b171883eb2d155a3f9e874ce228c5a5ea"), (191, "07fe3c69a49e999652281d4546a7a31eba29f8666b3c17c754b20c29dc6d9285"), (193, "cab62258c6e6cc2cf4b492ab8355a2847c836c889f22c326ca6a7922920340f5"), (195, "46ae9068cabd8e5aa55f331ead374f21d27a001cff8f75125c9987c5f8d931a3"), (197, "65387189390cd08e6346a4fd262a593f8dd9bd58920eb18e5febf6d83cc98aae"), (199, "008144ee736242d7e686c310ee43707715651324f8891cb76cf0e54676d8b61a"), (201, "4cab8bb23410e6fbd5446eeb0f6b2ab472a2d85e186bc325ad42343e407ca113"),
         )
         for index, claim in enumerate(registry["claims"], 1):
             self.assertEqual(claim["id"], f"B01-T{index:03d}")

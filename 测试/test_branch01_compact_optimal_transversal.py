@@ -204,8 +204,8 @@ class Branch01Round047CompactOptimalTransversalTests(unittest.TestCase):
         self.assertIsNone(payload["previous_round_commit"])
         self.assertEqual(payload["result"], self.primary)
         registry = REGISTRY.read_text(encoding="utf-8")
-        self.assertIn("through_round: 50", registry)
-        self.assertIn("claim_count: 142", registry)
+        self.assertIn("through_round: 80", registry)
+        self.assertIn("claim_count: 201", registry)
         for claim in ("B01-T135", "B01-T136"):
             self.assertEqual(registry.count("id: " + claim + "\n"), 1)
         self.assertEqual(sha256(ROUND046_MODULE),

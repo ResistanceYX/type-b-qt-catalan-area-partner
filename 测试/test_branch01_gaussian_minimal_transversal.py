@@ -45,8 +45,8 @@ class Round037MinimalTransversalTests(unittest.TestCase):
         self.assertEqual(payload["previous_round_witness_sha256"], sha256(PREVIOUS_WITNESS))
         self.assertIsNone(payload["previous_round_commit"])
         self.assertEqual(payload["result"], self.primary)
-        self.assertIn("through_round: 50", REGISTRY.read_text(encoding="utf-8"))
-        self.assertIn("claim_count: 142", REGISTRY.read_text(encoding="utf-8"))
+        self.assertIn("through_round: 80", REGISTRY.read_text(encoding="utf-8"))
+        self.assertIn("claim_count: 201", REGISTRY.read_text(encoding="utf-8"))
         registry = REGISTRY.read_text(encoding="utf-8")
         for claim in ("B01-T114", "B01-T115", "B01-T116"):
             self.assertEqual(registry.count("id: " + claim + "\n"), 1)
