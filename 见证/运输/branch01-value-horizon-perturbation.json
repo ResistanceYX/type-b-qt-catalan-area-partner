@@ -1,0 +1,81 @@
+{
+  "claim_ids": [
+    "B01-T143",
+    "B01-T144"
+  ],
+  "claims": [
+    "For an arbitrary nonempty ground set and fixed timed hypergraph with nonempty finite actual edges, let the base optimum be finite. If S is a strict-cost witness with blocking time at least T and gap delta, every perturbation of ell-one distance strictly below delta/2 keeps S strictly cheaper than the perturbed global optimum, so its beta remains at least T. Consequently beta and the value horizon are lower semicontinuous under ell-one convergence, and infinite base beta forces perturbed beta to diverge to infinity. A strictly positive minimum cost gap on non-global transversals at the first stable prefix gives local constancy; this positive-gap condition is sufficient, not asserted necessary.",
+    "For arbitrary integer B>=0, arbitrary R>B, and arbitrary positive real a,epsilon, the singleton-edge chain with layer {m} at time m and base weight a only at coordinate B has beta=B and value a. Adding epsilon only at coordinate R changes beta to R and the value to a+epsilon. Adding epsilon/2^j at every coordinate B+j, j>=1, has ell-one distance epsilon and changes beta to infinity while the value remains a+epsilon. Thus arbitrarily small ell-one perturbations can cause arbitrary finite delays or finite-to-infinite jumps, ruling out upper semicontinuity even though the optimal value remains Lipschitz."
+  ],
+  "construction_boundary": "Only proof-derived neighborhood bounds and arbitrary-parameter singleton-chain certificates are constructed. Finite timed presentations, subsets, weights, directions, and prefix optimizations are separately named audits. No saved target, solver, witness fitting, or coefficient search is used; infinite tails are symbolic and are never enumerated.",
+  "independent_verifier": "测试/只读分支01第051轮最优值截断扰动验证.py",
+  "main_module": "src/typeb/transport/branch01_value_horizon_perturbation.py",
+  "no_git_metadata": "NO_GIT_METADATA: local commit not performed",
+  "previous_round_commit": null,
+  "previous_round_witness": "见证/运输/branch01-transversal-directional-derivative.json",
+  "previous_round_witness_sha256": "485ae972b0d9172b3b8f5c186761da4176fd73ffa90923802fbdd67cd277d153",
+  "result": {
+    "finite_perturbation_audit": {
+      "base_direction_pair_count": 41544,
+      "base_horizon_distribution": {
+        "1": 23922,
+        "2": 11280,
+        "3": 6342
+      },
+      "direct_state_build_count": 62220,
+      "finite_enumeration_replaces_general_proof": false,
+      "full_prefix_constancy_check_count": 32940,
+      "full_prefix_pair_count": 32940,
+      "late_witness_check_count": 30336,
+      "late_witness_denominator_max": 9,
+      "late_witness_direction_pair_count": 17622,
+      "late_witness_prefix_value_check_count": 23964,
+      "presentation_count": 520,
+      "strict_gap_local_constancy_check_count": 684,
+      "strict_gap_pair_count": 684,
+      "value_lipschitz_check_count": 23964,
+      "violation_count": 0,
+      "zero_gap_pair_count": 7920
+    },
+    "one_sided_stability_theorem": {
+      "all_actual_edges_nonempty_and_finite": true,
+      "arbitrary_nonempty_ground_set": true,
+      "arbitrary_nonnegative_real_weights_with_finite_optimum": true,
+      "beta_and_value_horizon_lower_semicontinuous": true,
+      "ell_one_perturbations": true,
+      "infinite_base_beta_forces_perturbed_beta_to_infinity": true,
+      "late_witness_strict_distance_rule": "delta/2",
+      "optimal_value_continuity_implies_horizon_continuity": false,
+      "positive_first_stable_prefix_gap_gives_local_constancy": true,
+      "positive_gap_claimed_necessary": false
+    },
+    "scope": {
+      "nonaffine_eventual_rank_classified": false,
+      "optimal_set_horizon_stability_classified": false,
+      "original_ballot_problem_solved": false,
+      "uniform_algorithm_for_arbitrary_infinite_inputs": false
+    },
+    "single_point_chain_boundary": {
+      "all_edges_are_singletons": true,
+      "arbitrary_base_beta_and_larger_finite_target": true,
+      "finite_to_infinite_jump_with_summable_tail": true,
+      "mechanism": "late strict-cost witnesses and vanishing positive tail gaps",
+      "upper_semicontinuity_fails": true
+    },
+    "symbolic_jump_audit": {
+      "arbitrarily_small_positive_ell_one_distance": true,
+      "arbitrary_base_and_target_parameters": true,
+      "finite_jump_certificate_count": 4,
+      "finite_jump_prefix_row_count": 15,
+      "infinite_jump_certificate_count": 3,
+      "infinite_jump_prefix_row_count": 11,
+      "maximum_audited_finite_beta_jump": 5,
+      "optimal_value_remains_lipschitz": true,
+      "violation_count": 0
+    },
+    "violation_count": 0
+  },
+  "round": 51,
+  "schema": "typeb.branch01.value-horizon-perturbation.witness.v1",
+  "theorem": "文档/分支01/定理/计时横超最优值截断的权重扰动.md"
+}

@@ -1,0 +1,405 @@
+{
+  "claim_ids": [
+    "B01-T153",
+    "B01-T154"
+  ],
+  "claims": [
+    "On an arbitrary nonempty ground set with finite actual edges and extended nonnegative costs, assume one transversal has both finite base and direction costs. Every finite-time optimum and the global direction optimum lambda are attained. Put beta equal to the infimum of base costs on direction-optimal transversals, allowing infinity. The defect G(t)=F(t)-lambda*t is nonnegative and nondecreasing, and its exact extended limit is beta: monotonicity follows by inserting a t-optimal transversal at an earlier time, while a compact subnet rules out a finite limit below beta, including when beta is infinite. If beta is finite then 0<=G(t)<=beta, G increases to beta, the affine line lambda*t+beta is the exact asymptote, and both one-sided derivatives tend to lambda. In general both derivatives tend to the actual slope L=lim F(t)/t>=lambda. Ell-one base and direction data imply finite beta without any finite essential basis.",
+    "On disjoint pair edges set w(a_n)=v(a_n)=2^(-n-1), w(b_n)=1 and v(b_n)=0. The all-left transversal makes every finite-time value finite and attainable, v is ell-one but w is not, and F(t) is the sum of min((1+t)2^(-n-1),1). The unique direction-optimal transversal is all-right, so lambda=0 but beta=infinity. For every N, t>=2^N-1 gives F(t)>=N, while F(t)<=N+(1+t)2^(-N) gives F(t)/t tending to zero. Thus the actual and global direction slopes agree at zero yet the defect diverges and no finite intercept exists. Cutoff transversals have finite base cost K+2^(-K) and direction cost 2^(-K), explaining the nonattainment exactly."
+  ],
+  "construction_boundary": "Only proof-derived finite-line horizons, pair formulas, prefix bands and geometric cutoff certificates are constructed. Finite hypergraphs and finite binary transversals are separately named audits. Infinite sets are not enumerated. No saved target, solver, witness fitting, or coefficient search is used; arbitrary ground sets and extended real weights remain covered by the general proof.",
+  "independent_verifier": "测试/只读分支01第056轮渐近线验证.py",
+  "main_module": "src/typeb/transport/branch01_asymptotic_transversal_line.py",
+  "no_git_metadata": "NO_GIT_METADATA: local commit not performed",
+  "previous_round_commit": null,
+  "previous_round_witness": "见证/运输/branch01-countable-kink-realization.json",
+  "previous_round_witness_sha256": "d6949e4cbfef8ac7189a5319a053303460e54b7dbbdab97bc2c504fdce4d3758",
+  "result": {
+    "exact_asymptotic_defect": {
+      "arbitrary_nonempty_ground_set": true,
+      "defect_limit_equals_direction_optimal_base_infimum": true,
+      "defect_nonnegative_and_nondecreasing": true,
+      "ell_one_base_and_direction_imply_finite_intercept": true,
+      "every_finite_time_optimum_attained": true,
+      "extended_infinite_intercept_covered": true,
+      "extended_nonnegative_weights_allowed": true,
+      "finite_actual_edges": true,
+      "finite_essential_basis_required": false,
+      "finite_intercept_gives_exact_affine_asymptote": true,
+      "finite_intercept_implies_actual_slope_equals_global_direction_optimum": true,
+      "finite_time_asymptote_activation_claimed_in_general": false,
+      "global_direction_optimum_attained": true,
+      "infinite_intercept_forces_defect_to_diverge": true,
+      "one_sided_derivatives_converge_to_actual_slope": true,
+      "one_transversal_with_both_costs_finite_required": true
+    },
+    "finite_transversal_audit": {
+      "asymptotic_active_set_check_count": 16656,
+      "asymptotic_derivative_check_count": 16656,
+      "asymptotic_value_check_count": 16656,
+      "defect_bound_check_count": 49960,
+      "defect_order_check_count": 41632,
+      "direction_optimal_transversal_total": 14498,
+      "empty_hypergraph_count": 3,
+      "finite_enumeration_replaces_general_proof": false,
+      "finite_value_check_count": 49960,
+      "hypergraph_count": 138,
+      "intercept_optimal_transversal_total": 11051,
+      "late_horizon_rule": "n+1 and n+2 for integer binary finite targets",
+      "multiple_direction_optimum_instance_count": 4214,
+      "multiple_intercept_optimum_instance_count": 2249,
+      "positive_direction_optimum_instance_count": 5302,
+      "positive_intercept_instance_count": 5520,
+      "ratio_lower_bound_check_count": 41632,
+      "ratio_order_check_count": 33304,
+      "transversal_total": 23900,
+      "universe_size_total": 6,
+      "universe_sizes": [
+        1,
+        2,
+        3
+      ],
+      "violation_count": 0,
+      "weight_alphabet": [
+        0,
+        1
+      ],
+      "weighted_instance_count": 8328
+    },
+    "infinite_intercept_boundary": {
+      "actual_slope_equals_global_direction_optimum_zero": true,
+      "all_actual_edges_have_size_two": true,
+      "base_is_ell_one": false,
+      "direction_is_ell_one": true,
+      "every_finite_time_value_finite_and_attained": true,
+      "finite_affine_asymptote_at_global_direction_slope_exists": false,
+      "unique_direction_optimum_has_infinite_base_cost": true,
+      "value_diverges_despite_zero_asymptotic_slope": true
+    },
+    "scope": {
+      "arbitrary_concave_function_representation_classified": false,
+      "complete_optimal_set_horizon_stability_classification": false,
+      "finite_enumeration_replaces_general_proof": false,
+      "nonaffine_eventual_rank_classified": false,
+      "original_ballot_problem_solved": false,
+      "other_infinite_root_growth_scales_classified": false,
+      "uniform_algorithm_for_arbitrary_infinite_inputs": false
+    },
+    "single_edge_and_pair_audit": {
+      "geometric_pair_certificate_count": 5,
+      "geometric_pair_certificates": [
+        {
+          "asymptotic_intercept": "10/3",
+          "direction_optimum": "0",
+          "eventual_asymptote_attained": true,
+          "infinite_set_enumerated": false,
+          "phase_endpoint": "left",
+          "phase_horizon": 1,
+          "phase_time": "1/2",
+          "phase_value": "17/6",
+          "q": "2",
+          "strict_gap_to_asymptote": "1/2",
+          "unique_direction_optimal_transversal": "all_right"
+        },
+        {
+          "asymptotic_intercept": "10/3",
+          "direction_optimum": "0",
+          "eventual_asymptote_attained": true,
+          "infinite_set_enumerated": false,
+          "phase_endpoint": "left",
+          "phase_horizon": 5,
+          "phase_time": "1/32",
+          "phase_value": "3167/1536",
+          "q": "2",
+          "strict_gap_to_asymptote": "651/512",
+          "unique_direction_optimal_transversal": "all_right"
+        },
+        {
+          "asymptotic_intercept": "24/5",
+          "direction_optimum": "0",
+          "eventual_asymptote_attained": true,
+          "infinite_set_enumerated": false,
+          "phase_endpoint": "left",
+          "phase_horizon": 3,
+          "phase_time": "8/27",
+          "phase_value": "4597/1215",
+          "q": "3/2",
+          "strict_gap_to_asymptote": "247/243",
+          "unique_direction_optimal_transversal": "all_right"
+        },
+        {
+          "asymptotic_intercept": "55/24",
+          "direction_optimum": "0",
+          "eventual_asymptote_attained": true,
+          "infinite_set_enumerated": false,
+          "phase_endpoint": "left",
+          "phase_horizon": 4,
+          "phase_time": "1/625",
+          "phase_value": "2347499/1875000",
+          "q": "5",
+          "strict_gap_to_asymptote": "81224/78125",
+          "unique_direction_optimal_transversal": "all_right"
+        },
+        {
+          "asymptotic_intercept": "44/7",
+          "direction_optimum": "0",
+          "eventual_asymptote_attained": true,
+          "infinite_set_enumerated": false,
+          "phase_endpoint": "left",
+          "phase_horizon": 6,
+          "phase_time": "729/4096",
+          "phase_value": "136748077/29360128",
+          "q": "4/3",
+          "strict_gap_to_asymptote": "6828757/4194304",
+          "unique_direction_optimal_transversal": "all_right"
+        }
+      ],
+      "previous_round_claim_reproved_as_new": false,
+      "previous_round_claim_used_only_as_application": true,
+      "single_edge_certificate_count": 5,
+      "single_edge_certificates": [
+        {
+          "activation_horizon": "3",
+          "asymptotic_intercept": "4",
+          "direction_optimum": "0",
+          "exact_line_at_and_after_horizon": true,
+          "intercepts": [
+            "0",
+            "1",
+            "4"
+          ],
+          "slopes": [
+            "3",
+            "1",
+            "0"
+          ],
+          "strict_horizon": "4",
+          "witness_index": 2
+        },
+        {
+          "activation_horizon": "0",
+          "asymptotic_intercept": "0",
+          "direction_optimum": "1",
+          "exact_line_at_and_after_horizon": true,
+          "intercepts": [
+            "2",
+            "0",
+            "5"
+          ],
+          "slopes": [
+            "1",
+            "1",
+            "1"
+          ],
+          "strict_horizon": "1",
+          "witness_index": 1
+        },
+        {
+          "activation_horizon": "3/2",
+          "asymptotic_intercept": "3",
+          "direction_optimum": "0",
+          "exact_line_at_and_after_horizon": true,
+          "intercepts": [
+            "3",
+            "1",
+            "4",
+            "0"
+          ],
+          "slopes": [
+            "0",
+            "2",
+            "2",
+            "2"
+          ],
+          "strict_horizon": "5/2",
+          "witness_index": 0
+        },
+        {
+          "activation_horizon": "0",
+          "asymptotic_intercept": "0",
+          "direction_optimum": "0",
+          "exact_line_at_and_after_horizon": true,
+          "intercepts": [
+            "0"
+          ],
+          "slopes": [
+            "0"
+          ],
+          "strict_horizon": "1",
+          "witness_index": 0
+        },
+        {
+          "activation_horizon": "16/15",
+          "asymptotic_intercept": "7/5",
+          "direction_optimum": "1/2",
+          "exact_line_at_and_after_horizon": true,
+          "intercepts": [
+            "1/3",
+            "5/2",
+            "7/5"
+          ],
+          "slopes": [
+            "3/2",
+            "1/2",
+            "1/2"
+          ],
+          "strict_horizon": "31/15",
+          "witness_index": 2
+        }
+      ],
+      "violation_count": 0
+    },
+    "symbolic_infinite_intercept_audit": {
+      "actual_asymptotic_slope": "0",
+      "asymptotic_intercept": "infinity",
+      "base_is_ell_one": false,
+      "cutoff_certificate_count": 5,
+      "cutoff_certificates": [
+        {
+          "base_cost": "1",
+          "base_cost_diverges_symbolically": true,
+          "base_cost_finite": true,
+          "cutoff": 0,
+          "direction_cost": "1",
+          "direction_cost_positive": true,
+          "direction_cost_tends_to_zero_symbolically": true,
+          "infinite_set_enumerated": false
+        },
+        {
+          "base_cost": "3/2",
+          "base_cost_diverges_symbolically": true,
+          "base_cost_finite": true,
+          "cutoff": 1,
+          "direction_cost": "1/2",
+          "direction_cost_positive": true,
+          "direction_cost_tends_to_zero_symbolically": true,
+          "infinite_set_enumerated": false
+        },
+        {
+          "base_cost": "9/4",
+          "base_cost_diverges_symbolically": true,
+          "base_cost_finite": true,
+          "cutoff": 2,
+          "direction_cost": "1/4",
+          "direction_cost_positive": true,
+          "direction_cost_tends_to_zero_symbolically": true,
+          "infinite_set_enumerated": false
+        },
+        {
+          "base_cost": "161/32",
+          "base_cost_diverges_symbolically": true,
+          "base_cost_finite": true,
+          "cutoff": 5,
+          "direction_cost": "1/32",
+          "direction_cost_positive": true,
+          "direction_cost_tends_to_zero_symbolically": true,
+          "infinite_set_enumerated": false
+        },
+        {
+          "base_cost": "49153/4096",
+          "base_cost_diverges_symbolically": true,
+          "base_cost_finite": true,
+          "cutoff": 12,
+          "direction_cost": "1/4096",
+          "direction_cost_positive": true,
+          "direction_cost_tends_to_zero_symbolically": true,
+          "infinite_set_enumerated": false
+        }
+      ],
+      "direction_is_ell_one": true,
+      "direction_optimal_base_cost": "infinity",
+      "finite_prefixes_replace_general_proof": false,
+      "finite_ray_feasible_by_all_left": true,
+      "global_direction_optimum": "0",
+      "infinite_sets_enumerated": false,
+      "maximum_saturation_horizon": 8,
+      "one_sided_derivatives_tend_to_zero": true,
+      "pair_edge_rule": "w(a_n)=v(a_n)=2^(-n-1), w(b_n)=1, v(b_n)=0",
+      "prefix_direct_check_count": 30,
+      "saturation_certificate_count": 8,
+      "saturation_certificates": [
+        {
+          "band_width": "1",
+          "first_n_terms_saturated": true,
+          "horizon": 1,
+          "ratio_upper_bound": "2",
+          "time": "1",
+          "value_lower_bound": "1",
+          "value_upper_bound": "2"
+        },
+        {
+          "band_width": "1",
+          "first_n_terms_saturated": true,
+          "horizon": 2,
+          "ratio_upper_bound": "1",
+          "time": "3",
+          "value_lower_bound": "2",
+          "value_upper_bound": "3"
+        },
+        {
+          "band_width": "1",
+          "first_n_terms_saturated": true,
+          "horizon": 3,
+          "ratio_upper_bound": "4/7",
+          "time": "7",
+          "value_lower_bound": "3",
+          "value_upper_bound": "4"
+        },
+        {
+          "band_width": "1",
+          "first_n_terms_saturated": true,
+          "horizon": 4,
+          "ratio_upper_bound": "1/3",
+          "time": "15",
+          "value_lower_bound": "4",
+          "value_upper_bound": "5"
+        },
+        {
+          "band_width": "1",
+          "first_n_terms_saturated": true,
+          "horizon": 5,
+          "ratio_upper_bound": "6/31",
+          "time": "31",
+          "value_lower_bound": "5",
+          "value_upper_bound": "6"
+        },
+        {
+          "band_width": "1",
+          "first_n_terms_saturated": true,
+          "horizon": 6,
+          "ratio_upper_bound": "1/9",
+          "time": "63",
+          "value_lower_bound": "6",
+          "value_upper_bound": "7"
+        },
+        {
+          "band_width": "1",
+          "first_n_terms_saturated": true,
+          "horizon": 7,
+          "ratio_upper_bound": "8/127",
+          "time": "127",
+          "value_lower_bound": "7",
+          "value_upper_bound": "8"
+        },
+        {
+          "band_width": "1",
+          "first_n_terms_saturated": true,
+          "horizon": 8,
+          "ratio_upper_bound": "3/85",
+          "time": "255",
+          "value_lower_bound": "8",
+          "value_upper_bound": "9"
+        }
+      ],
+      "unique_direction_optimal_transversal": "all_right",
+      "value_band_check_count": 40,
+      "value_diverges": true,
+      "value_over_time_tends_to_zero": true,
+      "violation_count": 0
+    },
+    "violation_count": 0
+  },
+  "round": 56,
+  "schema": "typeb.branch01.asymptotic-transversal-line.witness.v1",
+  "theorem": "文档/分支01/定理/横超射线值的精确渐近线与无限截距边界.md"
+}

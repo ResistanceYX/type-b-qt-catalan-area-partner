@@ -1,0 +1,101 @@
+{
+  "claim_ids": [
+    "B01-T149",
+    "B01-T150"
+  ],
+  "claims": [
+    "On an arbitrary nonempty ground set, let every actual edge be nonempty and finite and suppose the global essential basis is finite. Its finite union supports the full inclusion-minimal transversal basis, which is finite and Sperner-bounded. For arbitrary nonnegative real weights, the optimum is the minimum of the finite core linear forms, every optimal solution is a zero-weight expansion of one of the finitely many optimal cores, and conversely. For every nonnegative ell-one direction, the right derivative is the minimum direction cost on these optimal cores; under bilateral admissibility the left derivative is their maximum, so two-sided differentiability is equivalent to constancy on the finite optimal cores. No uniform algorithm for arbitrary infinite inputs is claimed.",
+    "For arbitrary real q>1, use disjoint pair edges {a_n,b_n}, base costs q^(-n) and q^(-n)+q^(-2n), and direction costs q^(-n),0. All edges have size two and both base weights and direction are ell-one. The value along the ray has genuine breakpoints t_n=q^(-n) accumulating at zero; on [q^(-N),q^(1-N)] it is A+B*q^(-2N)+s_N*t with A=q/(q-1), B=q^2/(q^2-1), and s_N=sum_{n<N}q^(-n). Adjacent slopes differ by q^(-N)>0. The base right derivative is nevertheless the finite value A. Thus finite edges, ell-one data, and a finite derivative do not give a finite-piece affine representation without a finite essential basis."
+  ],
+  "construction_boundary": "Only the proof-derived recursive core construction on explicit finite essential bases and arbitrary-q,N phase certificates are used. Finite hypergraphs, subsets, weights, directions and the fixed secant are separately named audits. No saved target, solver, witness fitting, or coefficient search is used; arbitrary ground sets and arbitrary real q remain covered by the general proofs.",
+  "independent_verifier": "测试/只读分支01第054轮有限核心分段值验证.py",
+  "main_module": "src/typeb/transport/branch01_finite_core_piecewise_value.py",
+  "no_git_metadata": "NO_GIT_METADATA: local commit not performed",
+  "previous_round_commit": null,
+  "previous_round_witness": "见证/运输/branch01-essential-gap-semicontinuity.json",
+  "previous_round_witness_sha256": "8445a5c189685232ea760682aeda36d281f7ba09e3a1743a483dfe1cc13b9c4a",
+  "result": {
+    "finite_core_piecewise_audit": {
+      "bilateral_core_maximum_check_count": 27948,
+      "bilateral_direction_count": 27948,
+      "bilateral_kink_direction_count": 1820,
+      "bilateral_smooth_direction_count": 26128,
+      "core_basis_total": 181,
+      "direction_pair_count": 93978,
+      "empty_essential_basis_hypergraph_count": 3,
+      "finite_core_value_check_count": 3534,
+      "finite_enumeration_replaces_general_proof": false,
+      "hypergraph_count": 138,
+      "maximum_core_basis_size": 3,
+      "maximum_optimal_core_count": 3,
+      "optimal_core_total": 3888,
+      "optimal_minimizer_total": 5140,
+      "optimal_zero_closure_check_count": 3534,
+      "perturbed_affine_value_check_count": 93978,
+      "positive_secant": "1/7",
+      "redundant_edge_hypergraph_count": 112,
+      "right_core_minimum_check_count": 93978,
+      "sperner_bound_check_count": 138,
+      "universe_sizes": [
+        1,
+        2,
+        3
+      ],
+      "violation_count": 0,
+      "weighted_instance_count": 3534,
+      "weights_and_directions_audited": [
+        0,
+        1,
+        2
+      ],
+      "zero_expansion_maximum_check_count": 93978
+    },
+    "finite_core_piecewise_theorem": {
+      "all_actual_edges_nonempty_and_finite": true,
+      "all_optimal_solutions_are_zero_weight_expansions_of_finite_optimal_cores": true,
+      "arbitrary_nonempty_ground_set": true,
+      "arbitrary_nonnegative_real_weights_and_ell_one_directions": true,
+      "finite_global_essential_basis": true,
+      "finite_minimal_transversal_basis_supported_on_finite_union": true,
+      "left_derivative_rule": "maximum direction cost on finite optimal cores under bilateral admissibility",
+      "optimal_value_is_finite_minimum_of_core_linear_forms": true,
+      "right_derivative_rule": "minimum direction cost on finite optimal cores",
+      "sperner_bound_for_core_basis": true,
+      "two_sided_derivative_iff_direction_constant_on_finite_optimal_cores": true,
+      "uniform_algorithm_for_arbitrary_infinite_inputs_claimed": false
+    },
+    "infinite_accumulating_kink_boundary": {
+      "all_actual_edges_have_size_two": true,
+      "base_right_derivative_is_finite": true,
+      "base_weights_and_direction_are_ell_one": true,
+      "essential_basis_is_infinite": true,
+      "finite_piecewise_linear_representation_survives_without_finite_essential_basis": false,
+      "infinitely_many_genuine_breakpoints_accumulate_at_zero": true
+    },
+    "scope": {
+      "complete_optimal_set_horizon_stability_classification": false,
+      "finite_essential_basis_claimed_necessary_for_every_individual_model": false,
+      "nonaffine_eventual_rank_classified": false,
+      "original_ballot_problem_solved": false,
+      "other_infinite_root_growth_scales_classified": false,
+      "uniform_algorithm_for_arbitrary_infinite_inputs": false
+    },
+    "symbolic_accumulating_kink_audit": {
+      "arbitrary_positive_integer_phase": true,
+      "arbitrary_real_parameter": "q>1",
+      "breakpoint_formula": "t_n=q^(-n), n>=0",
+      "finite_edge_and_ell_one_hypotheses_hold": true,
+      "finite_essential_basis_hypothesis_fails": true,
+      "infinite_affine_pieces_accumulating_at_zero": true,
+      "maximum_audited_phase_index": 5,
+      "phase_certificate_count": 5,
+      "phase_value_formula": "A+B*q^(-2N)+s_N*t on [q^(-N),q^(1-N)]",
+      "right_derivative_formula": "A=q/(q-1)",
+      "violation_count": 0
+    },
+    "violation_count": 0
+  },
+  "round": 54,
+  "schema": "typeb.branch01.finite-core-piecewise-value.witness.v1",
+  "theorem": "文档/分支01/定理/有限本质基的有限核心与最优值分段线性.md"
+}

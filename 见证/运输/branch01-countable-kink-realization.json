@@ -1,0 +1,351 @@
+{
+  "claim_ids": [
+    "B01-T151",
+    "B01-T152"
+  ],
+  "claims": [
+    "Every finite real-valued concave function has at most countably many interior kinks, by choosing rational separators between its finite left and right derivatives and using disjoint slope intervals. Consequently, every nonnegative ell-one transversal ray has this countable bound. With a finite essential basis and m minimal transversal cores, the lower envelope of the m associated affine lines has at most m-1 genuine kinks because each line's active set is convex. No uncountable kink set is possible.",
+    "For every countable S contained in the positive reals, enumerate positive thresholds r_n with range S and set c_n=2^(-n)/(1+r_n). On disjoint pair edges use base costs c_n,(1+r_n)c_n and direction costs c_n,0. Both base weights and direction are ell-one, the base optimum is the unique all-left transversal for nonempty S, and the ray value is A+sum c_n*min(t,r_n). Summable domination proves right derivative sum_{r_n>t}c_n and left derivative sum_{r_n>=t}c_n, so the kink gap is sum_{r_n=t}c_n and the exact kink set is S, including repetitions. Dense positive rationals therefore give kinks in every open interval while every positive irrational remains differentiable; unbounded and positive-accumulating threshold sets are also covered."
+  ],
+  "construction_boundary": "Only proof-derived normalized coefficients, Cantor pairing, derivative series and rational separators are constructed. Finite threshold families, affine-line families and fixed secants are separately named audits. Infinite sets are not enumerated. No saved target, solver, witness fitting, or coefficient search is used; arbitrary concave functions and arbitrary countable positive real sets remain covered by the general proofs.",
+  "independent_verifier": "测试/只读分支01第055轮可数折点实现验证.py",
+  "main_module": "src/typeb/transport/branch01_countable_kink_realization.py",
+  "no_git_metadata": "NO_GIT_METADATA: local commit not performed",
+  "previous_round_commit": null,
+  "previous_round_witness": "见证/运输/branch01-finite-core-piecewise-value.json",
+  "previous_round_witness_sha256": "75da8a36262f7545ece625ffd2025759859c787cc74724827a8805fe0e67603f",
+  "result": {
+    "countable_kink_bound": {
+      "arbitrary_nonempty_ground_set": true,
+      "base_weights_and_direction_nonnegative_ell_one": true,
+      "finite_actual_edges": true,
+      "finite_essential_basis_line_count_bound": "kink_count<=m-1 for m minimal cores",
+      "interior_kink_set_at_most_countable": true,
+      "rational_separator_proof": true,
+      "uncountable_kink_set_possible": false,
+      "value_finite_concave_nondecreasing_on_nonnegative_ray": true
+    },
+    "countable_kink_realization": {
+      "all_actual_edges_have_size_two": true,
+      "arbitrary_concave_function_representation_claimed": false,
+      "base_optimum_unique_for_nonempty_threshold_family": true,
+      "base_weights_and_direction_are_ell_one": true,
+      "dense_positive_rationals_realizable": true,
+      "every_countable_positive_real_set_realized_exactly": true,
+      "infinite_essential_basis_claimed_necessary": false,
+      "left_and_right_derivative_series_proved": true,
+      "no_extra_kinks_at_accumulation_points_outside_prescribed_set": true,
+      "unbounded_thresholds_realizable_with_ell_one_data": true
+    },
+    "finite_line_envelope_audit": {
+      "candidate_left_secant_check_count": 450,
+      "candidate_right_secant_check_count": 450,
+      "candidate_value_check_count": 450,
+      "families_attaining_line_bound_count": 33,
+      "finite_enumeration_replaces_general_proof": false,
+      "intercepts": [
+        0,
+        1,
+        4
+      ],
+      "intersection_candidate_count": 450,
+      "line_family_count": 819,
+      "line_kink_bound_check_count": 819,
+      "line_separator_count": 264,
+      "line_separator_order_check_count": 6,
+      "line_sizes": [
+        1,
+        2,
+        3
+      ],
+      "line_total": 2358,
+      "maximum_kinks_in_three_line_family": 2,
+      "noncandidate_smooth_check_count": 2307,
+      "sharp_three_line_example": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "slopes": [
+        0,
+        1,
+        3
+      ],
+      "smooth_candidate_count": 186,
+      "true_kink_count": 264,
+      "violation_count": 0
+    },
+    "finite_threshold_audit": {
+      "base_right_derivative_check_count": 66,
+      "binary_transversal_total": 517,
+      "candidate_subset_universe": [
+        "1/4",
+        "1/2",
+        "1",
+        "2",
+        "4"
+      ],
+      "distinct_threshold_total": 168,
+      "empty_threshold_family_count": 1,
+      "finite_core_kink_bound_check_count": 66,
+      "finite_enumeration_replaces_general_proof": false,
+      "kink_membership_check_count": 702,
+      "kink_time_count": 168,
+      "left_secant_check_count": 702,
+      "pair_edge_total": 170,
+      "rational_separator_count": 168,
+      "repeated_mass_check_count": 2,
+      "repeated_threshold_family_count": 2,
+      "right_secant_check_count": 768,
+      "separator_order_check_count": 167,
+      "smooth_time_count": 534,
+      "subset_and_reverse_families": true,
+      "threshold_family_count": 66,
+      "unique_base_optimum_check_count": 66,
+      "value_check_count": 768,
+      "violation_count": 0,
+      "weighted_norm_bound_check_count": 66
+    },
+    "scope": {
+      "complete_optimal_set_horizon_stability_classification": false,
+      "finite_enumeration_replaces_general_proof": false,
+      "nonaffine_eventual_rank_classified": false,
+      "original_ballot_problem_solved": false,
+      "other_infinite_root_growth_scales_classified": false,
+      "uniform_algorithm_for_arbitrary_infinite_inputs": false
+    },
+    "symbolic_countable_realization_audit": {
+      "affine_on_some_nonempty_open_interval": false,
+      "arbitrary_countable_positive_real_set": true,
+      "coefficient_rule": "c_n=2^(-n)/(1+r_n)",
+      "dense_pair_prefix_size": 64,
+      "dense_prefix_coefficient_sum": "136781448132261397663613/127835936430807192698880",
+      "dense_prefix_threshold_weighted_sum": "118890424729352987720287/127835936430807192698880",
+      "dense_range_proof": "Cantor pairing covers every positive integer pair",
+      "dense_rational_certificate_count": 6,
+      "dense_rational_certificates": [
+        {
+          "denominator": 1,
+          "infinite_set_enumerated": false,
+          "jump_mass_lower_bound": "1/2",
+          "numerator": 1,
+          "ordinary_derivative_at_nonthresholds": true,
+          "pairing_index": 0,
+          "strictly_positive_jump": true,
+          "threshold": "1"
+        },
+        {
+          "denominator": 2,
+          "infinite_set_enumerated": false,
+          "jump_mass_lower_bound": "1/3",
+          "numerator": 1,
+          "ordinary_derivative_at_nonthresholds": true,
+          "pairing_index": 1,
+          "strictly_positive_jump": true,
+          "threshold": "1/2"
+        },
+        {
+          "denominator": 1,
+          "infinite_set_enumerated": false,
+          "jump_mass_lower_bound": "1/12",
+          "numerator": 2,
+          "ordinary_derivative_at_nonthresholds": true,
+          "pairing_index": 2,
+          "strictly_positive_jump": true,
+          "threshold": "2"
+        },
+        {
+          "denominator": 5,
+          "infinite_set_enumerated": false,
+          "jump_mass_lower_bound": "5/67108864",
+          "numerator": 3,
+          "ordinary_derivative_at_nonthresholds": true,
+          "pairing_index": 23,
+          "strictly_positive_jump": true,
+          "threshold": "3/5"
+        },
+        {
+          "denominator": 3,
+          "infinite_set_enumerated": false,
+          "jump_mass_lower_bound": "3/268435456",
+          "numerator": 5,
+          "ordinary_derivative_at_nonthresholds": true,
+          "pairing_index": 25,
+          "strictly_positive_jump": true,
+          "threshold": "5/3"
+        },
+        {
+          "denominator": 2,
+          "infinite_set_enumerated": false,
+          "jump_mass_lower_bound": "1/77309411328",
+          "numerator": 7,
+          "ordinary_derivative_at_nonthresholds": true,
+          "pairing_index": 34,
+          "strictly_positive_jump": true,
+          "threshold": "7/2"
+        }
+      ],
+      "exact_kink_set_equals_prescribed_range": true,
+      "geometric_certificate_count": 5,
+      "geometric_certificates": [
+        {
+          "base_right_derivative_formula": "sum_{n>=0}c_n<=2",
+          "breakpoints_accumulate_at_zero": true,
+          "index": 0,
+          "infinite_set_enumerated": false,
+          "jump_mass": "1/2",
+          "left_derivative": "1/2",
+          "q": "2",
+          "right_derivative": "0",
+          "threshold": "1"
+        },
+        {
+          "base_right_derivative_formula": "sum_{n>=0}c_n<=2",
+          "breakpoints_accumulate_at_zero": true,
+          "index": 4,
+          "infinite_set_enumerated": false,
+          "jump_mass": "1/17",
+          "left_derivative": "1841/1530",
+          "q": "2",
+          "right_derivative": "103/90",
+          "threshold": "1/16"
+        },
+        {
+          "base_right_derivative_formula": "sum_{n>=0}c_n<=2",
+          "breakpoints_accumulate_at_zero": true,
+          "index": 2,
+          "infinite_set_enumerated": false,
+          "jump_mass": "9/52",
+          "left_derivative": "253/260",
+          "q": "3/2",
+          "right_derivative": "4/5",
+          "threshold": "4/9"
+        },
+        {
+          "base_right_derivative_formula": "sum_{n>=0}c_n<=2",
+          "breakpoints_accumulate_at_zero": true,
+          "index": 3,
+          "infinite_set_enumerated": false,
+          "jump_mass": "125/1008",
+          "left_derivative": "16787/13104",
+          "q": "5",
+          "right_derivative": "361/312",
+          "threshold": "1/125"
+        },
+        {
+          "base_right_derivative_formula": "sum_{n>=0}c_n<=2",
+          "breakpoints_accumulate_at_zero": true,
+          "index": 5,
+          "infinite_set_enumerated": false,
+          "jump_mass": "32/1267",
+          "left_derivative": "307055291/277536350",
+          "q": "4/3",
+          "right_derivative": "1657711/1533350",
+          "threshold": "243/1024"
+        }
+      ],
+      "infinite_sets_enumerated": false,
+      "jump_rule": "sum_{r_n=t}c_n",
+      "left_derivative_rule": "sum_{r_n>=t}c_n",
+      "maximum_geometric_index": 5,
+      "positive_irrational_points_are_differentiable": true,
+      "right_derivative_rule": "sum_{r_n>t}c_n",
+      "summability_bounds": "sum c_n<=2 and sum r_n*c_n<=2",
+      "tail_certificate_count": 5,
+      "tail_certificates": [
+        {
+          "coefficient_tail_upper_bound": "2",
+          "infinite_tail_numerically_summed": false,
+          "majorant": "2^(-n)",
+          "tail_start": 0,
+          "threshold_weighted_tail_upper_bound": "2"
+        },
+        {
+          "coefficient_tail_upper_bound": "1",
+          "infinite_tail_numerically_summed": false,
+          "majorant": "2^(-n)",
+          "tail_start": 1,
+          "threshold_weighted_tail_upper_bound": "1"
+        },
+        {
+          "coefficient_tail_upper_bound": "1/16",
+          "infinite_tail_numerically_summed": false,
+          "majorant": "2^(-n)",
+          "tail_start": 5,
+          "threshold_weighted_tail_upper_bound": "1/16"
+        },
+        {
+          "coefficient_tail_upper_bound": "1/2048",
+          "infinite_tail_numerically_summed": false,
+          "majorant": "2^(-n)",
+          "tail_start": 12,
+          "threshold_weighted_tail_upper_bound": "1/2048"
+        },
+        {
+          "coefficient_tail_upper_bound": "1/8388608",
+          "infinite_tail_numerically_summed": false,
+          "majorant": "2^(-n)",
+          "tail_start": 24,
+          "threshold_weighted_tail_upper_bound": "1/8388608"
+        }
+      ],
+      "unbounded_certificate_count": 4,
+      "unbounded_certificates": [
+        {
+          "index": 0,
+          "infinite_set_enumerated": false,
+          "jump_mass": "1/2",
+          "left_derivative": "1/2",
+          "right_derivative": "0",
+          "threshold": "1",
+          "threshold_set_unbounded": true,
+          "weighted_coefficient_series_still_bounded_by_two": true
+        },
+        {
+          "index": 1,
+          "infinite_set_enumerated": false,
+          "jump_mass": "1/6",
+          "left_derivative": "2/3",
+          "right_derivative": "1/2",
+          "threshold": "2",
+          "threshold_set_unbounded": true,
+          "weighted_coefficient_series_still_bounded_by_two": true
+        },
+        {
+          "index": 6,
+          "infinite_set_enumerated": false,
+          "jump_mass": "1/512",
+          "left_derivative": "41449/53760",
+          "right_derivative": "323/420",
+          "threshold": "7",
+          "threshold_set_unbounded": true,
+          "weighted_coefficient_series_still_bounded_by_two": true
+        },
+        {
+          "index": 30,
+          "infinite_set_enumerated": false,
+          "jump_mass": "1/34359738368",
+          "left_derivative": "119791530296634002877397/155052134276054541926400",
+          "right_derivative": "14622989537612474591/18927262484869939200",
+          "threshold": "31",
+          "threshold_set_unbounded": true,
+          "weighted_coefficient_series_still_bounded_by_two": true
+        }
+      ],
+      "violation_count": 0
+    },
+    "violation_count": 0
+  },
+  "round": 55,
+  "schema": "typeb.branch01.countable-kink-realization.witness.v1",
+  "theorem": "文档/分支01/定理/横超射线值的可数折点谱与任意实现.md"
+}

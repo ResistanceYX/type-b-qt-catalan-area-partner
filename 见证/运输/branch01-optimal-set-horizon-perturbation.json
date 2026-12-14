@@ -1,0 +1,101 @@
+{
+  "claim_ids": [
+    "B01-T145",
+    "B01-T146"
+  ],
+  "claims": [
+    "For an arbitrary nonempty ground set, fixed timed hypergraph with nonempty finite actual edges, and nonnegative real base weights with finite attained optimum, let B=gamma(w) be finite and T0=B+1. If Delta is the infimum of w(S)-mu(w) over non-global candidates S with b_S at least T0, and Delta>0, then every nonnegative perturbation of ell-one distance d<Delta/2 satisfies gamma(w')<=B. If B=0 this gives exact local constancy. If B>0 and a strict-cost witness S0 has b_S0 at least B and gap delta0>0, then d<min(Delta,delta0)/2 gives beta(w')=gamma(w')=B. The gap condition is sufficient, not asserted necessary, and no positive radius is assigned to an equal-cost-only witness.",
+    "For arbitrary positive summable sequences alpha_n,delta_n and arbitrary integer R>=1, use pair edges {a_n,b_n} at time zero and singleton edges {a_n} at time n. With w_delta(a_n)=alpha_n and w_delta(b_n)=alpha_n+delta_n, the optimum is A=sum(alpha_n), beta=gamma=0, and the full horizon is infinite. Cancelling only delta_R has ell-one distance delta_R and gives gamma=R; cancelling all excesses has distance E=sum(delta_n) and gives gamma=infinity; the reverse addition collapses infinite gamma to zero. In every state the unique global minimizer is M={a_n}, the optimum remains A, beta remains zero, and the full horizon remains infinite. Thus equal-cost witnesses destroy both semicontinuities and can drive an infinite gamma that suddenly becomes finite."
+  ],
+  "construction_boundary": "Only proof-derived level-gap bounds and arbitrary-parameter pair/singleton-chain certificates are constructed. Finite timed presentations, subsets, weights, directions, prefix levels, and minimizers are separately named audits. No saved target, solver, witness fitting, or coefficient search is used; arbitrary positive summable sequences and infinite candidate families remain symbolic and are never enumerated.",
+  "independent_verifier": "测试/只读分支01第052轮最优解截断扰动验证.py",
+  "main_module": "src/typeb/transport/branch01_optimal_set_horizon_perturbation.py",
+  "no_git_metadata": "NO_GIT_METADATA: local commit not performed",
+  "previous_round_commit": null,
+  "previous_round_witness": "见证/运输/branch01-value-horizon-perturbation.json",
+  "previous_round_witness_sha256": "d0523268adbafd6a95f1f8bddec604da670b94f35d3fe2708bcd9959161f5389",
+  "result": {
+    "equal_cost_pair_chain_boundary": {
+      "all_edges_are_pairs_or_singletons": true,
+      "arbitrary_finite_upward_jump": true,
+      "arbitrary_positive_summable_sequences": true,
+      "beta_remains_zero": true,
+      "finite_to_infinite_jump": true,
+      "full_horizon_remains_infinite": true,
+      "infinite_to_zero_collapse": true,
+      "mechanism": "equal-cost late witnesses and vanishing positive excesses",
+      "optimal_value_remains_fixed": true,
+      "upper_and_lower_semicontinuity_fail": true,
+      "zeroth_layer_may_be_infinite": true
+    },
+    "finite_level_audit": {
+      "actual_minimizer_prefix_check_count": 41544,
+      "base_direction_pair_count": 41544,
+      "base_optimal_horizon_distribution": {
+        "1": 16650,
+        "2": 15408,
+        "3": 9486
+      },
+      "combined_beta_gamma_exact_check_count": 33624,
+      "combined_exact_pair_count": 33624,
+      "combined_step_denominator_max": 9,
+      "direct_state_build_count": 61792,
+      "equal_only_upper_bound_pair_count": 7920,
+      "finite_enumeration_replaces_general_proof": false,
+      "full_prefix_pair_count": 40788,
+      "optimal_level_prefix_check_count": 41544,
+      "presentation_count": 520,
+      "strict_gap_pair_count": 756,
+      "unscaled_gamma_decrease_pair_count": 308,
+      "unscaled_gamma_equal_pair_count": 41040,
+      "unscaled_gamma_increase_pair_count": 196,
+      "upper_bound_check_count": 41544,
+      "upper_step_denominator_max": 9,
+      "value_lipschitz_check_count": 41544,
+      "violation_count": 0
+    },
+    "level_gap_stability_theorem": {
+      "all_actual_edges_nonempty_and_finite": true,
+      "arbitrary_nonempty_ground_set": true,
+      "arbitrary_nonnegative_real_weights_with_finite_optimum": true,
+      "combined_beta_gamma_local_constancy": true,
+      "equal_cost_witness_positive_radius_claimed": false,
+      "finite_base_gamma": true,
+      "infinite_base_beta_forces_perturbed_gamma_to_infinity": true,
+      "positive_gap_claimed_necessary": false,
+      "positive_late_cost_gap_gives_gamma_upper_bound": true,
+      "strict_late_witness_combined_distance_rule": "min(Delta,delta0)/2",
+      "upper_bound_distance_rule": "Delta/2",
+      "zero_base_gamma_gives_local_constancy": true
+    },
+    "scope": {
+      "complete_optimal_set_horizon_stability_classification": false,
+      "nonaffine_eventual_rank_classified": false,
+      "optimal_selection_convergence_algorithm": false,
+      "original_ballot_problem_solved": false,
+      "other_infinite_root_growth_scales_classified": false,
+      "uniform_algorithm_for_arbitrary_infinite_inputs": false
+    },
+    "symbolic_jump_audit": {
+      "arbitrarily_small_positive_ell_one_distance": true,
+      "arbitrary_positive_integer_target": true,
+      "arbitrary_positive_summable_alpha_and_delta_sequences": true,
+      "displayed_candidate_row_count": 17,
+      "finite_to_infinite_jump_certificate_count": 4,
+      "finite_upward_jump_certificate_count": 4,
+      "gamma_lower_semicontinuity_fails": true,
+      "gamma_upper_semicontinuity_fails": true,
+      "infinite_gamma_can_be_driven_only_by_equal_cost_witnesses": true,
+      "infinite_set_enumerated": false,
+      "infinite_to_zero_collapse_certificate_count": 4,
+      "maximum_audited_finite_gamma_jump": 9,
+      "optimal_value_and_beta_and_full_horizon_remain_fixed": true,
+      "pair_chain_certificate_count": 4,
+      "violation_count": 0
+    },
+    "violation_count": 0
+  },
+  "round": 52,
+  "schema": "typeb.branch01.optimal-set-horizon-perturbation.witness.v1",
+  "theorem": "文档/分支01/定理/最优解截断的权重扰动与等成本见证.md"
+}

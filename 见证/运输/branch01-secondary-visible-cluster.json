@@ -1,0 +1,1464 @@
+{
+  "claim_ids": [
+    "B01-T161",
+    "B01-T162"
+  ],
+  "claims": [
+    "Under the round057 hypotheses with finite secondary intercept, let M(t) be the nonempty compact optimal transversal set at finite time t and V=intersection_{T>0} closure(union_{t>=T}M(t)). Then V is nonempty compact, is contained in M_*, equals the union of cluster sets of all late optimal selection nets, and equals the set of limits of convergent late optimal selection nets. A single such net converges iff its cluster set is a singleton. All late optimal selection nets have one common limit R_* iff V={R_*}; individual convergence without a common limit does not imply that V is a singleton. Nets are used on arbitrary nonmetrizable ground-set products.",
+    "For every integer m>=1, every nonempty J subset of {1,...,m}, and arbitrary a>=0,c>0, take m disjoint A/B arms from round059, with B exactly on J. For every tuple of arm edges add one union edge, producing a (2m)-uniform hypergraph and the branch law that a global transversal is transversal on at least one arm. Since E_B(t)<E_A(t) at every finite t and both arm defects tend to 1, the model has lambda=0, beta=infinity, eta=c, gamma=a+1, exactly m secondary minimizers R_i, and visible cluster set exactly {R_j:j in J}. At integer times q>=1, cycle through J in a fixed order and choose the canonical optimum in that arm; one ordinary optimal sequence has cluster set exactly {R_j:j in J}. This is a uniform finite realization, not a complete inverse characterization for arbitrary existing models."
+  ],
+  "construction_boundary": "Only proof-derived finite multi-arm identities, pair crossings, phases, geometric tails, exact minima, strict dominance, fixed coordinates and cyclic-subsequence certificates are constructed. Finite hypergraphs and transversals are separately named exhaustive audits. Infinite sets are not enumerated. No saved target, solver, witness fitting, or coefficient search is used; arbitrary ground sets and extended real weights remain covered by the general proof.",
+  "independent_verifier": "测试/只读分支01第060轮可见聚点验证.py",
+  "main_module": "src/typeb/transport/branch01_secondary_visible_cluster.py",
+  "no_git_metadata": "NO_GIT_METADATA: local commit not performed",
+  "previous_round_commit": null,
+  "previous_round_witness": "见证/运输/branch01-secondary-cluster-sharpness.json",
+  "previous_round_witness_sha256": "2517501bee2fc73eceed25c01655925f4fac443aff5c9f211778857ecfb3535e",
+  "result": {
+    "finite_multi_arm_audit": {
+      "arm_hypergraph_total": 3264,
+      "arm_universe_sizes": {
+        "2": [
+          1,
+          2
+        ],
+        "3": [
+          1,
+          2
+        ],
+        "4": [
+          1
+        ]
+      },
+      "branch_law_check_count": 1116,
+      "cost_additivity_check_count": 43855,
+      "cross_edge_total": 2367,
+      "finite_activation_exported_to_infinite_models": false,
+      "finite_enumeration_replaces_general_proof": false,
+      "finite_late_secondary_activation_check_count": 1138,
+      "finite_secondary_minimizer_total": 1138,
+      "finite_visible_set_equals_secondary_optimal_set_at_a_late_time": true,
+      "product_transversal_total": 43855,
+      "system_count": 1116,
+      "system_count_by_arm_count": {
+        "2": 100,
+        "3": 1000,
+        "4": 16
+      },
+      "value_min_check_count": 3348,
+      "violation_count": 0
+    },
+    "finite_realization_law": {
+      "all_actual_edges_have_size_2m": true,
+      "arbitrary_nonempty_visible_subset": true,
+      "arbitrary_positive_integer_arm_count": true,
+      "base_is_ell_one": false,
+      "complete_inverse_characterization_for_arbitrary_existing_models_claimed": false,
+      "direction_is_ell_one": true,
+      "finite_secondary_intercept": true,
+      "one_ordinary_optimal_sequence_realizes_every_visible_point": true,
+      "round059_is_m_two_and_one_visible_point_special_case": true,
+      "secondary_optimal_set_has_exactly_m_points": true,
+      "strict_slope_gap": true,
+      "visible_cluster_set_is_exactly_the_selected_subset": true
+    },
+    "infinite_multi_arm_audit": {
+      "actual_slope": "c",
+      "base_is_ell_one": false,
+      "canonical_optimal_choice_check_count": 185,
+      "closed_form_certificate_count": 26,
+      "closed_form_certificates": [
+        {
+          "arm": "A",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "1/2",
+          "geometric_tail_cutoffs": [
+            0,
+            1,
+            4
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "1/2",
+          "phase": 0,
+          "residual_band_checked": false,
+          "residual_lower_bound": null,
+          "residual_upper_bound": null,
+          "time": "0"
+        },
+        {
+          "arm": "A",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "1/3",
+          "geometric_tail_cutoffs": [
+            0,
+            1,
+            4
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "2/3",
+          "phase": 0,
+          "residual_band_checked": false,
+          "residual_lower_bound": null,
+          "residual_upper_bound": null,
+          "time": "1/2"
+        },
+        {
+          "arm": "A",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "1/6",
+          "geometric_tail_cutoffs": [
+            1,
+            2,
+            5
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "5/6",
+          "phase": 1,
+          "residual_band_checked": true,
+          "residual_lower_bound": "1/12",
+          "residual_upper_bound": "1/6",
+          "time": "1"
+        },
+        {
+          "arm": "A",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "1/8",
+          "geometric_tail_cutoffs": [
+            1,
+            2,
+            5
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "7/8",
+          "phase": 1,
+          "residual_band_checked": true,
+          "residual_lower_bound": "1/12",
+          "residual_upper_bound": "1/6",
+          "time": "3/2"
+        },
+        {
+          "arm": "A",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "1/12",
+          "geometric_tail_cutoffs": [
+            2,
+            3,
+            6
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "11/12",
+          "phase": 2,
+          "residual_band_checked": true,
+          "residual_lower_bound": "1/24",
+          "residual_upper_bound": "1/12",
+          "time": "2"
+        },
+        {
+          "arm": "A",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "1/16",
+          "geometric_tail_cutoffs": [
+            2,
+            3,
+            6
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "15/16",
+          "phase": 2,
+          "residual_band_checked": true,
+          "residual_lower_bound": "1/24",
+          "residual_upper_bound": "1/12",
+          "time": "3"
+        },
+        {
+          "arm": "A",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "1/24",
+          "geometric_tail_cutoffs": [
+            3,
+            4,
+            7
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "23/24",
+          "phase": 3,
+          "residual_band_checked": true,
+          "residual_lower_bound": "1/48",
+          "residual_upper_bound": "1/24",
+          "time": "4"
+        },
+        {
+          "arm": "A",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "5/192",
+          "geometric_tail_cutoffs": [
+            3,
+            4,
+            7
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "187/192",
+          "phase": 3,
+          "residual_band_checked": true,
+          "residual_lower_bound": "1/48",
+          "residual_upper_bound": "1/24",
+          "time": "7"
+        },
+        {
+          "arm": "A",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "1/48",
+          "geometric_tail_cutoffs": [
+            4,
+            5,
+            8
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "47/48",
+          "phase": 4,
+          "residual_band_checked": true,
+          "residual_lower_bound": "1/96",
+          "residual_upper_bound": "1/48",
+          "time": "8"
+        },
+        {
+          "arm": "A",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "3/256",
+          "geometric_tail_cutoffs": [
+            4,
+            5,
+            8
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "253/256",
+          "phase": 4,
+          "residual_band_checked": true,
+          "residual_lower_bound": "1/96",
+          "residual_upper_bound": "1/48",
+          "time": "15"
+        },
+        {
+          "arm": "A",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "1/96",
+          "geometric_tail_cutoffs": [
+            5,
+            6,
+            9
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "95/96",
+          "phase": 5,
+          "residual_band_checked": true,
+          "residual_lower_bound": "1/192",
+          "residual_upper_bound": "1/96",
+          "time": "16"
+        },
+        {
+          "arm": "A",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "17/1536",
+          "geometric_tail_cutoffs": [
+            4,
+            5,
+            8
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "1519/1536",
+          "phase": 4,
+          "residual_band_checked": true,
+          "residual_lower_bound": "1/96",
+          "residual_upper_bound": "1/48",
+          "time": "31/2"
+        },
+        {
+          "arm": "A",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "11/4096",
+          "geometric_tail_cutoffs": [
+            6,
+            7,
+            10
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "4085/4096",
+          "phase": 6,
+          "residual_band_checked": true,
+          "residual_lower_bound": "1/384",
+          "residual_upper_bound": "1/192",
+          "time": "63"
+        },
+        {
+          "arm": "B",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "3/4",
+          "geometric_tail_cutoffs": [
+            0,
+            1,
+            4
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "1/4",
+          "phase": 0,
+          "residual_band_checked": false,
+          "residual_lower_bound": null,
+          "residual_upper_bound": null,
+          "time": "0"
+        },
+        {
+          "arm": "B",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "2/3",
+          "geometric_tail_cutoffs": [
+            0,
+            1,
+            4
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "1/3",
+          "phase": 0,
+          "residual_band_checked": false,
+          "residual_lower_bound": null,
+          "residual_upper_bound": null,
+          "time": "1/2"
+        },
+        {
+          "arm": "B",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "7/12",
+          "geometric_tail_cutoffs": [
+            0,
+            1,
+            4
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "5/12",
+          "phase": 0,
+          "residual_band_checked": false,
+          "residual_lower_bound": null,
+          "residual_upper_bound": null,
+          "time": "1"
+        },
+        {
+          "arm": "B",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "1/2",
+          "geometric_tail_cutoffs": [
+            0,
+            1,
+            4
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "1/2",
+          "phase": 0,
+          "residual_band_checked": false,
+          "residual_lower_bound": null,
+          "residual_upper_bound": null,
+          "time": "3/2"
+        },
+        {
+          "arm": "B",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "5/12",
+          "geometric_tail_cutoffs": [
+            0,
+            1,
+            4
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "7/12",
+          "phase": 0,
+          "residual_band_checked": false,
+          "residual_lower_bound": null,
+          "residual_upper_bound": null,
+          "time": "2"
+        },
+        {
+          "arm": "B",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "1/4",
+          "geometric_tail_cutoffs": [
+            1,
+            2,
+            5
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "3/4",
+          "phase": 1,
+          "residual_band_checked": true,
+          "residual_lower_bound": "1/8",
+          "residual_upper_bound": "1/4",
+          "time": "3"
+        },
+        {
+          "arm": "B",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "5/24",
+          "geometric_tail_cutoffs": [
+            1,
+            2,
+            5
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "19/24",
+          "phase": 1,
+          "residual_band_checked": true,
+          "residual_lower_bound": "1/8",
+          "residual_upper_bound": "1/4",
+          "time": "4"
+        },
+        {
+          "arm": "B",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "11/96",
+          "geometric_tail_cutoffs": [
+            2,
+            3,
+            6
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "85/96",
+          "phase": 2,
+          "residual_band_checked": true,
+          "residual_lower_bound": "1/16",
+          "residual_upper_bound": "1/8",
+          "time": "7"
+        },
+        {
+          "arm": "B",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "5/48",
+          "geometric_tail_cutoffs": [
+            2,
+            3,
+            6
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "43/48",
+          "phase": 2,
+          "residual_band_checked": true,
+          "residual_lower_bound": "1/16",
+          "residual_upper_bound": "1/8",
+          "time": "8"
+        },
+        {
+          "arm": "B",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "7/128",
+          "geometric_tail_cutoffs": [
+            3,
+            4,
+            7
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "121/128",
+          "phase": 3,
+          "residual_band_checked": true,
+          "residual_lower_bound": "1/32",
+          "residual_upper_bound": "1/16",
+          "time": "15"
+        },
+        {
+          "arm": "B",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "5/96",
+          "geometric_tail_cutoffs": [
+            3,
+            4,
+            7
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "91/96",
+          "phase": 3,
+          "residual_band_checked": true,
+          "residual_lower_bound": "1/32",
+          "residual_upper_bound": "1/16",
+          "time": "16"
+        },
+        {
+          "arm": "B",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "41/768",
+          "geometric_tail_cutoffs": [
+            3,
+            4,
+            7
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "727/768",
+          "phase": 3,
+          "residual_band_checked": true,
+          "residual_lower_bound": "1/32",
+          "residual_upper_bound": "1/16",
+          "time": "31/2"
+        },
+        {
+          "arm": "B",
+          "distance_strictly_positive": true,
+          "distance_to_limit": "27/2048",
+          "geometric_tail_cutoffs": [
+            5,
+            6,
+            9
+          ],
+          "infinite_set_enumerated": false,
+          "pair_defect_value": "2021/2048",
+          "phase": 5,
+          "residual_band_checked": true,
+          "residual_lower_bound": "1/128",
+          "residual_upper_bound": "1/64",
+          "time": "63"
+        }
+      ],
+      "cyclic_sequence_certificate_count": 6,
+      "cyclic_sequence_certificates": [
+        {
+          "active_arm_rule": "j_((q-1) mod k)",
+          "all_visible_points_realized_by_one_sequence": true,
+          "arm_count": 1,
+          "cluster_point_count": 1,
+          "cluster_points": [
+            "R_1"
+          ],
+          "infinite_set_enumerated": false,
+          "scheduled_time_check_count": 7,
+          "sequence_converges": true,
+          "subsequence_certificate_count": 1,
+          "subsequence_optimal_choice_check_count": 10,
+          "subsequences": [
+            {
+              "fixed_coordinates_eventually_agree_with": "R_1",
+              "modulus": 1,
+              "residue_position": 0,
+              "sampled_times": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "times_tend_to_infinity_by_the_congruence_rule": true,
+              "visible_arm": 1
+            }
+          ],
+          "time_rule": "t_q=q for integer q>=1",
+          "visible_arms": [
+            1
+          ]
+        },
+        {
+          "active_arm_rule": "j_((q-1) mod k)",
+          "all_visible_points_realized_by_one_sequence": true,
+          "arm_count": 2,
+          "cluster_point_count": 1,
+          "cluster_points": [
+            "R_2"
+          ],
+          "infinite_set_enumerated": false,
+          "scheduled_time_check_count": 7,
+          "sequence_converges": true,
+          "subsequence_certificate_count": 1,
+          "subsequence_optimal_choice_check_count": 10,
+          "subsequences": [
+            {
+              "fixed_coordinates_eventually_agree_with": "R_2",
+              "modulus": 1,
+              "residue_position": 0,
+              "sampled_times": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "times_tend_to_infinity_by_the_congruence_rule": true,
+              "visible_arm": 2
+            }
+          ],
+          "time_rule": "t_q=q for integer q>=1",
+          "visible_arms": [
+            2
+          ]
+        },
+        {
+          "active_arm_rule": "j_((q-1) mod k)",
+          "all_visible_points_realized_by_one_sequence": true,
+          "arm_count": 3,
+          "cluster_point_count": 2,
+          "cluster_points": [
+            "R_1",
+            "R_3"
+          ],
+          "infinite_set_enumerated": false,
+          "scheduled_time_check_count": 11,
+          "sequence_converges": false,
+          "subsequence_certificate_count": 2,
+          "subsequence_optimal_choice_check_count": 25,
+          "subsequences": [
+            {
+              "fixed_coordinates_eventually_agree_with": "R_1",
+              "modulus": 2,
+              "residue_position": 0,
+              "sampled_times": [
+                1,
+                3,
+                5,
+                7
+              ],
+              "times_tend_to_infinity_by_the_congruence_rule": true,
+              "visible_arm": 1
+            },
+            {
+              "fixed_coordinates_eventually_agree_with": "R_3",
+              "modulus": 2,
+              "residue_position": 1,
+              "sampled_times": [
+                2,
+                4,
+                6,
+                8
+              ],
+              "times_tend_to_infinity_by_the_congruence_rule": true,
+              "visible_arm": 3
+            }
+          ],
+          "time_rule": "t_q=q for integer q>=1",
+          "visible_arms": [
+            1,
+            3
+          ]
+        },
+        {
+          "active_arm_rule": "j_((q-1) mod k)",
+          "all_visible_points_realized_by_one_sequence": true,
+          "arm_count": 4,
+          "cluster_point_count": 2,
+          "cluster_points": [
+            "R_2",
+            "R_4"
+          ],
+          "infinite_set_enumerated": false,
+          "scheduled_time_check_count": 11,
+          "sequence_converges": false,
+          "subsequence_certificate_count": 2,
+          "subsequence_optimal_choice_check_count": 25,
+          "subsequences": [
+            {
+              "fixed_coordinates_eventually_agree_with": "R_2",
+              "modulus": 2,
+              "residue_position": 0,
+              "sampled_times": [
+                1,
+                3,
+                5,
+                7
+              ],
+              "times_tend_to_infinity_by_the_congruence_rule": true,
+              "visible_arm": 2
+            },
+            {
+              "fixed_coordinates_eventually_agree_with": "R_4",
+              "modulus": 2,
+              "residue_position": 1,
+              "sampled_times": [
+                2,
+                4,
+                6,
+                8
+              ],
+              "times_tend_to_infinity_by_the_congruence_rule": true,
+              "visible_arm": 4
+            }
+          ],
+          "time_rule": "t_q=q for integer q>=1",
+          "visible_arms": [
+            2,
+            4
+          ]
+        },
+        {
+          "active_arm_rule": "j_((q-1) mod k)",
+          "all_visible_points_realized_by_one_sequence": true,
+          "arm_count": 5,
+          "cluster_point_count": 5,
+          "cluster_points": [
+            "R_1",
+            "R_2",
+            "R_3",
+            "R_4",
+            "R_5"
+          ],
+          "infinite_set_enumerated": false,
+          "scheduled_time_check_count": 23,
+          "sequence_converges": false,
+          "subsequence_certificate_count": 5,
+          "subsequence_optimal_choice_check_count": 82,
+          "subsequences": [
+            {
+              "fixed_coordinates_eventually_agree_with": "R_1",
+              "modulus": 5,
+              "residue_position": 0,
+              "sampled_times": [
+                1,
+                6,
+                11,
+                16
+              ],
+              "times_tend_to_infinity_by_the_congruence_rule": true,
+              "visible_arm": 1
+            },
+            {
+              "fixed_coordinates_eventually_agree_with": "R_2",
+              "modulus": 5,
+              "residue_position": 1,
+              "sampled_times": [
+                2,
+                7,
+                12,
+                17
+              ],
+              "times_tend_to_infinity_by_the_congruence_rule": true,
+              "visible_arm": 2
+            },
+            {
+              "fixed_coordinates_eventually_agree_with": "R_3",
+              "modulus": 5,
+              "residue_position": 2,
+              "sampled_times": [
+                3,
+                8,
+                13,
+                18
+              ],
+              "times_tend_to_infinity_by_the_congruence_rule": true,
+              "visible_arm": 3
+            },
+            {
+              "fixed_coordinates_eventually_agree_with": "R_4",
+              "modulus": 5,
+              "residue_position": 3,
+              "sampled_times": [
+                4,
+                9,
+                14,
+                19
+              ],
+              "times_tend_to_infinity_by_the_congruence_rule": true,
+              "visible_arm": 4
+            },
+            {
+              "fixed_coordinates_eventually_agree_with": "R_5",
+              "modulus": 5,
+              "residue_position": 4,
+              "sampled_times": [
+                5,
+                10,
+                15,
+                20
+              ],
+              "times_tend_to_infinity_by_the_congruence_rule": true,
+              "visible_arm": 5
+            }
+          ],
+          "time_rule": "t_q=q for integer q>=1",
+          "visible_arms": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "active_arm_rule": "j_((q-1) mod k)",
+          "all_visible_points_realized_by_one_sequence": true,
+          "arm_count": 6,
+          "cluster_point_count": 2,
+          "cluster_points": [
+            "R_2",
+            "R_5"
+          ],
+          "infinite_set_enumerated": false,
+          "scheduled_time_check_count": 11,
+          "sequence_converges": false,
+          "subsequence_certificate_count": 2,
+          "subsequence_optimal_choice_check_count": 25,
+          "subsequences": [
+            {
+              "fixed_coordinates_eventually_agree_with": "R_2",
+              "modulus": 2,
+              "residue_position": 0,
+              "sampled_times": [
+                1,
+                3,
+                5,
+                7
+              ],
+              "times_tend_to_infinity_by_the_congruence_rule": true,
+              "visible_arm": 2
+            },
+            {
+              "fixed_coordinates_eventually_agree_with": "R_5",
+              "modulus": 2,
+              "residue_position": 1,
+              "sampled_times": [
+                2,
+                4,
+                6,
+                8
+              ],
+              "times_tend_to_infinity_by_the_congruence_rule": true,
+              "visible_arm": 5
+            }
+          ],
+          "time_rule": "t_q=q for integer q>=1",
+          "visible_arms": [
+            2,
+            5
+          ]
+        }
+      ],
+      "cyclic_subsequence_certificate_count": 13,
+      "cyclic_subsequence_optimal_choice_check_count": 177,
+      "direction_is_ell_one": true,
+      "finite_prefixes_replace_general_proof": false,
+      "finite_secondary_intercept": true,
+      "geometric_tail_identity_check_count": 78,
+      "global_direction_optimum": "0",
+      "global_intercept": "infinity",
+      "infinite_sets_enumerated": false,
+      "late_coordinate_certificate_count": 10,
+      "late_coordinate_certificates": [
+        {
+          "coordinate": 0,
+          "crossing_time": "3",
+          "eventual_unique_choice": "right",
+          "limit_coordinate_in_visible_secondary_minimizer": "right",
+          "strictly_later_test_time": "4"
+        },
+        {
+          "coordinate": 1,
+          "crossing_time": "6",
+          "eventual_unique_choice": "right",
+          "limit_coordinate_in_visible_secondary_minimizer": "right",
+          "strictly_later_test_time": "7"
+        },
+        {
+          "coordinate": 2,
+          "crossing_time": "12",
+          "eventual_unique_choice": "right",
+          "limit_coordinate_in_visible_secondary_minimizer": "right",
+          "strictly_later_test_time": "13"
+        },
+        {
+          "coordinate": 3,
+          "crossing_time": "24",
+          "eventual_unique_choice": "right",
+          "limit_coordinate_in_visible_secondary_minimizer": "right",
+          "strictly_later_test_time": "25"
+        },
+        {
+          "coordinate": 4,
+          "crossing_time": "48",
+          "eventual_unique_choice": "right",
+          "limit_coordinate_in_visible_secondary_minimizer": "right",
+          "strictly_later_test_time": "49"
+        },
+        {
+          "coordinate": 5,
+          "crossing_time": "96",
+          "eventual_unique_choice": "right",
+          "limit_coordinate_in_visible_secondary_minimizer": "right",
+          "strictly_later_test_time": "97"
+        },
+        {
+          "coordinate": 6,
+          "crossing_time": "192",
+          "eventual_unique_choice": "right",
+          "limit_coordinate_in_visible_secondary_minimizer": "right",
+          "strictly_later_test_time": "193"
+        },
+        {
+          "coordinate": 7,
+          "crossing_time": "384",
+          "eventual_unique_choice": "right",
+          "limit_coordinate_in_visible_secondary_minimizer": "right",
+          "strictly_later_test_time": "385"
+        },
+        {
+          "coordinate": 8,
+          "crossing_time": "768",
+          "eventual_unique_choice": "right",
+          "limit_coordinate_in_visible_secondary_minimizer": "right",
+          "strictly_later_test_time": "769"
+        },
+        {
+          "coordinate": 9,
+          "crossing_time": "1536",
+          "eventual_unique_choice": "right",
+          "limit_coordinate_in_visible_secondary_minimizer": "right",
+          "strictly_later_test_time": "1537"
+        }
+      ],
+      "model_rules": {
+        "center_stars": "m disjoint round057 shared-center stars with parameters a,c",
+        "cross_edges": "one union E_1 union ... union E_m for every tuple of arm edges",
+        "crossing_time_A": "2^n",
+        "crossing_time_B": "3*2^n",
+        "cyclic_sequence": "integer times and visible arms in a fixed cyclic order",
+        "left_base_A": "2^(-(n+2))",
+        "left_base_B": "2^(-(n+3))",
+        "left_direction_A": "4^(-(n+1))",
+        "left_direction_B": "2^(-1)*4^(-(n+1))",
+        "pair_defect_A": "E_A(t)=1-2^(-(N+1))+t*4^(-N)/3",
+        "pair_defect_B": "E_B(t)=1-3*2^(-(N+2))+t*4^(-N)/6",
+        "ray_value": "F(t)=a+c*t+E_B(t)<a+c*t+E_A(t)",
+        "right_base_both_arms": "2^(-(n+1))",
+        "secondary_minimizers": "R_i=center_i together with all right pair vertices in arm i",
+        "transversal_family": "a global transversal has at least one arm restriction that is a transversal",
+        "visible_cluster_set": "{R_i:i in J}"
+      },
+      "nonactivation_check_count": 26,
+      "parameter_certificate_count": 6,
+      "parameter_certificates": [
+        {
+          "actual_slope": "1",
+          "all_actual_edges_have_size": 2,
+          "all_late_optimal_nets_have_a_common_limit": true,
+          "arm_count": 1,
+          "base_is_ell_one": false,
+          "base_parameter": "0",
+          "common_limit_for_all_late_optimal_nets": "R_1",
+          "cyclic_sequence_cluster_point_count": 1,
+          "cyclic_sequence_converges": true,
+          "direction_is_ell_one": true,
+          "direction_weight_total": "7/6",
+          "gap_parameter": "1",
+          "global_direction_optimum": "0",
+          "global_intercept": "infinity",
+          "hidden_arms": [],
+          "hidden_center_coordinates_vanish_at_positive_time_optima": true,
+          "infinite_set_enumerated": false,
+          "initial_value": "1/4",
+          "invisible_secondary_minimizers": [],
+          "pair_defect_limit": "1",
+          "ray_value_rule": "a+c*t+E_B(t)",
+          "secondary_defect_rule": "a+E_B(t)",
+          "secondary_intercept": "1",
+          "secondary_minimizer_base_cost": "1",
+          "secondary_minimizer_count": 1,
+          "secondary_minimizer_direction_cost": "1",
+          "secondary_minimizers": [
+            "R_1"
+          ],
+          "visible_arms": [
+            1
+          ],
+          "visible_cluster_point_count": 1,
+          "visible_cluster_points": [
+            "R_1"
+          ],
+          "visible_count": 1
+        },
+        {
+          "actual_slope": "3",
+          "all_actual_edges_have_size": 4,
+          "all_late_optimal_nets_have_a_common_limit": true,
+          "arm_count": 2,
+          "base_is_ell_one": false,
+          "base_parameter": "2",
+          "common_limit_for_all_late_optimal_nets": "R_2",
+          "cyclic_sequence_cluster_point_count": 1,
+          "cyclic_sequence_converges": true,
+          "direction_is_ell_one": true,
+          "direction_weight_total": "13/2",
+          "gap_parameter": "3",
+          "global_direction_optimum": "0",
+          "global_intercept": "infinity",
+          "hidden_arms": [
+            1
+          ],
+          "hidden_center_coordinates_vanish_at_positive_time_optima": true,
+          "infinite_set_enumerated": false,
+          "initial_value": "9/4",
+          "invisible_secondary_minimizers": [
+            "R_1"
+          ],
+          "pair_defect_limit": "1",
+          "ray_value_rule": "a+c*t+E_B(t)",
+          "secondary_defect_rule": "a+E_B(t)",
+          "secondary_intercept": "3",
+          "secondary_minimizer_base_cost": "3",
+          "secondary_minimizer_count": 2,
+          "secondary_minimizer_direction_cost": "3",
+          "secondary_minimizers": [
+            "R_1",
+            "R_2"
+          ],
+          "visible_arms": [
+            2
+          ],
+          "visible_cluster_point_count": 1,
+          "visible_cluster_points": [
+            "R_2"
+          ],
+          "visible_count": 1
+        },
+        {
+          "actual_slope": "5/7",
+          "all_actual_edges_have_size": 6,
+          "all_late_optimal_nets_have_a_common_limit": false,
+          "arm_count": 3,
+          "base_is_ell_one": false,
+          "base_parameter": "1/2",
+          "common_limit_for_all_late_optimal_nets": null,
+          "cyclic_sequence_cluster_point_count": 2,
+          "cyclic_sequence_converges": false,
+          "direction_is_ell_one": true,
+          "direction_weight_total": "59/21",
+          "gap_parameter": "5/7",
+          "global_direction_optimum": "0",
+          "global_intercept": "infinity",
+          "hidden_arms": [
+            2
+          ],
+          "hidden_center_coordinates_vanish_at_positive_time_optima": true,
+          "infinite_set_enumerated": false,
+          "initial_value": "3/4",
+          "invisible_secondary_minimizers": [
+            "R_2"
+          ],
+          "pair_defect_limit": "1",
+          "ray_value_rule": "a+c*t+E_B(t)",
+          "secondary_defect_rule": "a+E_B(t)",
+          "secondary_intercept": "3/2",
+          "secondary_minimizer_base_cost": "3/2",
+          "secondary_minimizer_count": 3,
+          "secondary_minimizer_direction_cost": "5/7",
+          "secondary_minimizers": [
+            "R_1",
+            "R_2",
+            "R_3"
+          ],
+          "visible_arms": [
+            1,
+            3
+          ],
+          "visible_cluster_point_count": 2,
+          "visible_cluster_points": [
+            "R_1",
+            "R_3"
+          ],
+          "visible_count": 2
+        },
+        {
+          "actual_slope": "1/3",
+          "all_actual_edges_have_size": 8,
+          "all_late_optimal_nets_have_a_common_limit": false,
+          "arm_count": 4,
+          "base_is_ell_one": false,
+          "base_parameter": "4",
+          "common_limit_for_all_late_optimal_nets": null,
+          "cyclic_sequence_cluster_point_count": 2,
+          "cyclic_sequence_converges": false,
+          "direction_is_ell_one": true,
+          "direction_weight_total": "7/3",
+          "gap_parameter": "1/3",
+          "global_direction_optimum": "0",
+          "global_intercept": "infinity",
+          "hidden_arms": [
+            1,
+            3
+          ],
+          "hidden_center_coordinates_vanish_at_positive_time_optima": true,
+          "infinite_set_enumerated": false,
+          "initial_value": "17/4",
+          "invisible_secondary_minimizers": [
+            "R_1",
+            "R_3"
+          ],
+          "pair_defect_limit": "1",
+          "ray_value_rule": "a+c*t+E_B(t)",
+          "secondary_defect_rule": "a+E_B(t)",
+          "secondary_intercept": "5",
+          "secondary_minimizer_base_cost": "5",
+          "secondary_minimizer_count": 4,
+          "secondary_minimizer_direction_cost": "1/3",
+          "secondary_minimizers": [
+            "R_1",
+            "R_2",
+            "R_3",
+            "R_4"
+          ],
+          "visible_arms": [
+            2,
+            4
+          ],
+          "visible_cluster_point_count": 2,
+          "visible_cluster_points": [
+            "R_2",
+            "R_4"
+          ],
+          "visible_count": 2
+        },
+        {
+          "actual_slope": "7/2",
+          "all_actual_edges_have_size": 10,
+          "all_late_optimal_nets_have_a_common_limit": false,
+          "arm_count": 5,
+          "base_is_ell_one": false,
+          "base_parameter": "0",
+          "common_limit_for_all_late_optimal_nets": null,
+          "cyclic_sequence_cluster_point_count": 5,
+          "cyclic_sequence_converges": false,
+          "direction_is_ell_one": true,
+          "direction_weight_total": "55/3",
+          "gap_parameter": "7/2",
+          "global_direction_optimum": "0",
+          "global_intercept": "infinity",
+          "hidden_arms": [],
+          "hidden_center_coordinates_vanish_at_positive_time_optima": true,
+          "infinite_set_enumerated": false,
+          "initial_value": "1/4",
+          "invisible_secondary_minimizers": [],
+          "pair_defect_limit": "1",
+          "ray_value_rule": "a+c*t+E_B(t)",
+          "secondary_defect_rule": "a+E_B(t)",
+          "secondary_intercept": "1",
+          "secondary_minimizer_base_cost": "1",
+          "secondary_minimizer_count": 5,
+          "secondary_minimizer_direction_cost": "7/2",
+          "secondary_minimizers": [
+            "R_1",
+            "R_2",
+            "R_3",
+            "R_4",
+            "R_5"
+          ],
+          "visible_arms": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "visible_cluster_point_count": 5,
+          "visible_cluster_points": [
+            "R_1",
+            "R_2",
+            "R_3",
+            "R_4",
+            "R_5"
+          ],
+          "visible_count": 5
+        },
+        {
+          "actual_slope": "2",
+          "all_actual_edges_have_size": 12,
+          "all_late_optimal_nets_have_a_common_limit": false,
+          "arm_count": 6,
+          "base_is_ell_one": false,
+          "base_parameter": "3",
+          "common_limit_for_all_late_optimal_nets": null,
+          "cyclic_sequence_cluster_point_count": 2,
+          "cyclic_sequence_converges": false,
+          "direction_is_ell_one": true,
+          "direction_weight_total": "41/3",
+          "gap_parameter": "2",
+          "global_direction_optimum": "0",
+          "global_intercept": "infinity",
+          "hidden_arms": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "hidden_center_coordinates_vanish_at_positive_time_optima": true,
+          "infinite_set_enumerated": false,
+          "initial_value": "13/4",
+          "invisible_secondary_minimizers": [
+            "R_1",
+            "R_3",
+            "R_4",
+            "R_6"
+          ],
+          "pair_defect_limit": "1",
+          "ray_value_rule": "a+c*t+E_B(t)",
+          "secondary_defect_rule": "a+E_B(t)",
+          "secondary_intercept": "4",
+          "secondary_minimizer_base_cost": "4",
+          "secondary_minimizer_count": 6,
+          "secondary_minimizer_direction_cost": "2",
+          "secondary_minimizers": [
+            "R_1",
+            "R_2",
+            "R_3",
+            "R_4",
+            "R_5",
+            "R_6"
+          ],
+          "visible_arms": [
+            2,
+            5
+          ],
+          "visible_cluster_point_count": 2,
+          "visible_cluster_points": [
+            "R_2",
+            "R_5"
+          ],
+          "visible_count": 2
+        }
+      ],
+      "parameter_value_check_count": 24,
+      "prefix_direct_check_count": 60,
+      "residual_band_check_count": 19,
+      "secondary_intercept": "a+1",
+      "strict_dominance_certificate_count": 13,
+      "strict_dominance_certificates": [
+        {
+          "arm_A_pair_defect": "1/2",
+          "arm_A_term": "1/4",
+          "arm_B_pair_defect": "1/4",
+          "arm_B_strictly_below_arm_A": true,
+          "arm_B_term": "1/8",
+          "exact_pair_defect_gap": "1/4",
+          "infinite_set_enumerated": false,
+          "one_term_gap_lower_bound": "1/8",
+          "strict_witness_index": 0,
+          "strict_witness_rule": "n=N_B(t), hence t<3*2^n and min(r,L)>L/2",
+          "termwise_order_check_count": 6,
+          "termwise_order_rule": "min(r,L/2)<=min(r,L)",
+          "time": "0",
+          "witness_crossing_time": "3"
+        },
+        {
+          "arm_A_pair_defect": "2/3",
+          "arm_A_term": "3/8",
+          "arm_B_pair_defect": "1/3",
+          "arm_B_strictly_below_arm_A": true,
+          "arm_B_term": "3/16",
+          "exact_pair_defect_gap": "1/3",
+          "infinite_set_enumerated": false,
+          "one_term_gap_lower_bound": "3/16",
+          "strict_witness_index": 0,
+          "strict_witness_rule": "n=N_B(t), hence t<3*2^n and min(r,L)>L/2",
+          "termwise_order_check_count": 6,
+          "termwise_order_rule": "min(r,L/2)<=min(r,L)",
+          "time": "1/2",
+          "witness_crossing_time": "3"
+        },
+        {
+          "arm_A_pair_defect": "5/6",
+          "arm_A_term": "1/2",
+          "arm_B_pair_defect": "5/12",
+          "arm_B_strictly_below_arm_A": true,
+          "arm_B_term": "1/4",
+          "exact_pair_defect_gap": "5/12",
+          "infinite_set_enumerated": false,
+          "one_term_gap_lower_bound": "1/4",
+          "strict_witness_index": 0,
+          "strict_witness_rule": "n=N_B(t), hence t<3*2^n and min(r,L)>L/2",
+          "termwise_order_check_count": 6,
+          "termwise_order_rule": "min(r,L/2)<=min(r,L)",
+          "time": "1",
+          "witness_crossing_time": "3"
+        },
+        {
+          "arm_A_pair_defect": "7/8",
+          "arm_A_term": "1/2",
+          "arm_B_pair_defect": "1/2",
+          "arm_B_strictly_below_arm_A": true,
+          "arm_B_term": "5/16",
+          "exact_pair_defect_gap": "3/8",
+          "infinite_set_enumerated": false,
+          "one_term_gap_lower_bound": "3/16",
+          "strict_witness_index": 0,
+          "strict_witness_rule": "n=N_B(t), hence t<3*2^n and min(r,L)>L/2",
+          "termwise_order_check_count": 6,
+          "termwise_order_rule": "min(r,L/2)<=min(r,L)",
+          "time": "3/2",
+          "witness_crossing_time": "3"
+        },
+        {
+          "arm_A_pair_defect": "11/12",
+          "arm_A_term": "1/2",
+          "arm_B_pair_defect": "7/12",
+          "arm_B_strictly_below_arm_A": true,
+          "arm_B_term": "3/8",
+          "exact_pair_defect_gap": "1/3",
+          "infinite_set_enumerated": false,
+          "one_term_gap_lower_bound": "1/8",
+          "strict_witness_index": 0,
+          "strict_witness_rule": "n=N_B(t), hence t<3*2^n and min(r,L)>L/2",
+          "termwise_order_check_count": 6,
+          "termwise_order_rule": "min(r,L/2)<=min(r,L)",
+          "time": "2",
+          "witness_crossing_time": "3"
+        },
+        {
+          "arm_A_pair_defect": "15/16",
+          "arm_A_term": "1/4",
+          "arm_B_pair_defect": "3/4",
+          "arm_B_strictly_below_arm_A": true,
+          "arm_B_term": "5/32",
+          "exact_pair_defect_gap": "3/16",
+          "infinite_set_enumerated": false,
+          "one_term_gap_lower_bound": "3/32",
+          "strict_witness_index": 1,
+          "strict_witness_rule": "n=N_B(t), hence t<3*2^n and min(r,L)>L/2",
+          "termwise_order_check_count": 7,
+          "termwise_order_rule": "min(r,L/2)<=min(r,L)",
+          "time": "3",
+          "witness_crossing_time": "6"
+        },
+        {
+          "arm_A_pair_defect": "23/24",
+          "arm_A_term": "1/4",
+          "arm_B_pair_defect": "19/24",
+          "arm_B_strictly_below_arm_A": true,
+          "arm_B_term": "3/16",
+          "exact_pair_defect_gap": "1/6",
+          "infinite_set_enumerated": false,
+          "one_term_gap_lower_bound": "1/16",
+          "strict_witness_index": 1,
+          "strict_witness_rule": "n=N_B(t), hence t<3*2^n and min(r,L)>L/2",
+          "termwise_order_check_count": 7,
+          "termwise_order_rule": "min(r,L/2)<=min(r,L)",
+          "time": "4",
+          "witness_crossing_time": "6"
+        },
+        {
+          "arm_A_pair_defect": "187/192",
+          "arm_A_term": "1/8",
+          "arm_B_pair_defect": "85/96",
+          "arm_B_strictly_below_arm_A": true,
+          "arm_B_term": "11/128",
+          "exact_pair_defect_gap": "17/192",
+          "infinite_set_enumerated": false,
+          "one_term_gap_lower_bound": "5/128",
+          "strict_witness_index": 2,
+          "strict_witness_rule": "n=N_B(t), hence t<3*2^n and min(r,L)>L/2",
+          "termwise_order_check_count": 8,
+          "termwise_order_rule": "min(r,L/2)<=min(r,L)",
+          "time": "7",
+          "witness_crossing_time": "12"
+        },
+        {
+          "arm_A_pair_defect": "47/48",
+          "arm_A_term": "1/8",
+          "arm_B_pair_defect": "43/48",
+          "arm_B_strictly_below_arm_A": true,
+          "arm_B_term": "3/32",
+          "exact_pair_defect_gap": "1/12",
+          "infinite_set_enumerated": false,
+          "one_term_gap_lower_bound": "1/32",
+          "strict_witness_index": 2,
+          "strict_witness_rule": "n=N_B(t), hence t<3*2^n and min(r,L)>L/2",
+          "termwise_order_check_count": 8,
+          "termwise_order_rule": "min(r,L/2)<=min(r,L)",
+          "time": "8",
+          "witness_crossing_time": "12"
+        },
+        {
+          "arm_A_pair_defect": "253/256",
+          "arm_A_term": "1/16",
+          "arm_B_pair_defect": "121/128",
+          "arm_B_strictly_below_arm_A": true,
+          "arm_B_term": "23/512",
+          "exact_pair_defect_gap": "11/256",
+          "infinite_set_enumerated": false,
+          "one_term_gap_lower_bound": "9/512",
+          "strict_witness_index": 3,
+          "strict_witness_rule": "n=N_B(t), hence t<3*2^n and min(r,L)>L/2",
+          "termwise_order_check_count": 9,
+          "termwise_order_rule": "min(r,L/2)<=min(r,L)",
+          "time": "15",
+          "witness_crossing_time": "24"
+        },
+        {
+          "arm_A_pair_defect": "95/96",
+          "arm_A_term": "1/16",
+          "arm_B_pair_defect": "91/96",
+          "arm_B_strictly_below_arm_A": true,
+          "arm_B_term": "3/64",
+          "exact_pair_defect_gap": "1/24",
+          "infinite_set_enumerated": false,
+          "one_term_gap_lower_bound": "1/64",
+          "strict_witness_index": 3,
+          "strict_witness_rule": "n=N_B(t), hence t<3*2^n and min(r,L)>L/2",
+          "termwise_order_check_count": 9,
+          "termwise_order_rule": "min(r,L/2)<=min(r,L)",
+          "time": "16",
+          "witness_crossing_time": "24"
+        },
+        {
+          "arm_A_pair_defect": "1519/1536",
+          "arm_A_term": "1/16",
+          "arm_B_pair_defect": "727/768",
+          "arm_B_strictly_below_arm_A": true,
+          "arm_B_term": "47/1024",
+          "exact_pair_defect_gap": "65/1536",
+          "infinite_set_enumerated": false,
+          "one_term_gap_lower_bound": "17/1024",
+          "strict_witness_index": 3,
+          "strict_witness_rule": "n=N_B(t), hence t<3*2^n and min(r,L)>L/2",
+          "termwise_order_check_count": 9,
+          "termwise_order_rule": "min(r,L/2)<=min(r,L)",
+          "time": "31/2",
+          "witness_crossing_time": "24"
+        },
+        {
+          "arm_A_pair_defect": "4085/4096",
+          "arm_A_term": "1/64",
+          "arm_B_pair_defect": "2021/2048",
+          "arm_B_strictly_below_arm_A": true,
+          "arm_B_term": "95/8192",
+          "exact_pair_defect_gap": "43/4096",
+          "infinite_set_enumerated": false,
+          "one_term_gap_lower_bound": "33/8192",
+          "strict_witness_index": 5,
+          "strict_witness_rule": "n=N_B(t), hence t<3*2^n and min(r,L)>L/2",
+          "termwise_order_check_count": 11,
+          "termwise_order_rule": "min(r,L/2)<=min(r,L)",
+          "time": "63",
+          "witness_crossing_time": "96"
+        }
+      ],
+      "strict_slope_gap": true,
+      "termwise_order_check_count": 98,
+      "violation_count": 0
+    },
+    "scope": {
+      "arbitrary_concave_function_representation_classified": false,
+      "complete_inverse_characterization_for_arbitrary_existing_models": false,
+      "complete_optimal_set_horizon_stability_classification": false,
+      "finite_enumeration_replaces_general_proof": false,
+      "infinite_secondary_intercept_cluster_law_classified": false,
+      "nonaffine_eventual_rank_classified": false,
+      "original_ballot_problem_solved": false,
+      "other_infinite_root_growth_scales_classified": false,
+      "uniform_algorithm_for_arbitrary_infinite_inputs": false
+    },
+    "violation_count": 0,
+    "visible_cluster_law": {
+      "arbitrary_nonempty_ground_set": true,
+      "each_finite_time_optimal_set_nonempty_compact": true,
+      "extended_nonnegative_weights_allowed": true,
+      "finite_actual_edges": true,
+      "finite_secondary_intercept_required": true,
+      "individual_convergence_of_all_nets_does_not_force_common_limit": true,
+      "metrizability_required": false,
+      "nets_allowed_for_nonmetrizable_product_spaces": true,
+      "one_transversal_with_both_costs_finite_required": true,
+      "single_net_converges_iff_cluster_set_is_singleton": true,
+      "singleton_visible_set_iff_all_nets_have_a_common_limit": true,
+      "visible_cluster_set_contained_in_secondary_optimal_set": true,
+      "visible_cluster_set_nonempty_compact": true,
+      "visible_set_equals_points_realized_by_convergent_optimal_nets": true,
+      "visible_set_equals_union_of_all_optimal_selection_cluster_sets": true,
+      "visible_set_is_intersection_of_all_optimal_closed_tails": true
+    }
+  },
+  "round": 60,
+  "schema": "typeb.branch01.secondary-visible-cluster.witness.v1",
+  "theorem": "文档/分支01/定理/横超射线值的可见聚点集与有限实现.md"
+}

@@ -1,0 +1,110 @@
+{
+  "claim_ids": [
+    "B01-T147",
+    "B01-T148"
+  ],
+  "claims": [
+    "For an arbitrary nonempty ground set, a timed hypergraph whose actual edges are nonempty and finite, and a finite global essential basis, the global transversal family is clopen in the product space. For nonnegative real weights with finite optimum, gamma is finite and the non-global candidates in the first stable prefix form a compact late family. Its cost gap above the optimum is infinity when empty and otherwise is attained and strictly positive, with infinite attained gap allowed. Consequently every nonnegative perturbation of ell-one distance d<Delta/2 has gamma no larger and optimal-set horizon no larger than at the base; hence both are upper semicontinuous under ell-one convergence. Empty essential bases use tau=0 and the all-subsets convention. No lower semicontinuity, necessity of the gap, or uniform algorithm for arbitrary infinite inputs is claimed.",
+    "For every integer R>=1 and real epsilon>0, use vertices x,y, the pair edge {x,y} at time zero and the singleton {x} at time R. The essential basis is the single edge {x}. With zero base weights and a perturbation assigning epsilon only to y, both optima and beta values are zero, the value horizon is one, and the full horizon is R+1 throughout. Nevertheless gamma drops from R to zero and the optimal-set horizon from R+1 to one, while the base first-stable-prefix late family is empty and its gap is infinite. Thus finite essential bases and even an infinite gap convention do not imply lower semicontinuity."
+  ],
+  "construction_boundary": "Only proof-derived finite-essential-basis checks and arbitrary-parameter two-point certificates are constructed. Finite timed presentations, subsets and weights are separately named audits. No saved target, solver, witness fitting, coefficient search, or direction-space rerun is used; arbitrary ground sets and arbitrary real parameters remain covered by the general proofs.",
+  "independent_verifier": "测试/只读分支01第053轮有限本质基截断验证.py",
+  "main_module": "src/typeb/transport/branch01_essential_gap_semicontinuity.py",
+  "no_git_metadata": "NO_GIT_METADATA: local commit not performed",
+  "previous_round_commit": null,
+  "previous_round_witness": "见证/运输/branch01-optimal-set-horizon-perturbation.json",
+  "previous_round_witness_sha256": "d88e5c460a1f0fd4317e9d7d67e96f55e205f0d34472ba9f7caba2fd11a0d22f",
+  "result": {
+    "finite_essential_basis_theorem": {
+      "all_actual_edges_nonempty_and_finite": true,
+      "arbitrary_nonempty_ground_set": true,
+      "arbitrary_nonnegative_real_weights_with_finite_optimum": true,
+      "empty_essential_basis_convention": "tau=0 and every subset is global",
+      "empty_late_family_gap_convention": "infinity",
+      "finite_global_essential_basis": true,
+      "gamma_upper_semicontinuous": true,
+      "global_transversal_family_clopen": true,
+      "infinite_attained_gap_allowed": true,
+      "late_family_is_compact": true,
+      "lower_semicontinuity_claimed": false,
+      "nonempty_late_gap_is_attained_and_strictly_positive": true,
+      "optimal_set_horizon_upper_semicontinuous": true,
+      "positive_gap_claimed_necessary": false,
+      "strict_late_witness_can_add_local_constancy": true,
+      "uniform_algorithm_for_arbitrary_infinite_inputs_claimed": false,
+      "upper_neighborhood_distance_rule": "Delta/2",
+      "zero_base_gamma_gives_local_constancy": true
+    },
+    "finite_essential_gap_audit": {
+      "direction_space_rerun": false,
+      "early_late_identity_check_count": 4632,
+      "empty_essential_basis_presentation_count": 2,
+      "empty_late_family_instance_count": 4548,
+      "essential_global_equivalence_check_count": 2064,
+      "finite_enumeration_replaces_general_proof": false,
+      "finite_essential_basis_check_count": 520,
+      "gamma_bounded_by_essential_horizon_check_count": 4632,
+      "late_candidate_membership_check_count": 84,
+      "late_gap_attainment_check_count": 84,
+      "late_gap_positivity_check_count": 84,
+      "maximum_nonempty_gap": "2",
+      "minimum_nonempty_gap": "1",
+      "optimal_horizon_distribution": {
+        "1": 1860,
+        "2": 1716,
+        "3": 1056
+      },
+      "positive_gap_instance_count": 84,
+      "presentation_count": 520,
+      "universe_sizes": [
+        1,
+        2
+      ],
+      "violation_count": 0,
+      "weighted_instance_count": 4632,
+      "weights_audited": [
+        0,
+        1,
+        2
+      ]
+    },
+    "scope": {
+      "complete_optimal_set_horizon_stability_classification": false,
+      "essential_kernel_preserves_all_first_blocking_times": false,
+      "nonaffine_eventual_rank_classified": false,
+      "optimal_selection_convergence_algorithm": false,
+      "original_ballot_problem_solved": false,
+      "other_infinite_root_growth_scales_classified": false,
+      "uniform_algorithm_for_arbitrary_infinite_inputs": false
+    },
+    "symbolic_downward_jump_audit": {
+      "arbitrarily_small_positive_ell_one_distance": true,
+      "arbitrary_positive_integer_target": true,
+      "arbitrary_positive_real_epsilon": true,
+      "displayed_candidate_row_count": 16,
+      "finite_downward_jump_certificate_count": 4,
+      "full_horizon_remains_fixed": true,
+      "gamma_lower_semicontinuity_fails": true,
+      "infinite_gap_prevents_downward_jump_claimed": false,
+      "maximum_audited_gamma_drop": 9,
+      "optimal_value_and_beta_and_value_horizon_remain_fixed": true,
+      "two_point_certificate_count": 4,
+      "violation_count": 0
+    },
+    "two_point_downward_jump_boundary": {
+      "all_layers_and_edges_finite": true,
+      "arbitrarily_small_ell_one_perturbation": true,
+      "arbitrary_finite_gamma_drop": true,
+      "base_late_family_empty_and_gap_infinite": true,
+      "beta_and_value_horizon_remain_fixed": true,
+      "finite_essential_basis_cardinality": 1,
+      "full_horizon_remains_fixed": true,
+      "lower_semicontinuity_fails": true,
+      "optimal_value_remains_zero": true
+    },
+    "violation_count": 0
+  },
+  "round": 53,
+  "schema": "typeb.branch01.essential-gap-semicontinuity.witness.v1",
+  "theorem": "文档/分支01/定理/有限本质基的最优解截断半连续性.md"
+}
