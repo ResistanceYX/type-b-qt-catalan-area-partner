@@ -28,16 +28,16 @@ def main() -> None:
     require(base["snapshot"].get("segment") is None, "第一卷不得设置分段标记")
     require(len(base["claims"]) == 300, "第一卷必须保留300条主张")
     require(raw["schema_version"] == 1, "登记 schema 错误")
-    require(raw["snapshot"]["through_round"] == 250, "第二卷快照应覆盖至250轮")
+    require(raw["snapshot"]["through_round"] == 270, "第二卷快照应覆盖至270轮")
     require(raw["snapshot"]["segment"] == 2, "第二卷分段标记错误")
     require(raw["snapshot"]["base_volume"] == "主张登记.yaml", "基卷路径错误")
     require(raw["snapshot"]["base_through_round"] == 186, "基卷轮数错误")
     require(raw["snapshot"]["original_problem_solved"] is False, "不得登记原问题已解决")
     claims = raw["claims"]
-    require(len(claims) == 229, "第二卷应有229条主张")
+    require(len(claims) == 289, "第二卷应有289条主张")
     require([claim["id"] for claim in claims] ==
-            [f"T{number}" for number in range(287, 516)],
-            "第二卷只应登记T287—T515")
+            [f"T{number}" for number in range(287, 576)],
+            "第二卷只应登记T287—T575")
     base_ids = [claim["id"] for claim in base["claims"]]
     new_ids = [claim["id"] for claim in claims]
     require(len(base_ids) == len(set(base_ids)), "第一卷编号重复")
@@ -62,13 +62,13 @@ def main() -> None:
             require(hashlib.sha256(path.read_bytes()).hexdigest() == witness["sha256"],
                     f"{identifier}：见证哈希不符")
             witness_records += 1
-    require(witness_records == 221, "第二卷应有221条见证哈希记录")
+    require(witness_records == 241, "第二卷应有241条见证哈希记录")
     print(json.dumps({
         "base_claims_checked": len(base_ids),
         "segment_claims_checked": len(claims),
         "combined_claims": len(base_ids) + len(claims),
         "segment_witness_hash_records_checked": witness_records,
-        "through_round": 250,
+        "through_round": 270,
         "segment": 2,
         "original_problem_solved": False,
     }, ensure_ascii=False, indent=2))

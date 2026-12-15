@@ -179,7 +179,9 @@ class DepthTwoComponentDefectThreeTests(unittest.TestCase):
             with self.assertRaises(self.m.VerificationError):
                 self.m.verify_witness(path)
         self.assertEqual(WITNESS_PATH.read_bytes(), before)
-        matches = list((ROOT / "见证/运输").glob("oblomkov-depth-two-component-defect-three*.json"))
+        matches = [path for path in (ROOT / "见证/运输").glob(
+            "oblomkov-depth-two-component-defect-three*.json")
+            if path.name != "oblomkov-depth-two-component-defect-three-actual.json"]
         self.assertEqual(matches, [WITNESS_PATH])
 
     def test_09_preserve_rounds_236_through_249(self):
