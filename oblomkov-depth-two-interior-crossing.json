@@ -1,0 +1,590 @@
+{
+  "claim_scope": "arbitrary first-return crossing laws, suffix-interior Psi/Omega laws, exact A-M-Z source/actual transport normal form, and a fixed-suffix negative control",
+  "consumed_rounds": [
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255
+  ],
+  "documentation_section": 262,
+  "exact_formula": {
+    "actual_kernel": "a_Z(W)=ell(W)+e(W)+X(W,Z)",
+    "component_Omega": "Omega(1W0,Z)=X(W,Z)-X(Z,W)-c(W)",
+    "first_return_cross": "X(1W0,G)=e(G)+X(G,W); X(FA,G)=e(G)+X(G,W)+X(A,G) for primitive F=1W0",
+    "first_return_defect": "I(1W0)=ell(W)+h(W)",
+    "residual": "res(D,j,a)=a*r0+sum_s [X(W_s,Z)-X(Z,W_s)-c(W_s)]",
+    "shared": "K=sum_(s<t)X(F_s,F_t)+ell(M)+ell(Z)+X(A,M)+X(M,Z)+a*e(Z)",
+    "source_kernel": "s_Z(W)=ell(W)+h(W)+X(Z,W)",
+    "suffix_Psi": "Psi_(R,B)(1W0)=c(W)+X(Z,W)-X(W,Z), Z=(1B0)R",
+    "transport": "ell(D)=K+sum_s s_Z(W_s); ell(D)+res(D,j,a)=K+a*r0+sum_s a_Z(W_s), D=AMZ"
+  },
+  "first_return_replay": {
+    "all_first_return_identities_match": true,
+    "empty_right_context_checks": 64,
+    "finite_replay_not_the_proof_of_arbitrary_first_return_theorems": true,
+    "left_first_return_cross_checks": 1472,
+    "left_orders": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "primitive_internal_defect_checks": 23,
+    "primitive_left_cross_checks": 529,
+    "right_orders": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "rows_sha256": "34c41893bd5a4aa10aadccd75c5729dd8515c222228e7dc9ca6b4656e4c435e7"
+  },
+  "fixed_suffix_sum_obstruction": {
+    "Z": [
+      "10"
+    ],
+    "counterexample_is_exact_not_a_finite_vanishing_claim": true,
+    "does_not_negate_aggregate_source_actual_vanishing_or_joint_state_recursion": true,
+    "first_failure_interior_semilength": 1,
+    "fixed_suffix_unweighted_sum_identity_for_arbitrary_order": false,
+    "order_three_explicit_rows": [
+      {
+        "W": "101010",
+        "X_W_Z": 0,
+        "X_Z_W": 0,
+        "actual_kernel": 0,
+        "e": 0,
+        "ell": 0,
+        "source_kernel": 3
+      },
+      {
+        "W": "101100",
+        "X_W_Z": 0,
+        "X_Z_W": 1,
+        "actual_kernel": 3,
+        "e": 1,
+        "ell": 2,
+        "source_kernel": 6
+      },
+      {
+        "W": "110010",
+        "X_W_Z": 0,
+        "X_Z_W": 1,
+        "actual_kernel": 2,
+        "e": 1,
+        "ell": 1,
+        "source_kernel": 5
+      },
+      {
+        "W": "110100",
+        "X_W_Z": 0,
+        "X_Z_W": 2,
+        "actual_kernel": 4,
+        "e": 2,
+        "ell": 2,
+        "source_kernel": 7
+      },
+      {
+        "W": "111000",
+        "X_W_Z": 1,
+        "X_Z_W": 2,
+        "actual_kernel": 6,
+        "e": 2,
+        "ell": 3,
+        "source_kernel": 8
+      }
+    ],
+    "r0": 0,
+    "rows": [
+      {
+        "actual_polynomial": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal": true,
+        "interior_semilength": 0,
+        "signed_defect": [],
+        "source_polynomial": [
+          [
+            0,
+            1
+          ]
+        ],
+        "words": 1
+      },
+      {
+        "actual_polynomial": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal": false,
+        "interior_semilength": 1,
+        "signed_defect": [
+          [
+            0,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "source_polynomial": [
+          [
+            1,
+            1
+          ]
+        ],
+        "words": 1
+      },
+      {
+        "actual_polynomial": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "equal": false,
+        "interior_semilength": 2,
+        "signed_defect": [
+          [
+            0,
+            -1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "source_polynomial": [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "words": 2
+      },
+      {
+        "actual_polynomial": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "equal": false,
+        "interior_semilength": 3,
+        "signed_defect": [
+          [
+            0,
+            -1
+          ],
+          [
+            2,
+            -1
+          ],
+          [
+            4,
+            -1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ]
+        ],
+        "source_polynomial": [
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ]
+        ],
+        "words": 5
+      },
+      {
+        "actual_polynomial": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "equal": false,
+        "interior_semilength": 4,
+        "signed_defect": [
+          [
+            0,
+            -1
+          ],
+          [
+            2,
+            -1
+          ],
+          [
+            3,
+            -1
+          ],
+          [
+            4,
+            -1
+          ],
+          [
+            5,
+            -1
+          ],
+          [
+            6,
+            -1
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            1
+          ]
+        ],
+        "source_polynomial": [
+          [
+            4,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            1
+          ]
+        ],
+        "words": 14
+      }
+    ]
+  },
+  "round": 256,
+  "safety_and_honesty": [
+    "Branch 01 and every round <=255 mathematical file and witness are unchanged.",
+    "No credential, remote upload, update package, main merge, or next-round start is performed.",
+    "No --force is used; the one new witness is write-once and byte-verified before writing.",
+    "Third-party works retain bibliographic metadata and links only; no PDF or full text is saved.",
+    "No saved target is read to construct formulas; no solver manufactures a candidate; only explicit coordinates, crossing statistics, nested records, and exact integer arithmetic are used."
+  ],
+  "schema_version": 1,
+  "scope_boundary": [
+    "The first-return, suffix-crossing, and A-M-Z transport formulas are proved for arbitrary legal Dyck words and marks; finite rows are only replays.",
+    "The algebraic a=0 extension has empty A and zero residual; it is not a real nested-cycle record.",
+    "The fixed-Z unweighted counterexample does not negate aggregate source-actual vanishing and does not rule out a future jointly weighted Catalan recursion.",
+    "The new state must retain both X(Z,W) and X(W,Z), together with ell(W), h(W), e(W), and shared prefix-middle crossings; e, r0, and delta alone remain insufficient.",
+    "No cross-defect Catalan telescope, arbitrary component-defect vanishing, defect-seven arbitrary-order closure, or short Gaussian formula is proved here.",
+    "General fixed (j,a), fixed (j,a,S), global zero defect, the common target value, candidates 234.A-B, arbitrary-k kernels, four target recursions, general marginals, a natural area partner, and the original problem remain open."
+  ],
+  "suffix_interior_cross_replay": {
+    "all_coordinate_Psi_and_Omega_values_match_interior_cross_formula": true,
+    "chain_formula_checks": 695,
+    "empty_B_suffixes": 73,
+    "empty_R_suffixes": 9,
+    "empty_interior_checks": 139,
+    "explicit_suffixes": 139,
+    "finite_replay_not_the_proof_of_arbitrary_suffix_theorems": true,
+    "multi_component_R_suffixes": 108,
+    "multi_component_interior_checks": 1807,
+    "primitive_orders": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "rows_sha256": "0b14f973511ee116fea8fcad7b50e8c544fbf55a45f9e2f1678549bab44981d0",
+    "suffix_component_counts": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "suffix_component_pairs": 3197,
+    "suffix_excesses": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "summary": {
+    "arbitrary_component_defect_vanishing_proved": false,
+    "branch01_touched": false,
+    "cross_defect_Catalan_telescope_closed": false,
+    "defect_seven_arbitrary_order_identity_or_closed_form_proved": false,
+    "first_return_defect_and_cross_laws_for_arbitrary_dyck_words_proved": true,
+    "fixed_suffix_unweighted_left_context_sum_vanishes": false,
+    "joint_oriented_cross_catalytic_state_identified": true,
+    "main_merged": false,
+    "next_round_started": false,
+    "original_problem_solved": false,
+    "package_created": false,
+    "real_nested_records_replayed": 66727,
+    "short_Gaussian_formula_proved": false,
+    "suffix_Psi_interior_cross_law_for_arbitrary_suffix_proved": true,
+    "suffix_component_coordinate_checks": 3197,
+    "third_party_pdf_or_full_text_saved": false,
+    "three_block_source_actual_interior_normal_form_proved": true,
+    "uploaded": false
+  },
+  "three_block_transport_replay": {
+    "algebraic_a0_extension_is_not_a_nested_record": true,
+    "algebraic_a0_records": 58785,
+    "all_coordinate_and_local_residuals_match": true,
+    "all_real_nested_actual_exponents_match": true,
+    "all_source_exponents_match": true,
+    "empty_middle_records": 58785,
+    "finite_replay_not_the_proof_of_arbitrary_transport_theorem": true,
+    "orders": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "real_nested_records": 66727,
+    "records_including_algebraic_a0": 125512,
+    "rows": [
+      {
+        "algebraic_a0_records": 1,
+        "empty_middle_records": 1,
+        "m": 1,
+        "real_nested_records": 0,
+        "records": 1,
+        "records_sha256": "d8e3368c5b65dd8e3ec3bef325383ebc18c76b1ea40224ea421e0e1998ab8797",
+        "star_prefix_components": 0
+      },
+      {
+        "algebraic_a0_records": 3,
+        "empty_middle_records": 3,
+        "m": 2,
+        "real_nested_records": 1,
+        "records": 4,
+        "records_sha256": "267b30687872c25a74a3c108a4cd1ec13ed99b8e413a798b294812dc392e528b",
+        "star_prefix_components": 1
+      },
+      {
+        "algebraic_a0_records": 9,
+        "empty_middle_records": 9,
+        "m": 3,
+        "real_nested_records": 5,
+        "records": 14,
+        "records_sha256": "2126ba1e43ee3eb80018226789b444c58a64c95e2bf8763df731ea1f2885b3b5",
+        "star_prefix_components": 5
+      },
+      {
+        "algebraic_a0_records": 28,
+        "empty_middle_records": 28,
+        "m": 4,
+        "real_nested_records": 20,
+        "records": 48,
+        "records_sha256": "e7d6f1f53c0d7bd02b85d8013d77d05ee854d42faa067d2b7e0040dc639ab499",
+        "star_prefix_components": 20
+      },
+      {
+        "algebraic_a0_records": 90,
+        "empty_middle_records": 90,
+        "m": 5,
+        "real_nested_records": 75,
+        "records": 165,
+        "records_sha256": "8eda3404e11bf50b2fd0a6e0bae9e3fe6df735855d1e46ff32691940a8774e78",
+        "star_prefix_components": 75
+      },
+      {
+        "algebraic_a0_records": 297,
+        "empty_middle_records": 297,
+        "m": 6,
+        "real_nested_records": 275,
+        "records": 572,
+        "records_sha256": "f81437cc25b26c3764938f61840f93ee8a8d4dc573580d6890583efc210aa5da",
+        "star_prefix_components": 275
+      },
+      {
+        "algebraic_a0_records": 1001,
+        "empty_middle_records": 1001,
+        "m": 7,
+        "real_nested_records": 1001,
+        "records": 2002,
+        "records_sha256": "5b490af9a6f2df268810d49a2e1823c249ff37e4c01a02ab6235419507a85416",
+        "star_prefix_components": 1001
+      },
+      {
+        "algebraic_a0_records": 3432,
+        "empty_middle_records": 3432,
+        "m": 8,
+        "real_nested_records": 3640,
+        "records": 7072,
+        "records_sha256": "71272517eb29349ea73c829d87780d6695b19540d4b1ff8ad8199660ca054995",
+        "star_prefix_components": 3640
+      },
+      {
+        "algebraic_a0_records": 11934,
+        "empty_middle_records": 11934,
+        "m": 9,
+        "real_nested_records": 13260,
+        "records": 25194,
+        "records_sha256": "8aa1fe560685a56b0c1dfc14062b7d1f668b6a04f4738db9ea92b2f349677045",
+        "star_prefix_components": 13260
+      },
+      {
+        "algebraic_a0_records": 41990,
+        "empty_middle_records": 41990,
+        "m": 10,
+        "real_nested_records": 48450,
+        "records": 90440,
+        "records_sha256": "574a448d83cde102901d61c2c9fcdcc495a6f5ee8ae123fa77e703a9f2620955",
+        "star_prefix_components": 48450
+      }
+    ],
+    "star_prefix_components": 66727
+  }
+}

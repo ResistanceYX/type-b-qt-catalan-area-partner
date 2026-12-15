@@ -1,0 +1,1260 @@
+{
+  "claim_scope": "primitive-interior ordered crossing and ell/N2 identities, a D-and-composition bijection, exact q-binomial formulas for the joint h/c/ell/N2 distribution and scalar G transform, and an aggregate closed form for the star actual kernel, with pointwise and false-symmetry obstructions retained",
+  "consumed_rounds": [
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258
+  ],
+  "documentation_section": 265,
+  "exact_formula": {
+    "G_transform": "G_(n,k)=q^(k(n-k))*sum_s G_(n-k,s)*[s+k-1 choose k-1]_(q^-1)",
+    "interior_N2": "N_A(2)=c(D)=sum_i c(U_i), e(A)=m",
+    "interior_actual": "a_star(A)=ell(D)+(k+2)m-sum_i(k-i+1)c(U_i)",
+    "interior_ell": "A=prod_(i=1)^k(1U_i0), D=prod U_i, m=h(D): ell(A)=ell(D)+k*m-sum_i(k-i)c(U_i)",
+    "joint_ell_N2": "H_(n,k,s)=q^(k(n-k))*G_(n-k,s)*[s+k-1 choose k-1]_(q^-1)",
+    "primitive_ordered_cross": "X(1U0,1V0)=X(U,V)+h(U)+h(V)-c(U)",
+    "primitive_star_actual": "A_star_(n,1)=q^(3(n-1))*sum_s q^(-s)G_(n-1,s)",
+    "primitive_wrapper": "P=1U0: ell(P)=ell(U)+h(U), N_P(2)=c(U)",
+    "rotation_N2": "A=(1W0)A0: N_A(2)=c(W)+N_A0(2)",
+    "star_actual": "A_star_(n,k)=q^((k+2)(n-k))*sum_s q^(-s)*G_(n-k,s)*[s+k-1 choose k-1]_(q^-1)",
+    "star_source": "S_star_(n,k)=q^(2n-k)G_(n,k)",
+    "transpose_counterexample": "H_(3,2,1)=q+q^2 but H_(3,1,2)=q^2"
+  },
+  "pointwise_star_actual_obstruction": {
+    "N2_values": [
+      2,
+      1
+    ],
+    "actual_values": [
+      6,
+      7
+    ],
+    "aggregate_star_actual_polynomial_determined_by_full_G_triangle": true,
+    "pointwise_h_c_ell_determines_star_actual": false,
+    "reason": "The pointwise obstruction survives, while aggregation over all words is closed by primitive interiors and q-binomial composition sums.",
+    "shared_h_c_ell": [
+      4,
+      2,
+      4
+    ],
+    "source_values": [
+      10,
+      10
+    ],
+    "words": [
+      "10110100",
+      "11100010"
+    ]
+  },
+  "primitive_interior_word_replay": {
+    "all_D_and_weak_composition_keys_are_unique_and_complete": true,
+    "all_nonempty_words_match_interior_ell_N2_source_actual_identities": true,
+    "all_rotation_N2_cut_values_match": true,
+    "finite_replay_not_the_proof_of_arbitrary_word_identities": true,
+    "orders": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "orders_detail": [
+      {
+        "primitive_ordered_cross_checks": 0,
+        "rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "semilength": 0,
+        "unique_D_and_composition_keys": 0,
+        "word_checks": 0
+      },
+      {
+        "primitive_ordered_cross_checks": 0,
+        "rows_sha256": "2f94f7f4771c6a27ae168f6ea46f1c1070946163a4f2c8bb30844e71e3b18d46",
+        "semilength": 1,
+        "unique_D_and_composition_keys": 1,
+        "word_checks": 1
+      },
+      {
+        "primitive_ordered_cross_checks": 1,
+        "rows_sha256": "f0499e1763c101503d09ae3f1f5b70a497a60823470f9d873eb8df607a217bbf",
+        "semilength": 2,
+        "unique_D_and_composition_keys": 2,
+        "word_checks": 2
+      },
+      {
+        "primitive_ordered_cross_checks": 5,
+        "rows_sha256": "b53c165c03b96b7e8ecb0e8962eec765235dc0c15674b2df038a42c7c0f1036d",
+        "semilength": 3,
+        "unique_D_and_composition_keys": 5,
+        "word_checks": 5
+      },
+      {
+        "primitive_ordered_cross_checks": 20,
+        "rows_sha256": "642fab48585ce300046865a1bee43e572dfeaf46c5c6e44bd155b5f3a52918ef",
+        "semilength": 4,
+        "unique_D_and_composition_keys": 14,
+        "word_checks": 14
+      },
+      {
+        "primitive_ordered_cross_checks": 75,
+        "rows_sha256": "2641314b4d6ffbb9cac5e32d1fc5268f6515d7a7e2a828477d4adc8f3a6e897b",
+        "semilength": 5,
+        "unique_D_and_composition_keys": 42,
+        "word_checks": 42
+      },
+      {
+        "primitive_ordered_cross_checks": 275,
+        "rows_sha256": "a6a6cd4c1b2ef8d52fe84670039d11bd224d22f92fce200f720aab911343bf9e",
+        "semilength": 6,
+        "unique_D_and_composition_keys": 132,
+        "word_checks": 132
+      },
+      {
+        "primitive_ordered_cross_checks": 1001,
+        "rows_sha256": "2e733ad78b5c6aab11126a36d40edd3d42a847e5202ec35ed1b115902701f6b7",
+        "semilength": 7,
+        "unique_D_and_composition_keys": 429,
+        "word_checks": 429
+      },
+      {
+        "primitive_ordered_cross_checks": 3640,
+        "rows_sha256": "b7a3ea6e3cbb6160ee70da27ffcfae8126a33315dbac0142c627a76845817295",
+        "semilength": 8,
+        "unique_D_and_composition_keys": 1430,
+        "word_checks": 1430
+      },
+      {
+        "primitive_ordered_cross_checks": 13260,
+        "rows_sha256": "2b17ec80d5b55105701bc6cd1a7548f8ff673bafd8a5fb334b03e9d5d3a57109",
+        "semilength": 9,
+        "unique_D_and_composition_keys": 4862,
+        "word_checks": 4862
+      }
+    ],
+    "primitive_ordered_cross_checks": 18277,
+    "rotation_N2_cut_checks": 6917,
+    "unique_D_and_composition_keys": 6917,
+    "word_checks": 6917
+  },
+  "q_binomial_closed_form_replay": {
+    "G_transform": "G_(n,k)=q^(k(n-k))*sum_s G_(n-k,s)*[s+k-1 choose k-1]_(q^-1)",
+    "all_joint_and_star_formulas_match_direct_enumeration": true,
+    "base_polynomials": [
+      {
+        "joint_ell_N2_polynomials": [
+          {
+            "N2": 0,
+            "polynomial": [
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "k": 0,
+        "n": 0,
+        "star_actual_polynomial": [
+          [
+            0,
+            1
+          ]
+        ],
+        "star_source_polynomial": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "joint_ell_N2_polynomials": [
+          {
+            "N2": 0,
+            "polynomial": [
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "k": 1,
+        "n": 1,
+        "star_actual_polynomial": [
+          [
+            0,
+            1
+          ]
+        ],
+        "star_source_polynomial": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "joint_ell_N2_polynomials": [
+          {
+            "N2": 0,
+            "polynomial": []
+          },
+          {
+            "N2": 1,
+            "polynomial": [
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        ],
+        "k": 1,
+        "n": 2,
+        "star_actual_polynomial": [
+          [
+            2,
+            1
+          ]
+        ],
+        "star_source_polynomial": [
+          [
+            4,
+            1
+          ]
+        ]
+      },
+      {
+        "joint_ell_N2_polynomials": [
+          {
+            "N2": 0,
+            "polynomial": [
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "k": 2,
+        "n": 2,
+        "star_actual_polynomial": [
+          [
+            0,
+            1
+          ]
+        ],
+        "star_source_polynomial": [
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "joint_ell_N2_polynomials": [
+          {
+            "N2": 0,
+            "polynomial": []
+          },
+          {
+            "N2": 1,
+            "polynomial": [
+              [
+                3,
+                1
+              ]
+            ]
+          },
+          {
+            "N2": 2,
+            "polynomial": [
+              [
+                2,
+                1
+              ]
+            ]
+          }
+        ],
+        "k": 1,
+        "n": 3,
+        "star_actual_polynomial": [
+          [
+            4,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "star_source_polynomial": [
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ]
+        ]
+      },
+      {
+        "joint_ell_N2_polynomials": [
+          {
+            "N2": 0,
+            "polynomial": []
+          },
+          {
+            "N2": 1,
+            "polynomial": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          }
+        ],
+        "k": 2,
+        "n": 3,
+        "star_actual_polynomial": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "star_source_polynomial": [
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ]
+      },
+      {
+        "joint_ell_N2_polynomials": [
+          {
+            "N2": 0,
+            "polynomial": [
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "k": 3,
+        "n": 3,
+        "star_actual_polynomial": [
+          [
+            0,
+            1
+          ]
+        ],
+        "star_source_polynomial": [
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      {
+        "joint_ell_N2_polynomials": [
+          {
+            "N2": 0,
+            "polynomial": []
+          },
+          {
+            "N2": 1,
+            "polynomial": [
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ]
+          },
+          {
+            "N2": 2,
+            "polynomial": [
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                1
+              ]
+            ]
+          },
+          {
+            "N2": 3,
+            "polynomial": [
+              [
+                3,
+                1
+              ]
+            ]
+          }
+        ],
+        "k": 1,
+        "n": 4,
+        "star_actual_polynomial": [
+          [
+            6,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "star_source_polynomial": [
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            1
+          ]
+        ]
+      },
+      {
+        "joint_ell_N2_polynomials": [
+          {
+            "N2": 0,
+            "polynomial": []
+          },
+          {
+            "N2": 1,
+            "polynomial": [
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                1
+              ]
+            ]
+          },
+          {
+            "N2": 2,
+            "polynomial": [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ]
+          }
+        ],
+        "k": 2,
+        "n": 4,
+        "star_actual_polynomial": [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ]
+        ],
+        "star_source_polynomial": [
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            1
+          ]
+        ]
+      },
+      {
+        "joint_ell_N2_polynomials": [
+          {
+            "N2": 0,
+            "polynomial": []
+          },
+          {
+            "N2": 1,
+            "polynomial": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          }
+        ],
+        "k": 3,
+        "n": 4,
+        "star_actual_polynomial": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "star_source_polynomial": [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ]
+        ]
+      },
+      {
+        "joint_ell_N2_polynomials": [
+          {
+            "N2": 0,
+            "polynomial": [
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "k": 4,
+        "n": 4,
+        "star_actual_polynomial": [
+          [
+            0,
+            1
+          ]
+        ],
+        "star_source_polynomial": [
+          [
+            4,
+            1
+          ]
+        ]
+      },
+      {
+        "joint_ell_N2_polynomials": [
+          {
+            "N2": 0,
+            "polynomial": []
+          },
+          {
+            "N2": 1,
+            "polynomial": [
+              [
+                7,
+                1
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                9,
+                2
+              ],
+              [
+                10,
+                1
+              ]
+            ]
+          },
+          {
+            "N2": 2,
+            "polynomial": [
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                9,
+                1
+              ]
+            ]
+          },
+          {
+            "N2": 3,
+            "polynomial": [
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                1
+              ]
+            ]
+          },
+          {
+            "N2": 4,
+            "polynomial": [
+              [
+                4,
+                1
+              ]
+            ]
+          }
+        ],
+        "k": 1,
+        "n": 5,
+        "star_actual_polynomial": [
+          [
+            8,
+            1
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            3
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            17,
+            1
+          ]
+        ],
+        "star_source_polynomial": [
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            17,
+            3
+          ],
+          [
+            18,
+            3
+          ],
+          [
+            19,
+            1
+          ]
+        ]
+      },
+      {
+        "joint_ell_N2_polynomials": [
+          {
+            "N2": 0,
+            "polynomial": []
+          },
+          {
+            "N2": 1,
+            "polynomial": [
+              [
+                7,
+                1
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                9,
+                1
+              ]
+            ]
+          },
+          {
+            "N2": 2,
+            "polynomial": [
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                7,
+                2
+              ],
+              [
+                8,
+                1
+              ]
+            ]
+          },
+          {
+            "N2": 3,
+            "polynomial": [
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ]
+          }
+        ],
+        "k": 2,
+        "n": 5,
+        "star_actual_polynomial": [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            14,
+            1
+          ]
+        ],
+        "star_source_polynomial": [
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            14,
+            3
+          ],
+          [
+            15,
+            3
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            17,
+            1
+          ]
+        ]
+      },
+      {
+        "joint_ell_N2_polynomials": [
+          {
+            "N2": 0,
+            "polynomial": []
+          },
+          {
+            "N2": 1,
+            "polynomial": [
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                1
+              ]
+            ]
+          },
+          {
+            "N2": 2,
+            "polynomial": [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ]
+          }
+        ],
+        "k": 3,
+        "n": 5,
+        "star_actual_polynomial": [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            1
+          ]
+        ],
+        "star_source_polynomial": [
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            14,
+            1
+          ]
+        ]
+      },
+      {
+        "joint_ell_N2_polynomials": [
+          {
+            "N2": 0,
+            "polynomial": []
+          },
+          {
+            "N2": 1,
+            "polynomial": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ]
+          }
+        ],
+        "k": 4,
+        "n": 5,
+        "star_actual_polynomial": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "star_source_polynomial": [
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            1
+          ]
+        ]
+      },
+      {
+        "joint_ell_N2_polynomials": [
+          {
+            "N2": 0,
+            "polynomial": [
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "k": 5,
+        "n": 5,
+        "star_actual_polynomial": [
+          [
+            0,
+            1
+          ]
+        ],
+        "star_source_polynomial": [
+          [
+            5,
+            1
+          ]
+        ]
+      }
+    ],
+    "extended_G_transform_checks": 121,
+    "extended_G_transform_orders": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "extended_G_transform_sha256": "e6aaf1fe1dd91032447fa63ed316b857bcf89580a2b789d462e0d9ce6e9cb5db",
+    "extended_transform_checks_use_the_proved_G_recurrence_not_direct_word_enumeration": true,
+    "finite_replay_not_the_proof_of_arbitrary_closed_forms": true,
+    "joint_distribution_checks": 166,
+    "joint_distribution_rows": 1096,
+    "joint_formula": "H_(n,k,s)=q^(k(n-k))*G_(n-k,s)*[s+k-1 choose k-1]_(q^-1)",
+    "joint_rows_sha256": "e0f828488d8d4e89c51b4ad63b317415bca92d147576c91b995f94f71c9a28c8",
+    "joint_word_checks": 6918,
+    "orders": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "star_actual_formula": "A_star_(n,k)=q^((k+2)(n-k))*sum_s q^(-s)*G_(n-k,s)*[s+k-1 choose k-1]_(q^-1)",
+    "star_distribution_checks": 46,
+    "star_rows_sha256": "89c16bbc523b011eb9da5aa9043d5fb81a469a11d8a8066d27fe9d101b2c0545"
+  },
+  "round": 259,
+  "safety_and_honesty": [
+    "Branch 01 and every round <=258 mathematical file and witness are unchanged.",
+    "No credential, remote upload, update package, main merge, or next-round start is performed.",
+    "No --force is used; the one new witness is write-once and byte-verified before writing.",
+    "Third-party works retain bibliographic metadata and links only; no PDF or full text is saved.",
+    "No saved target is read to construct formulas; no solver manufactures a candidate; only primitive decompositions, exact integer Laurent polynomials, and direct enumeration are used."
+  ],
+  "schema_version": 1,
+  "scope_boundary": [
+    "The word identities, D-and-composition bijection, and displayed q-binomial formulas are proved for arbitrary Dyck words; finite rows are only replays.",
+    "The round-258 words 10110100 and 11100010 still prove that a single word's star actual value is not determined by h,c,ell. The new theorem concerns the aggregate polynomial over all words and uses the full scalar G triangle.",
+    "H_(n,k,s) is not symmetric in k and s: the minimal transpose failure is H_(3,2,1)=q+q^2 versus H_(3,1,2)=q^2.",
+    "The star source and star actual aggregate polynomials are closed here. This is not a closed recursion for a general fixed suffix, the base two-sided height-profile cut transform, or the full source/actual kernel.",
+    "No cross-defect Catalan telescope, arbitrary component-defect vanishing, defect-seven arbitrary-order closure, or short Gaussian formula is proved.",
+    "General fixed (j,a), fixed (j,a,S), global zero defect, the common target value, candidates 234.A-B, arbitrary-k kernels, four target recursions, general marginals, a natural area partner, and the original problem remain open."
+  ],
+  "summary": {
+    "D_and_weak_composition_bijection_proved": true,
+    "aggregate_star_actual_polynomial_determined_by_full_G_triangle": true,
+    "arbitrary_component_defect_vanishing_proved": false,
+    "base_height_profile_cut_transform_recursively_closed": false,
+    "branch01_touched": false,
+    "c_N2_transpose_symmetry": false,
+    "cross_defect_Catalan_telescope_closed": false,
+    "defect_seven_arbitrary_order_identity_or_closed_form_proved": false,
+    "ell_N2_primitive_interior_identity_proved": true,
+    "extended_G_transform_checks": 121,
+    "full_ell_and_ordered_crossing_Catalan_recursion_proved": false,
+    "full_source_actual_kernel_Catalan_recursion_proved": false,
+    "joint_distribution_checks": 166,
+    "joint_h_c_ell_N2_q_binomial_closed_form_proved": true,
+    "main_merged": false,
+    "next_round_started": false,
+    "original_problem_solved": false,
+    "package_created": false,
+    "pointwise_h_c_ell_determines_star_actual": false,
+    "primitive_interior_word_checks": 6917,
+    "primitive_ordered_cross_interior_law_proved": true,
+    "rotation_N2_cut_law_proved": true,
+    "scalar_G_interior_q_binomial_transform_proved": true,
+    "short_Gaussian_formula_proved": false,
+    "star_actual_aggregate_closed_form_proved": true,
+    "star_distribution_checks": 46,
+    "star_source_kernel_determined_by_scalar_triangle": true,
+    "third_party_pdf_or_full_text_saved": false,
+    "uploaded": false
+  },
+  "transpose_symmetry_obstruction": {
+    "c_N2_transpose_symmetry": false,
+    "claimed_false_symmetry": "H_(n,k,s)=H_(n,s,k)",
+    "left_n_k_N2": [
+      3,
+      2,
+      1
+    ],
+    "left_polynomial": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "left_words": [
+      "101100",
+      "110010"
+    ],
+    "minimal_failure_semilength": 3,
+    "reason": "H_(3,2,1)=q+q^2 but H_(3,1,2)=q^2; lower-order coincidences do not prove a symmetry.",
+    "right_n_k_N2": [
+      3,
+      1,
+      2
+    ],
+    "right_polynomial": [
+      [
+        2,
+        1
+      ]
+    ],
+    "right_words": [
+      "110100"
+    ]
+  }
+}

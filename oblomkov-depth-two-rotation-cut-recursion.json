@@ -1,0 +1,1856 @@
+{
+  "claim_scope": "exact rotation inverse fibers, a finite joint h/c/ell recursion and q-functional equation, a universal height-profile rotation-cut representation, ell-inclusive high-shift tails, and a minimal N2 obstruction for the star actual kernel",
+  "consumed_rounds": [
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257
+  ],
+  "documentation_section": 264,
+  "ell_component_recursion_replay": {
+    "all_rotation_recurrence_polynomials_match_direct_enumeration": true,
+    "base_polynomials": [
+      {
+        "c": 0,
+        "n": 0,
+        "polynomial": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "c": 1,
+        "n": 1,
+        "polynomial": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "c": 1,
+        "n": 2,
+        "polynomial": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "c": 2,
+        "n": 2,
+        "polynomial": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "c": 1,
+        "n": 3,
+        "polynomial": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      {
+        "c": 2,
+        "n": 3,
+        "polynomial": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "c": 3,
+        "n": 3,
+        "polynomial": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "c": 1,
+        "n": 4,
+        "polynomial": [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            1
+          ]
+        ]
+      },
+      {
+        "c": 2,
+        "n": 4,
+        "polynomial": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            1
+          ]
+        ]
+      },
+      {
+        "c": 3,
+        "n": 4,
+        "polynomial": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      {
+        "c": 4,
+        "n": 4,
+        "polynomial": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "c": 1,
+        "n": 5,
+        "polynomial": [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            10,
+            1
+          ]
+        ]
+      },
+      {
+        "c": 2,
+        "n": 5,
+        "polynomial": [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            9,
+            1
+          ]
+        ]
+      },
+      {
+        "c": 3,
+        "n": 5,
+        "polynomial": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            1
+          ]
+        ]
+      },
+      {
+        "c": 4,
+        "n": 5,
+        "polynomial": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ]
+      },
+      {
+        "c": 5,
+        "n": 5,
+        "polynomial": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "c": 1,
+        "n": 6,
+        "polynomial": [
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            9,
+            5
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            14,
+            4
+          ],
+          [
+            15,
+            1
+          ]
+        ]
+      },
+      {
+        "c": 2,
+        "n": 6,
+        "polynomial": [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            9,
+            5
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            14,
+            1
+          ]
+        ]
+      },
+      {
+        "c": 3,
+        "n": 6,
+        "polynomial": [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            9,
+            5
+          ],
+          [
+            10,
+            4
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            12,
+            1
+          ]
+        ]
+      },
+      {
+        "c": 4,
+        "n": 6,
+        "polynomial": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            9,
+            1
+          ]
+        ]
+      },
+      {
+        "c": 5,
+        "n": 6,
+        "polynomial": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ]
+        ]
+      },
+      {
+        "c": 6,
+        "n": 6,
+        "polynomial": [
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "distribution_checks": 46,
+    "distribution_rows": 466,
+    "finite_replay_not_the_proof_of_arbitrary_recursion": true,
+    "orders": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "q_functional_equation": "(q-t)G(z,q,t)=q-t+z*q*t*G(zq,q,1)-z*t^2*G(zq,q,t/q)",
+    "q_functional_equation_checked_through_order": 10,
+    "q_functional_equation_defect_terms": [],
+    "q_functional_equation_lhs_sha256": "db2104037fe9d8eac081d43b155db64793b4a7fce913e2e717f4d8b1bdafc421",
+    "rows_sha256": "4c6176de87a47ad6b3003ff54d79d8d19408a7147552b6a3e52460b0eba6756a",
+    "word_checks": 6918
+  },
+  "ell_inclusive_high_shift_tail_replay": {
+    "all_ell_inclusive_tails_match_direct_enumeration": true,
+    "distribution_checks": 72,
+    "rows": [
+      {
+        "Z": "",
+        "checked_shift": 2,
+        "tail_level": 1
+      },
+      {
+        "Z": "10",
+        "checked_shift": 3,
+        "tail_level": 2
+      },
+      {
+        "Z": "1010",
+        "checked_shift": 3,
+        "tail_level": 2
+      },
+      {
+        "Z": "1100",
+        "checked_shift": 4,
+        "tail_level": 3
+      },
+      {
+        "Z": "101010",
+        "checked_shift": 3,
+        "tail_level": 2
+      },
+      {
+        "Z": "101100",
+        "checked_shift": 4,
+        "tail_level": 3
+      },
+      {
+        "Z": "110010",
+        "checked_shift": 4,
+        "tail_level": 3
+      },
+      {
+        "Z": "110100",
+        "checked_shift": 4,
+        "tail_level": 3
+      },
+      {
+        "Z": "111000",
+        "checked_shift": 5,
+        "tail_level": 4
+      }
+    ],
+    "rows_sha256": "1dac919d32e45b815fd79a0299929be8deef2237c34fc257e6c0f68ce67aefb4",
+    "suffixes": 9,
+    "tail_formula": "F_(Z,k)(z,q)=G(z*v*(x*y)^h(Z),q,1) for k>=1+max b(Z)",
+    "word_checks": 5634
+  },
+  "exact_formula": {
+    "component_recurrence": "G_(n+1,r+1)=q^(n-r)*sum_(s=r)^n G_(n,s); equivalently G_(n,c)=q^(n-c)G_(n-1,c-1)+qG_(n,c+1)",
+    "ell_inclusive_tail": "k>=1+max b(Z): F_(Z,k)(z,q)=G(z*v*(x*y)^h(Z),q,1)",
+    "empty_suffix": "S_empty_(n,c)=q^n G_(n,c); A_empty_(n,c)=q^(n-c)G_(n,c)",
+    "fixed_suffix_profile": "u_t^(Z,k)=v^(epsilon(t+k))*x^(lambda_Z(t+k))*y^(mu_Z(t+k))",
+    "functional_equation": "(q-t)G(z,q,t)=q-t+z*q*t*G(zq,q,1)-z*t^2*G(zq,q,t/q)",
+    "inverse_fibers": "For fixed B and 0<=r<=c(B), tau_r(A0W)=(1W0)A0 are exactly the rotation preimages",
+    "profile": "N_A(1)=1+N_A0(1); N_A(t)=N_W(t-1)+N_A0(t) for t>=2",
+    "profile_cut_transform": "F_u(z,q)=1+z*u1*C_((u1/q,u2,...),(u2,u3,...))(zq,q)",
+    "rotation": "A=(1W0)A0, B=A0W, n=h(B), r=c(A0): h(A)=n+1, c(A)=r+1, ell(A)=ell(B)+n-r=ell(B)+e(A)",
+    "star_actual": "X(A,star)=e(A)-N_A(2), so A_star=sum q^(ell+2e-N2)",
+    "star_source": "X(star,A)=e(A), so S_star_(n,c)=q^(2n-c)G_(n,c)"
+  },
+  "fixed_suffix_rotation_cut_replay": {
+    "all_ordered_crossing_and_kernel_values_match_rotation_cut_form": true,
+    "finite_replay_not_a_recursion_for_the_base_cut_transform": true,
+    "rows": [
+      {
+        "Z": "",
+        "checks": 2055,
+        "rows_sha256": "77c415b4d9e5c78fbb33925f51d947d502c0601f4e64d0a41c80e1085770ca22"
+      },
+      {
+        "Z": "10",
+        "checks": 2055,
+        "rows_sha256": "15ff48f4cd2b279abfd890de51f760464fff3611dd6237fb4596bca5ed587f8c"
+      },
+      {
+        "Z": "1010",
+        "checks": 2055,
+        "rows_sha256": "efc150329e9013980c56070976392817c050add68a894b2685952910508e63b2"
+      },
+      {
+        "Z": "1100",
+        "checks": 2055,
+        "rows_sha256": "c56855d318aa39d66111198ad8e72ff53567c87371ddc6ca9a61c30f61f2a87f"
+      },
+      {
+        "Z": "101010",
+        "checks": 2055,
+        "rows_sha256": "a211cac16c2af2404b8971c3ef09d4985ea775f90746362ad5affb6d4ffb4f93"
+      },
+      {
+        "Z": "101100",
+        "checks": 2055,
+        "rows_sha256": "338818157f8483ac218c3eaba8b513649c1becdf1c20ecdbdca67b125de21d0f"
+      },
+      {
+        "Z": "110010",
+        "checks": 2055,
+        "rows_sha256": "7f24c6ebd2aa8b929b04af85193c69c272935cffd6d825a7d4531ea0726ea5ec"
+      },
+      {
+        "Z": "110100",
+        "checks": 2055,
+        "rows_sha256": "2d534ca55e69548a5fb0067001e69d4a22ecae3514ae6e4be3bec22678d92af7"
+      },
+      {
+        "Z": "111000",
+        "checks": 2055,
+        "rows_sha256": "de243ad6a9d2ad80d188fa66b370f71acb1a7046768c9c4aaf6c5152ef53e07f"
+      }
+    ],
+    "source_actual_checks": 18495,
+    "suffix_orders": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "suffixes": 9,
+    "word_orders": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "rotation_inverse_and_profile_replay": {
+    "B_orders": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "all_inverse_fibers_cover_each_Dyck_word_exactly_once": true,
+    "ell_rotation_excess_law_matches_every_record": true,
+    "finite_replay_not_the_proof_of_arbitrary_rotation_laws": true,
+    "height_profile_rotation_law_matches_every_coordinate": true,
+    "inverse_fiber_records": 6917,
+    "orders": [
+      {
+        "A_semilength": 1,
+        "B_semilength": 0,
+        "inverse_fiber_records": 1,
+        "profile_coordinate_checks": 1,
+        "rows_sha256": "baf6309b81b80a92fdff1a6c80e26684ffdf9691fc5ae2aa6629e64d30335e7b"
+      },
+      {
+        "A_semilength": 2,
+        "B_semilength": 1,
+        "inverse_fiber_records": 2,
+        "profile_coordinate_checks": 3,
+        "rows_sha256": "910904171c5172d018b5b7a98f4ed60747d1422af4c3cc0c07adc73c545d6e2d"
+      },
+      {
+        "A_semilength": 3,
+        "B_semilength": 2,
+        "inverse_fiber_records": 5,
+        "profile_coordinate_checks": 10,
+        "rows_sha256": "461f70197e0e0e13a690c6d58ae947ae60c8dcbcddba0a794c2bd8ccbc2b60ca"
+      },
+      {
+        "A_semilength": 4,
+        "B_semilength": 3,
+        "inverse_fiber_records": 14,
+        "profile_coordinate_checks": 34,
+        "rows_sha256": "af96e961f764da27cc88f74305295fd14c5f3a2c65c30175de81dabe208ac7be"
+      },
+      {
+        "A_semilength": 5,
+        "B_semilength": 4,
+        "inverse_fiber_records": 42,
+        "profile_coordinate_checks": 118,
+        "rows_sha256": "a1e9706fbe3831e20b8e7ea5860a489383f9a1da9802b4de05b81b92a100d96d"
+      },
+      {
+        "A_semilength": 6,
+        "B_semilength": 5,
+        "inverse_fiber_records": 132,
+        "profile_coordinate_checks": 417,
+        "rows_sha256": "f30a7a58cdd75dec18c30411e7641b15a26f91f657a65f47e41f9827d7d65eff"
+      },
+      {
+        "A_semilength": 7,
+        "B_semilength": 6,
+        "inverse_fiber_records": 429,
+        "profile_coordinate_checks": 1495,
+        "rows_sha256": "477ac61bcb4774ef91d05ac14994afeb0d7b96ae5e68c3b7fb255c73e726b9f1"
+      },
+      {
+        "A_semilength": 8,
+        "B_semilength": 7,
+        "inverse_fiber_records": 1430,
+        "profile_coordinate_checks": 5421,
+        "rows_sha256": "14425b93a381727127b12fd5c2d1853d08e8fca676e7a8dbeee3111c36a668df"
+      },
+      {
+        "A_semilength": 9,
+        "B_semilength": 8,
+        "inverse_fiber_records": 4862,
+        "profile_coordinate_checks": 19838,
+        "rows_sha256": "9884d4205811293557257bef8da5543bc358aa1f523e0627e04fb63f39bc06fb"
+      }
+    ],
+    "profile_coordinate_checks": 27337
+  },
+  "round": 258,
+  "safety_and_honesty": [
+    "Branch 01 and every round <=257 mathematical file and witness are unchanged.",
+    "No credential, remote upload, update package, main merge, or next-round start is performed.",
+    "No --force is used; the one new witness is write-once and byte-verified before writing.",
+    "Third-party works retain bibliographic metadata and links only; no PDF or full text is saved.",
+    "No saved target is read to construct formulas; no solver manufactures a candidate; only rotation cuts, explicit recurrences, and exact integer arithmetic are used."
+  ],
+  "schema_version": 1,
+  "scope_boundary": [
+    "The rotation inverse fibers and the joint h/c/ell recurrence are proved for arbitrary Dyck words; finite rows are only replays.",
+    "The height-profile rotation-cut equation couples every fixed-suffix ordered crossing tower to ell, but its base two-sided cut transform is not recursively evaluated here.",
+    "High shifted levels have an explicit ell-inclusive tail given by the scalar G functional equation; this does not close the physical base level k=0.",
+    "The star source kernel follows from the scalar triangle. The star actual kernel does not: 10110100 and 11100010 share h,c,ell but have different N2 and actual values.",
+    "No full source/actual kernel recursion, cross-defect Catalan telescope, arbitrary component-defect vanishing, defect-seven arbitrary-order closure, or short Gaussian formula is proved.",
+    "General fixed (j,a), fixed (j,a,S), global zero defect, the common target value, candidates 234.A-B, arbitrary-k kernels, four target recursions, general marginals, a natural area partner, and the original problem remain open."
+  ],
+  "star_actual_N2_obstruction": {
+    "N2_values": [
+      2,
+      1
+    ],
+    "actual_values": [
+      6,
+      7
+    ],
+    "does_not_negate_future_N2_marked_or_general_cut_recursion": true,
+    "ordered_crossings_with_star": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "reason": "The two words have the same h,c,ell but different N_2 and star actual kernels.",
+    "scalar_ell_component_triangle_determines_star_actual": false,
+    "shared_excess": 2,
+    "shared_h_c_ell": [
+      4,
+      2,
+      4
+    ],
+    "source_values": [
+      10,
+      10
+    ],
+    "words": [
+      "10110100",
+      "11100010"
+    ]
+  },
+  "star_kernel_replay": {
+    "base_polynomials": [
+      {
+        "actual_polynomial": [
+          [
+            0,
+            1
+          ]
+        ],
+        "c": 0,
+        "n": 0,
+        "source_polynomial": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "actual_polynomial": [
+          [
+            0,
+            1
+          ]
+        ],
+        "c": 1,
+        "n": 1,
+        "source_polynomial": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "actual_polynomial": [
+          [
+            2,
+            1
+          ]
+        ],
+        "c": 1,
+        "n": 2,
+        "source_polynomial": [
+          [
+            4,
+            1
+          ]
+        ]
+      },
+      {
+        "actual_polynomial": [
+          [
+            0,
+            1
+          ]
+        ],
+        "c": 2,
+        "n": 2,
+        "source_polynomial": [
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "actual_polynomial": [
+          [
+            4,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "c": 1,
+        "n": 3,
+        "source_polynomial": [
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ]
+        ]
+      },
+      {
+        "actual_polynomial": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "c": 2,
+        "n": 3,
+        "source_polynomial": [
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ]
+      },
+      {
+        "actual_polynomial": [
+          [
+            0,
+            1
+          ]
+        ],
+        "c": 3,
+        "n": 3,
+        "source_polynomial": [
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      {
+        "actual_polynomial": [
+          [
+            6,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "c": 1,
+        "n": 4,
+        "source_polynomial": [
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            1
+          ]
+        ]
+      },
+      {
+        "actual_polynomial": [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ]
+        ],
+        "c": 2,
+        "n": 4,
+        "source_polynomial": [
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            1
+          ]
+        ]
+      },
+      {
+        "actual_polynomial": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "c": 3,
+        "n": 4,
+        "source_polynomial": [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ]
+        ]
+      },
+      {
+        "actual_polynomial": [
+          [
+            0,
+            1
+          ]
+        ],
+        "c": 4,
+        "n": 4,
+        "source_polynomial": [
+          [
+            4,
+            1
+          ]
+        ]
+      },
+      {
+        "actual_polynomial": [
+          [
+            8,
+            1
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            3
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            17,
+            1
+          ]
+        ],
+        "c": 1,
+        "n": 5,
+        "source_polynomial": [
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            17,
+            3
+          ],
+          [
+            18,
+            3
+          ],
+          [
+            19,
+            1
+          ]
+        ]
+      },
+      {
+        "actual_polynomial": [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            14,
+            1
+          ]
+        ],
+        "c": 2,
+        "n": 5,
+        "source_polynomial": [
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            14,
+            3
+          ],
+          [
+            15,
+            3
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            17,
+            1
+          ]
+        ]
+      },
+      {
+        "actual_polynomial": [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            1
+          ]
+        ],
+        "c": 3,
+        "n": 5,
+        "source_polynomial": [
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            14,
+            1
+          ]
+        ]
+      },
+      {
+        "actual_polynomial": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "c": 4,
+        "n": 5,
+        "source_polynomial": [
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            1
+          ]
+        ]
+      },
+      {
+        "actual_polynomial": [
+          [
+            0,
+            1
+          ]
+        ],
+        "c": 5,
+        "n": 5,
+        "source_polynomial": [
+          [
+            5,
+            1
+          ]
+        ]
+      },
+      {
+        "actual_polynomial": [
+          [
+            10,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            17,
+            3
+          ],
+          [
+            18,
+            5
+          ],
+          [
+            19,
+            5
+          ],
+          [
+            20,
+            5
+          ],
+          [
+            21,
+            6
+          ],
+          [
+            22,
+            4
+          ],
+          [
+            23,
+            3
+          ],
+          [
+            24,
+            1
+          ]
+        ],
+        "c": 1,
+        "n": 6,
+        "source_polynomial": [
+          [
+            16,
+            1
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            18,
+            2
+          ],
+          [
+            19,
+            3
+          ],
+          [
+            20,
+            5
+          ],
+          [
+            21,
+            5
+          ],
+          [
+            22,
+            7
+          ],
+          [
+            23,
+            7
+          ],
+          [
+            24,
+            6
+          ],
+          [
+            25,
+            4
+          ],
+          [
+            26,
+            1
+          ]
+        ]
+      },
+      {
+        "actual_polynomial": [
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            12,
+            3
+          ],
+          [
+            13,
+            3
+          ],
+          [
+            14,
+            4
+          ],
+          [
+            15,
+            4
+          ],
+          [
+            16,
+            5
+          ],
+          [
+            17,
+            5
+          ],
+          [
+            18,
+            5
+          ],
+          [
+            19,
+            4
+          ],
+          [
+            20,
+            3
+          ],
+          [
+            21,
+            1
+          ]
+        ],
+        "c": 2,
+        "n": 6,
+        "source_polynomial": [
+          [
+            14,
+            1
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            17,
+            3
+          ],
+          [
+            18,
+            5
+          ],
+          [
+            19,
+            5
+          ],
+          [
+            20,
+            7
+          ],
+          [
+            21,
+            7
+          ],
+          [
+            22,
+            6
+          ],
+          [
+            23,
+            4
+          ],
+          [
+            24,
+            1
+          ]
+        ]
+      },
+      {
+        "actual_polynomial": [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            12,
+            4
+          ],
+          [
+            13,
+            3
+          ],
+          [
+            14,
+            3
+          ],
+          [
+            15,
+            3
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            17,
+            1
+          ]
+        ],
+        "c": 3,
+        "n": 6,
+        "source_polynomial": [
+          [
+            12,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            15,
+            3
+          ],
+          [
+            16,
+            4
+          ],
+          [
+            17,
+            4
+          ],
+          [
+            18,
+            5
+          ],
+          [
+            19,
+            4
+          ],
+          [
+            20,
+            3
+          ],
+          [
+            21,
+            1
+          ]
+        ]
+      },
+      {
+        "actual_polynomial": [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            1
+          ]
+        ],
+        "c": 4,
+        "n": 6,
+        "source_polynomial": [
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            14,
+            3
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            17,
+            1
+          ]
+        ]
+      },
+      {
+        "actual_polynomial": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "c": 5,
+        "n": 6,
+        "source_polynomial": [
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            1
+          ]
+        ]
+      },
+      {
+        "actual_polynomial": [
+          [
+            0,
+            1
+          ]
+        ],
+        "c": 6,
+        "n": 6,
+        "source_polynomial": [
+          [
+            6,
+            1
+          ]
+        ]
+      }
+    ],
+    "distribution_checks": 46,
+    "orders": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "rows_sha256": "775df4b161d9b6dd3cb24f5b287502be05de3d10dc90f0aefb87d8c1751fb731",
+    "star_actual_formula": "A_star_(n,c)=sum_(c(A)=c) q^(ell(A)+2e(A)-N_A(2))",
+    "star_actual_is_not_claimed_to_follow_from_scalar_triangle": true,
+    "star_actual_matches_rotation_cut_profile_replay": true,
+    "star_source_formula": "S_star_(n,c)(q)=q^(2n-c)G_(n,c)(q)",
+    "star_source_matches_scalar_ell_component_recurrence": true,
+    "word_checks": 6918
+  },
+  "summary": {
+    "arbitrary_component_defect_vanishing_proved": false,
+    "base_height_profile_cut_transform_recursively_closed": false,
+    "branch01_touched": false,
+    "cross_defect_Catalan_telescope_closed": false,
+    "defect_seven_arbitrary_order_identity_or_closed_form_proved": false,
+    "ell_component_distribution_checks": 46,
+    "ell_inclusive_high_shift_tail_proved": true,
+    "ell_rotation_excess_law_proved": true,
+    "fixed_suffix_source_actual_checks": 18495,
+    "full_ell_and_ordered_crossing_Catalan_recursion_proved": false,
+    "full_source_actual_kernel_Catalan_recursion_proved": false,
+    "height_profile_rotation_cut_representation_proved": true,
+    "joint_h_c_ell_finite_adjacent_recursion_proved": true,
+    "joint_h_c_ell_q_functional_equation_proved": true,
+    "main_merged": false,
+    "next_round_started": false,
+    "original_problem_solved": false,
+    "package_created": false,
+    "rotation_inverse_component_fibers_proved": true,
+    "rotation_inverse_fiber_records": 6917,
+    "scalar_ell_component_triangle_determines_star_actual": false,
+    "short_Gaussian_formula_proved": false,
+    "star_source_kernel_determined_by_scalar_triangle": true,
+    "third_party_pdf_or_full_text_saved": false,
+    "uploaded": false
+  }
+}
