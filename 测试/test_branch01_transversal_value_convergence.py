@@ -191,8 +191,8 @@ class Branch01Round048TransversalValueConvergenceTests(unittest.TestCase):
         self.assertIsNone(payload["previous_round_commit"])
         self.assertEqual(payload["result"], self.primary)
         registry = REGISTRY.read_text(encoding="utf-8")
-        self.assertIn("through_round: 80", registry)
-        self.assertIn("claim_count: 201", registry)
+        self.assertIn("through_round: 120", registry)
+        self.assertIn("claim_count: 281", registry)
         for claim in ("B01-T137", "B01-T138"):
             self.assertEqual(registry.count("id: " + claim + "\n"), 1)
         self.assertEqual(sha256(ROUND047_MODULE),

@@ -213,9 +213,9 @@ class ValueRelativePhaseTest(unittest.TestCase):
         self.assertEqual(saved["result_canonical_bytes"],
                          len(subject.canonical_bytes(saved["result"])))
         registry = yaml.safe_load(REGISTRY.read_text(encoding="utf-8"))
-        self.assertEqual(registry["snapshot"]["through_round"], 80)
-        self.assertEqual(registry["snapshot"]["claim_count"], 201)
-        self.assertEqual(len(registry["claims"]), 201)
+        self.assertEqual(registry["snapshot"]["through_round"], 120)
+        self.assertEqual(registry["snapshot"]["claim_count"], 281)
+        self.assertEqual(len(registry["claims"]), 281)
         own_claims = [row for row in registry["claims"]
                       if row["id"] in {"B01-T167", "B01-T168"}]
         self.assertEqual([row["id"] for row in own_claims],

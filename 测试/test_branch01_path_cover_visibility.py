@@ -325,10 +325,10 @@ class PathCoverVisibilityTests(unittest.TestCase):
             self.assertNotIn("B01-T198", ids)
             self.assertNotIn("B01-T199", ids)
         else:
-            self.assertEqual(registry["snapshot"]["through_round"], 80)
-            self.assertEqual(registry["snapshot"]["claim_count"], 201)
-            self.assertEqual(registry["snapshot"]["round080_direct_predecessor_round"], 79)
-            self.assertEqual(ids, [f"B01-T{index:03d}" for index in range(1, 202)])
+            self.assertEqual(registry["snapshot"]["through_round"], 120)
+            self.assertEqual(registry["snapshot"]["claim_count"], 281)
+            self.assertEqual(registry["snapshot"]["round120_direct_predecessor_round"], 119)
+            self.assertEqual(ids, [f"B01-T{index:03d}" for index in range(1, 282)])
             for claim_id in ("B01-T198", "B01-T199"):
                 row = claims[ids.index(claim_id)]
                 self.assertEqual(row["id"], claim_id)

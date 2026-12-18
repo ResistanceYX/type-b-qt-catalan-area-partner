@@ -256,11 +256,11 @@ class SummableThresholdGermTest(unittest.TestCase):
         self.assertEqual(saved["result_canonical_bytes"],
                          len(subject.canonical_bytes(saved["result"])))
         registry = yaml.safe_load(REGISTRY.read_text(encoding="utf-8"))
-        self.assertEqual(registry["snapshot"]["through_round"], 80)
-        self.assertEqual(registry["snapshot"]["claim_count"], 201)
+        self.assertEqual(registry["snapshot"]["through_round"], 120)
+        self.assertEqual(registry["snapshot"]["claim_count"], 281)
         self.assertEqual(registry["snapshot"]["round066_formal_objects_created"], False)
         self.assertEqual(registry["snapshot"]["round069_direct_predecessor_round"], 68)
-        self.assertEqual(len(registry["claims"]), 201)
+        self.assertEqual(len(registry["claims"]), 281)
         own_claims = [row for row in registry["claims"] if row["id"] in OWN_CLAIM_IDS]
         self.assertEqual([row["id"] for row in own_claims], ["B01-T178", "B01-T179"])
         for row in own_claims:

@@ -345,6 +345,326 @@ class Round077NonsummableValidity(unittest.TestCase):
             current_witness = ROOT / "见证/运输/branch01-unified-observation-gateway.json"
             self.assertTrue(current_witness.exists())
             self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 81:
+            self.assertEqual(count, 203)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 204)])
+            self.assertIn("round081_direct_predecessor_round: 80", text)
+            self.assertIn("path: 见证/运输/branch01-finite-sharp-decision.json", text)
+            current_witness = ROOT / "见证/运输/branch01-finite-sharp-decision.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 82:
+            self.assertEqual(count, 205)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 206)])
+            self.assertIn("round082_direct_predecessor_round: 81", text)
+            self.assertIn("path: 见证/运输/branch01-certificate-composition.json", text)
+            current_witness = ROOT / "见证/运输/branch01-certificate-composition.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 83:
+            self.assertEqual(count, 207)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 208)])
+            self.assertIn("round083_direct_predecessor_round: 82", text)
+            self.assertIn("path: 见证/运输/branch01-incremental-refinement.json", text)
+            current_witness = ROOT / "见证/运输/branch01-incremental-refinement.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 84:
+            self.assertEqual(count, 209)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 210)])
+            self.assertIn("round084_direct_predecessor_round: 83", text)
+            self.assertIn("path: 见证/运输/branch01-finite-composite-transport.json", text)
+            current_witness = ROOT / "见证/运输/branch01-finite-composite-transport.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 85:
+            self.assertEqual(count, 211)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 212)])
+            self.assertIn("round085_direct_predecessor_round: 84", text)
+            self.assertIn("path: 见证/运输/branch01-stale-cutoff-recovery.json", text)
+            current_witness = ROOT / "见证/运输/branch01-stale-cutoff-recovery.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 86:
+            self.assertEqual(count, 213)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 214)])
+            self.assertIn("round086_direct_predecessor_round: 85", text)
+            self.assertIn("path: 见证/运输/branch01-algebraic-tail-recovery.json", text)
+            current_witness = ROOT / "见证/运输/branch01-algebraic-tail-recovery.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 87:
+            self.assertEqual(count, 215)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 216)])
+            self.assertIn("round087_direct_predecessor_round: 86", text)
+            self.assertIn("path: 见证/运输/branch01-general-algebraic-tail.json", text)
+            current_witness = ROOT / "见证/运输/branch01-general-algebraic-tail.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 88:
+            self.assertEqual(count, 217)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 218)])
+            self.assertIn("round088_direct_predecessor_round: 87", text)
+            self.assertIn("path: 见证/运输/branch01-heterogeneous-algebraic-tail.json", text)
+            current_witness = ROOT / "见证/运输/branch01-heterogeneous-algebraic-tail.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 89:
+            self.assertEqual(count, 219)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 220)])
+            self.assertIn("round089_direct_predecessor_round: 88", text)
+            self.assertIn("path: 见证/运输/branch01-common-time-recovery-modulus.json", text)
+            current_witness = ROOT / "见证/运输/branch01-common-time-recovery-modulus.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 90:
+            self.assertEqual(count, 221)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 222)])
+            self.assertIn("round090_direct_predecessor_round: 89", text)
+            self.assertIn("path: 见证/运输/branch01-joint-recovery-patterns.json", text)
+            current_witness = ROOT / "见证/运输/branch01-joint-recovery-patterns.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 91:
+            self.assertEqual(count, 223)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 224)])
+            self.assertIn("round091_direct_predecessor_round: 90", text)
+            self.assertIn("path: 见证/运输/branch01-certified-recovery-observation.json", text)
+            current_witness = ROOT / "见证/运输/branch01-certified-recovery-observation.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 92:
+            self.assertEqual(count, 225)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 226)])
+            self.assertIn("round092_direct_predecessor_round: 91", text)
+            self.assertIn("path: 见证/运输/branch01-recovery-limsup-phases.json", text)
+            current_witness = ROOT / "见证/运输/branch01-recovery-limsup-phases.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 93:
+            self.assertEqual(count, 227)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 228)])
+            self.assertIn("round093_direct_predecessor_round: 92", text)
+            self.assertIn("path: 见证/运输/branch01-exact-recovery-limsup-triples.json", text)
+            current_witness = ROOT / "见证/运输/branch01-exact-recovery-limsup-triples.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 94:
+            self.assertEqual(count, 229)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 230)])
+            self.assertIn("round094_direct_predecessor_round: 93", text)
+            self.assertIn("path: 见证/运输/branch01-recovery-limsup-value-projections.json", text)
+            current_witness = ROOT / "见证/运输/branch01-recovery-limsup-value-projections.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 95:
+            self.assertEqual(count, 231)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 232)])
+            self.assertIn("round095_direct_predecessor_round: 94", text)
+            self.assertIn("path: 见证/运输/branch01-recovery-limsup-joint-regions.json", text)
+            current_witness = ROOT / "见证/运输/branch01-recovery-limsup-joint-regions.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 96:
+            self.assertEqual(count, 233)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 234)])
+            self.assertIn("round096_direct_predecessor_round: 95", text)
+            self.assertIn("path: 见证/运输/branch01-recovery-limsup-interval-regions.json", text)
+            current_witness = ROOT / "见证/运输/branch01-recovery-limsup-interval-regions.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 97:
+            self.assertEqual(count, 235)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 236)])
+            self.assertIn("round097_direct_predecessor_round: 96", text)
+            self.assertIn("path: 见证/运输/branch01-recovery-limsup-interval-projections.json", text)
+            current_witness = ROOT / "见证/运输/branch01-recovery-limsup-interval-projections.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 98:
+            self.assertEqual(count, 237)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 238)])
+            self.assertIn("round098_direct_predecessor_round: 97", text)
+            self.assertIn("path: 见证/运输/branch01-recovery-limsup-interval-pair-projections.json", text)
+            current_witness = ROOT / "见证/运输/branch01-recovery-limsup-interval-pair-projections.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 99:
+            self.assertEqual(count, 239)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 240)])
+            self.assertIn("round099_direct_predecessor_round: 98", text)
+            self.assertIn("path: 见证/运输/branch01-recovery-limsup-realization-fibers.json", text)
+            current_witness = ROOT / "见证/运输/branch01-recovery-limsup-realization-fibers.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 100:
+            self.assertEqual(count, 241)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 242)])
+            self.assertIn("round100_direct_predecessor_round: 99", text)
+            self.assertIn("path: 见证/运输/branch01-independent-time-envelope.json", text)
+            current_witness = ROOT / "见证/运输/branch01-independent-time-envelope.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 101:
+            self.assertEqual(count, 243)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 244)])
+            self.assertIn("round101_direct_predecessor_round: 100", text)
+            self.assertIn("path: 见证/运输/branch01-local-value-shifted-time.json", text)
+            current_witness = ROOT / "见证/运输/branch01-local-value-shifted-time.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 102:
+            self.assertEqual(count, 245)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 246)])
+            self.assertIn("round102_direct_predecessor_round: 101", text)
+            self.assertIn("path: 见证/运输/branch01-independent-time-synchronization.json", text)
+            current_witness = ROOT / "见证/运输/branch01-independent-time-synchronization.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 103:
+            self.assertEqual(count, 247)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 248)])
+            self.assertIn("round103_direct_predecessor_round: 102", text)
+            self.assertIn("path: 见证/运输/branch01-real-order-recovery.json", text)
+            current_witness = ROOT / "见证/运输/branch01-real-order-recovery.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 104:
+            self.assertEqual(count, 249)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 250)])
+            self.assertIn("round104_direct_predecessor_round: 103", text)
+            self.assertIn("path: 见证/运输/branch01-mixed-real-order-classification.json", text)
+            current_witness = ROOT / "见证/运输/branch01-mixed-real-order-classification.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 105:
+            self.assertEqual(count, 251)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 252)])
+            self.assertIn("round105_direct_predecessor_round: 104", text)
+            self.assertIn("path: 见证/运输/branch01-log-algebraic-tail-foundation.json", text)
+            current_witness = ROOT / "见证/运输/branch01-log-algebraic-tail-foundation.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 106:
+            self.assertEqual(count, 253)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 254)])
+            self.assertIn("round106_direct_predecessor_round: 105", text)
+            self.assertIn("path: 见证/运输/branch01-log-tail-recovery-uniqueness.json", text)
+            current_witness = ROOT / "见证/运输/branch01-log-tail-recovery-uniqueness.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 107:
+            self.assertEqual(count, 255)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 256)])
+            self.assertIn("round107_direct_predecessor_round: 106", text)
+            self.assertIn("path: 见证/运输/branch01-iterated-log-tail-recovery.json", text)
+            current_witness = ROOT / "见证/运输/branch01-iterated-log-tail-recovery.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 108:
+            self.assertEqual(count, 257)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 258)])
+            self.assertIn("round108_direct_predecessor_round: 107", text)
+            self.assertIn("path: 见证/运输/branch01-finite-log-tower-recovery.json", text)
+            current_witness = ROOT / "见证/运输/branch01-finite-log-tower-recovery.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 109:
+            self.assertEqual(count, 259)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 260)])
+            self.assertIn("round109_direct_predecessor_round: 108", text)
+            self.assertIn("path: 见证/运输/branch01-weighted-log-tower-recovery.json", text)
+            current_witness = ROOT / "见证/运输/branch01-weighted-log-tower-recovery.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 110:
+            self.assertEqual(count, 261)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 262)])
+            self.assertIn("round110_direct_predecessor_round: 109", text)
+            self.assertIn("path: 见证/运输/branch01-critical-log-tower-recovery.json", text)
+            current_witness = ROOT / "见证/运输/branch01-critical-log-tower-recovery.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 111:
+            self.assertEqual(count, 263)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 264)])
+            self.assertIn("round111_direct_predecessor_round: 110", text)
+            self.assertIn("path: 见证/运输/branch01-signed-log-tower-recovery.json", text)
+            current_witness = ROOT / "见证/运输/branch01-signed-log-tower-recovery.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 112:
+            self.assertEqual(count, 265)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 266)])
+            self.assertIn("round112_direct_predecessor_round: 111", text)
+            self.assertIn("path: 见证/运输/branch01-nonnegative-signed-tower-recovery.json", text)
+            current_witness = ROOT / "见证/运输/branch01-nonnegative-signed-tower-recovery.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 113:
+            self.assertEqual(count, 267)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 268)])
+            self.assertIn("round113_direct_predecessor_round: 112", text)
+            self.assertIn("path: 见证/运输/branch01-zero-order-initial-factor-correction.json", text)
+            current_witness = ROOT / "见证/运输/branch01-zero-order-initial-factor-correction.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 114:
+            self.assertEqual(count, 269)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 270)])
+            self.assertIn("round114_direct_predecessor_round: 113", text)
+            self.assertIn("path: 见证/运输/branch01-all-real-order-terminal-growth.json", text)
+            current_witness = ROOT / "见证/运输/branch01-all-real-order-terminal-growth.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 115:
+            self.assertEqual(count, 271)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 272)])
+            self.assertIn("round115_direct_predecessor_round: 114", text)
+            self.assertIn("path: 见证/运输/branch01-independent-time-scalarization.json", text)
+            current_witness = ROOT / "见证/运输/branch01-independent-time-scalarization.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 116:
+            self.assertEqual(count, 273)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 274)])
+            self.assertIn("round116_direct_predecessor_round: 115", text)
+            self.assertIn("path: 见证/运输/branch01-independent-time-cost-allocation.json", text)
+            current_witness = ROOT / "见证/运输/branch01-independent-time-cost-allocation.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 117:
+            self.assertEqual(count, 275)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 276)])
+            self.assertIn("round117_direct_predecessor_round: 116", text)
+            self.assertIn("path: 见证/运输/branch01-zero-residual-allocation-fiber.json", text)
+            current_witness = ROOT / "见证/运输/branch01-zero-residual-allocation-fiber.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 118:
+            self.assertEqual(count, 277)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 278)])
+            self.assertIn("round118_direct_predecessor_round: 117", text)
+            self.assertIn("path: 见证/运输/branch01-zero-residual-allocation-face-lattice.json", text)
+            current_witness = ROOT / "见证/运输/branch01-zero-residual-allocation-face-lattice.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 119:
+            self.assertEqual(count, 279)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 280)])
+            self.assertIn("round119_direct_predecessor_round: 118", text)
+            self.assertIn("path: 见证/运输/branch01-zero-residual-allocation-normal-fan.json", text)
+            current_witness = ROOT / "见证/运输/branch01-zero-residual-allocation-normal-fan.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
+        elif through == 120:
+            self.assertEqual(count, 281)
+            self.assertEqual(claims, [f"B01-T{i:03d}" for i in range(1, 282)])
+            self.assertIn("round120_direct_predecessor_round: 119", text)
+            self.assertIn("path: 见证/运输/branch01-zero-residual-allocation-essential-fan.json", text)
+            current_witness = ROOT / "见证/运输/branch01-zero-residual-allocation-essential-fan.json"
+            self.assertTrue(current_witness.exists())
+            self.assertIn(f"sha256: {sha256(current_witness)}", text)
         else:
             self.fail(f"unexpected registry boundary: {through}")
 
