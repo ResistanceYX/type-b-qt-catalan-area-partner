@@ -236,9 +236,9 @@ class Branch01Round036Test(unittest.TestCase):
                 branch.write_unique_witness(path)
             self.assertEqual(path.read_bytes(), first)
         registry = yaml.safe_load(REGISTRY.read_text(encoding="utf-8"))
-        self.assertEqual(registry["snapshot"]["through_round"], 80)
-        self.assertEqual(registry["snapshot"]["claim_count"], 201)
-        self.assertEqual(len(registry["claims"]), 201)
+        self.assertEqual(registry["snapshot"]["through_round"], 120)
+        self.assertEqual(registry["snapshot"]["claim_count"], 281)
+        self.assertEqual(len(registry["claims"]), 281)
         for key in ("gaussian_earliest_attainer_prefix_envelope_classified",
                     "gaussian_minimal_fixed_prefix_cutoff_classified",
                     "gaussian_minimal_prefix_finite_terminal_reduction_proved",

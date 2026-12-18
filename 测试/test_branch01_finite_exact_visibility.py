@@ -252,11 +252,11 @@ class FiniteExactVisibilityTest(unittest.TestCase):
         self.assertEqual(saved["audit"]["previous_round_witness_sha256"],
                          subject.PREVIOUS_ROUND_WITNESS_SHA256)
         registry = yaml.safe_load(REGISTRY.read_text(encoding="utf-8"))
-        self.assertEqual(registry["snapshot"]["through_round"], 80)
-        self.assertEqual(registry["snapshot"]["claim_count"], 201)
+        self.assertEqual(registry["snapshot"]["through_round"], 120)
+        self.assertEqual(registry["snapshot"]["claim_count"], 281)
         self.assertEqual(registry["snapshot"]["round066_formal_objects_created"], False)
         self.assertEqual(registry["snapshot"]["round071_direct_predecessor_round"], 70)
-        self.assertEqual(len(registry["claims"]), 201)
+        self.assertEqual(len(registry["claims"]), 281)
         own = [row for row in registry["claims"] if row["id"] in OWN_CLAIM_IDS]
         self.assertEqual([row["id"] for row in own], ["B01-T182", "B01-T183"])
         for row in own:

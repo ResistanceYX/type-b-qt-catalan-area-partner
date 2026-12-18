@@ -215,8 +215,8 @@ class Branch01Round061ApproximateVisibleHierarchyTests(unittest.TestCase):
         self.assertIsNone(payload["previous_round_commit"])
         self.assertEqual(payload["result"], self.primary)
         registry = REGISTRY.read_text(encoding="utf-8")
-        self.assertIn("through_round: 80", registry)
-        self.assertIn("claim_count: 201", registry)
+        self.assertIn("through_round: 120", registry)
+        self.assertIn("claim_count: 281", registry)
         for claim in ("B01-T163", "B01-T164"):
             self.assertEqual(registry.count("id: " + claim + "\n"), 1)
         with self.assertRaises(main.VerificationError):

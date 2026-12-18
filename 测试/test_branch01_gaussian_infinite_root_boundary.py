@@ -237,9 +237,9 @@ class Branch01Round034Test(unittest.TestCase):
                 branch.write_unique_witness(path)
             self.assertEqual(path.read_bytes(), first)
         registry = yaml.safe_load(REGISTRY.read_text(encoding="utf-8"))
-        self.assertEqual(registry["snapshot"]["through_round"], 80)
-        self.assertEqual(registry["snapshot"]["claim_count"], 201)
-        self.assertEqual(len(registry["claims"]), 201)
+        self.assertEqual(registry["snapshot"]["through_round"], 120)
+        self.assertEqual(registry["snapshot"]["claim_count"], 281)
+        self.assertEqual(len(registry["claims"]), 281)
         for key in ("gaussian_infinite_root_fixed_prefix_positive_model_proved",
                     "gaussian_infinite_root_no_fixed_prefix_quadratic_model_proved"):
             self.assertTrue(registry["snapshot"][key])

@@ -144,9 +144,9 @@ class Branch01Round031Test(unittest.TestCase):
                 branch.make_witness(path)
             self.assertEqual(path.read_bytes(), first)
         registry = yaml.safe_load(REGISTRY.read_text(encoding="utf-8"))
-        self.assertEqual(registry["snapshot"]["through_round"], 80)
-        self.assertEqual(registry["snapshot"]["claim_count"], 201)
-        self.assertEqual(len(registry["claims"]), 201)
+        self.assertEqual(registry["snapshot"]["through_round"], 120)
+        self.assertEqual(registry["snapshot"]["claim_count"], 281)
+        self.assertEqual(len(registry["claims"]), 281)
         for key in ("gaussian_infinite_family_pointwise_first_rank_classified",
                     "second_independent_model_pointwise_first_rank_classified",
                     "gaussian_arbitrary_family_active_window_rank_classified"):
